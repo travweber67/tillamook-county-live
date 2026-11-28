@@ -1,12 +1,6 @@
 {
- "fetched_at": "2026-11-28T21:53:46Z",
- "sources": [
-  {
-   "name": "ODOT TripCheck incidents (keyless feed)",
-   "status": "ok",
-   "note": "0 incidents in the county scope; 43 active statewide."
-  }
- ],
- "incidents": [],
- "odot_active_statewide": 43
+ "fetched_at": "2026-11-28T22:23:47Z",
+ "status": "error",
+ "note": "TripCheck incident feed returned HTTP 0.",
+ "incidents": []
 }
