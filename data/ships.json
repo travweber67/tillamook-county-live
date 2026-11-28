@@ -1,76 +1,56 @@
 {
- "fetched_at": "2026-11-28T21:23:46Z",
+ "fetched_at": "2026-11-28T21:53:46Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367688470,
-   "lat": 46.30424,
-   "lon": -124.03594,
+   "mmsi": 367648110,
+   "lat": 46.30462,
+   "lon": -124.04256,
    "sog_kn": 0,
-   "cog": 144.8,
+   "cog": 41,
    "heading": 511,
-   "updated": "2026-11-28 21:24:08.889947216 +0000 UTC"
+   "updated": "2026-11-28 21:54:05.925000356 +0000 UTC"
   },
   {
-   "mmsi": 432666000,
-   "name": "AEGEAN HIGHWAY",
-   "lat": 46.23272,
-   "lon": -123.98264,
-   "sog_kn": 13.1,
-   "cog": 312.9,
-   "heading": 312,
-   "updated": "2026-11-28 21:24:12.090330102 +0000 UTC"
-  },
-  {
-   "mmsi": 338570894,
-   "name": "BARBARA N",
-   "lat": 46.30362,
-   "lon": -124.04141,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-11-28 21:24:27.472311174 +0000 UTC"
-  },
-  {
-   "mmsi": 369702000,
-   "name": "COASTAL RELIANCE",
-   "lat": 46.22152,
-   "lon": -124.27693,
-   "sog_kn": 7.1,
-   "cog": 119.3,
-   "heading": 120,
-   "updated": "2026-11-28 21:24:08.526378843 +0000 UTC"
-  },
-  {
-   "mmsi": 367037240,
-   "name": "IRON LADY",
-   "lat": 46.1681,
-   "lon": -123.91424,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16563,
+   "lon": -123.92199,
    "sog_kn": 0,
    "cog": 0,
    "heading": 511,
-   "updated": "2026-11-28 21:24:11.059553578 +0000 UTC"
+   "updated": "2026-11-28 21:54:08.65820951 +0000 UTC"
   },
   {
-   "mmsi": 636017002,
-   "name": "SYROS I",
-   "lat": 46.21487,
-   "lon": -123.78695,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "USPDX",
-   "updated": "2026-11-28 21:24:26.168867337 +0000 UTC"
+   "mmsi": 338458681,
+   "name": "OMEGA 3",
+   "lat": 46.27495,
+   "lon": -124.05493,
+   "sog_kn": 2.8,
+   "cog": 324.8,
+   "heading": 344,
+   "updated": "2026-11-28 21:54:12.793574849 +0000 UTC"
   },
   {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18815,
-   "lon": -123.86173,
+   "mmsi": 367176750,
+   "name": "PACIFIC HOOKER",
+   "lat": 46.06883,
+   "lon": -124.46713,
+   "sog_kn": 7.7,
+   "cog": 245.9,
+   "heading": 511,
+   "updated": "2026-11-28 21:54:32.364028048 +0000 UTC"
+  },
+  {
+   "mmsi": 367531260,
+   "name": "SOUTHEAST",
+   "lat": 46.16873,
+   "lon": -123.9139,
    "sog_kn": 0,
-   "cog": 169.1,
-   "heading": 306,
-   "updated": "2026-11-28 21:24:19.227565635 +0000 UTC"
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-11-28 21:54:24.782501008 +0000 UTC"
   }
  ]
 }
