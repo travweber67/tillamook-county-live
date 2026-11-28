@@ -1,47 +1,66 @@
 {
- "fetched_at": "2026-11-28T19:53:45Z",
+ "fetched_at": "2026-11-28T20:23:46Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 369702000,
-   "name": "COASTAL RELIANCE",
-   "lat": 46.38165,
-   "lon": -124.51546,
-   "sog_kn": 9.8,
-   "cog": 139.4,
-   "heading": 139,
-   "updated": "2026-11-28 19:54:09.345717964 +0000 UTC"
+   "mmsi": 338070316,
+   "lat": 46.26725,
+   "lon": -124.05655,
+   "sog_kn": 0.6,
+   "cog": 103.5,
+   "heading": 511,
+   "updated": "2026-11-28 20:24:13.240719218 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.91788,
+   "mmsi": 367197230,
+   "name": "BUCK N ANN",
+   "lat": 46.1693,
+   "lon": -123.91362,
    "sog_kn": 0,
-   "cog": 97.2,
-   "heading": 177,
-   "updated": "2026-11-28 19:54:09.083478263 +0000 UTC"
+   "cog": 92.2,
+   "heading": 511,
+   "updated": "2026-11-28 20:24:23.322001356 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.1684,
+   "lon": -123.91834,
+   "sog_kn": 0,
+   "cog": 21.4,
+   "heading": 351,
+   "updated": "2026-11-28 20:24:20.078161474 +0000 UTC"
+  },
+  {
+   "mmsi": 636018831,
+   "name": "IOANNIS K",
+   "lat": 46.20614,
+   "lon": -123.81145,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US VAN",
+   "updated": "2026-11-28 20:24:22.826745866 +0000 UTC"
+  },
+  {
+   "mmsi": 367187080,
+   "name": "OCEAN BEAUT",
+   "lat": 46.16907,
+   "lon": -123.91374,
+   "sog_kn": 0.1,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-11-28 20:24:25.853787655 +0000 UTC"
   },
   {
    "mmsi": 367638480,
    "name": "OCEAN HUNTER",
-   "lat": 46.19994,
-   "lon": -123.76047,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "ASTORIA JAUN",
-   "updated": "2026-11-28 19:54:26.405950603 +0000 UTC"
-  },
-  {
-   "mmsi": 440189000,
-   "name": "SM YANTIAN",
-   "lat": 46.34378,
-   "lon": -124.38554,
-   "sog_kn": 14.1,
-   "cog": 322.6,
-   "heading": 320,
-   "updated": "2026-11-28 19:54:15.609123623 +0000 UTC"
+   "lat": 46.19992,
+   "lon": -123.76045,
+   "sog_kn": 0,
+   "cog": 140.7,
+   "heading": 511,
+   "updated": "2026-11-28 20:24:21.182189616 +0000 UTC"
   }
  ]
 }
