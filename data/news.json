@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T20:24:45Z",
+ "fetched_at": "2026-11-28T21:24:47Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -221,22 +221,31 @@
    "tier": "high"
   },
   {
-   "title": "ODE releases Statewide Annual Report Card",
+   "title": "Bay City Fencepost November 24",
    "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/ode-releases-statewide-annual-report-card/article_7524f17e-cb40-57b6-b127-ddb2f5f80dd5.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/1/00/100b0537-b065-55a7-8d0a-10963d210743/6b0690deda36a.image.png?resize=300%2C200",
-   "date": "2026-11-27",
-   "summary": "The Oregon Department of Education (ODE) has released its Statewide Annual Report Card covering the 2025-26 school year, bringing together key information about Oregon’s public schools, students, and teachers.",
+   "url": "https://www.tillamookheadlightherald.com/fenceposts/bay-city-fencepost-november-24/article_8dca79db-b07e-43e2-9846-c74eaef0ea4a.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/c/fd/cfdd1364-b8e0-11ef-9ebf-bb3e6cd4fb2d/675b71a520b72.image.jpg?resize=300%2C359",
+   "date": "2026-11-28",
+   "summary": "This week we welcome the Thanksgiving holiday, and I would like to take this opportunity to wish all our dear readers a happy Thanksgiving. As we celebrate and share the day with family, friends and neighbors, there is much to…",
    "tier": "useful"
   },
   {
-   "title": "Oregon Christmas trees create jobs during the holiday season",
+   "title": "South County Fencepost November 24",
    "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/oregon-christmas-trees-create-jobs-during-the-holiday-season/article_1f00a8b4-f4b4-5ea1-8ba6-a386fe977dd8.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/2/93/293cb22b-92fb-5714-a908-08aa1e1425db/6b09aee72711d.image.png?resize=300%2C199",
-   "date": "2026-11-27",
-   "summary": "Employment at 81 Oregon Christmas tree growers reached 1,170 jobs in November 2025 as farms harvested trees for the holidays. That was 377 jobs above the group’s average of 793 for the year.",
-   "tier": "useful"
+   "url": "https://www.tillamookheadlightherald.com/fenceposts/south-county-fencepost-november-24/article_2cf6ed40-b5c4-49a6-8f95-097dc72c3476.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/5/dc/5dcd17ce-3285-11ea-8667-13e21be52478/5e168bd9618fb.image.jpg?resize=300%2C400",
+   "date": "2026-11-28",
+   "summary": "Lin Parkinson, owner of Bookish in downtown Cloverdale, hosted an altered book craft at Bridge Street Coffee Roasters on a recent Sunday. Perhaps twelve of us, including roommate Leo and I, gathered around the table to fold and glue book…",
+   "tier": "routine"
+  },
+  {
+   "title": "State timber auction Dec. 18 for 72-acre clearcut west of Buxton",
+   "source": "Salmonberry Magazine",
+   "url": "https://www.salmonberrytrail.com/state-timber-auction-dec-18-72-acre-clearcut-west-of-buxton/",
+   "img": "https://storage.ghost.io/c/65/10/65101974-f4c8-4f52-a984-a571db8c259b/content/images/2026/11/FG-341-2027-W01334-01-exhibit-a-3.png",
+   "date": "2026-11-28",
+   "summary": "The Oregon Department of Forestry will open sealed bids Dec. 18 on Three Divides, a planned 72-acre clearcut of mostly 90-year-old Douglas-fir and western red cedar off Strassel Road.",
+   "tier": "routine"
   },
   {
    "title": "Logging and spray notices: Nov. 19 to Nov. 25",
@@ -284,21 +293,12 @@
    "tier": "routine"
   },
   {
-   "title": "Pump prices dropping, but we're paying more than last year",
+   "title": "Sheriff's Tip of the Week: Home heating safety",
    "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/pump-prices-dropping-but-were-paying-more-than-last-year/article_069d4978-be6a-5a26-a766-e1a4230fc300.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/e/31/e314d713-2faa-5b2f-9609-df3758534b70/6b09aee9066d8.image.png?resize=300%2C374",
+   "url": "https://www.tillamookheadlightherald.com/news/sheriffs-tip-of-the-week-home-heating-safety/article_f2830b14-874d-5622-86db-56ee28fa52d0.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/5/6f/56fcef2a-dd22-508c-9640-45a439ec1307/6b09adbb37e8e.image.png?resize=300%2C249",
    "date": "2026-11-27",
-   "summary": "Drivers are getting a Thanksgiving break at the pumps as gas and diesel prices fall in all 50 states this week, according to the American Automobile Association (AAA).",
-   "tier": "routine"
-  },
-  {
-   "title": "CLATSOP NEHALEM CONFEDERATED TRIBES CELEBRATE NEACOXIE VILLAGE, WELCOME POLE INSTALLATION, TREE PLANTING",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/clatsop-nehalem-confederated-tribes-celebrate-neacoxie-village-welcome-pole-installation-tree-planting/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/ClatsopNehalemTotemNeacoxieVillage11.26-225x300.jpg",
-   "date": "2026-11-26",
-   "summary": "On Saturday, November 7th Clatsop-Nehalem tribal members and guests gathered at Neacoxie to celebrate the installation of the Neacoxie Village sign and the Welcome Pole. Traditional Lands Committee Chairman Hugh Morrison introduced...",
+   "summary": "While the temperature outside is cooling down, you may be heating your home to keep yourself comfortable through the stormy months ahead.",
    "tier": "routine"
   }
  ]
