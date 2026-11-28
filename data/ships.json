@@ -1,6 +1,55 @@
 {
- "fetched_at": "2026-11-28T22:23:47Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-28T22:53:47Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 338123766,
+   "lat": 46.19009,
+   "lon": -123.9298,
+   "sog_kn": 32,
+   "cog": 139.3,
+   "heading": 511,
+   "updated": "2026-11-28 22:54:29.43205438 +0000 UTC"
+  },
+  {
+   "mmsi": 367128220,
+   "lat": 46.16723,
+   "lon": -123.91694,
+   "sog_kn": 0,
+   "cog": 83.7,
+   "heading": 511,
+   "updated": "2026-11-28 22:54:06.917628483 +0000 UTC"
+  },
+  {
+   "mmsi": 338570894,
+   "name": "BARBARA N",
+   "lat": 46.30361,
+   "lon": -124.04142,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-11-28 22:54:28.099716456 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16841,
+   "lon": -123.91839,
+   "sog_kn": 0,
+   "cog": 21.4,
+   "heading": 350,
+   "updated": "2026-11-28 22:54:18.642000282 +0000 UTC"
+  },
+  {
+   "mmsi": 366845000,
+   "name": "RAMBLIN ROSE",
+   "lat": 46.28929,
+   "lon": -124.17305,
+   "sog_kn": 6.8,
+   "cog": 162.7,
+   "heading": 511,
+   "updated": "2026-11-28 22:54:27.673423888 +0000 UTC"
+  }
+ ]
 }
