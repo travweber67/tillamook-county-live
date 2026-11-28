@@ -1,46 +1,47 @@
 {
- "fetched_at": "2026-11-28T23:23:47Z",
+ "fetched_at": "2026-11-28T23:53:48Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368343780,
-   "lat": 46.16813,
-   "lon": -123.91915,
+   "mmsi": 432666000,
+   "name": "AEGEAN HIGHWAY",
+   "lat": 46.29018,
+   "lon": -124.64199,
+   "sog_kn": 13.3,
+   "cog": 349,
+   "heading": 352,
+   "updated": "2026-11-28 23:54:18.605107686 +0000 UTC"
+  },
+  {
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16858,
+   "lon": -123.91396,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 81,
-   "updated": "2026-11-28 23:24:40.898634732 +0000 UTC"
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-11-28 23:54:19.206732899 +0000 UTC"
   },
   {
    "mmsi": 338570000,
    "name": "BAYPORT",
-   "lat": 46.19389,
-   "lon": -123.85231,
-   "sog_kn": 11,
-   "cog": 85.5,
-   "heading": 83,
-   "updated": "2026-11-28 23:24:25.86420267 +0000 UTC"
+   "lat": 46.20173,
+   "lon": -123.81104,
+   "sog_kn": 2.9,
+   "cog": 51.2,
+   "heading": 55,
+   "updated": "2026-11-28 23:54:15.608462162 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.91792,
-   "sog_kn": 0,
-   "cog": 26.8,
-   "heading": 178,
-   "updated": "2026-11-28 23:24:18.261910012 +0000 UTC"
-  },
-  {
-   "mmsi": 367187080,
-   "name": "OCEAN BEAUT",
-   "lat": 46.16907,
-   "lon": -123.9138,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-11-28 23:24:26.737424128 +0000 UTC"
+   "mmsi": 368010320,
+   "name": "RICHARD O",
+   "lat": 46.19142,
+   "lon": -123.88374,
+   "sog_kn": 9.4,
+   "cog": 266.1,
+   "heading": 267,
+   "updated": "2026-11-28 23:54:17.45556251 +0000 UTC"
   }
  ]
 }
