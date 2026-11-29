@@ -1,56 +1,105 @@
 {
- "fetched_at": "2026-11-29T23:24:06Z",
+ "fetched_at": "2026-11-29T23:54:06Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
+   "mmsi": 338160835,
+   "lat": 46.16716,
+   "lon": -123.91802,
+   "sog_kn": 0.4,
+   "cog": 308.5,
+   "heading": 511,
+   "updated": "2026-11-29 23:55:13.704324519 +0000 UTC"
+  },
+  {
    "mmsi": 367070360,
-   "lat": 46.16722,
-   "lon": -123.91739,
+   "lat": 46.1672,
+   "lon": -123.9174,
    "sog_kn": 0,
    "cog": 55.4,
    "heading": 511,
-   "updated": "2026-11-29 23:25:10.907692611 +0000 UTC"
+   "updated": "2026-11-29 23:55:08.141851086 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
+   "mmsi": 366954430,
+   "name": "CAPT RYAN",
+   "lat": 46.16726,
+   "lon": -123.91597,
+   "sog_kn": 0.1,
+   "cog": 264.8,
+   "heading": 181,
+   "updated": "2026-11-29 23:54:59.944764784 +0000 UTC"
+  },
+  {
+   "mmsi": 367662190,
+   "name": "CASSANDRA ANN",
+   "lat": 46.16716,
+   "lon": -123.91839,
    "sog_kn": 0,
-   "cog": 312.1,
-   "heading": 177,
-   "updated": "2026-11-29 23:25:19.662076966 +0000 UTC"
+   "cog": 177.7,
+   "heading": 511,
+   "updated": "2026-11-29 23:54:57.791236997 +0000 UTC"
+  },
+  {
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16869,
+   "lon": -123.91403,
+   "sog_kn": 0,
+   "cog": 227.8,
+   "heading": 97,
+   "updated": "2026-11-29 23:55:12.0543614 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30462,
+   "lon": -124.04028,
+   "sog_kn": 0,
+   "cog": 197.9,
+   "heading": 511,
+   "updated": "2026-11-29 23:54:55.992847203 +0000 UTC"
   },
   {
    "mmsi": 368486640,
    "name": "OCEAN JOY",
-   "lat": 46.25732,
-   "lon": -123.98357,
+   "lat": 46.25719,
+   "lon": -123.98368,
    "type_code": 52,
    "type": "Tug",
    "destination": "US^0U4W>0UA9",
-   "updated": "2026-11-29 23:25:11.862036651 +0000 UTC"
+   "updated": "2026-11-29 23:55:12.356675845 +0000 UTC"
   },
   {
-   "mmsi": 367648240,
-   "name": "REDEEMER",
-   "lat": 46.30392,
-   "lon": -124.04085,
+   "mmsi": 373079000,
+   "name": "PAN TOPAZ",
+   "lat": 46.10267,
+   "lon": -124.44533,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "USKAM",
+   "updated": "2026-11-29 23:55:03.612702508 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18814,
+   "lon": -123.86175,
    "sog_kn": 0,
-   "cog": 234.4,
-   "heading": 511,
-   "updated": "2026-11-29 23:25:09.7924217 +0000 UTC"
+   "cog": 273,
+   "heading": 306,
+   "updated": "2026-11-29 23:54:48.614595287 +0000 UTC"
   },
   {
-   "mmsi": 366998830,
-   "name": "ROYAL MELBOURNE",
-   "lat": 46.20284,
-   "lon": -123.79284,
-   "sog_kn": 0.3,
-   "cog": 317.7,
-   "heading": 269,
-   "updated": "2026-11-29 23:25:20.275698812 +0000 UTC"
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16846,
+   "lon": -123.91406,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-11-29 23:54:58.600079672 +0000 UTC"
   }
  ]
 }
