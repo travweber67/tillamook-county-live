@@ -1,47 +1,64 @@
 {
- "fetched_at": "2026-11-28T23:53:48Z",
+ "fetched_at": "2026-11-29T00:23:48Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 432666000,
-   "name": "AEGEAN HIGHWAY",
-   "lat": 46.29018,
-   "lon": -124.64199,
-   "sog_kn": 13.3,
-   "cog": 349,
-   "heading": 352,
-   "updated": "2026-11-28 23:54:18.605107686 +0000 UTC"
+   "mmsi": 366999892,
+   "lat": 46.27949,
+   "lon": -124.03875,
+   "sog_kn": 7.7,
+   "cog": 129,
+   "heading": 121,
+   "updated": "2026-11-29 00:24:04.059062796 +0000 UTC"
   },
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16858,
-   "lon": -123.91396,
+   "mmsi": 367648110,
+   "lat": 46.30461,
+   "lon": -124.04257,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 41,
    "heading": 511,
-   "updated": "2026-11-28 23:54:19.206732899 +0000 UTC"
+   "updated": "2026-11-29 00:24:06.03414893 +0000 UTC"
   },
   {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.20173,
-   "lon": -123.81104,
-   "sog_kn": 2.9,
-   "cog": 51.2,
-   "heading": 55,
-   "updated": "2026-11-28 23:54:15.608462162 +0000 UTC"
+   "mmsi": 368063210,
+   "lat": 46.18731,
+   "lon": -123.86451,
+   "sog_kn": 0,
+   "cog": 129.8,
+   "heading": 511,
+   "updated": "2026-11-29 00:23:57.630934983 +0000 UTC"
   },
   {
-   "mmsi": 368010320,
-   "name": "RICHARD O",
-   "lat": 46.19142,
-   "lon": -123.88374,
-   "sog_kn": 9.4,
-   "cog": 266.1,
-   "heading": 267,
-   "updated": "2026-11-28 23:54:17.45556251 +0000 UTC"
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19048,
+   "lon": -123.82972,
+   "sog_kn": 0.1,
+   "cog": 100.6,
+   "heading": 160,
+   "updated": "2026-11-29 00:24:25.231167438 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25719,
+   "lon": -123.9837,
+   "sog_kn": 0.1,
+   "cog": 191.5,
+   "heading": 98,
+   "updated": "2026-11-29 00:24:16.287991209 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 45.95559,
+   "lon": -124.64454,
+   "sog_kn": 0.6,
+   "cog": 321.2,
+   "heading": 511,
+   "updated": "2026-11-29 00:24:12.165596818 +0000 UTC"
   }
  ]
 }

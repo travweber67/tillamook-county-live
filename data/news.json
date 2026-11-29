@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T23:54:48Z",
+ "fetched_at": "2026-11-29T00:24:37Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -9,7 +9,7 @@
   {
    "name": "Second-chance pictures (agent pass)",
    "status": "ok",
-   "note": "18 stories from data/news-extra.json merged: real local stories that had no source photo, given a sourced openly-licensed photo or a generated generic subject image by the agent pass (Travis, 2026-11-21). Each carries img_origin / img_credit in its record."
+   "note": "15 stories from data/news-extra.json merged: real local stories that had no source photo, given a sourced openly-licensed photo or a generated generic subject image by the agent pass (Travis, 2026-11-21). Each carries img_origin / img_credit in its record."
   }
  ],
  "stories": [
@@ -18,7 +18,7 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/tillamook-county-sheriffs-office-investigation-search-rescue-for-missing-persons-near-otis-or-on-thanksgiving-nov-26/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2025/06/TCSOlogo.jpg",
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "summary": "November 26th, 2026 8:36pm The Tillamook County Sheriff’s Office is currently conducting an investigation involving two missing individuals in the Savage Road area of Otis, Oregon. The missing individuals are a 49-year-old...",
    "tier": "high"
   },
@@ -188,44 +188,11 @@
    "tier": "high"
   },
   {
-   "title": "Neah-Kah-Nie students named their robotics team ‘Tsunami Zone’ — and competed at Hillsboro",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/neah-kah-nie-robotics-meet-1-middle-school-high-school-tsunami-zone-team-competes-at-hillsboro-nov-14/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/NKNRoboticsmeet1-225x300.jpg",
-   "date": "2026-11-18",
-   "summary": "The Neah-Kah-Nie middle school and high school robotics team — competing under the name ‘Tsunami Zone’ — took part in Meet 1 at Hillsboro on Nov 14. The students wrote up the competition themselves for the Pioneer, photos and all.",
-   "img_origin": "source",
-   "img_credit": "Photo: Arabella C. and Addison C. / Tillamook County Pioneer (student photos from the story).",
-   "tier": "high"
-  },
-  {
-   "title": "Photos: King tides returning to the Oregon Coast",
-   "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/photos-king-tides-returning-to-the-oregon-coast/article_140634e7-534c-5a96-931f-c5ea27e92b78.html",
-   "img": "img/news/king-tides.jpg",
-   "date": "2026-11-18",
-   "summary": "The highest tides of the year, known as the King tides are returning to the Oregon Coast this fall and winter.",
-   "img_origin": "generated",
-   "img_credit": "Generated illustration — generic subject art, not a photo of the story's subject (second-chance picture pass, 2026-11-21).",
-   "tier": "high"
-  },
-  {
-   "title": "Photos: Seafood Trail launched celebrating local fisheries, Oregon-landed seafood",
-   "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/photos-seafood-trail-launched-celebrating-local-fisheries-oregon-landed-seafood/article_3424382a-80f5-5140-90d6-b2dc2ed8e7f5.html",
-   "img": "img/news/seafood-trail.jpg",
-   "date": "2026-11-18",
-   "summary": "The Oregon Coast Seafood Trail, a new initiative inviting travelers to experience local seafood closer to its source, has been launched by the Oregon Coast Visitors Association (OCVA) in partnership with the Oregon Ocean Cluster.",
-   "img_origin": "generated",
-   "img_credit": "Generated illustration — generic subject art, not a photo of the story's subject (second-chance picture pass, 2026-11-21).",
-   "tier": "high"
-  },
-  {
    "title": "Bay City Fencepost November 24",
    "source": "Headlight Herald",
    "url": "https://www.tillamookheadlightherald.com/fenceposts/bay-city-fencepost-november-24/article_8dca79db-b07e-43e2-9846-c74eaef0ea4a.html",
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/c/fd/cfdd1364-b8e0-11ef-9ebf-bb3e6cd4fb2d/675b71a520b72.image.jpg?resize=300%2C359",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "summary": "This week we welcome the Thanksgiving holiday, and I would like to take this opportunity to wish all our dear readers a happy Thanksgiving. As we celebrate and share the day with family, friends and neighbors, there is much to…",
    "tier": "useful"
   },
@@ -234,7 +201,7 @@
    "source": "Headlight Herald",
    "url": "https://www.tillamookheadlightherald.com/fenceposts/south-county-fencepost-november-24/article_2cf6ed40-b5c4-49a6-8f95-097dc72c3476.html",
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/5/dc/5dcd17ce-3285-11ea-8667-13e21be52478/5e168bd9618fb.image.jpg?resize=300%2C400",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "summary": "Lin Parkinson, owner of Bookish in downtown Cloverdale, hosted an altered book craft at Bridge Street Coffee Roasters on a recent Sunday. Perhaps twelve of us, including roommate Leo and I, gathered around the table to fold and glue book…",
    "tier": "routine"
   },
@@ -243,7 +210,7 @@
    "source": "Salmonberry Magazine",
    "url": "https://www.salmonberrytrail.com/state-timber-auction-dec-18-72-acre-clearcut-west-of-buxton/",
    "img": "https://storage.ghost.io/c/65/10/65101974-f4c8-4f52-a984-a571db8c259b/content/images/2026/11/FG-341-2027-W01334-01-exhibit-a-3.png",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "summary": "The Oregon Department of Forestry will open sealed bids Dec. 18 on Three Divides, a planned 72-acre clearcut of mostly 90-year-old Douglas-fir and western red cedar off Strassel Road.",
    "tier": "routine"
   },
@@ -252,7 +219,7 @@
    "source": "Salmonberry Magazine",
    "url": "https://www.salmonberrytrail.com/logging-and-spray-notices-stimson-files-to-log-42-1-acres-near-mohler/",
    "img": "https://storage.ghost.io/c/65/10/65101974-f4c8-4f52-a984-a571db8c259b/content/images/2026/11/weekly-2026-11-19-numbered-7.jpg",
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "summary": "Two notices for work in the Tillamook Forest were filed Nov. 19 to Nov. 25, both by Stimson Lumber Company.",
    "tier": "routine"
   },
@@ -261,7 +228,7 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/10th-annual-tillamook-county-giving-guide-all-we-need-is-love/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/03/Fulcrumletterheadlogo-300x71.png",
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "summary": "Fulcrum Community Resources and the Tillamook County Pioneer are pleased to present this 10th annual publication, to provide information and encouragement to support these vitally important organizations. Each hour and dollar...",
    "tier": "routine"
   },
@@ -270,7 +237,7 @@
    "source": "Headlight Herald",
    "url": "https://www.tillamookheadlightherald.com/news/search-underway-for-two-people-missing-near-otis/article_f57f8c22-a58a-5fd4-8be7-f1cc656d31b0.html",
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/f/3b/f3bdbaf8-0cfc-56d8-9f72-b5b7fbcd58e4/6b0a2b28eec7b.image.png?resize=300%2C307",
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "summary": "The Tillamook County Sheriff’s Office (TCSO) is currently conducting an investigation involving two missing individuals in the Savage Road area of Otis.",
    "tier": "routine"
   },
@@ -279,7 +246,7 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/north-county-recreation-district-awarded-51000-grant-to-improve-rex-champ-field/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/NCRDLogo-Traditional-300x245.jpg",
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "summary": "Investment will enhance recreational opportunities, improve field conditions, and support local youth sports. (NEHALEM, OR) – The North County Recreation District (NCRD) is excited to announce that it has been...",
    "tier": "routine"
   },
@@ -288,7 +255,7 @@
    "source": "Salmonberry Magazine",
    "url": "https://www.salmonberrytrail.com/tillamook-county-approves-100-000-grant-to-salmonberry-trail-foundation/",
    "img": "https://storage.ghost.io/c/65/10/65101974-f4c8-4f52-a984-a571db8c259b/content/images/2026/11/tillamook-commissioners-nov-25-2026-salmonberry.jpg",
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "summary": "Tillamook County commissioners approved a $100,000 lodging-tax grant to the Salmonberry Trail Foundation on Nov. 25, the sixth year of county money for what the grant agreement calls the foundation's \"organizational capacity.\"",
    "tier": "routine"
   },
@@ -297,7 +264,7 @@
    "source": "Headlight Herald",
    "url": "https://www.tillamookheadlightherald.com/news/sheriffs-tip-of-the-week-home-heating-safety/article_f2830b14-874d-5622-86db-56ee28fa52d0.html",
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/5/6f/56fcef2a-dd22-508c-9640-45a439ec1307/6b09adbb37e8e.image.png?resize=300%2C249",
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "summary": "While the temperature outside is cooling down, you may be heating your home to keep yourself comfortable through the stormy months ahead.",
    "tier": "routine"
   }
