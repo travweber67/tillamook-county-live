@@ -1,17 +1,6 @@
 {
- "fetched_at": "2026-11-29T14:54:00Z",
+ "fetched_at": "2026-11-29T15:24:00Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
- "aircraft": [
-  {
-   "hex": "abe501",
-   "callsign": "SWA212",
-   "type": "B738",
-   "alt_ft": 18375,
-   "gs_kn": 368.1,
-   "track": 178.6,
-   "lat": 45.116567,
-   "lon": -122.965817
-  }
- ]
+ "aircraft": []
 }
