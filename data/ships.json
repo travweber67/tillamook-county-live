@@ -1,46 +1,57 @@
 {
- "fetched_at": "2026-11-29T12:53:59Z",
+ "fetched_at": "2026-11-29T13:23:59Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367605150,
-   "name": "ASTORIA",
-   "lat": 46.16837,
-   "lon": -123.91864,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-11-29 12:54:44.135734828 +0000 UTC"
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16852,
+   "lon": -123.91402,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-11-29 13:24:46.962136117 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16839,
+   "lon": -123.91837,
+   "sog_kn": 0,
+   "cog": 21.4,
+   "heading": 350,
+   "updated": "2026-11-29 13:24:38.880586464 +0000 UTC"
+  },
+  {
+   "mmsi": 538012840,
+   "name": "PARADISE BAY",
+   "lat": 46.16687,
+   "lon": -124.3311,
+   "sog_kn": 0.5,
+   "cog": 59.8,
+   "heading": 84,
+   "updated": "2026-11-29 13:24:57.77321524 +0000 UTC"
   },
   {
    "mmsi": 538012272,
    "name": "PERSEUS I",
-   "lat": 46.22811,
-   "lon": -123.73284,
-   "sog_kn": 9.6,
-   "cog": 241.1,
-   "heading": 238,
-   "updated": "2026-11-29 12:55:00.170447185 +0000 UTC"
+   "lat": 46.19578,
+   "lon": -123.82668,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "CN QDG",
+   "updated": "2026-11-29 13:25:04.121384375 +0000 UTC"
   },
   {
-   "mmsi": 366766530,
-   "name": "SALVAGE CHIEF",
-   "lat": 46.19638,
-   "lon": -123.797,
+   "mmsi": 368343780,
+   "name": "WESTERN SURF",
+   "lat": 46.1681,
+   "lon": -123.91915,
    "sog_kn": 0,
-   "cog": 41,
-   "heading": 511,
-   "updated": "2026-11-29 12:54:43.537386965 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18815,
-   "lon": -123.86174,
-   "sog_kn": 0,
-   "cog": 222,
-   "heading": 306,
-   "updated": "2026-11-29 12:54:57.788077468 +0000 UTC"
+   "cog": 360,
+   "heading": 80,
+   "updated": "2026-11-29 13:24:41.516550179 +0000 UTC"
   }
  ]
 }
