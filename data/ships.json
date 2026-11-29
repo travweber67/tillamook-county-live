@@ -1,6 +1,57 @@
 {
- "fetched_at": "2026-11-29T10:23:56Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-29T10:53:57Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.25816,
+   "lon": -123.98875,
+   "sog_kn": 0.1,
+   "cog": 239.1,
+   "heading": 94,
+   "updated": "2026-11-29 10:54:36.044619742 +0000 UTC"
+  },
+  {
+   "mmsi": 636018831,
+   "name": "IOANNIS K",
+   "lat": 46.2069,
+   "lon": -123.80479,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US VAN",
+   "updated": "2026-11-29 10:54:31.020229185 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19996,
+   "lon": -123.7605,
+   "sog_kn": 0,
+   "cog": 292.6,
+   "heading": 511,
+   "updated": "2026-11-29 10:54:52.143095376 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25696,
+   "lon": -123.98289,
+   "sog_kn": 0.6,
+   "cog": 338,
+   "heading": 277,
+   "updated": "2026-11-29 10:54:42.657408991 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18815,
+   "lon": -123.86174,
+   "sog_kn": 0,
+   "cog": 22.1,
+   "heading": 307,
+   "updated": "2026-11-29 10:54:51.608380711 +0000 UTC"
+  }
+ ]
 }
