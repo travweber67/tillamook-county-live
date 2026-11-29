@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T20:24:58Z",
+ "fetched_at": "2026-11-29T20:54:48Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -197,13 +197,31 @@
    "tier": "useful"
   },
   {
-   "title": "ODE releases Statewide Annual Report Card",
+   "title": "Two species of Pacific Northwest Salamander proposed for threatened listing",
    "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/ode-releases-statewide-annual-report-card/article_7524f17e-cb40-57b6-b127-ddb2f5f80dd5.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/1/00/100b0537-b065-55a7-8d0a-10963d210743/6b0690deda36a.image.png?resize=300%2C200",
-   "date": "2026-11-27",
-   "summary": "The Oregon Department of Education (ODE) has released its Statewide Annual Report Card covering the 2025-26 school year, bringing together key information about Oregon’s public schools, students, and teachers.",
-   "tier": "useful"
+   "url": "https://www.tillamookheadlightherald.com/news/two-species-of-pacific-northwest-salamander-proposed-for-threatened-listing/article_9832207a-beda-5595-8d7f-92ad41521d80.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/e/67/e6773e07-d663-508d-b9f6-186003a065b3/6b0bc7b29e300.image.png?resize=300%2C215",
+   "date": "2026-11-29",
+   "summary": "The U.S. Fish and Wildlife Service is proposing to list the Columbia and Cascade species of torrent salamanders, both found in Washington and Oregon, as threatened species under the Endangered Species Act.",
+   "tier": "routine"
+  },
+  {
+   "title": "ADVENT TRADITION – Four Candles Lit on the Four Sundays Prior to Christmas; First Candle Lit Nov. 29th",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/advent-tradition-four-candles-lit-on-the-four-sundays-prior-to-christmas-first-candle-lit-nov-29th/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/FirstSundayAdvent11.29.jpg",
+   "date": "2026-11-29",
+   "summary": "Today, the first candle of Advent is lit—the candle of hope. The Advent tradition begins with four candles, lit one by one on the Sundays leading up to Christmas. They represent...",
+   "tier": "routine"
+  },
+  {
+   "title": "TILLAMOOK COUNTY SHERIFF’S OFFICE: UPDATE MISSING PERSONS SEARCH – Search Continues for Two Missing Individuals in Otis Area",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/tillamook-county-sheriffs-office-update-missing-persons-search-search-continues-for-two-missing-individuals-in-otis-area/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/TCSOMissingPersonsMistyCyrusSecCamera11.26.jpg",
+   "date": "2026-11-29",
+   "summary": "The Tillamook County Sheriff’s Office continues its investigation into the disappearance of two individuals, Misty Aalto, 49, and Cyrus Buchholz, 50, in the Savage Road area of Otis, Oregon. Aalto and...",
+   "tier": "routine"
   },
   {
    "title": "State timber auction Dec. 18 for 72-acre clearcut west of Buxton",
@@ -248,24 +266,6 @@
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/NCRDLogo-Traditional-300x245.jpg",
    "date": "2026-11-27",
    "summary": "Investment will enhance recreational opportunities, improve field conditions, and support local youth sports. (NEHALEM, OR) – The North County Recreation District (NCRD) is excited to announce that it has been...",
-   "tier": "routine"
-  },
-  {
-   "title": "Tillamook County approves $100,000 grant to Salmonberry Trail Foundation",
-   "source": "Salmonberry Magazine",
-   "url": "https://www.salmonberrytrail.com/tillamook-county-approves-100-000-grant-to-salmonberry-trail-foundation/",
-   "img": "https://storage.ghost.io/c/65/10/65101974-f4c8-4f52-a984-a571db8c259b/content/images/2026/11/tillamook-commissioners-nov-25-2026-salmonberry.jpg",
-   "date": "2026-11-27",
-   "summary": "Tillamook County commissioners approved a $100,000 lodging-tax grant to the Salmonberry Trail Foundation on Nov. 25, the sixth year of county money for what the grant agreement calls the foundation's \"organizational capacity.\"",
-   "tier": "routine"
-  },
-  {
-   "title": "Sheriff's Tip of the Week: Home heating safety",
-   "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/sheriffs-tip-of-the-week-home-heating-safety/article_f2830b14-874d-5622-86db-56ee28fa52d0.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/5/6f/56fcef2a-dd22-508c-9640-45a439ec1307/6b09adbb37e8e.image.png?resize=300%2C249",
-   "date": "2026-11-27",
-   "summary": "While the temperature outside is cooling down, you may be heating your home to keep yourself comfortable through the stormy months ahead.",
    "tier": "routine"
   }
  ]
