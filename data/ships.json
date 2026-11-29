@@ -1,64 +1,36 @@
 {
- "fetched_at": "2026-11-29T03:53:51Z",
+ "fetched_at": "2026-11-29T04:23:52Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338570894,
-   "lat": 46.3036,
-   "lon": -124.04139,
+   "mmsi": 368327020,
+   "lat": 46.27077,
+   "lon": -123.94659,
+   "sog_kn": 0.1,
+   "cog": 217.9,
+   "heading": 511,
+   "updated": "2026-11-29 04:24:19.738303775 +0000 UTC"
+  },
+  {
+   "mmsi": 367605150,
+   "name": "ASTORIA",
+   "lat": 46.259,
+   "lon": -124.05632,
+   "sog_kn": 16,
+   "cog": 261.3,
+   "heading": 253,
+   "updated": "2026-11-29 04:24:41.154554711 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16845,
+   "lon": -123.91405,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-11-29 03:54:28.215437842 +0000 UTC"
-  },
-  {
-   "mmsi": 367187080,
-   "lat": 46.16907,
-   "lon": -123.91379,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-11-29 03:54:26.119091463 +0000 UTC"
-  },
-  {
-   "mmsi": 367531260,
-   "lat": 46.16872,
-   "lon": -123.91393,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-11-29 03:54:25.786334806 +0000 UTC"
-  },
-  {
-   "mmsi": 368444690,
-   "name": "ALYSSA ANN",
-   "lat": 46.16644,
-   "lon": -123.91727,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-11-29 03:54:48.930961681 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.2573,
-   "lon": -123.98366,
-   "sog_kn": 0,
-   "cog": 183,
-   "heading": 134,
-   "updated": "2026-11-29 03:54:24.634629902 +0000 UTC"
-  },
-  {
-   "mmsi": 374553000,
-   "name": "WHISTLER",
-   "lat": 46.19796,
-   "lon": -124.71013,
-   "sog_kn": 12.6,
-   "cog": 85.6,
-   "heading": 88,
-   "updated": "2026-11-29 03:54:47.488162756 +0000 UTC"
+   "updated": "2026-11-29 04:24:47.32400163 +0000 UTC"
   }
  ]
 }
