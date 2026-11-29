@@ -1,55 +1,25 @@
 {
- "fetched_at": "2026-11-29T22:24:04Z",
+ "fetched_at": "2026-11-29T22:54:06Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367662190,
-   "lat": 46.16714,
-   "lon": -123.91841,
-   "sog_kn": 0,
-   "cog": 177.7,
+   "mmsi": 367617080,
+   "lat": 46.1674,
+   "lon": -123.91536,
+   "sog_kn": 0.1,
+   "cog": 301.8,
    "heading": 511,
-   "updated": "2026-11-29 22:25:00.253585 +0000 UTC"
+   "updated": "2026-11-29 22:55:07.766364168 +0000 UTC"
   },
   {
-   "mmsi": 367605150,
-   "name": "ASTORIA",
-   "lat": 46.16838,
-   "lon": -123.91863,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-11-29 22:24:45.144203971 +0000 UTC"
-  },
-  {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16839,
-   "lon": -123.91834,
+   "mmsi": 368444690,
+   "lat": 46.16643,
+   "lon": -123.91726,
    "sog_kn": 0,
-   "cog": 21.4,
-   "heading": 350,
-   "updated": "2026-11-29 22:24:48.568928479 +0000 UTC"
-  },
-  {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.21091,
-   "lon": -123.95036,
-   "sog_kn": 8.2,
-   "cog": 132.1,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-11-29 22:25:01.842571728 +0000 UTC"
-  },
-  {
-   "mmsi": 367513230,
-   "name": "WILLAMETTE",
-   "lat": 46.20242,
-   "lon": -123.79312,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "ASTORIA, ORE.",
-   "updated": "2026-11-29 22:25:01.473343762 +0000 UTC"
+   "updated": "2026-11-29 22:54:48.641505587 +0000 UTC"
   }
  ]
 }
