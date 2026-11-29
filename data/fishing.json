@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T11:53:59Z",
+ "fetched_at": "2026-11-29T12:23:58Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions",
  "places": [
   {
@@ -8,19 +8,13 @@
    "sub": "Garibaldi and the open water \u2014 all three bays work off this coast",
    "status": "ok",
    "wind_now": {
-    "mph": 13,
-    "gust_mph": 16,
-    "dir_deg": 130,
+    "mph": 9,
+    "gust_mph": 13,
+    "dir_deg": 120,
     "src": "buoy",
-    "t": 1795951800000
+    "t": 1795953000000
    },
    "wind_series": [
-    {
-     "t": 1795950000000,
-     "mph": 6,
-     "gust_mph": 12,
-     "dir_deg": 110
-    },
     {
      "t": 1795953600000,
      "mph": 6,
@@ -167,9 +161,9 @@
     },
     {
      "t": 1796040000000,
-     "mph": 11,
-     "gust_mph": 21,
-     "dir_deg": 123
+     "mph": 24,
+     "gust_mph": 41,
+     "dir_deg": 140
     },
     {
      "t": 1796043600000,
@@ -282,19 +276,19 @@
     {
      "t": 1796108400000,
      "mph": 14,
-     "gust_mph": 19,
+     "gust_mph": 22,
      "dir_deg": 219
     },
     {
      "t": 1796112000000,
      "mph": 14,
-     "gust_mph": 16,
+     "gust_mph": 21,
      "dir_deg": 232
     },
     {
      "t": 1796115600000,
      "mph": 9,
-     "gust_mph": 13,
+     "gust_mph": 17,
      "dir_deg": 245
     },
     {
@@ -306,25 +300,25 @@
     {
      "t": 1796122800000,
      "mph": 5,
-     "gust_mph": 15,
+     "gust_mph": 12,
      "dir_deg": 254
     },
     {
      "t": 1796126400000,
      "mph": 6,
-     "gust_mph": 15,
+     "gust_mph": 13,
      "dir_deg": 272
     },
     {
      "t": 1796130000000,
      "mph": 10,
-     "gust_mph": 18,
+     "gust_mph": 15,
      "dir_deg": 294
     },
     {
      "t": 1796133600000,
      "mph": 11,
-     "gust_mph": 17,
+     "gust_mph": 16,
      "dir_deg": 307
     },
     {
@@ -336,49 +330,49 @@
     {
      "t": 1796140800000,
      "mph": 9,
-     "gust_mph": 16,
+     "gust_mph": 17,
      "dir_deg": 309
     },
     {
      "t": 1796144400000,
      "mph": 9,
-     "gust_mph": 14,
+     "gust_mph": 15,
      "dir_deg": 309
     },
     {
      "t": 1796148000000,
      "mph": 9,
-     "gust_mph": 12,
+     "gust_mph": 14,
      "dir_deg": 309
     },
     {
      "t": 1796151600000,
      "mph": 7,
-     "gust_mph": 12,
+     "gust_mph": 11,
      "dir_deg": 308
     },
     {
      "t": 1796155200000,
      "mph": 6,
-     "gust_mph": 12,
+     "gust_mph": 9,
      "dir_deg": 312
     },
     {
      "t": 1796158800000,
      "mph": 6,
-     "gust_mph": 13,
+     "gust_mph": 9,
      "dir_deg": 308
     },
     {
      "t": 1796162400000,
      "mph": 9,
-     "gust_mph": 12,
+     "gust_mph": 11,
      "dir_deg": 311
     },
     {
      "t": 1796166000000,
      "mph": 7,
-     "gust_mph": 10,
+     "gust_mph": 12,
      "dir_deg": 318
     },
     {
@@ -390,13 +384,13 @@
     {
      "t": 1796173200000,
      "mph": 5,
-     "gust_mph": 2,
+     "gust_mph": 1,
      "dir_deg": 338
     },
     {
      "t": 1796176800000,
      "mph": 4,
-     "gust_mph": 0,
+     "gust_mph": 1,
      "dir_deg": 354
     },
     {
@@ -414,7 +408,7 @@
     {
      "t": 1796187600000,
      "mph": 3,
-     "gust_mph": 3,
+     "gust_mph": 2,
      "dir_deg": 53
     },
     {
@@ -426,13 +420,13 @@
     {
      "t": 1796194800000,
      "mph": 3,
-     "gust_mph": 3,
+     "gust_mph": 2,
      "dir_deg": 69
     },
     {
      "t": 1796198400000,
      "mph": 3,
-     "gust_mph": 3,
+     "gust_mph": 2,
      "dir_deg": 76
     },
     {
@@ -462,13 +456,13 @@
     {
      "t": 1796216400000,
      "mph": 4,
-     "gust_mph": 2,
+     "gust_mph": 3,
      "dir_deg": 84
     },
     {
      "t": 1796220000000,
      "mph": 4,
-     "gust_mph": 2,
+     "gust_mph": 3,
      "dir_deg": 97
     },
     {
@@ -486,7 +480,7 @@
     {
      "t": 1796230800000,
      "mph": 4,
-     "gust_mph": 2,
+     "gust_mph": 3,
      "dir_deg": 101
     },
     {
@@ -498,7 +492,7 @@
     {
      "t": 1796238000000,
      "mph": 0,
-     "gust_mph": 2,
+     "gust_mph": 1,
      "dir_deg": 360
     },
     {
@@ -510,13 +504,13 @@
     {
      "t": 1796245200000,
      "mph": 2,
-     "gust_mph": 4,
+     "gust_mph": 3,
      "dir_deg": 349
     },
     {
      "t": 1796248800000,
      "mph": 2,
-     "gust_mph": 4,
+     "gust_mph": 3,
      "dir_deg": 336
     },
     {
@@ -582,19 +576,19 @@
     {
      "t": 1796288400000,
      "mph": 4,
-     "gust_mph": 2,
+     "gust_mph": 3,
      "dir_deg": 111
     },
     {
      "t": 1796292000000,
      "mph": 4,
-     "gust_mph": 2,
+     "gust_mph": 3,
      "dir_deg": 117
     },
     {
      "t": 1796295600000,
      "mph": 3,
-     "gust_mph": 3,
+     "gust_mph": 2,
      "dir_deg": 118
     },
     {
@@ -606,85 +600,85 @@
     {
      "t": 1796302800000,
      "mph": 4,
-     "gust_mph": 4,
+     "gust_mph": 2,
      "dir_deg": 130
     },
     {
      "t": 1796306400000,
      "mph": 4,
-     "gust_mph": 5,
+     "gust_mph": 2,
      "dir_deg": 125
     },
     {
      "t": 1796310000000,
      "mph": 5,
-     "gust_mph": 6,
+     "gust_mph": 3,
      "dir_deg": 133
     },
     {
      "t": 1796313600000,
      "mph": 4,
-     "gust_mph": 6,
+     "gust_mph": 2,
      "dir_deg": 140
     },
     {
      "t": 1796317200000,
      "mph": 4,
-     "gust_mph": 7,
+     "gust_mph": 2,
      "dir_deg": 135
     },
     {
      "t": 1796320800000,
      "mph": 4,
-     "gust_mph": 26,
+     "gust_mph": 2,
      "dir_deg": 149
     },
     {
      "t": 1796324400000,
      "mph": 4,
-     "gust_mph": 24,
+     "gust_mph": 3,
      "dir_deg": 167
     },
     {
      "t": 1796328000000,
      "mph": 4,
-     "gust_mph": 21,
+     "gust_mph": 3,
      "dir_deg": 153
     },
     {
      "t": 1796331600000,
      "mph": 5,
-     "gust_mph": 19,
+     "gust_mph": 5,
      "dir_deg": 149
     },
     {
      "t": 1796335200000,
      "mph": 3,
-     "gust_mph": 17,
+     "gust_mph": 1,
      "dir_deg": 175
     },
     {
      "t": 1796338800000,
      "mph": 4,
-     "gust_mph": 19,
+     "gust_mph": 2,
      "dir_deg": 152
     },
     {
      "t": 1796342400000,
      "mph": 4,
-     "gust_mph": 18,
+     "gust_mph": 2,
      "dir_deg": 144
     },
     {
      "t": 1796346000000,
      "mph": 4,
-     "gust_mph": 14,
+     "gust_mph": 2,
      "dir_deg": 158
     },
     {
      "t": 1796349600000,
      "mph": 3,
-     "gust_mph": 8,
+     "gust_mph": 1,
      "dir_deg": 192
     },
     {
@@ -696,49 +690,49 @@
     {
      "t": 1796356800000,
      "mph": 2,
-     "gust_mph": 3,
+     "gust_mph": 4,
      "dir_deg": 120
     },
     {
      "t": 1796360400000,
      "mph": 2,
-     "gust_mph": 4,
+     "gust_mph": 2,
      "dir_deg": 96
     },
     {
      "t": 1796364000000,
      "mph": 0,
-     "gust_mph": 5,
+     "gust_mph": 2,
      "dir_deg": 63
     },
     {
      "t": 1796367600000,
      "mph": 1,
-     "gust_mph": 4,
+     "gust_mph": 1,
      "dir_deg": 56
     },
     {
      "t": 1796371200000,
      "mph": 1,
-     "gust_mph": 3,
+     "gust_mph": 0,
      "dir_deg": 68
     },
     {
      "t": 1796374800000,
      "mph": 2,
-     "gust_mph": 3,
+     "gust_mph": 0,
      "dir_deg": 63
     },
     {
      "t": 1796378400000,
      "mph": 2,
-     "gust_mph": 2,
+     "gust_mph": 0,
      "dir_deg": 54
     },
     {
      "t": 1796382000000,
      "mph": 3,
-     "gust_mph": 2,
+     "gust_mph": 1,
      "dir_deg": 52
     },
     {
@@ -768,19 +762,19 @@
     {
      "t": 1796400000000,
      "mph": 4,
-     "gust_mph": 2,
+     "gust_mph": 3,
      "dir_deg": 93
     },
     {
      "t": 1796403600000,
      "mph": 3,
-     "gust_mph": 2,
+     "gust_mph": 3,
      "dir_deg": 94
     },
     {
      "t": 1796407200000,
      "mph": 2,
-     "gust_mph": 2,
+     "gust_mph": 3,
      "dir_deg": 83
     },
     {
@@ -804,7 +798,7 @@
     {
      "t": 1796421600000,
      "mph": 4,
-     "gust_mph": 3,
+     "gust_mph": 4,
      "dir_deg": 333
     },
     {
@@ -816,7 +810,7 @@
     {
      "t": 1796428800000,
      "mph": 4,
-     "gust_mph": 1,
+     "gust_mph": 2,
      "dir_deg": 351
     },
     {
@@ -834,7 +828,7 @@
     {
      "t": 1796439600000,
      "mph": 5,
-     "gust_mph": 4,
+     "gust_mph": 3,
      "dir_deg": 79
     },
     {
@@ -936,7 +930,7 @@
     {
      "t": 1796500800000,
      "mph": 0,
-     "gust_mph": 4,
+     "gust_mph": 5,
      "dir_deg": 315
     },
     {
@@ -948,19 +942,19 @@
     {
      "t": 1796508000000,
      "mph": 2,
-     "gust_mph": 3,
+     "gust_mph": 4,
      "dir_deg": 319
     },
     {
      "t": 1796511600000,
      "mph": 2,
-     "gust_mph": 2,
+     "gust_mph": 3,
      "dir_deg": 343
     },
     {
      "t": 1796515200000,
      "mph": 2,
-     "gust_mph": 1,
+     "gust_mph": 2,
      "dir_deg": 5
     },
     {
@@ -990,19 +984,19 @@
     {
      "t": 1796533200000,
      "mph": 5,
-     "gust_mph": 5,
+     "gust_mph": 4,
      "dir_deg": 93
     },
     {
      "t": 1796536800000,
      "mph": 5,
-     "gust_mph": 5,
+     "gust_mph": 4,
      "dir_deg": 93
     },
     {
      "t": 1796540400000,
      "mph": 5,
-     "gust_mph": 5,
+     "gust_mph": 4,
      "dir_deg": 90
     },
     {
@@ -1056,19 +1050,19 @@
     {
      "t": 1796572800000,
      "mph": 2,
-     "gust_mph": 3,
+     "gust_mph": 2,
      "dir_deg": 68
     },
     {
      "t": 1796576400000,
      "mph": 1,
-     "gust_mph": 3,
+     "gust_mph": 1,
      "dir_deg": 51
     },
     {
      "t": 1796580000000,
      "mph": 1,
-     "gust_mph": 3,
+     "gust_mph": 2,
      "dir_deg": 9
     },
     {
@@ -1080,31 +1074,31 @@
     {
      "t": 1796587200000,
      "mph": 4,
-     "gust_mph": 3,
+     "gust_mph": 6,
      "dir_deg": 357
     },
     {
      "t": 1796590800000,
      "mph": 5,
-     "gust_mph": 3,
+     "gust_mph": 7,
      "dir_deg": 358
     },
     {
      "t": 1796594400000,
      "mph": 6,
-     "gust_mph": 2,
+     "gust_mph": 6,
      "dir_deg": 353
     },
     {
      "t": 1796598000000,
      "mph": 6,
-     "gust_mph": 2,
+     "gust_mph": 4,
      "dir_deg": 348
     },
     {
      "t": 1796601600000,
      "mph": 5,
-     "gust_mph": 1,
+     "gust_mph": 2,
      "dir_deg": 345
     },
     {
@@ -1116,151 +1110,151 @@
     {
      "t": 1796608800000,
      "mph": 4,
-     "gust_mph": 2,
+     "gust_mph": 1,
      "dir_deg": 354
     },
     {
      "t": 1796612400000,
      "mph": 3,
-     "gust_mph": 3,
+     "gust_mph": 1,
      "dir_deg": 4
     },
     {
      "t": 1796616000000,
      "mph": 2,
-     "gust_mph": 4,
+     "gust_mph": 2,
      "dir_deg": 32
     },
     {
      "t": 1796619600000,
      "mph": 2,
-     "gust_mph": 4,
+     "gust_mph": 2,
      "dir_deg": 79
     },
     {
      "t": 1796623200000,
      "mph": 3,
-     "gust_mph": 4,
+     "gust_mph": 2,
      "dir_deg": 102
     },
     {
      "t": 1796626800000,
      "mph": 4,
-     "gust_mph": 4,
+     "gust_mph": 2,
      "dir_deg": 108
     },
     {
      "t": 1796630400000,
      "mph": 3,
-     "gust_mph": 3,
+     "gust_mph": 2,
      "dir_deg": 113
     },
     {
      "t": 1796634000000,
      "mph": 3,
-     "gust_mph": 3,
+     "gust_mph": 2,
      "dir_deg": 115
     },
     {
      "t": 1796637600000,
      "mph": 3,
-     "gust_mph": 4,
+     "gust_mph": 2,
      "dir_deg": 113
     },
     {
      "t": 1796641200000,
      "mph": 4,
-     "gust_mph": 5,
+     "gust_mph": 2,
      "dir_deg": 108
     },
     {
      "t": 1796644800000,
      "mph": 4,
-     "gust_mph": 6,
+     "gust_mph": 2,
      "dir_deg": 107
     },
     {
      "t": 1796648400000,
      "mph": 4,
-     "gust_mph": 6,
+     "gust_mph": 2,
      "dir_deg": 114
     },
     {
      "t": 1796652000000,
      "mph": 4,
-     "gust_mph": 7,
+     "gust_mph": 3,
      "dir_deg": 119
     },
     {
      "t": 1796655600000,
      "mph": 4,
-     "gust_mph": 7,
+     "gust_mph": 3,
      "dir_deg": 126
     },
     {
      "t": 1796659200000,
      "mph": 4,
-     "gust_mph": 8,
+     "gust_mph": 2,
      "dir_deg": 130
     },
     {
      "t": 1796662800000,
      "mph": 3,
-     "gust_mph": 9,
+     "gust_mph": 2,
      "dir_deg": 141
     },
     {
      "t": 1796666400000,
      "mph": 3,
-     "gust_mph": 9,
+     "gust_mph": 2,
      "dir_deg": 156
     },
     {
      "t": 1796670000000,
      "mph": 3,
-     "gust_mph": 9,
+     "gust_mph": 2,
      "dir_deg": 184
     },
     {
      "t": 1796673600000,
      "mph": 4,
-     "gust_mph": 9,
+     "gust_mph": 3,
      "dir_deg": 208
     },
     {
      "t": 1796677200000,
      "mph": 4,
-     "gust_mph": 8,
+     "gust_mph": 3,
      "dir_deg": 213
     },
     {
      "t": 1796680800000,
      "mph": 4,
-     "gust_mph": 7,
+     "gust_mph": 3,
      "dir_deg": 199
     },
     {
      "t": 1796684400000,
      "mph": 4,
-     "gust_mph": 5,
+     "gust_mph": 3,
      "dir_deg": 169
     },
     {
      "t": 1796688000000,
      "mph": 4,
-     "gust_mph": 4,
+     "gust_mph": 2,
      "dir_deg": 144
     },
     {
      "t": 1796691600000,
      "mph": 4,
-     "gust_mph": 4,
+     "gust_mph": 3,
      "dir_deg": 131
     },
     {
      "t": 1796695200000,
      "mph": 4,
-     "gust_mph": 4,
+     "gust_mph": 3,
      "dir_deg": 122
     },
     {
@@ -1272,7 +1266,7 @@
     {
      "t": 1796702400000,
      "mph": 5,
-     "gust_mph": 5,
+     "gust_mph": 4,
      "dir_deg": 112
     },
     {
@@ -1284,197 +1278,203 @@
     {
      "t": 1796709600000,
      "mph": 6,
-     "gust_mph": 7,
+     "gust_mph": 5,
      "dir_deg": 111
     },
     {
      "t": 1796713200000,
      "mph": 6,
-     "gust_mph": 12,
+     "gust_mph": 6,
      "dir_deg": 108
     },
     {
      "t": 1796716800000,
      "mph": 7,
-     "gust_mph": 17,
+     "gust_mph": 7,
      "dir_deg": 108
     },
     {
      "t": 1796720400000,
      "mph": 7,
-     "gust_mph": 21,
+     "gust_mph": 7,
      "dir_deg": 110
     },
     {
      "t": 1796724000000,
      "mph": 6,
-     "gust_mph": 24,
+     "gust_mph": 7,
      "dir_deg": 121
     },
     {
      "t": 1796727600000,
      "mph": 6,
-     "gust_mph": 25,
+     "gust_mph": 6,
      "dir_deg": 141
     },
     {
      "t": 1796731200000,
      "mph": 5,
-     "gust_mph": 25,
+     "gust_mph": 5,
      "dir_deg": 161
     },
     {
      "t": 1796734800000,
      "mph": 4,
-     "gust_mph": 25,
+     "gust_mph": 5,
      "dir_deg": 183
     },
     {
      "t": 1796738400000,
      "mph": 4,
-     "gust_mph": 24,
+     "gust_mph": 6,
      "dir_deg": 223
     },
     {
      "t": 1796742000000,
      "mph": 5,
-     "gust_mph": 24,
+     "gust_mph": 8,
      "dir_deg": 257
     },
     {
      "t": 1796745600000,
      "mph": 7,
-     "gust_mph": 23,
+     "gust_mph": 11,
      "dir_deg": 272
     },
     {
      "t": 1796749200000,
      "mph": 10,
-     "gust_mph": 22,
+     "gust_mph": 16,
      "dir_deg": 280
     },
     {
      "t": 1796752800000,
      "mph": 12,
-     "gust_mph": 21,
+     "gust_mph": 19,
      "dir_deg": 282
     },
     {
      "t": 1796756400000,
      "mph": 12,
-     "gust_mph": 21,
+     "gust_mph": 20,
      "dir_deg": 280
     },
     {
      "t": 1796760000000,
      "mph": 12,
-     "gust_mph": 21,
+     "gust_mph": 18,
      "dir_deg": 275
     },
     {
      "t": 1796763600000,
      "mph": 11,
-     "gust_mph": 22,
+     "gust_mph": 17,
      "dir_deg": 271
     },
     {
      "t": 1796767200000,
      "mph": 10,
-     "gust_mph": 22,
+     "gust_mph": 17,
      "dir_deg": 267
     },
     {
      "t": 1796770800000,
      "mph": 8,
-     "gust_mph": 22,
+     "gust_mph": 16,
      "dir_deg": 262
     },
     {
      "t": 1796774400000,
      "mph": 6,
-     "gust_mph": 22,
+     "gust_mph": 14,
      "dir_deg": 254
     },
     {
      "t": 1796778000000,
      "mph": 6,
-     "gust_mph": 22,
+     "gust_mph": 10,
      "dir_deg": 244
     },
     {
      "t": 1796781600000,
      "mph": 5,
-     "gust_mph": 21,
+     "gust_mph": 5,
      "dir_deg": 232
     },
     {
      "t": 1796785200000,
      "mph": 5,
-     "gust_mph": 19,
+     "gust_mph": 2,
      "dir_deg": 217
     },
     {
      "t": 1796788800000,
      "mph": 5,
-     "gust_mph": 16,
+     "gust_mph": 4,
      "dir_deg": 198
     },
     {
      "t": 1796792400000,
      "mph": 6,
-     "gust_mph": 13,
+     "gust_mph": 8,
      "dir_deg": 182
     },
     {
      "t": 1796796000000,
      "mph": 6,
-     "gust_mph": 10,
+     "gust_mph": 11,
      "dir_deg": 174
     },
     {
      "t": 1796799600000,
      "mph": 6,
-     "gust_mph": 8,
+     "gust_mph": 10,
      "dir_deg": 174
     },
     {
      "t": 1796803200000,
      "mph": 6,
-     "gust_mph": 7,
+     "gust_mph": 8,
      "dir_deg": 176
     },
     {
      "t": 1796806800000,
      "mph": 7,
-     "gust_mph": 6,
+     "gust_mph": 8,
      "dir_deg": 178
     },
     {
      "t": 1796810400000,
      "mph": 8,
-     "gust_mph": 5,
+     "gust_mph": 11,
      "dir_deg": 177
     },
     {
      "t": 1796814000000,
      "mph": 9,
-     "gust_mph": 5,
+     "gust_mph": 17,
      "dir_deg": 176
+    },
+    {
+     "t": 1796817600000,
+     "mph": 11,
+     "gust_mph": 21,
+     "dir_deg": 175
     }
    ],
    "wave_now": {
     "ft": 4.3,
-    "dir_deg": 264,
+    "dir_deg": 283,
     "period_s": 11.0,
     "src": "buoy",
-    "t": 1795951200000
+    "t": 1795953000000
    },
    "wave_series": [],
    "tides": [
     {
      "label": "Garibaldi",
      "state": "rising",
-     "cur_ft": 7.3,
+     "cur_ft": 7.5,
      "next": {
       "type": "H",
       "v": 7.643,
@@ -1484,7 +1484,7 @@
     {
      "label": "Netarts",
      "state": "rising",
-     "cur_ft": 5.5,
+     "cur_ft": 5.8,
      "next": {
       "type": "H",
       "v": 6.0,
@@ -1494,7 +1494,7 @@
     {
      "label": "Nehalem",
      "state": "rising",
-     "cur_ft": 5.7,
+     "cur_ft": 6.0,
      "next": {
       "type": "H",
       "v": 6.306,
