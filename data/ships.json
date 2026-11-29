@@ -1,45 +1,57 @@
 {
- "fetched_at": "2026-11-29T08:23:55Z",
+ "fetched_at": "2026-11-29T08:53:55Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338570894,
-   "lat": 46.30358,
-   "lon": -124.04142,
+   "mmsi": 367098090,
+   "lat": 46.1672,
+   "lon": -123.91664,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-11-29 08:24:28.724538161 +0000 UTC"
+   "updated": "2026-11-29 08:54:34.157457163 +0000 UTC"
   },
   {
    "mmsi": 367187080,
-   "lat": 46.16905,
+   "lat": 46.16906,
    "lon": -123.91376,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-11-29 08:24:26.397061497 +0000 UTC"
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19049,
-   "lon": -123.82971,
-   "sog_kn": 0,
-   "cog": 246.5,
-   "heading": 166,
-   "updated": "2026-11-29 08:24:13.284512045 +0000 UTC"
+   "updated": "2026-11-29 08:54:27.164544273 +0000 UTC"
   },
   {
    "mmsi": 366207650,
    "name": "PACIFIC",
-   "lat": 46.24103,
-   "lon": -124.09724,
-   "sog_kn": 6.8,
-   "cog": 44.8,
-   "heading": 47,
-   "updated": "2026-11-29 08:24:12.354180857 +0000 UTC"
+   "lat": 46.25072,
+   "lon": -124.01438,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-11-29 08:54:42.174389392 +0000 UTC",
+   "sog_kn": 8,
+   "cog": 112.1,
+   "heading": 110
+  },
+  {
+   "mmsi": 366766530,
+   "name": "SALVAGE CHIEF",
+   "lat": 46.19643,
+   "lon": -123.79713,
+   "sog_kn": 0,
+   "cog": 154,
+   "heading": 511,
+   "updated": "2026-11-29 08:54:42.476168683 +0000 UTC"
+  },
+  {
+   "mmsi": 368343780,
+   "name": "WESTERN SURF",
+   "lat": 46.16812,
+   "lon": -123.91917,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 79,
+   "updated": "2026-11-29 08:54:42.326855052 +0000 UTC"
   }
  ]
 }
