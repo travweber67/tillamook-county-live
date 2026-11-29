@@ -1,45 +1,46 @@
 {
- "fetched_at": "2026-11-29T02:53:50Z",
+ "fetched_at": "2026-11-29T03:23:51Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367084780,
-   "lat": 46.18685,
-   "lon": -123.86378,
-   "sog_kn": 0,
-   "cog": 76.6,
-   "heading": 511,
-   "updated": "2026-11-29 02:54:57.042182929 +0000 UTC"
+   "mmsi": 369970121,
+   "name": "ELTON",
+   "lat": 46.19058,
+   "lon": -123.85694,
+   "type_code": 35,
+   "type": "Military",
+   "updated": "2026-11-29 03:24:24.902799574 +0000 UTC"
   },
   {
-   "mmsi": 368444690,
-   "lat": 46.16643,
-   "lon": -123.91728,
+   "mmsi": 368288370,
+   "name": "LEGENDZ",
+   "lat": 46.3062,
+   "lon": -124.04457,
+   "sog_kn": 0.1,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-11-29 03:24:15.465914422 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25721,
+   "lon": -123.98371,
+   "sog_kn": 0,
+   "cog": 195.7,
+   "heading": 115,
+   "updated": "2026-11-29 03:23:46.994630313 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16844,
+   "lon": -123.91405,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-11-29 02:54:49.652359502 +0000 UTC"
-  },
-  {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16871,
-   "lon": -123.91403,
-   "sog_kn": 0,
-   "cog": 234.5,
-   "heading": 96,
-   "updated": "2026-11-29 02:54:31.53800409 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18814,
-   "lon": -123.86175,
-   "sog_kn": 0,
-   "cog": 285,
-   "heading": 308,
-   "updated": "2026-11-29 02:54:49.035791401 +0000 UTC"
+   "updated": "2026-11-29 03:23:56.139106124 +0000 UTC"
   }
  ]
 }
