@@ -1,57 +1,87 @@
 {
- "fetched_at": "2026-11-29T20:54:03Z",
+ "fetched_at": "2026-11-29T21:24:04Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
  "aircraft": [
   {
-   "hex": "a8d71c",
-   "callsign": "QXE2159",
-   "type": "E75L",
-   "alt_ft": 23225,
-   "gs_kn": 387.1,
-   "track": 181.18,
-   "lat": 45.445598,
-   "lon": -123.267271
+   "hex": "a57c7c",
+   "callsign": "N4524P",
+   "type": "AA5",
+   "alt_ft": 8400,
+   "gs_kn": 145.4,
+   "track": 4.34,
+   "lat": 45.298633,
+   "lon": -123.983526
   },
   {
-   "hex": "a194e0",
-   "callsign": "N20033",
-   "type": "C172",
-   "alt_ft": 2750,
-   "gs_kn": 96.2,
-   "track": 196.93,
-   "lat": 45.305755,
-   "lon": -123.15225
+   "hex": "a8c840",
+   "callsign": "QXE2052",
+   "type": "E75L",
+   "alt_ft": 31000,
+   "gs_kn": 410.2,
+   "track": 178.18,
+   "lat": 45.83268,
+   "lon": -123.15873
   },
   {
    "hex": "a9eab2",
    "callsign": "N738VV",
    "type": "C172",
-   "alt_ft": 1575,
-   "gs_kn": 93.1,
-   "track": 266.92,
-   "lat": 45.32309,
-   "lon": -123.090624
+   "alt_ft": 1150,
+   "gs_kn": 66.0,
+   "track": 14.04,
+   "lat": 45.313751,
+   "lon": -123.027584
+  },
+  {
+   "hex": "a1280a",
+   "callsign": "N174AA",
+   "type": "C25B",
+   "alt_ft": null,
+   "gs_kn": 0.0,
+   "track": null,
+   "lat": 45.540658,
+   "lon": -122.954161
+  },
+  {
+   "hex": "a194e0",
+   "callsign": "N20033",
+   "type": "C172",
+   "alt_ft": 1225,
+   "gs_kn": 77.2,
+   "track": 216.57,
+   "lat": 45.277313,
+   "lon": -122.947213
   },
   {
    "hex": "a58ed4",
    "callsign": "N45720",
    "type": "C150",
-   "alt_ft": 3175,
-   "gs_kn": 63.3,
-   "track": 211.43,
-   "lat": 45.128298,
-   "lon": -123.008289
+   "alt_ft": 550,
+   "gs_kn": 65.2,
+   "track": 32.47,
+   "lat": 45.424072,
+   "lon": -122.94669
   },
   {
-   "hex": "a6d0eb",
-   "callsign": "N5383E",
-   "type": "BE35",
+   "hex": "a5bae5",
+   "callsign": "N46889",
+   "type": "C152",
    "alt_ft": null,
    "gs_kn": 0.0,
    "track": null,
-   "lat": 45.777958,
-   "lon": -122.862636
+   "lat": 45.534634,
+   "lon": -122.946347
+  },
+  {
+   "hex": "ad10e9",
+   "callsign": "ASA1384",
+   "type": "B39M",
+   "alt_ft": 4575,
+   "gs_kn": 216.6,
+   "track": 52.13,
+   "lat": 45.691487,
+   "lon": -122.9263
   }
  ]
 }

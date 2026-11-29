@@ -1,6 +1,55 @@
 {
- "fetched_at": "2026-11-29T20:54:03Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-29T21:24:04Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 368444690,
+   "lat": 46.16644,
+   "lon": -123.91727,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-11-29 21:24:48.608957983 +0000 UTC"
+  },
+  {
+   "mmsi": 367605150,
+   "name": "ASTORIA",
+   "lat": 46.16838,
+   "lon": -123.9186,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-11-29 21:24:44.750454052 +0000 UTC"
+  },
+  {
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.25811,
+   "lon": -123.98768,
+   "sog_kn": 0.3,
+   "cog": 160.2,
+   "heading": 110,
+   "updated": "2026-11-29 21:24:45.203400077 +0000 UTC"
+  },
+  {
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.16811,
+   "lon": -123.91423,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-11-29 21:25:09.514422601 +0000 UTC"
+  },
+  {
+   "mmsi": 369037000,
+   "name": "TEXAS",
+   "lat": 46.25739,
+   "lon": -124.07175,
+   "type_code": 80,
+   "type": "Tanker",
+   "destination": "NIKISKI, AK",
+   "updated": "2026-11-29 21:24:56.773462153 +0000 UTC"
+  }
+ ]
 }

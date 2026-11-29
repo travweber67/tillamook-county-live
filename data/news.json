@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T20:54:48Z",
+ "fetched_at": "2026-11-29T21:25:18Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -197,6 +197,15 @@
    "tier": "useful"
   },
   {
+   "title": "TILLAMOOK COUNTY SHERIFF’S OFFICE: UPDATE MISSING PERSONS SEARCH – Search Continues for Two Missing Individuals in Otis Area",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/tillamook-county-sheriffs-office-update-missing-persons-search-search-continues-for-two-missing-individuals-in-otis-area/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/TCSOMissingPersonsMistyCyrusSecCamera11.26.jpg",
+   "date": "2026-11-29",
+   "summary": "The Tillamook County Sheriff’s Office continues its investigation into the disappearance of two individuals, Misty Aalto, 49, and Cyrus Buchholz, 50, in the Savage Road area of Otis, Oregon. Aalto and...",
+   "tier": "routine"
+  },
+  {
    "title": "Two species of Pacific Northwest Salamander proposed for threatened listing",
    "source": "Headlight Herald",
    "url": "https://www.tillamookheadlightherald.com/news/two-species-of-pacific-northwest-salamander-proposed-for-threatened-listing/article_9832207a-beda-5595-8d7f-92ad41521d80.html",
@@ -212,15 +221,6 @@
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/FirstSundayAdvent11.29.jpg",
    "date": "2026-11-29",
    "summary": "Today, the first candle of Advent is lit—the candle of hope. The Advent tradition begins with four candles, lit one by one on the Sundays leading up to Christmas. They represent...",
-   "tier": "routine"
-  },
-  {
-   "title": "TILLAMOOK COUNTY SHERIFF’S OFFICE: UPDATE MISSING PERSONS SEARCH – Search Continues for Two Missing Individuals in Otis Area",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/tillamook-county-sheriffs-office-update-missing-persons-search-search-continues-for-two-missing-individuals-in-otis-area/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/TCSOMissingPersonsMistyCyrusSecCamera11.26.jpg",
-   "date": "2026-11-29",
-   "summary": "The Tillamook County Sheriff’s Office continues its investigation into the disappearance of two individuals, Misty Aalto, 49, and Cyrus Buchholz, 50, in the Savage Road area of Otis, Oregon. Aalto and...",
    "tier": "routine"
   },
   {
