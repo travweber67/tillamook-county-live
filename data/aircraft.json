@@ -1,87 +1,57 @@
 {
- "fetched_at": "2026-11-29T01:53:49Z",
+ "fetched_at": "2026-11-29T02:23:50Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
  "aircraft": [
   {
-   "hex": "~2bb589",
-   "callsign": "",
-   "type": "",
-   "alt_ft": 100,
-   "gs_kn": 3.7,
-   "track": 236.31,
-   "lat": 45.186996,
-   "lon": -123.134962
-  },
-  {
-   "hex": "a07602",
-   "callsign": "RFS703",
-   "type": "C172",
-   "alt_ft": 6025,
-   "gs_kn": 102.7,
-   "track": 186.71,
-   "lat": 45.754239,
-   "lon": -123.078323
-  },
-  {
-   "hex": "ac9f3e",
-   "callsign": "N912MT",
-   "type": "GL5T",
-   "alt_ft": null,
-   "gs_kn": 0.0,
-   "track": null,
-   "lat": 45.542862,
-   "lon": -122.955944
-  },
-  {
    "hex": "a07bfa",
    "callsign": "N130JA",
    "type": "C172",
-   "alt_ft": 3425,
-   "gs_kn": 102.9,
-   "track": 50.12,
-   "lat": 45.323959,
-   "lon": -122.912881
+   "alt_ft": 3975,
+   "gs_kn": 95.2,
+   "track": 121.69,
+   "lat": 45.187699,
+   "lon": -122.993886
+  },
+  {
+   "hex": "a13e56",
+   "callsign": "N18AC",
+   "type": "C172",
+   "alt_ft": null,
+   "gs_kn": 0.0,
+   "track": null,
+   "lat": 45.534622,
+   "lon": -122.946412
   },
   {
    "hex": "a33ead",
    "callsign": "N308SU",
    "type": "C172",
-   "alt_ft": 3975,
-   "gs_kn": 93.9,
-   "track": 218.95,
-   "lat": 45.317184,
-   "lon": -122.88293
+   "alt_ft": 2025,
+   "gs_kn": 88.5,
+   "track": 327.93,
+   "lat": 45.46312,
+   "lon": -122.87044
   },
   {
-   "hex": "ab60bf",
-   "callsign": "N832KX",
+   "hex": "acd71a",
+   "callsign": "N9262H",
    "type": "C172",
-   "alt_ft": 3400,
-   "gs_kn": 129.4,
-   "track": 343.39,
-   "lat": 45.392389,
-   "lon": -122.856289
+   "alt_ft": null,
+   "gs_kn": 11.2,
+   "track": null,
+   "lat": 45.777143,
+   "lon": -122.862631
   },
   {
-   "hex": "a43632",
-   "callsign": "N3700Q",
-   "type": "P28R",
-   "alt_ft": 2900,
-   "gs_kn": 129.4,
-   "track": 81.56,
-   "lat": 45.503276,
-   "lon": -122.822124
-  },
-  {
-   "hex": "ab5bf0",
-   "callsign": "SWA3209",
-   "type": "B738",
-   "alt_ft": 3125,
-   "gs_kn": 212.7,
-   "track": 85.42,
-   "lat": 45.636695,
-   "lon": -122.816162
+   "hex": "a37335",
+   "callsign": "DAL2459",
+   "type": "A319",
+   "alt_ft": 3075,
+   "gs_kn": 236.9,
+   "track": 338.2,
+   "lat": 45.567902,
+   "lon": -122.820048
   }
  ]
 }

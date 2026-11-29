@@ -1,46 +1,57 @@
 {
- "fetched_at": "2026-11-29T01:53:49Z",
+ "fetched_at": "2026-11-29T02:23:50Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367128220,
-   "lat": 46.16722,
-   "lon": -123.91695,
+   "mmsi": 338570894,
+   "name": "BARBARA N",
+   "lat": 46.30359,
+   "lon": -124.04139,
    "sog_kn": 0,
-   "cog": 83.7,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-11-29 01:54:06.296495946 +0000 UTC"
+   "updated": "2026-11-29 02:24:27.783223279 +0000 UTC"
   },
   {
-   "mmsi": 369493291,
-   "name": "CG47217",
-   "lat": 46.24223,
-   "lon": -124.10773,
-   "sog_kn": 19,
-   "cog": 225.1,
-   "heading": 215,
-   "updated": "2026-11-29 01:54:21.811225657 +0000 UTC"
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.25692,
+   "lon": -123.98673,
+   "type_code": 33,
+   "type": "Dredging",
+   "destination": "USAST ASTORIA",
+   "updated": "2026-11-29 02:24:15.792861118 +0000 UTC"
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19049,
+   "lon": -123.82971,
+   "sog_kn": 0.1,
+   "cog": 79.3,
+   "heading": 165,
+   "updated": "2026-11-29 02:24:32.534575522 +0000 UTC"
   },
   {
    "mmsi": 367037240,
    "name": "IRON LADY",
    "lat": 46.16812,
-   "lon": -123.91423,
+   "lon": -123.91427,
    "sog_kn": 0,
-   "cog": 7.8,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-11-29 01:54:11.528892463 +0000 UTC"
+   "updated": "2026-11-29 02:24:41.568819023 +0000 UTC"
   },
   {
-   "mmsi": 366608000,
-   "name": "SEAWARD EXPLORER",
-   "lat": 46.18808,
-   "lon": -123.85907,
-   "type_code": 0,
-   "type": "Vessel",
-   "destination": "ASTORIA,0R",
-   "updated": "2026-11-29 01:54:31.206987386 +0000 UTC"
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.2572,
+   "lon": -123.98372,
+   "sog_kn": 0.2,
+   "cog": 215.7,
+   "heading": 104,
+   "updated": "2026-11-29 02:24:42.018143068 +0000 UTC"
   }
  ]
 }
