@@ -1,57 +1,104 @@
 {
- "fetched_at": "2026-11-29T08:53:55Z",
+ "fetched_at": "2026-11-29T09:23:56Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367098090,
-   "lat": 46.1672,
-   "lon": -123.91664,
+   "mmsi": 367084780,
+   "lat": 46.18686,
+   "lon": -123.86376,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 76.6,
    "heading": 511,
-   "updated": "2026-11-29 08:54:34.157457163 +0000 UTC"
+   "updated": "2026-11-29 09:24:58.668089862 +0000 UTC"
   },
   {
-   "mmsi": 367187080,
-   "lat": 46.16906,
-   "lon": -123.91376,
+   "mmsi": 367662190,
+   "lat": 45.99219,
+   "lon": -124.82445,
+   "sog_kn": 2.2,
+   "cog": 337.7,
+   "heading": 511,
+   "updated": "2026-11-29 09:24:32.560980589 +0000 UTC"
+  },
+  {
+   "mmsi": 368343780,
+   "lat": 46.16813,
+   "lon": -123.91916,
    "sog_kn": 0,
    "cog": 360,
+   "heading": 80,
+   "updated": "2026-11-29 09:24:41.19829447 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16842,
+   "lon": -123.91838,
+   "sog_kn": 0,
+   "cog": 21.4,
+   "heading": 351,
+   "updated": "2026-11-29 09:24:39.757145401 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16559,
+   "lon": -123.92196,
+   "sog_kn": 0,
+   "cog": 184,
    "heading": 511,
-   "updated": "2026-11-29 08:54:27.164544273 +0000 UTC"
+   "updated": "2026-11-29 09:24:51.314743221 +0000 UTC"
+  },
+  {
+   "mmsi": 367384460,
+   "name": "MAVERICK",
+   "lat": 46.16709,
+   "lon": -123.91809,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-11-29 09:24:34.443238282 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25736,
+   "lon": -123.98545,
+   "sog_kn": 1.2,
+   "cog": 127.2,
+   "heading": 300,
+   "updated": "2026-11-29 09:24:48.157077796 +0000 UTC"
   },
   {
    "mmsi": 366207650,
    "name": "PACIFIC",
-   "lat": 46.25072,
-   "lon": -124.01438,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-11-29 08:54:42.174389392 +0000 UTC",
-   "sog_kn": 8,
-   "cog": 112.1,
-   "heading": 110
+   "lat": 46.20915,
+   "lon": -123.94618,
+   "sog_kn": 7.9,
+   "cog": 132.6,
+   "heading": 127,
+   "updated": "2026-11-29 09:24:33.002861688 +0000 UTC"
   },
   {
    "mmsi": 366766530,
    "name": "SALVAGE CHIEF",
-   "lat": 46.19643,
-   "lon": -123.79713,
+   "lat": 46.19637,
+   "lon": -123.79707,
    "sog_kn": 0,
-   "cog": 154,
+   "cog": 169,
    "heading": 511,
-   "updated": "2026-11-29 08:54:42.476168683 +0000 UTC"
+   "updated": "2026-11-29 09:24:41.455312082 +0000 UTC"
   },
   {
-   "mmsi": 368343780,
-   "name": "WESTERN SURF",
-   "lat": 46.16812,
-   "lon": -123.91917,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 79,
-   "updated": "2026-11-29 08:54:42.326855052 +0000 UTC"
+   "mmsi": 366951000,
+   "name": "USCGC ELM",
+   "lat": 46.20749,
+   "lon": -123.76903,
+   "sog_kn": 0.1,
+   "cog": 131,
+   "heading": 131,
+   "updated": "2026-11-29 09:24:49.212748396 +0000 UTC"
   }
  ]
 }
