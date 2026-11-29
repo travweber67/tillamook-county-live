@@ -1,64 +1,57 @@
 {
- "fetched_at": "2026-11-29T00:23:48Z",
+ "fetched_at": "2026-11-29T00:53:48Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999892,
-   "lat": 46.27949,
-   "lon": -124.03875,
-   "sog_kn": 7.7,
-   "cog": 129,
-   "heading": 121,
-   "updated": "2026-11-29 00:24:04.059062796 +0000 UTC"
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.19668,
+   "lon": -123.8254,
+   "sog_kn": 0.8,
+   "cog": 75,
+   "heading": 68,
+   "updated": "2026-11-29 00:54:45.058816843 +0000 UTC"
   },
   {
-   "mmsi": 367648110,
-   "lat": 46.30461,
-   "lon": -124.04257,
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16838,
+   "lon": -123.91839,
    "sog_kn": 0,
-   "cog": 41,
-   "heading": 511,
-   "updated": "2026-11-29 00:24:06.03414893 +0000 UTC"
-  },
-  {
-   "mmsi": 368063210,
-   "lat": 46.18731,
-   "lon": -123.86451,
-   "sog_kn": 0,
-   "cog": 129.8,
-   "heading": 511,
-   "updated": "2026-11-29 00:23:57.630934983 +0000 UTC"
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19048,
-   "lon": -123.82972,
-   "sog_kn": 0.1,
-   "cog": 100.6,
-   "heading": 160,
-   "updated": "2026-11-29 00:24:25.231167438 +0000 UTC"
+   "cog": 21.4,
+   "heading": 350,
+   "updated": "2026-11-29 00:54:29.445318355 +0000 UTC"
   },
   {
    "mmsi": 368486640,
    "name": "OCEAN JOY",
-   "lat": 46.25719,
-   "lon": -123.9837,
-   "sog_kn": 0.1,
-   "cog": 191.5,
-   "heading": 98,
-   "updated": "2026-11-29 00:24:16.287991209 +0000 UTC"
+   "lat": 46.25717,
+   "lon": -123.98371,
+   "sog_kn": 0.2,
+   "cog": 75.1,
+   "heading": 90,
+   "updated": "2026-11-29 00:54:41.599492132 +0000 UTC"
   },
   {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 45.95559,
-   "lon": -124.64454,
-   "sog_kn": 0.6,
-   "cog": 321.2,
+   "mmsi": 367176750,
+   "name": "PACIFIC HOOKER",
+   "lat": 45.87246,
+   "lon": -124.76219,
+   "sog_kn": 1.9,
+   "cog": 162.3,
    "heading": 511,
-   "updated": "2026-11-29 00:24:12.165596818 +0000 UTC"
+   "updated": "2026-11-29 00:54:30.591135171 +0000 UTC"
+  },
+  {
+   "mmsi": 367098090,
+   "name": "SAN PABLO",
+   "lat": 46.1672,
+   "lon": -123.91664,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-11-29 00:54:34.103209393 +0000 UTC"
   }
  ]
 }
