@@ -1,6 +1,45 @@
 {
- "fetched_at": "2026-11-29T06:23:53Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-29T06:53:53Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 367187080,
+   "lat": 46.16906,
+   "lon": -123.91376,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-11-29 06:54:27.713192758 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.2572,
+   "lon": -123.98368,
+   "sog_kn": 0.4,
+   "cog": 159.7,
+   "heading": 147,
+   "updated": "2026-11-29 06:54:33.623909249 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 45.93769,
+   "lon": -124.64327,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-11-29 06:54:49.769032589 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16848,
+   "lon": -123.91409,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-11-29 06:54:36.338060309 +0000 UTC"
+  }
+ ]
 }
