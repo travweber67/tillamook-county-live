@@ -1,57 +1,47 @@
 {
- "fetched_at": "2026-11-29T10:53:57Z",
+ "fetched_at": "2026-11-29T11:23:57Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.25816,
-   "lon": -123.98875,
-   "sog_kn": 0.1,
-   "cog": 239.1,
-   "heading": 94,
-   "updated": "2026-11-29 10:54:36.044619742 +0000 UTC"
-  },
-  {
-   "mmsi": 636018831,
-   "name": "IOANNIS K",
-   "lat": 46.2069,
-   "lon": -123.80479,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US VAN",
-   "updated": "2026-11-29 10:54:31.020229185 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19996,
-   "lon": -123.7605,
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30461,
+   "lon": -124.04027,
    "sog_kn": 0,
-   "cog": 292.6,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-11-29 10:54:52.143095376 +0000 UTC"
+   "updated": "2026-11-29 11:24:36.205685473 +0000 UTC"
   },
   {
    "mmsi": 368486640,
    "name": "OCEAN JOY",
-   "lat": 46.25696,
-   "lon": -123.98289,
-   "sog_kn": 0.6,
-   "cog": 338,
-   "heading": 277,
-   "updated": "2026-11-29 10:54:42.657408991 +0000 UTC"
+   "lat": 46.25723,
+   "lon": -123.98293,
+   "sog_kn": 0.1,
+   "cog": 35.7,
+   "heading": 317,
+   "updated": "2026-11-29 11:24:51.905849028 +0000 UTC"
   },
   {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18815,
-   "lon": -123.86174,
+   "mmsi": 563077100,
+   "name": "SELINA H",
+   "lat": 46.19364,
+   "lon": -124.8816,
+   "sog_kn": 12.5,
+   "cog": 89.1,
+   "heading": 94,
+   "updated": "2026-11-29 11:24:57.802500668 +0000 UTC"
+  },
+  {
+   "mmsi": 368343780,
+   "name": "WESTERN SURF",
+   "lat": 46.16814,
+   "lon": -123.91912,
    "sog_kn": 0,
-   "cog": 22.1,
-   "heading": 307,
-   "updated": "2026-11-29 10:54:51.608380711 +0000 UTC"
+   "cog": 360,
+   "heading": 80,
+   "updated": "2026-11-29 11:24:42.881066418 +0000 UTC"
   }
  ]
 }
