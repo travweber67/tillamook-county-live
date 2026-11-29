@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T06:53:53Z",
+ "fetched_at": "2026-11-29T07:23:54Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions",
  "places": [
   {
@@ -8,42 +8,36 @@
    "sub": "Garibaldi and the open water \u2014 all three bays work off this coast",
    "status": "ok",
    "wind_now": {
-    "mph": 13,
+    "mph": 16,
     "gust_mph": 18,
-    "dir_deg": 80,
+    "dir_deg": 70,
     "src": "buoy",
-    "t": 1795933200000
+    "t": 1795934400000
    },
    "wind_series": [
     {
-     "t": 1795932000000,
-     "mph": 8,
-     "gust_mph": 13,
-     "dir_deg": 90
-    },
-    {
      "t": 1795935600000,
      "mph": 8,
-     "gust_mph": 13,
-     "dir_deg": 80
+     "gust_mph": 14,
+     "dir_deg": 100
     },
     {
      "t": 1795939200000,
      "mph": 8,
-     "gust_mph": 13,
-     "dir_deg": 80
+     "gust_mph": 14,
+     "dir_deg": 100
     },
     {
      "t": 1795942800000,
-     "mph": 7,
+     "mph": 8,
      "gust_mph": 13,
-     "dir_deg": 80
+     "dir_deg": 100
     },
     {
      "t": 1795946400000,
      "mph": 7,
      "gust_mph": 13,
-     "dir_deg": 100
+     "dir_deg": 110
     },
     {
      "t": 1795950000000,
@@ -61,11 +55,11 @@
      "t": 1795957200000,
      "mph": 6,
      "gust_mph": 12,
-     "dir_deg": 110
+     "dir_deg": 120
     },
     {
      "t": 1795960800000,
-     "mph": 6,
+     "mph": 7,
      "gust_mph": 13,
      "dir_deg": 120
     },
@@ -77,21 +71,21 @@
     },
     {
      "t": 1795968000000,
-     "mph": 7,
-     "gust_mph": 13,
+     "mph": 8,
+     "gust_mph": 14,
      "dir_deg": 120
     },
     {
      "t": 1795971600000,
      "mph": 8,
      "gust_mph": 14,
-     "dir_deg": 110
+     "dir_deg": 120
     },
     {
      "t": 1795975200000,
      "mph": 8,
      "gust_mph": 14,
-     "dir_deg": 110
+     "dir_deg": 130
     },
     {
      "t": 1795978800000,
@@ -103,7 +97,7 @@
      "t": 1795982400000,
      "mph": 12,
      "gust_mph": 17,
-     "dir_deg": 120
+     "dir_deg": 110
     },
     {
      "t": 1795986000000,
@@ -126,50 +120,50 @@
     {
      "t": 1795996800000,
      "mph": 15,
-     "gust_mph": 22,
-     "dir_deg": 130
+     "gust_mph": 21,
+     "dir_deg": 120
     },
     {
      "t": 1796000400000,
-     "mph": 15,
-     "gust_mph": 22,
+     "mph": 14,
+     "gust_mph": 21,
      "dir_deg": 130
     },
     {
      "t": 1796004000000,
-     "mph": 15,
-     "gust_mph": 22,
+     "mph": 14,
+     "gust_mph": 21,
      "dir_deg": 130
     },
     {
      "t": 1796007600000,
-     "mph": 16,
-     "gust_mph": 25,
+     "mph": 14,
+     "gust_mph": 21,
      "dir_deg": 130
     },
     {
      "t": 1796011200000,
-     "mph": 16,
-     "gust_mph": 25,
+     "mph": 14,
+     "gust_mph": 22,
      "dir_deg": 130
     },
     {
      "t": 1796014800000,
-     "mph": 16,
-     "gust_mph": 25,
-     "dir_deg": 130
+     "mph": 15,
+     "gust_mph": 22,
+     "dir_deg": 140
     },
     {
      "t": 1796018400000,
-     "mph": 18,
-     "gust_mph": 32,
-     "dir_deg": 130
+     "mph": 15,
+     "gust_mph": 23,
+     "dir_deg": 140
     },
     {
      "t": 1796022000000,
-     "mph": 10,
-     "gust_mph": 19,
-     "dir_deg": 138
+     "mph": 16,
+     "gust_mph": 25,
+     "dir_deg": 140
     },
     {
      "t": 1796025600000,
@@ -1460,6 +1454,12 @@
      "mph": 6,
      "gust_mph": 10,
      "dir_deg": 243
+    },
+    {
+     "t": 1796799600000,
+     "mph": 4,
+     "gust_mph": 8,
+     "dir_deg": 227
     }
    ],
    "wave_now": {
@@ -1474,7 +1474,7 @@
     {
      "label": "Garibaldi",
      "state": "rising",
-     "cur_ft": -0.1,
+     "cur_ft": 0.5,
      "next": {
       "type": "H",
       "v": 7.643,
@@ -1484,7 +1484,7 @@
     {
      "label": "Netarts",
      "state": "rising",
-     "cur_ft": -0.8,
+     "cur_ft": -0.5,
      "next": {
       "type": "H",
       "v": 6.0,
@@ -1494,7 +1494,7 @@
     {
      "label": "Nehalem",
      "state": "rising",
-     "cur_ft": -0.8,
+     "cur_ft": -0.5,
      "next": {
       "type": "H",
       "v": 6.306,
