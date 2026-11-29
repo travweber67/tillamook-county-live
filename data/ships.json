@@ -1,36 +1,46 @@
 {
- "fetched_at": "2026-11-29T04:23:52Z",
+ "fetched_at": "2026-11-29T04:53:52Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368327020,
-   "lat": 46.27077,
-   "lon": -123.94659,
-   "sog_kn": 0.1,
-   "cog": 217.9,
-   "heading": 511,
-   "updated": "2026-11-29 04:24:19.738303775 +0000 UTC"
-  },
-  {
-   "mmsi": 367605150,
-   "name": "ASTORIA",
-   "lat": 46.259,
-   "lon": -124.05632,
-   "sog_kn": 16,
-   "cog": 261.3,
-   "heading": 253,
-   "updated": "2026-11-29 04:24:41.154554711 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16845,
-   "lon": -123.91405,
+   "mmsi": 367197230,
+   "lat": 46.16929,
+   "lon": -123.91364,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 333.7,
    "heading": 511,
-   "updated": "2026-11-29 04:24:47.32400163 +0000 UTC"
+   "updated": "2026-11-29 04:54:23.512727836 +0000 UTC"
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19048,
+   "lon": -123.82972,
+   "sog_kn": 0,
+   "cog": 52.3,
+   "heading": 168,
+   "updated": "2026-11-29 04:54:20.787048902 +0000 UTC"
+  },
+  {
+   "mmsi": 367161930,
+   "name": "PACIFIC CONQUEST",
+   "lat": 46.16891,
+   "lon": -123.91373,
+   "sog_kn": 0.4,
+   "cog": 37.4,
+   "heading": 511,
+   "updated": "2026-11-29 04:54:21.253289417 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18813,
+   "lon": -123.86174,
+   "sog_kn": 0,
+   "cog": 333.7,
+   "heading": 307,
+   "updated": "2026-11-29 04:54:49.205294367 +0000 UTC"
   }
  ]
 }
