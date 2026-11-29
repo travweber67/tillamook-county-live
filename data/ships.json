@@ -1,6 +1,46 @@
 {
- "fetched_at": "2026-11-29T12:23:58Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-29T12:53:59Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 367605150,
+   "name": "ASTORIA",
+   "lat": 46.16837,
+   "lon": -123.91864,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-11-29 12:54:44.135734828 +0000 UTC"
+  },
+  {
+   "mmsi": 538012272,
+   "name": "PERSEUS I",
+   "lat": 46.22811,
+   "lon": -123.73284,
+   "sog_kn": 9.6,
+   "cog": 241.1,
+   "heading": 238,
+   "updated": "2026-11-29 12:55:00.170447185 +0000 UTC"
+  },
+  {
+   "mmsi": 366766530,
+   "name": "SALVAGE CHIEF",
+   "lat": 46.19638,
+   "lon": -123.797,
+   "sog_kn": 0,
+   "cog": 41,
+   "heading": 511,
+   "updated": "2026-11-29 12:54:43.537386965 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18815,
+   "lon": -123.86174,
+   "sog_kn": 0,
+   "cog": 222,
+   "heading": 306,
+   "updated": "2026-11-29 12:54:57.788077468 +0000 UTC"
+  }
+ ]
 }
