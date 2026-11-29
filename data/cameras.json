@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-11-29T22:54:06Z",
+ "fetched_at": "2026-11-29T23:24:06Z",
  "status": "ok",
- "note": "15 cameras verified live from the TripCheck inventory. Dropped (listed in the inventory but the still image does not resolve): US101 at Seaside.",
+ "note": "15 cameras verified live from the TripCheck inventory. Dropped (listed in the inventory but the still image does not resolve): US26 at Timber Jct.",
  "cameras": [
   {
    "name": "Barview Jetty Lookout (USCG)",
@@ -53,6 +53,13 @@
    "image_url": "https://www.tripcheck.com/roadcams/cams/US101%20at%20MP22.50%20SB_pid4401.jpg"
   },
   {
+   "name": "US101 at Seaside",
+   "lat": 45.96512,
+   "lon": -123.92425,
+   "route": "US101",
+   "image_url": "https://www.tripcheck.com/roadcams/cams/Seaside_pid652.jpg"
+  },
+  {
    "name": "US101 at Cannon Beach NB",
    "lat": 45.90996,
    "lon": -123.94987,
@@ -100,13 +107,6 @@
    "lon": -123.30139,
    "route": "US26",
    "image_url": "https://www.tripcheck.com/roadcams/cams/US26%20at%20Timber%20Jct_pid2736.JPG"
-  },
-  {
-   "name": "US26 at Timber Jct",
-   "lat": 45.7596,
-   "lon": -123.30139,
-   "route": "US26",
-   "image_url": "https://www.tripcheck.com/roadcams/cams/US26%20at%20Timber%20Jct%20W_pid5092.jpg"
   }
  ]
 }

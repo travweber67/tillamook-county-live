@@ -1,25 +1,56 @@
 {
- "fetched_at": "2026-11-29T22:54:06Z",
+ "fetched_at": "2026-11-29T23:24:06Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367617080,
-   "lat": 46.1674,
-   "lon": -123.91536,
-   "sog_kn": 0.1,
-   "cog": 301.8,
+   "mmsi": 367070360,
+   "lat": 46.16722,
+   "lon": -123.91739,
+   "sog_kn": 0,
+   "cog": 55.4,
    "heading": 511,
-   "updated": "2026-11-29 22:55:07.766364168 +0000 UTC"
+   "updated": "2026-11-29 23:25:10.907692611 +0000 UTC"
   },
   {
-   "mmsi": 368444690,
-   "lat": 46.16643,
-   "lon": -123.91726,
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 312.1,
+   "heading": 177,
+   "updated": "2026-11-29 23:25:19.662076966 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25732,
+   "lon": -123.98357,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "US^0U4W>0UA9",
+   "updated": "2026-11-29 23:25:11.862036651 +0000 UTC"
+  },
+  {
+   "mmsi": 367648240,
+   "name": "REDEEMER",
+   "lat": 46.30392,
+   "lon": -124.04085,
+   "sog_kn": 0,
+   "cog": 234.4,
    "heading": 511,
-   "updated": "2026-11-29 22:54:48.641505587 +0000 UTC"
+   "updated": "2026-11-29 23:25:09.7924217 +0000 UTC"
+  },
+  {
+   "mmsi": 366998830,
+   "name": "ROYAL MELBOURNE",
+   "lat": 46.20284,
+   "lon": -123.79284,
+   "sog_kn": 0.3,
+   "cog": 317.7,
+   "heading": 269,
+   "updated": "2026-11-29 23:25:20.275698812 +0000 UTC"
   }
  ]
 }
