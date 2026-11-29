@@ -1,57 +1,45 @@
 {
- "fetched_at": "2026-11-29T02:23:50Z",
+ "fetched_at": "2026-11-29T02:53:50Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338570894,
-   "name": "BARBARA N",
-   "lat": 46.30359,
-   "lon": -124.04139,
+   "mmsi": 367084780,
+   "lat": 46.18685,
+   "lon": -123.86378,
+   "sog_kn": 0,
+   "cog": 76.6,
+   "heading": 511,
+   "updated": "2026-11-29 02:54:57.042182929 +0000 UTC"
+  },
+  {
+   "mmsi": 368444690,
+   "lat": 46.16643,
+   "lon": -123.91728,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-11-29 02:24:27.783223279 +0000 UTC"
+   "updated": "2026-11-29 02:54:49.652359502 +0000 UTC"
   },
   {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.25692,
-   "lon": -123.98673,
-   "type_code": 33,
-   "type": "Dredging",
-   "destination": "USAST ASTORIA",
-   "updated": "2026-11-29 02:24:15.792861118 +0000 UTC"
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19049,
-   "lon": -123.82971,
-   "sog_kn": 0.1,
-   "cog": 79.3,
-   "heading": 165,
-   "updated": "2026-11-29 02:24:32.534575522 +0000 UTC"
-  },
-  {
-   "mmsi": 367037240,
-   "name": "IRON LADY",
-   "lat": 46.16812,
-   "lon": -123.91427,
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16871,
+   "lon": -123.91403,
    "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-11-29 02:24:41.568819023 +0000 UTC"
+   "cog": 234.5,
+   "heading": 96,
+   "updated": "2026-11-29 02:54:31.53800409 +0000 UTC"
   },
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.2572,
-   "lon": -123.98372,
-   "sog_kn": 0.2,
-   "cog": 215.7,
-   "heading": 104,
-   "updated": "2026-11-29 02:24:42.018143068 +0000 UTC"
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18814,
+   "lon": -123.86175,
+   "sog_kn": 0,
+   "cog": 285,
+   "heading": 308,
+   "updated": "2026-11-29 02:54:49.035791401 +0000 UTC"
   }
  ]
 }
