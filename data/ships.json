@@ -1,47 +1,27 @@
 {
- "fetched_at": "2026-11-30T09:24:13Z",
+ "fetched_at": "2026-11-30T09:54:14Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16856,
-   "lon": -123.91401,
-   "sog_kn": 0,
-   "cog": 183.2,
-   "heading": 511,
-   "updated": "2026-11-30 09:24:27.595285023 +0000 UTC"
-  },
-  {
-   "mmsi": 338570894,
-   "name": "BARBARA N",
-   "lat": 46.3036,
-   "lon": -124.04141,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-11-30 09:24:27.101280917 +0000 UTC"
-  },
-  {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16872,
-   "lon": -123.91402,
-   "sog_kn": 0,
-   "cog": 323.8,
-   "heading": 96,
-   "updated": "2026-11-30 09:25:01.213844737 +0000 UTC"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30463,
-   "lon": -124.0403,
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.16813,
+   "lon": -123.91429,
    "sog_kn": 0,
    "cog": 0,
    "heading": 511,
-   "updated": "2026-11-30 09:24:46.042493109 +0000 UTC"
+   "updated": "2026-11-30 09:55:14.577730825 +0000 UTC"
+  },
+  {
+   "mmsi": 636017943,
+   "name": "STAR CHARIS",
+   "lat": 46.34029,
+   "lon": -124.33264,
+   "sog_kn": 4.6,
+   "cog": 352.8,
+   "heading": 34,
+   "updated": "2026-11-30 09:55:12.41217247 +0000 UTC"
   }
  ]
 }
