@@ -1,56 +1,93 @@
 {
- "fetched_at": "2026-11-30T13:54:17Z",
+ "fetched_at": "2026-11-30T14:24:17Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367617080,
-   "lat": 46.16741,
-   "lon": -123.91535,
-   "sog_kn": 0,
-   "cog": 301.8,
+   "mmsi": 367059190,
+   "lat": 46.1901,
+   "lon": -123.85583,
+   "sog_kn": 0.1,
+   "cog": 11.6,
    "heading": 511,
-   "updated": "2026-11-30 13:55:05.234402101 +0000 UTC"
+   "updated": "2026-11-30 14:25:08.146288116 +0000 UTC"
   },
   {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19049,
-   "lon": -123.82972,
-   "sog_kn": 0.4,
-   "cog": 59.2,
-   "heading": 163,
-   "updated": "2026-11-30 13:55:14.257708333 +0000 UTC"
+   "mmsi": 368343780,
+   "lat": 46.1681,
+   "lon": -123.91916,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 84,
+   "updated": "2026-11-30 14:24:43.27814971 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
+   "mmsi": 368444690,
+   "name": "ALYSSA ANN",
+   "lat": 46.16645,
+   "lon": -123.91725,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-11-30 14:24:49.041504269 +0000 UTC"
+  },
+  {
+   "mmsi": 367605150,
+   "name": "ASTORIA",
+   "lat": 46.16837,
+   "lon": -123.91856,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-11-30 14:24:46.117668097 +0000 UTC"
+  },
+  {
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.19177,
+   "lon": -123.88032,
+   "sog_kn": 2,
+   "cog": 82.3,
+   "heading": 343,
+   "updated": "2026-11-30 14:24:45.780410822 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.20029,
+   "lon": -123.76133,
+   "sog_kn": 1,
+   "cog": 159.9,
+   "heading": 338,
+   "updated": "2026-11-30 14:24:44.133852385 +0000 UTC"
+  },
+  {
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 46.1886,
+   "lon": -123.86256,
    "type_code": 30,
    "type": "Fishing",
-   "destination": "WARRENTON,OREGON",
-   "updated": "2026-11-30 13:55:15.385115515 +0000 UTC"
+   "updated": "2026-11-30 14:24:42.676960647 +0000 UTC"
   },
   {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19995,
-   "lon": -123.76053,
-   "sog_kn": 0.1,
-   "cog": 332,
-   "heading": 511,
-   "updated": "2026-11-30 13:54:51.395633523 +0000 UTC"
+   "mmsi": 373079000,
+   "name": "PAN TOPAZ",
+   "lat": 46.20333,
+   "lon": -123.81967,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "USKAM",
+   "updated": "2026-11-30 14:25:08.43955174 +0000 UTC"
   },
   {
    "mmsi": 636017943,
    "name": "STAR CHARIS",
-   "lat": 46.21946,
-   "lon": -124.19402,
-   "sog_kn": 10.4,
-   "cog": 84.9,
-   "heading": 91,
-   "updated": "2026-11-30 13:55:11.058983983 +0000 UTC"
+   "lat": 46.25358,
+   "lon": -124.07814,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US KAM",
+   "updated": "2026-11-30 14:24:43.584517839 +0000 UTC"
   }
  ]
 }
