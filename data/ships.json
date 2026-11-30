@@ -1,104 +1,44 @@
 {
- "fetched_at": "2026-11-30T03:24:09Z",
+ "fetched_at": "2026-11-30T03:54:09Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367059190,
-   "lat": 46.19009,
-   "lon": -123.85585,
+   "mmsi": 367662190,
+   "lat": 46.16714,
+   "lon": -123.9184,
    "sog_kn": 0,
-   "cog": 82.2,
+   "cog": 177.7,
    "heading": 511,
-   "updated": "2026-11-30 03:25:09.993928576 +0000 UTC"
+   "updated": "2026-11-30 03:54:57.85562535 +0000 UTC"
   },
   {
-   "mmsi": 368444690,
-   "lat": 46.16644,
-   "lon": -123.91729,
+   "mmsi": 368396890,
+   "lat": 46.16801,
+   "lon": -123.92024,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 511,
-   "updated": "2026-11-30 03:24:50.035948996 +0000 UTC"
+   "heading": 260,
+   "updated": "2026-11-30 03:55:14.865974627 +0000 UTC"
   },
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16854,
-   "lon": -123.91403,
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16723,
+   "lon": -123.91792,
+   "sog_kn": 0,
+   "cog": 37.3,
+   "heading": 177,
+   "updated": "2026-11-30 03:54:59.170786671 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16777,
+   "lon": -123.91444,
    "type_code": 30,
    "type": "Fishing",
-   "updated": "2026-11-30 03:25:06.098414518 +0000 UTC"
-  },
-  {
-   "mmsi": 366954430,
-   "name": "CAPT RYAN",
-   "lat": 46.16728,
-   "lon": -123.91589,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "",
-   "updated": "2026-11-30 03:25:03.704173875 +0000 UTC"
-  },
-  {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16837,
-   "lon": -123.91839,
-   "sog_kn": 0,
-   "cog": 21.4,
-   "heading": 350,
-   "updated": "2026-11-30 03:25:09.994752011 +0000 UTC"
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.20499,
-   "lon": -123.81171,
-   "sog_kn": 1.4,
-   "cog": 276.5,
-   "heading": 249,
-   "updated": "2026-11-30 03:25:11.669999646 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19993,
-   "lon": -123.76049,
-   "sog_kn": 0,
-   "cog": 301,
-   "heading": 511,
-   "updated": "2026-11-30 03:25:01.110432673 +0000 UTC"
-  },
-  {
-   "mmsi": 538012840,
-   "name": "PARADISE BAY",
-   "lat": 46.20213,
-   "lon": -123.79992,
-   "sog_kn": 0,
-   "cog": 203.3,
-   "heading": 78,
-   "updated": "2026-11-30 03:24:55.484737842 +0000 UTC"
-  },
-  {
-   "mmsi": 636017943,
-   "name": "STAR CHARIS",
-   "lat": 46.32539,
-   "lon": -124.64902,
-   "sog_kn": 11.6,
-   "cog": 119.3,
-   "heading": 125,
-   "updated": "2026-11-30 03:24:52.469690931 +0000 UTC"
-  },
-  {
-   "mmsi": 311008600,
-   "name": "VIOLET RAY",
-   "lat": 46.25007,
-   "lon": -124.98645,
-   "sog_kn": 14.9,
-   "cog": 97.2,
-   "heading": 99,
-   "updated": "2026-11-30 03:24:54.995066474 +0000 UTC"
+   "updated": "2026-11-30 03:54:51.896502475 +0000 UTC"
   }
  ]
 }
