@@ -1,16 +1,86 @@
 {
- "fetched_at": "2026-11-30T16:54:19Z",
+ "fetched_at": "2026-11-30T17:24:20Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 1 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367187080,
-   "lat": 46.16907,
-   "lon": -123.91377,
-   "sog_kn": 0,
-   "cog": 360,
+   "mmsi": 338160835,
+   "lat": 46.16717,
+   "lon": -123.91799,
+   "sog_kn": 0.1,
+   "cog": 186.6,
    "heading": 511,
-   "updated": "2026-11-30 16:54:27.966804328 +0000 UTC"
+   "updated": "2026-11-30 17:25:15.042154754 +0000 UTC"
+  },
+  {
+   "mmsi": 366999922,
+   "name": "CG47284",
+   "lat": 46.28133,
+   "lon": -124.04677,
+   "sog_kn": 0,
+   "cog": 108.4,
+   "heading": 511,
+   "updated": "2026-11-30 17:25:11.242351566 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "WARRENTON,OREGON",
+   "updated": "2026-11-30 17:25:21.651489793 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30464,
+   "lon": -124.04026,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-11-30 17:25:14.832114507 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.20029,
+   "lon": -123.76133,
+   "sog_kn": 0,
+   "cog": 74.9,
+   "heading": 339,
+   "updated": "2026-11-30 17:25:14.831783372 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.17015,
+   "lon": -123.91446,
+   "sog_kn": 0,
+   "cog": 305,
+   "heading": 511,
+   "updated": "2026-11-30 17:25:02.966123121 +0000 UTC"
+  },
+  {
+   "mmsi": 367084780,
+   "name": "TRIUMPH V",
+   "lat": 46.18684,
+   "lon": -123.86377,
+   "sog_kn": 0,
+   "cog": 76.6,
+   "heading": 511,
+   "updated": "2026-11-30 17:24:56.300538073 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18813,
+   "lon": -123.86172,
+   "sog_kn": 0,
+   "cog": 330.8,
+   "heading": 308,
+   "updated": "2026-11-30 17:25:19.123743064 +0000 UTC"
   }
  ]
 }
