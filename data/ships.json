@@ -1,68 +1,104 @@
 {
- "fetched_at": "2026-11-30T19:54:22Z",
+ "fetched_at": "2026-11-30T20:24:22Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367059190,
-   "lat": 46.19009,
-   "lon": -123.85584,
-   "sog_kn": 0.1,
-   "cog": 341,
+   "mmsi": 367084780,
+   "lat": 46.18685,
+   "lon": -123.86377,
+   "sog_kn": 0,
+   "cog": 76.6,
    "heading": 511,
-   "updated": "2026-11-30 19:55:11.546004277 +0000 UTC"
+   "updated": "2026-11-30 20:24:56.903898616 +0000 UTC"
   },
   {
-   "mmsi": 369970121,
-   "name": "ELTON",
-   "lat": 46.21634,
-   "lon": -123.77429,
-   "sog_kn": 9.1,
-   "cog": 222.1,
-   "heading": 213,
-   "updated": "2026-11-30 19:54:39.478339469 +0000 UTC"
+   "mmsi": 367617080,
+   "lat": 46.16742,
+   "lon": -123.91534,
+   "sog_kn": 0,
+   "cog": 301.8,
+   "heading": 511,
+   "updated": "2026-11-30 20:25:06.3043467 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16723,
-   "lon": -123.91792,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "WARRENTON,OREGON",
-   "updated": "2026-11-30 19:55:14.283824632 +0000 UTC"
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16854,
+   "lon": -123.91404,
+   "sog_kn": 0,
+   "cog": 196.4,
+   "heading": 511,
+   "updated": "2026-11-30 20:25:18.054214062 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16839,
+   "lon": -123.91836,
+   "sog_kn": 0,
+   "cog": 21.4,
+   "heading": 350,
+   "updated": "2026-11-30 20:25:09.929652225 +0000 UTC"
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.1905,
+   "lon": -123.82971,
+   "sog_kn": 0.1,
+   "cog": 60,
+   "heading": 168,
+   "updated": "2026-11-30 20:25:18.053387374 +0000 UTC"
+  },
+  {
+   "mmsi": 367353080,
+   "name": "EMPIRE STATE",
+   "lat": 46.19395,
+   "lon": -124.73316,
+   "sog_kn": 15.3,
+   "cog": 341.2,
+   "heading": 340,
+   "updated": "2026-11-30 20:25:13.383808381 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30462,
+   "lon": -124.04025,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-11-30 20:25:05.190013783 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19992,
+   "lon": -123.76047,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-11-30 20:24:52.802569334 +0000 UTC"
   },
   {
    "mmsi": 366207650,
    "name": "PACIFIC",
-   "lat": 46.18861,
+   "lat": 46.1886,
    "lon": -123.86254,
    "type_code": 30,
    "type": "Fishing",
-   "updated": "2026-11-30 19:55:02.198277696 +0000 UTC",
-   "sog_kn": 0,
-   "cog": 290.4,
-   "heading": 310
+   "updated": "2026-11-30 20:25:17.271258605 +0000 UTC"
   },
   {
-   "mmsi": 366766530,
-   "name": "SALVAGE CHIEF",
-   "lat": 46.19637,
-   "lon": -123.79713,
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16846,
+   "lon": -123.91404,
    "sog_kn": 0,
-   "cog": 96,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-11-30 19:54:39.786703896 +0000 UTC"
-  },
-  {
-   "mmsi": 636017943,
-   "name": "STAR CHARIS",
-   "lat": 46.20709,
-   "lon": -123.80907,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US KAM",
-   "updated": "2026-11-30 19:54:39.784959078 +0000 UTC"
+   "updated": "2026-11-30 20:25:17.748419591 +0000 UTC"
   }
  ]
 }
