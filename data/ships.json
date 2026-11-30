@@ -1,44 +1,6 @@
 {
- "fetched_at": "2026-11-30T03:54:09Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": [
-  {
-   "mmsi": 367662190,
-   "lat": 46.16714,
-   "lon": -123.9184,
-   "sog_kn": 0,
-   "cog": 177.7,
-   "heading": 511,
-   "updated": "2026-11-30 03:54:57.85562535 +0000 UTC"
-  },
-  {
-   "mmsi": 368396890,
-   "lat": 46.16801,
-   "lon": -123.92024,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 260,
-   "updated": "2026-11-30 03:55:14.865974627 +0000 UTC"
-  },
-  {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16723,
-   "lon": -123.91792,
-   "sog_kn": 0,
-   "cog": 37.3,
-   "heading": 177,
-   "updated": "2026-11-30 03:54:59.170786671 +0000 UTC"
-  },
-  {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16777,
-   "lon": -123.91444,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-11-30 03:54:51.896502475 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-11-30T04:24:10Z",
+ "status": "error",
+ "note": "AISStream collection failed: The read operation timed out",
+ "ships": []
 }
