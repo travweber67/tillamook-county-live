@@ -1,6 +1,27 @@
 {
- "fetched_at": "2026-11-30T22:54:24Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-30T23:24:24Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16841,
+   "lon": -123.91837,
+   "sog_kn": 0,
+   "cog": 21.4,
+   "heading": 351,
+   "updated": "2026-11-30 23:25:09.753690331 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16561,
+   "lon": -123.922,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-11-30 23:25:19.393316549 +0000 UTC"
+  }
+ ]
 }
