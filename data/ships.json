@@ -1,45 +1,63 @@
 {
- "fetched_at": "2026-11-30T21:54:23Z",
+ "fetched_at": "2026-11-30T22:24:24Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367089450,
-   "lat": 46.19012,
-   "lon": -123.85662,
+   "mmsi": 338570894,
+   "lat": 46.30358,
+   "lon": -124.04141,
    "sog_kn": 0.1,
-   "cog": 277.3,
-   "heading": 511,
-   "updated": "2026-11-30 21:55:09.176069654 +0000 UTC"
-  },
-  {
-   "mmsi": 368396890,
-   "lat": 46.16797,
-   "lon": -123.92024,
-   "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-11-30 21:55:15.857373527 +0000 UTC"
+   "updated": "2026-11-30 22:24:30.614680781 +0000 UTC"
   },
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16854,
-   "lon": -123.91401,
+   "mmsi": 367070360,
+   "lat": 46.16721,
+   "lon": -123.91739,
    "sog_kn": 0.1,
-   "cog": 39.6,
+   "cog": 60.3,
    "heading": 511,
-   "updated": "2026-11-30 21:55:07.225566594 +0000 UTC"
+   "updated": "2026-11-30 22:25:07.912565136 +0000 UTC"
   },
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.20028,
-   "lon": -123.76132,
-   "sog_kn": 0,
-   "cog": 275.4,
-   "heading": 341,
-   "updated": "2026-11-30 21:54:57.5331281 +0000 UTC"
+   "mmsi": 367531260,
+   "lat": 46.16873,
+   "lon": -123.91391,
+   "sog_kn": 0.1,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-11-30 22:24:31.63137905 +0000 UTC"
+  },
+  {
+   "mmsi": 366954430,
+   "name": "CAPT RYAN",
+   "lat": 46.16721,
+   "lon": -123.91592,
+   "sog_kn": 0.1,
+   "cog": 277,
+   "heading": 178,
+   "updated": "2026-11-30 22:24:57.228432126 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16777,
+   "lon": -123.91443,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-11-30 22:24:53.431185394 +0000 UTC"
+  },
+  {
+   "mmsi": 249190000,
+   "name": "SALINE",
+   "lat": 46.25209,
+   "lon": -124.58858,
+   "sog_kn": 10.4,
+   "cog": 97.6,
+   "heading": 109,
+   "updated": "2026-11-30 22:24:40.771805604 +0000 UTC"
   }
  ]
 }
