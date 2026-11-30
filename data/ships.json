@@ -1,58 +1,46 @@
 {
- "fetched_at": "2026-11-30T04:54:10Z",
+ "fetched_at": "2026-11-30T05:24:11Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367605150,
-   "name": "ASTORIA",
-   "lat": 46.16837,
-   "lon": -123.91862,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-11-30 04:54:45.754327701 +0000 UTC"
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19047,
+   "lon": -123.82973,
+   "type_code": 57,
+   "type": "Vessel",
+   "updated": "2026-11-30 05:25:13.875120872 +0000 UTC"
   },
   {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30464,
-   "lon": -124.04028,
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16778,
+   "lon": -123.91444,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 291.9,
    "heading": 511,
-   "updated": "2026-11-30 04:54:45.603674099 +0000 UTC"
+   "updated": "2026-11-30 05:24:52.816588489 +0000 UTC"
   },
   {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 46.18859,
-   "lon": -123.86255,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-11-30 04:55:03.064655582 +0000 UTC",
-   "sog_kn": 0,
-   "cog": 296.9,
-   "heading": 310
+   "mmsi": 636017943,
+   "name": "STAR CHARIS",
+   "lat": 46.1574,
+   "lon": -124.29556,
+   "sog_kn": 9.6,
+   "cog": 134.3,
+   "heading": 135,
+   "updated": "2026-11-30 05:25:05.278560304 +0000 UTC"
   },
   {
-   "mmsi": 366766530,
-   "name": "SALVAGE CHIEF",
-   "lat": 46.19637,
-   "lon": -123.79703,
-   "sog_kn": 0,
-   "cog": 151,
-   "heading": 511,
-   "updated": "2026-11-30 04:54:43.459481807 +0000 UTC"
-  },
-  {
-   "mmsi": 367084780,
-   "name": "TRIUMPH V",
-   "lat": 46.18685,
-   "lon": -123.86378,
-   "sog_kn": 0,
-   "cog": 76.6,
-   "heading": 511,
-   "updated": "2026-11-30 04:54:56.588245503 +0000 UTC"
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 46.20181,
+   "lon": -123.80087,
+   "sog_kn": 1,
+   "cog": 321.7,
+   "heading": 44,
+   "updated": "2026-11-30 05:24:54.974545803 +0000 UTC"
   }
  ]
 }
