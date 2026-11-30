@@ -1,46 +1,6 @@
 {
- "fetched_at": "2026-11-30T06:54:12Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": [
-  {
-   "mmsi": 368288370,
-   "lat": 46.30595,
-   "lon": -124.04479,
-   "sog_kn": 0.5,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-11-30 06:54:58.868639231 +0000 UTC"
-  },
-  {
-   "mmsi": 367605150,
-   "name": "ASTORIA",
-   "lat": 46.16837,
-   "lon": -123.91862,
-   "sog_kn": 0,
-   "cog": 355.5,
-   "heading": 348,
-   "updated": "2026-11-30 06:54:59.231549443 +0000 UTC"
-  },
-  {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16839,
-   "lon": -123.91837,
-   "sog_kn": 0,
-   "cog": 21.4,
-   "heading": 350,
-   "updated": "2026-11-30 06:54:30.17776365 +0000 UTC"
-  },
-  {
-   "mmsi": 538012840,
-   "name": "PARADISE BAY",
-   "lat": 46.20167,
-   "lon": -123.8007,
-   "sog_kn": 0.2,
-   "cog": 178.7,
-   "heading": 55,
-   "updated": "2026-11-30 06:54:54.891503411 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-11-30T07:24:12Z",
+ "status": "error",
+ "note": "AISStream collection failed: The read operation timed out",
+ "ships": []
 }
