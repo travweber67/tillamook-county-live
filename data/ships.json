@@ -1,45 +1,45 @@
 {
- "fetched_at": "2026-11-30T21:24:23Z",
+ "fetched_at": "2026-11-30T21:54:23Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367070360,
-   "lat": 46.16721,
-   "lon": -123.9174,
+   "mmsi": 367089450,
+   "lat": 46.19012,
+   "lon": -123.85662,
    "sog_kn": 0.1,
-   "cog": 55.4,
+   "cog": 277.3,
    "heading": 511,
-   "updated": "2026-11-30 21:25:08.426894258 +0000 UTC"
+   "updated": "2026-11-30 21:55:09.176069654 +0000 UTC"
   },
   {
-   "mmsi": 367617080,
-   "lat": 46.16745,
-   "lon": -123.91531,
+   "mmsi": 368396890,
+   "lat": 46.16797,
+   "lon": -123.92024,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-11-30 21:55:15.857373527 +0000 UTC"
+  },
+  {
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16854,
+   "lon": -123.91401,
    "sog_kn": 0.1,
-   "cog": 301.8,
+   "cog": 39.6,
    "heading": 511,
-   "updated": "2026-11-30 21:25:06.481331591 +0000 UTC"
+   "updated": "2026-11-30 21:55:07.225566594 +0000 UTC"
   },
   {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.1687,
-   "lon": -123.91403,
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.20028,
+   "lon": -123.76132,
    "sog_kn": 0,
-   "cog": 307.9,
-   "heading": 97,
-   "updated": "2026-11-30 21:25:21.50950367 +0000 UTC"
-  },
-  {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16778,
-   "lon": -123.91442,
-   "sog_kn": 0,
-   "cog": 202.9,
-   "heading": 511,
-   "updated": "2026-11-30 21:25:01.867073444 +0000 UTC"
+   "cog": 275.4,
+   "heading": 341,
+   "updated": "2026-11-30 21:54:57.5331281 +0000 UTC"
   }
  ]
 }
