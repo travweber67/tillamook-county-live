@@ -1,27 +1,87 @@
 {
- "fetched_at": "2026-11-30T09:54:14Z",
+ "fetched_at": "2026-11-30T10:24:14Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367037240,
-   "name": "IRON LADY",
-   "lat": 46.16813,
-   "lon": -123.91429,
+   "mmsi": 367059190,
+   "lat": 46.19011,
+   "lon": -123.85584,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 120.1,
    "heading": 511,
-   "updated": "2026-11-30 09:55:14.577730825 +0000 UTC"
+   "updated": "2026-11-30 10:25:13.251618027 +0000 UTC"
+  },
+  {
+   "mmsi": 367662190,
+   "lat": 46.16717,
+   "lon": -123.91839,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-11-30 10:25:13.888708497 +0000 UTC"
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19048,
+   "lon": -123.82969,
+   "sog_kn": 0,
+   "cog": 61.6,
+   "heading": 170,
+   "updated": "2026-11-30 10:25:02.281127313 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25721,
+   "lon": -123.98369,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "US^0U4W>0UA9",
+   "updated": "2026-11-30 10:25:12.50101544 +0000 UTC"
+  },
+  {
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 46.18858,
+   "lon": -123.86254,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-11-30 10:25:12.501819354 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 323.9,
+   "heading": 309
+  },
+  {
+   "mmsi": 373079000,
+   "name": "PAN TOPAZ",
+   "lat": 46.20417,
+   "lon": -123.81983,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "USKAM",
+   "updated": "2026-11-30 10:25:12.94834264 +0000 UTC"
   },
   {
    "mmsi": 636017943,
    "name": "STAR CHARIS",
-   "lat": 46.34029,
-   "lon": -124.33264,
-   "sog_kn": 4.6,
-   "cog": 352.8,
-   "heading": 34,
-   "updated": "2026-11-30 09:55:12.41217247 +0000 UTC"
+   "lat": 46.37627,
+   "lon": -124.3353,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US KAM",
+   "updated": "2026-11-30 10:25:12.386467933 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 46.20476,
+   "lon": -123.7977,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "ASTORIA, ORE.",
+   "updated": "2026-11-30 10:25:03.633853932 +0000 UTC"
   }
  ]
 }

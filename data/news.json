@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T09:55:33Z",
+ "fetched_at": "2026-11-30T10:26:10Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -13,15 +13,6 @@
   }
  ],
  "stories": [
-  {
-   "title": "TILLAMOOK COUNTY SHERIFF’S OFFICE: INVESTIGATION, SEARCH & RESCUE FOR MISSING PERSONS NEAR OTIS, OR ON THANKSGIVING NOV. 26",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/tillamook-county-sheriffs-office-investigation-search-rescue-for-missing-persons-near-otis-or-on-thanksgiving-nov-26/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2025/06/TCSOlogo.jpg",
-   "date": "2026-11-27",
-   "summary": "November 26th, 2026 8:36pm The Tillamook County Sheriff’s Office is currently conducting an investigation involving two missing individuals in the Savage Road area of Otis, Oregon. The missing individuals are a 49-year-old...",
-   "tier": "high"
-  },
   {
    "title": "Green Coast Market Adding a Second Store in Nehalem",
    "source": "Tillamook County Live",
@@ -155,6 +146,24 @@
    "tier": "high"
   },
   {
+   "title": "Major TSD bond projects underway",
+   "source": "Headlight Herald",
+   "url": "https://www.tillamookheadlightherald.com/news/major-tsd-bond-projects-underway/article_77c20b65-653c-411a-9f64-6a018404fb7e.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/9/8e/98e0570f-687e-405a-8e00-a5687d5510d4/6b05a8561ec61.image.jpg?resize=300%2C225",
+   "date": "2026-11-30",
+   "summary": "Following the completion of several smaller projects this summer, work has begun on a new fieldhouse at Tillamook High School and new gymnasiums at East Elementary School and Tillamook Junior",
+   "tier": "useful"
+  },
+  {
+   "title": "WHITE CLOVER GRANGE ANNUAL HOLIDAY BAZAAR DEC. 5TH",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/white-clover-grange-annual-holiday-bazaar-dec-5th/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/grange-holiday-2026-revised.png",
+   "date": "2026-11-29",
+   "summary": "Join us on Saturday December 5th from 11am-3pm for the annual White Clover Grange Holiday Bazaar This traditional and ever popular event will feature a variety of homemade sweet treats, craft...",
+   "tier": "useful"
+  },
+  {
    "title": "ADVENT BENEFIT CONCERT FOR NORTH COUNTY FOOD BANK DEC. 5th at ST. CATHERINE’S EPISCOPAL CHURCH",
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/advent-benefit-concert-for-north-county-food-bank-dec-5th-at-st-catherines-episcopal-church/",
@@ -224,15 +233,6 @@
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/f/3b/f3bdbaf8-0cfc-56d8-9f72-b5b7fbcd58e4/6b0a2b28eec7b.image.png?resize=300%2C307",
    "date": "2026-11-27",
    "summary": "The Tillamook County Sheriff’s Office (TCSO) is currently conducting an investigation involving two missing individuals in the Savage Road area of Otis.",
-   "tier": "routine"
-  },
-  {
-   "title": "North County Recreation District Awarded $51,000 Grant to Improve Rex Champ Field",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/north-county-recreation-district-awarded-51000-grant-to-improve-rex-champ-field/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/NCRDLogo-Traditional-300x245.jpg",
-   "date": "2026-11-27",
-   "summary": "Investment will enhance recreational opportunities, improve field conditions, and support local youth sports. (NEHALEM, OR) – The North County Recreation District (NCRD) is excited to announce that it has been...",
    "tier": "routine"
   }
  ]
