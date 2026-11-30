@@ -1,36 +1,47 @@
 {
- "fetched_at": "2026-11-30T15:24:18Z",
+ "fetched_at": "2026-11-30T15:54:18Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367070360,
-   "lat": 46.16719,
-   "lon": -123.9174,
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 46.18861,
+   "lon": -123.86254,
    "sog_kn": 0,
-   "cog": 55.4,
+   "cog": 173.4,
+   "heading": 310,
+   "updated": "2026-11-30 15:54:52.061303822 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.17016,
+   "lon": -123.91446,
+   "sog_kn": 0,
+   "cog": 269,
    "heading": 511,
-   "updated": "2026-11-30 15:25:08.647229269 +0000 UTC"
+   "updated": "2026-11-30 15:55:04.014537012 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.91792,
+   "mmsi": 366608000,
+   "name": "SEAWARD EXPLORER",
+   "lat": 46.18807,
+   "lon": -123.85907,
+   "type_code": 0,
+   "type": "Vessel",
+   "destination": "ASTORIA,0R",
+   "updated": "2026-11-30 15:54:52.575597439 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16847,
+   "lon": -123.91407,
    "sog_kn": 0,
-   "cog": 335.5,
-   "heading": 177,
-   "updated": "2026-11-30 15:25:09.198972024 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.20029,
-   "lon": -123.76134,
-   "sog_kn": 102.3,
    "cog": 360,
-   "heading": 339,
-   "updated": "2026-11-30 15:25:15.777764951 +0000 UTC"
+   "heading": 511,
+   "updated": "2026-11-30 15:55:07.356235933 +0000 UTC"
   }
  ]
 }
