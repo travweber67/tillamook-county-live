@@ -1,6 +1,67 @@
 {
- "fetched_at": "2026-11-30T07:24:12Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-30T07:54:12Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.1905,
+   "lon": -123.82971,
+   "sog_kn": 0,
+   "cog": 101.1,
+   "heading": 168,
+   "updated": "2026-11-30 07:55:14.168001679 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19993,
+   "lon": -123.76051,
+   "sog_kn": 0,
+   "cog": 165.8,
+   "heading": 511,
+   "updated": "2026-11-30 07:55:10.897848877 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25725,
+   "lon": -123.98367,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "US^0U4W>0UA9",
+   "updated": "2026-11-30 07:55:12.453198055 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16777,
+   "lon": -123.91438,
+   "sog_kn": 0,
+   "cog": 298.6,
+   "heading": 511,
+   "updated": "2026-11-30 07:55:11.700255114 +0000 UTC"
+  },
+  {
+   "mmsi": 367617080,
+   "name": "PACIFIC WIND",
+   "lat": 46.1674,
+   "lon": -123.91536,
+   "sog_kn": 0,
+   "cog": 301.8,
+   "heading": 511,
+   "updated": "2026-11-30 07:55:06.470539148 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 46.20178,
+   "lon": -123.80161,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "ASTORIA, ORE.",
+   "updated": "2026-11-30 07:55:03.20344761 +0000 UTC"
+  }
+ ]
 }
