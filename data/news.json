@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T23:55:26Z",
+ "fetched_at": "2026-11-30T00:24:52Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -9,7 +9,7 @@
   {
    "name": "Second-chance pictures (agent pass)",
    "status": "ok",
-   "note": "15 stories from data/news-extra.json merged: real local stories that had no source photo, given a sourced openly-licensed photo or a generated generic subject image by the agent pass (Travis, 2026-11-21). Each carries img_origin / img_credit in its record."
+   "note": "12 stories from data/news-extra.json merged: real local stories that had no source photo, given a sourced openly-licensed photo or a generated generic subject image by the agent pass (Travis, 2026-11-21). Each carries img_origin / img_credit in its record."
   }
  ],
  "stories": [
@@ -155,44 +155,11 @@
    "tier": "high"
   },
   {
-   "title": "Juliet Yänko's debut album gets an evening of story and song in Manzanita",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/juliet-yanko-new-album-release-event-an-evening-of-story-song-at-hoffman-center-in-manzanita-dec-3/",
-   "img": "img/news/yanko-album-night-v2.jpg",
-   "date": "2026-11-19",
-   "summary": "Juliet Yänko celebrates her debut solo album at the Hoffman Center in Manzanita on Dec. 3 with an immersive evening of story and song — less a traditional concert than a walk through the world behind the music, in the north coast's most intimate kind of room.",
-   "img_origin": "licensed",
-   "img_credit": "Photo of a singer-songwriter performing live with an acoustic guitar by Kris Kesiak via Wikimedia Commons, CC BY (licensed photo; generic subject art, not a photo of Juliet Yänko or the Hoffman Center).",
-   "tier": "high"
-  },
-  {
-   "title": "The Lasagnathon: all-you-can-eat lasagna, four kinds, live music, at the Bay City Arts Center",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/annual-lasagnathon-fundraiser-at-bay-city-arts-center-dec-5/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/Lasagnathon-poster-final-2.png",
-   "date": "2026-11-19",
-   "summary": "Bay City Arts Center's annual Lasagnathon fundraiser returns Saturday, Dec 5: one $40 ticket buys unlimited helpings of four kinds of lasagna — meat, veggie, gluten-free and vegan. The evening includes live music from Matt Didlake and a silent auction of local art.",
-   "img_origin": "source",
-   "img_credit": "Artwork: Bay City Arts Center event poster, via Tillamook County Pioneer.",
-   "tier": "high"
-  },
-  {
-   "title": "SPECIAL OLYMPICS TILLAMOOK: FALL STATE GAMES UNIFIED SOCCER TEAM AT PROVIDENCE PARK",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/special-olympics-tillamook-fall-state-games-unified-soccer-team-at-providence-park/",
-   "img": "img/news/special-olympics-soccer.jpg",
-   "date": "2026-11-19",
-   "summary": "Fall State Games Unified Soccer – Oregon Special Olympics – Tillamook took a Bronze medal and the Sportsmanship Award in their division…Go Cheeseburgers! This team improved into a well-oiled machine over two...",
-   "img_origin": "generated",
-   "img_credit": "Generated illustration — generic subject art, not a photo of the story's subject (second-chance picture pass, 2026-11-21).",
-   "tier": "high"
-  },
-  {
    "title": "ADVENT BENEFIT CONCERT FOR NORTH COUNTY FOOD BANK DEC. 5th at ST. CATHERINE’S EPISCOPAL CHURCH",
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/advent-benefit-concert-for-north-county-food-bank-dec-5th-at-st-catherines-episcopal-church/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/DebMontgomeryAdventConcert12.5.png",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "summary": "Here is a special way to embrace the season and benefit a local charity – the North County Food Bank as they build their new home, right next to St. Catherine’s Episcopal...",
    "tier": "useful"
   },
@@ -201,7 +168,7 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/tillamook-county-sheriffs-office-update-missing-persons-search-search-continues-for-two-missing-individuals-in-otis-area/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/TCSOMissingPersonsMistyCyrusSecCamera11.26.jpg",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "summary": "The Tillamook County Sheriff’s Office continues its investigation into the disappearance of two individuals, Misty Aalto, 49, and Cyrus Buchholz, 50, in the Savage Road area of Otis, Oregon. Aalto and...",
    "tier": "routine"
   },
@@ -210,7 +177,7 @@
    "source": "Headlight Herald",
    "url": "https://www.tillamookheadlightherald.com/news/two-species-of-pacific-northwest-salamander-proposed-for-threatened-listing/article_9832207a-beda-5595-8d7f-92ad41521d80.html",
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/e/67/e6773e07-d663-508d-b9f6-186003a065b3/6b0bc7b29e300.image.png?resize=300%2C215",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "summary": "The U.S. Fish and Wildlife Service is proposing to list the Columbia and Cascade species of torrent salamanders, both found in Washington and Oregon, as threatened species under the Endangered Species Act.",
    "tier": "routine"
   },
@@ -219,7 +186,7 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/advent-tradition-four-candles-lit-on-the-four-sundays-prior-to-christmas-first-candle-lit-nov-29th/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/FirstSundayAdvent11.29.jpg",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "summary": "Today, the first candle of Advent is lit—the candle of hope. The Advent tradition begins with four candles, lit one by one on the Sundays leading up to Christmas. They represent...",
    "tier": "routine"
   },
@@ -228,7 +195,7 @@
    "source": "Salmonberry Magazine",
    "url": "https://www.salmonberrytrail.com/state-timber-auction-dec-18-72-acre-clearcut-west-of-buxton/",
    "img": "https://storage.ghost.io/c/65/10/65101974-f4c8-4f52-a984-a571db8c259b/content/images/2026/11/FG-341-2027-W01334-01-exhibit-a-map.png",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "summary": "The Oregon Department of Forestry will open sealed bids Dec. 18 on Three Divides, a planned 72-acre clearcut of mostly 90-year-old Douglas-fir and western red cedar off Strassel Road.",
    "tier": "routine"
   },
