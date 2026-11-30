@@ -1,45 +1,65 @@
 {
- "fetched_at": "2026-11-30T08:24:13Z",
+ "fetched_at": "2026-11-30T08:54:13Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367617080,
-   "lat": 46.16741,
-   "lon": -123.91535,
-   "sog_kn": 0,
-   "cog": 301.8,
-   "heading": 511,
-   "updated": "2026-11-30 08:25:06.725000311 +0000 UTC"
-  },
-  {
-   "mmsi": 368396890,
-   "lat": 46.168,
-   "lon": -123.92024,
+   "mmsi": 367662190,
+   "lat": 46.16715,
+   "lon": -123.91837,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-11-30 08:25:15.085436588 +0000 UTC"
+   "updated": "2026-11-30 08:55:14.558326471 +0000 UTC"
   },
   {
-   "mmsi": 366954430,
-   "name": "CAPT RYAN",
-   "lat": 46.16722,
-   "lon": -123.91591,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "",
-   "updated": "2026-11-30 08:25:04.776566202 +0000 UTC"
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16854,
+   "lon": -123.91402,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-11-30 08:55:16.47819867 +0000 UTC"
   },
   {
-   "mmsi": 367513230,
-   "name": "WILLAMETTE",
-   "lat": 46.20195,
-   "lon": -123.80168,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "ASTORIA, ORE.",
-   "updated": "2026-11-30 08:25:03.97980593 +0000 UTC"
+   "mmsi": 367059190,
+   "name": "BLUE DOLPHIN",
+   "lat": 46.1901,
+   "lon": -123.8558,
+   "sog_kn": 0,
+   "cog": 120.1,
+   "heading": 511,
+   "updated": "2026-11-30 08:55:08.726793695 +0000 UTC"
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19048,
+   "lon": -123.82972,
+   "type_code": 57,
+   "type": "Vessel",
+   "updated": "2026-11-30 08:55:13.670438384 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30465,
+   "lon": -124.04023,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-11-30 08:55:15.597928191 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.1685,
+   "lon": -123.91408,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-11-30 08:54:56.397064817 +0000 UTC"
   }
  ]
 }
