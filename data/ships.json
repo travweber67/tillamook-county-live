@@ -1,6 +1,66 @@
 {
- "fetched_at": "2026-11-30T00:24:07Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-30T00:54:07Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 368444690,
+   "lat": 46.16643,
+   "lon": -123.91728,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-11-30 00:54:47.844186331 +0000 UTC"
+  },
+  {
+   "mmsi": 368453050,
+   "lat": 46.18921,
+   "lon": -123.85616,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-11-30 00:54:29.061792602 +0000 UTC"
+  },
+  {
+   "mmsi": 368468580,
+   "lat": 46.18964,
+   "lon": -123.85615,
+   "sog_kn": 1.7,
+   "cog": 166.7,
+   "heading": 160,
+   "updated": "2026-11-30 00:54:39.188666847 +0000 UTC"
+  },
+  {
+   "mmsi": 567025000,
+   "name": "EAST AYUTTHAYA",
+   "lat": 46.22394,
+   "lon": -124.12584,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US SEA",
+   "updated": "2026-11-30 00:54:46.088969206 +0000 UTC",
+   "sog_kn": 13.4,
+   "cog": 224.3,
+   "heading": 226
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16776,
+   "lon": -123.91443,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-11-30 00:54:50.894615396 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18816,
+   "lon": -123.8617,
+   "sog_kn": 0,
+   "cog": 265.4,
+   "heading": 307,
+   "updated": "2026-11-30 00:54:28.417619491 +0000 UTC"
+  }
+ ]
 }
