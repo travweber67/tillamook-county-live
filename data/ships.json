@@ -1,67 +1,45 @@
 {
- "fetched_at": "2026-11-30T07:54:12Z",
+ "fetched_at": "2026-11-30T08:24:13Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.1905,
-   "lon": -123.82971,
-   "sog_kn": 0,
-   "cog": 101.1,
-   "heading": 168,
-   "updated": "2026-11-30 07:55:14.168001679 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19993,
-   "lon": -123.76051,
-   "sog_kn": 0,
-   "cog": 165.8,
-   "heading": 511,
-   "updated": "2026-11-30 07:55:10.897848877 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25725,
-   "lon": -123.98367,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "US^0U4W>0UA9",
-   "updated": "2026-11-30 07:55:12.453198055 +0000 UTC"
-  },
-  {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16777,
-   "lon": -123.91438,
-   "sog_kn": 0,
-   "cog": 298.6,
-   "heading": 511,
-   "updated": "2026-11-30 07:55:11.700255114 +0000 UTC"
-  },
-  {
    "mmsi": 367617080,
-   "name": "PACIFIC WIND",
-   "lat": 46.1674,
-   "lon": -123.91536,
+   "lat": 46.16741,
+   "lon": -123.91535,
    "sog_kn": 0,
    "cog": 301.8,
    "heading": 511,
-   "updated": "2026-11-30 07:55:06.470539148 +0000 UTC"
+   "updated": "2026-11-30 08:25:06.725000311 +0000 UTC"
+  },
+  {
+   "mmsi": 368396890,
+   "lat": 46.168,
+   "lon": -123.92024,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-11-30 08:25:15.085436588 +0000 UTC"
+  },
+  {
+   "mmsi": 366954430,
+   "name": "CAPT RYAN",
+   "lat": 46.16722,
+   "lon": -123.91591,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "",
+   "updated": "2026-11-30 08:25:04.776566202 +0000 UTC"
   },
   {
    "mmsi": 367513230,
    "name": "WILLAMETTE",
-   "lat": 46.20178,
-   "lon": -123.80161,
+   "lat": 46.20195,
+   "lon": -123.80168,
    "type_code": 52,
    "type": "Tug",
    "destination": "ASTORIA, ORE.",
-   "updated": "2026-11-30 07:55:03.20344761 +0000 UTC"
+   "updated": "2026-11-30 08:25:03.97980593 +0000 UTC"
   }
  ]
 }
