@@ -1,6 +1,56 @@
 {
- "fetched_at": "2026-11-30T02:24:09Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-30T02:54:09Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 368343780,
+   "lat": 46.16812,
+   "lon": -123.91916,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 81,
+   "updated": "2026-11-30 02:54:41.282219596 +0000 UTC"
+  },
+  {
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.1685,
+   "lon": -123.91404,
+   "sog_kn": 0,
+   "cog": 256.8,
+   "heading": 511,
+   "updated": "2026-11-30 02:54:36.185420251 +0000 UTC"
+  },
+  {
+   "mmsi": 311000304,
+   "name": "EVER GRACE",
+   "lat": 46.21635,
+   "lon": -123.7838,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "USVAN",
+   "updated": "2026-11-30 02:54:25.295360877 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16779,
+   "lon": -123.9144,
+   "sog_kn": 0,
+   "cog": 283.6,
+   "heading": 511,
+   "updated": "2026-11-30 02:54:33.780976963 +0000 UTC"
+  },
+  {
+   "mmsi": 367513230,
+   "name": "WILLAMETTE",
+   "lat": 46.20243,
+   "lon": -123.80048,
+   "sog_kn": 0,
+   "cog": 73.4,
+   "heading": 94,
+   "updated": "2026-11-30 02:54:23.538695339 +0000 UTC"
+  }
+ ]
 }
