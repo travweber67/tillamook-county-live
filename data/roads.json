@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-11-30T18:54:21Z",
+ "fetched_at": "2026-11-30T19:24:22Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "1 incidents in the county scope; 41 active statewide."
+   "note": "2 incidents in the county scope; 45 active statewide."
   }
  ],
  "incidents": [
@@ -20,7 +20,20 @@
    "start": "2026-11-30T07:15:39.51-08:00",
    "updated": "2026-11-30T07:17:29-08:00",
    "source": "ODOT TripCheck"
+  },
+  {
+   "title": "Obstruction \u2014 Hazardous Tree Or Vegetation",
+   "desc": "Hazardous tree or vegetation is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
+   "impact": "No to Minimum Delay",
+   "place": "ORE6, 15 miles East of Tillamook",
+   "route": "OR6",
+   "milepost": 14.5,
+   "lat": 45.50574,
+   "lon": -123.60905,
+   "start": "2026-11-30T11:22:20.117-08:00",
+   "updated": "2026-11-30T11:22:45-08:00",
+   "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 41
+ "odot_active_statewide": 45
 }
