@@ -1,56 +1,6 @@
 {
- "fetched_at": "2026-11-30T01:54:08Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": [
-  {
-   "mmsi": 367516350,
-   "lat": 46.19032,
-   "lon": -123.85684,
-   "sog_kn": 0,
-   "cog": 245.7,
-   "heading": 511,
-   "updated": "2026-11-30 01:54:57.81005977 +0000 UTC"
-  },
-  {
-   "mmsi": 366954430,
-   "name": "CAPT RYAN",
-   "lat": 46.16725,
-   "lon": -123.91592,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "",
-   "updated": "2026-11-30 01:55:04.552253821 +0000 UTC"
-  },
-  {
-   "mmsi": 373079000,
-   "name": "PAN TOPAZ",
-   "lat": 46.23917,
-   "lon": -124.1105,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "USKAM",
-   "updated": "2026-11-30 01:55:04.874583891 +0000 UTC"
-  },
-  {
-   "mmsi": 538012840,
-   "name": "PARADISE BAY",
-   "lat": 46.20272,
-   "lon": -123.80003,
-   "sog_kn": 0.1,
-   "cog": 203.3,
-   "heading": 86,
-   "updated": "2026-11-30 01:54:54.333608528 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18813,
-   "lon": -123.86176,
-   "sog_kn": 0,
-   "cog": 279.4,
-   "heading": 306,
-   "updated": "2026-11-30 01:54:58.958198877 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-11-30T02:24:09Z",
+ "status": "error",
+ "note": "AISStream collection failed: The read operation timed out",
+ "ships": []
 }
