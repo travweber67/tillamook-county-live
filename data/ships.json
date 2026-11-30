@@ -1,6 +1,36 @@
 {
- "fetched_at": "2026-11-30T14:54:17Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-30T15:24:18Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 367070360,
+   "lat": 46.16719,
+   "lon": -123.9174,
+   "sog_kn": 0,
+   "cog": 55.4,
+   "heading": 511,
+   "updated": "2026-11-30 15:25:08.647229269 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.91792,
+   "sog_kn": 0,
+   "cog": 335.5,
+   "heading": 177,
+   "updated": "2026-11-30 15:25:09.198972024 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.20029,
+   "lon": -123.76134,
+   "sog_kn": 102.3,
+   "cog": 360,
+   "heading": 339,
+   "updated": "2026-11-30 15:25:15.777764951 +0000 UTC"
+  }
+ ]
 }
