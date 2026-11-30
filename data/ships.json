@@ -1,6 +1,56 @@
 {
- "fetched_at": "2026-11-30T12:24:16Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-11-30T12:54:16Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 368396890,
+   "lat": 46.16797,
+   "lon": -123.92024,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-11-30 12:55:17.434879466 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16838,
+   "lon": -123.91839,
+   "sog_kn": 0,
+   "cog": 21.4,
+   "heading": 350,
+   "updated": "2026-11-30 12:54:59.86246873 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "WARRENTON,OREGON",
+   "updated": "2026-11-30 12:55:11.742042237 +0000 UTC"
+  },
+  {
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.16811,
+   "lon": -123.91425,
+   "sog_kn": 0,
+   "cog": 4.8,
+   "heading": 511,
+   "updated": "2026-11-30 12:55:09.227245724 +0000 UTC"
+  },
+  {
+   "mmsi": 367617080,
+   "name": "PACIFIC WIND",
+   "lat": 46.1674,
+   "lon": -123.91532,
+   "sog_kn": 0,
+   "cog": 301.8,
+   "heading": 511,
+   "updated": "2026-11-30 12:55:05.676651938 +0000 UTC"
+  }
+ ]
 }
