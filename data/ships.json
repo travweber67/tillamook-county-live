@@ -1,64 +1,6 @@
 {
- "fetched_at": "2026-12-01T06:24:28Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": [
-  {
-   "mmsi": 367617080,
-   "lat": 46.1674,
-   "lon": -123.91533,
-   "sog_kn": 0,
-   "cog": 301.8,
-   "heading": 511,
-   "updated": "2026-12-01 06:25:05.492061188 +0000 UTC"
-  },
-  {
-   "mmsi": 368396890,
-   "lat": 46.16799,
-   "lon": -123.92023,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-01 06:25:14.671158815 +0000 UTC"
-  },
-  {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16857,
-   "lon": -123.91399,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-01 06:25:00.064884583 +0000 UTC"
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.1905,
-   "lon": -123.82971,
-   "sog_kn": 0,
-   "cog": 99.8,
-   "heading": 168,
-   "updated": "2026-12-01 06:25:15.754397766 +0000 UTC"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30465,
-   "lon": -124.04023,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-01 06:25:15.283482957 +0000 UTC"
-  },
-  {
-   "mmsi": 367089450,
-   "name": "JOHN M",
-   "lat": 46.19013,
-   "lon": -123.85665,
-   "sog_kn": 0,
-   "cog": 253.8,
-   "heading": 511,
-   "updated": "2026-12-01 06:25:09.15840761 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-01T06:54:28Z",
+ "status": "error",
+ "note": "AISStream collection failed: The read operation timed out",
+ "ships": []
 }
