@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T17:25:52Z",
+ "fetched_at": "2026-12-01T17:55:28Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -182,6 +182,24 @@
    "tier": "useful"
   },
   {
+   "title": "This Giving Tuesday, Please Donate to United Paws",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/this-giving-tuesday-please-donate-to-united-paws/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/IMG_6425.png",
+   "date": "2026-12-01",
+   "summary": "Giving Tuesday is upon us! Please consider making a donation of time or money (or both!) to a local nonprofit that alleviates animal suffering in our small community. At United Paws,...",
+   "tier": "routine"
+  },
+  {
+   "title": "Oregon’s 2026-2030 State Plan on Aging",
+   "source": "Headlight Herald",
+   "url": "https://www.tillamookheadlightherald.com/news/oregon-s-2026-2030-state-plan-on-aging/article_948ceae5-be12-543d-a897-1a6905954e85.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/7/42/742f535a-875e-53f5-bcb3-49235eb65f59/6b0bc7b538a4c.image.png?resize=300%2C205",
+   "date": "2026-11-30",
+   "summary": "Oregon’s 2026-2030 State Plan on Aging has been approved by the Administration for Community Living.",
+   "tier": "routine"
+  },
+  {
    "title": "TILLAMOOK COUNTY SHERIFF’S OFFICE: UPDATE MISSING PERSONS SEARCH – Search Continues for Two Missing Individuals in Otis Area",
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/tillamook-county-sheriffs-office-update-missing-persons-search-search-continues-for-two-missing-individuals-in-otis-area/",
@@ -215,24 +233,6 @@
    "img": "https://storage.ghost.io/c/65/10/65101974-f4c8-4f52-a984-a571db8c259b/content/images/2026/11/FG-341-2027-W01334-01-exhibit-a-map.png",
    "date": "2026-11-28",
    "summary": "The Oregon Department of Forestry will open sealed bids Dec. 18 on Three Divides, a planned 72-acre clearcut of mostly 90-year-old Douglas-fir and western red cedar off Strassel Road.",
-   "tier": "routine"
-  },
-  {
-   "title": "Logging and spray notices: Nov. 19 to Nov. 25",
-   "source": "Salmonberry Magazine",
-   "url": "https://www.salmonberrytrail.com/logging-and-spray-notices-stimson-files-to-log-42-1-acres-near-mohler/",
-   "img": "https://storage.ghost.io/c/65/10/65101974-f4c8-4f52-a984-a571db8c259b/content/images/2026/11/weekly-2026-11-19-numbered-7.jpg",
-   "date": "2026-11-27",
-   "summary": "Two notices for work in the Tillamook Forest were filed Nov. 19 to Nov. 25, both by Stimson Lumber Company.",
-   "tier": "routine"
-  },
-  {
-   "title": "10TH ANNUAL TILLAMOOK COUNTY GIVING GUIDE – ALL WE NEED IS LOVE",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/10th-annual-tillamook-county-giving-guide-all-we-need-is-love/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/03/Fulcrumletterheadlogo-300x71.png",
-   "date": "2026-11-27",
-   "summary": "Fulcrum Community Resources and the Tillamook County Pioneer are pleased to present this 10th annual publication, to provide information and encouragement to support these vitally important organizations. Each hour and dollar...",
    "tier": "routine"
   }
  ]
