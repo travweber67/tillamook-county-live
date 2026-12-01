@@ -1,65 +1,74 @@
 {
- "fetched_at": "2026-12-01T14:24:33Z",
+ "fetched_at": "2026-12-01T14:54:34Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367176750,
-   "lat": 46.16726,
-   "lon": -123.91684,
+   "mmsi": 367182290,
+   "lat": 46.30516,
+   "lon": -124.04029,
    "sog_kn": 0,
-   "cog": 9.1,
+   "cog": 92.6,
    "heading": 511,
-   "updated": "2026-12-01 14:25:26.034514104 +0000 UTC"
-  },
-  {
-   "mmsi": 367617080,
-   "lat": 46.16742,
-   "lon": -123.91532,
-   "sog_kn": 0,
-   "cog": 301.8,
-   "heading": 511,
-   "updated": "2026-12-01 14:25:06.229685181 +0000 UTC"
-  },
-  {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16723,
-   "lon": -123.91793,
-   "sog_kn": 0,
-   "cog": 194.6,
-   "heading": 177,
-   "updated": "2026-12-01 14:25:18.770232795 +0000 UTC"
-  },
-  {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16872,
-   "lon": -123.914,
-   "sog_kn": 0,
-   "cog": 350.4,
-   "heading": 99,
-   "updated": "2026-12-01 14:25:11.547701787 +0000 UTC"
-  },
-  {
-   "mmsi": 367161930,
-   "name": "PACIFIC CONQUEST",
-   "lat": 46.16889,
-   "lon": -123.91389,
-   "sog_kn": 0.2,
-   "cog": 212.1,
-   "heading": 511,
-   "updated": "2026-12-01 14:25:07.170743048 +0000 UTC"
+   "updated": "2026-12-01 14:55:32.154486794 +0000 UTC"
   },
   {
    "mmsi": 368499770,
-   "name": "SHUTTLEWORTH52",
-   "lat": 46.18744,
+   "lat": 46.18743,
    "lon": -123.86221,
-   "sog_kn": 0.1,
+   "sog_kn": 0,
    "cog": 360,
-   "heading": 32,
-   "updated": "2026-12-01 14:25:28.254086412 +0000 UTC"
+   "heading": 34,
+   "updated": "2026-12-01 14:55:29.218225642 +0000 UTC"
+  },
+  {
+   "mmsi": 368396890,
+   "name": "ARROW NO. 2",
+   "lat": 46.16798,
+   "lon": -123.92022,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 260,
+   "updated": "2026-12-01 14:55:16.897072768 +0000 UTC"
+  },
+  {
+   "mmsi": 368155260,
+   "name": "FLASHER",
+   "lat": 46.27017,
+   "lon": -123.94625,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-01 14:55:10.160647338 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30465,
+   "lon": -124.04025,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-01 14:55:26.058288038 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19995,
+   "lon": -123.76048,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "ASTORIA JAUN",
+   "updated": "2026-12-01 14:55:14.150611585 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16777,
+   "lon": -123.91442,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-01 14:55:35.258873554 +0000 UTC"
   }
  ]
 }
