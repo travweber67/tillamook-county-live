@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T17:55:28Z",
+ "fetched_at": "2026-12-01T18:25:51Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -209,21 +209,21 @@
    "tier": "routine"
   },
   {
-   "title": "ADVENT TRADITION – Four Candles Lit on the Four Sundays Prior to Christmas; First Candle Lit Nov. 29th",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/advent-tradition-four-candles-lit-on-the-four-sundays-prior-to-christmas-first-candle-lit-nov-29th/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/FirstSundayAdvent11.29.jpg",
-   "date": "2026-11-29",
-   "summary": "Today, the first candle of Advent is lit—the candle of hope. The Advent tradition begins with four candles, lit one by one on the Sundays leading up to Christmas. They represent...",
-   "tier": "routine"
-  },
-  {
    "title": "Two species of Pacific Northwest Salamander proposed for threatened listing",
    "source": "Headlight Herald",
    "url": "https://www.tillamookheadlightherald.com/news/two-species-of-pacific-northwest-salamander-proposed-for-threatened-listing/article_9832207a-beda-5595-8d7f-92ad41521d80.html",
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/e/67/e6773e07-d663-508d-b9f6-186003a065b3/6b0bc7b29e300.image.png?resize=300%2C215",
    "date": "2026-11-29",
    "summary": "The U.S. Fish and Wildlife Service is proposing to list the Columbia and Cascade species of torrent salamanders, both found in Washington and Oregon, as threatened species under the Endangered Species Act.",
+   "tier": "routine"
+  },
+  {
+   "title": "ADVENT TRADITION – Four Candles Lit on the Four Sundays Prior to Christmas; First Candle Lit Nov. 29th",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/advent-tradition-four-candles-lit-on-the-four-sundays-prior-to-christmas-first-candle-lit-nov-29th/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/FirstSundayAdvent11.29.jpg",
+   "date": "2026-11-29",
+   "summary": "Today, the first candle of Advent is lit—the candle of hope. The Advent tradition begins with four candles, lit one by one on the Sundays leading up to Christmas. They represent...",
    "tier": "routine"
   },
   {
