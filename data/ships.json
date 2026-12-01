@@ -1,46 +1,6 @@
 {
- "fetched_at": "2026-12-01T01:54:25Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": [
-  {
-   "mmsi": 367084780,
-   "lat": 46.18685,
-   "lon": -123.86378,
-   "sog_kn": 0,
-   "cog": 76.6,
-   "heading": 511,
-   "updated": "2026-12-01 01:54:57.753813011 +0000 UTC"
-  },
-  {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16871,
-   "lon": -123.91404,
-   "sog_kn": 0,
-   "cog": 308.4,
-   "heading": 97,
-   "updated": "2026-12-01 01:55:13.271355693 +0000 UTC"
-  },
-  {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 46.18859,
-   "lon": -123.86254,
-   "sog_kn": 0,
-   "cog": 270,
-   "heading": 311,
-   "updated": "2026-12-01 01:55:21.515253108 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18814,
-   "lon": -123.86175,
-   "sog_kn": 0,
-   "cog": 183.1,
-   "heading": 307,
-   "updated": "2026-12-01 01:54:57.752895535 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-01T02:24:26Z",
+ "status": "error",
+ "note": "AISStream collection failed: The read operation timed out",
+ "ships": []
 }
