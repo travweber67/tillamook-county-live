@@ -1,6 +1,64 @@
 {
- "fetched_at": "2026-12-01T21:54:40Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-01T22:24:41Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 338213512,
+   "lat": 46.28266,
+   "lon": -124.04815,
+   "sog_kn": 2.9,
+   "cog": 309.4,
+   "heading": 511,
+   "updated": "2026-12-01 22:25:37.693769511 +0000 UTC"
+  },
+  {
+   "mmsi": 367353590,
+   "lat": 46.16723,
+   "lon": -123.91702,
+   "sog_kn": 0,
+   "cog": 195.3,
+   "heading": 511,
+   "updated": "2026-12-01 22:25:37.376930654 +0000 UTC"
+  },
+  {
+   "mmsi": 367662190,
+   "lat": 46.16718,
+   "lon": -123.91841,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-01 22:25:15.025091797 +0000 UTC"
+  },
+  {
+   "mmsi": 367059190,
+   "name": "BLUE DOLPHIN",
+   "lat": 46.1901,
+   "lon": -123.85583,
+   "sog_kn": 0,
+   "cog": 307,
+   "heading": 511,
+   "updated": "2026-12-01 22:25:08.607814655 +0000 UTC"
+  },
+  {
+   "mmsi": 366954430,
+   "name": "CAPT RYAN",
+   "lat": 46.16725,
+   "lon": -123.91593,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "",
+   "updated": "2026-12-01 22:25:16.801671828 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
+   "sog_kn": 0,
+   "cog": 350.8,
+   "heading": 177,
+   "updated": "2026-12-01 22:25:20.095160581 +0000 UTC"
+  }
+ ]
 }
