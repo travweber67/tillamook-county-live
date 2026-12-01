@@ -1,26 +1,27 @@
 {
- "fetched_at": "2026-12-01T03:24:26Z",
+ "fetched_at": "2026-12-01T03:54:26Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367605150,
-   "name": "ASTORIA",
-   "lat": 46.16842,
-   "lon": -123.91862,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-01 03:24:47.223399586 +0000 UTC"
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
+   "sog_kn": 0,
+   "cog": 240.1,
+   "heading": 177,
+   "updated": "2026-12-01 03:55:08.469851167 +0000 UTC"
   },
   {
-   "mmsi": 368343780,
-   "name": "WESTERN SURF",
-   "lat": 46.16812,
-   "lon": -123.91915,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 78,
-   "updated": "2026-12-01 03:24:40.95708602 +0000 UTC"
+   "mmsi": 249190000,
+   "name": "SALINE",
+   "lat": 46.21177,
+   "lon": -123.79179,
+   "sog_kn": 0.3,
+   "cog": 146.3,
+   "heading": 72,
+   "updated": "2026-12-01 03:55:12.02576655 +0000 UTC"
   }
  ]
 }
