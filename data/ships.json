@@ -1,36 +1,63 @@
 {
- "fetched_at": "2026-12-01T04:24:27Z",
+ "fetched_at": "2026-12-01T04:54:27Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16854,
-   "lon": -123.91402,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-01 04:25:01.957890018 +0000 UTC"
+   "mmsi": 367059190,
+   "lat": 46.1901,
+   "lon": -123.85583,
+   "sog_kn": 0.1,
+   "cog": 350.2,
+   "heading": 511,
+   "updated": "2026-12-01 04:55:08.099656372 +0000 UTC"
+  },
+  {
+   "mmsi": 367070360,
+   "lat": 46.16722,
+   "lon": -123.91738,
+   "sog_kn": 0,
+   "cog": 60.3,
+   "heading": 511,
+   "updated": "2026-12-01 04:55:09.868795595 +0000 UTC"
+  },
+  {
+   "mmsi": 367084780,
+   "lat": 46.18685,
+   "lon": -123.86377,
+   "sog_kn": 0,
+   "cog": 76.6,
+   "heading": 511,
+   "updated": "2026-12-01 04:54:57.067656579 +0000 UTC"
+  },
+  {
+   "mmsi": 368396890,
+   "lat": 46.16798,
+   "lon": -123.92023,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 260,
+   "updated": "2026-12-01 04:55:15.064872642 +0000 UTC"
   },
   {
    "mmsi": 367544180,
    "name": "JEANNE ARAIN",
    "lat": 46.30464,
-   "lon": -124.04029,
+   "lon": -124.04026,
    "sog_kn": 0,
    "cog": 0,
    "heading": 511,
-   "updated": "2026-12-01 04:24:56.079865703 +0000 UTC"
+   "updated": "2026-12-01 04:55:15.667741851 +0000 UTC"
   },
   {
-   "mmsi": 367740820,
-   "name": "RELIEF",
-   "lat": 46.18994,
-   "lon": -123.85416,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "destination": "ASTORIA NARBOR OPS",
-   "updated": "2026-12-01 04:24:48.187386438 +0000 UTC"
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16783,
+   "lon": -123.9145,
+   "sog_kn": 0,
+   "cog": 324.5,
+   "heading": 511,
+   "updated": "2026-12-01 04:55:00.682728126 +0000 UTC"
   }
  ]
 }
