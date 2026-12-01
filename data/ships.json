@@ -1,6 +1,47 @@
 {
- "fetched_at": "2026-12-01T11:54:32Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-01T12:24:32Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 369970121,
+   "name": "ELTON",
+   "lat": 46.19054,
+   "lon": -123.85696,
+   "sog_kn": 0,
+   "cog": 196.8,
+   "heading": 511,
+   "updated": "2026-12-01 12:25:11.626461695 +0000 UTC"
+  },
+  {
+   "mmsi": 538009597,
+   "name": "HONG QING",
+   "lat": 46.19571,
+   "lon": -123.8277,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "KR YOS",
+   "updated": "2026-12-01 12:25:19.783033532 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.1999,
+   "lon": -123.76048,
+   "sog_kn": 0,
+   "cog": 244.3,
+   "heading": 511,
+   "updated": "2026-12-01 12:25:21.445103678 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18812,
+   "lon": -123.86174,
+   "sog_kn": 0,
+   "cog": 207.9,
+   "heading": 308,
+   "updated": "2026-12-01 12:25:38.42859699 +0000 UTC"
+  }
+ ]
 }
