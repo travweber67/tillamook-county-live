@@ -1,46 +1,55 @@
 {
- "fetched_at": "2026-12-01T12:54:33Z",
+ "fetched_at": "2026-12-01T13:24:33Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
    "mmsi": 367070360,
-   "lat": 46.16722,
-   "lon": -123.91741,
+   "lat": 46.16724,
+   "lon": -123.91738,
    "sog_kn": 0,
    "cog": 60.3,
    "heading": 511,
-   "updated": "2026-12-01 12:55:08.793656273 +0000 UTC"
+   "updated": "2026-12-01 13:25:08.838138086 +0000 UTC"
   },
   {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19078,
-   "lon": -123.82441,
-   "sog_kn": 10.6,
-   "cog": 74.2,
-   "heading": 71,
-   "updated": "2026-12-01 12:55:29.908856818 +0000 UTC"
+   "mmsi": 367662190,
+   "lat": 46.16717,
+   "lon": -123.91838,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-01 13:25:14.150461177 +0000 UTC"
+  },
+  {
+   "mmsi": 369970121,
+   "name": "ELTON",
+   "lat": 46.19057,
+   "lon": -123.85698,
+   "sog_kn": 0,
+   "cog": 158.7,
+   "heading": 511,
+   "updated": "2026-12-01 13:25:08.68067445 +0000 UTC"
   },
   {
    "mmsi": 367638480,
    "name": "OCEAN HUNTER",
-   "lat": 46.19996,
-   "lon": -123.76049,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-01 12:55:30.22255181 +0000 UTC"
+   "lat": 46.19992,
+   "lon": -123.76045,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "ASTORIA JAUN",
+   "updated": "2026-12-01 13:25:28.177145239 +0000 UTC"
   },
   {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18813,
-   "lon": -123.86175,
-   "sog_kn": 0.1,
-   "cog": 300.5,
-   "heading": 306,
-   "updated": "2026-12-01 12:55:08.166771131 +0000 UTC"
+   "mmsi": 367740820,
+   "name": "RELIEF",
+   "lat": 46.18997,
+   "lon": -123.85418,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "destination": "ASTORIA NARBOR OPS",
+   "updated": "2026-12-01 13:25:16.773194928 +0000 UTC"
   }
  ]
 }
