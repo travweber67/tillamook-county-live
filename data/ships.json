@@ -1,44 +1,6 @@
 {
- "fetched_at": "2026-12-01T11:24:32Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": [
-  {
-   "mmsi": 367059190,
-   "lat": 46.1901,
-   "lon": -123.85584,
-   "sog_kn": 0,
-   "cog": 350.2,
-   "heading": 511,
-   "updated": "2026-12-01 11:25:08.79807371 +0000 UTC"
-  },
-  {
-   "mmsi": 367662190,
-   "lat": 46.16718,
-   "lon": -123.91838,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-01 11:25:16.098272569 +0000 UTC"
-  },
-  {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 46.1886,
-   "lon": -123.86255,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-01 11:25:26.152455311 +0000 UTC"
-  },
-  {
-   "mmsi": 367070360,
-   "name": "SOJOURN",
-   "lat": 46.1672,
-   "lon": -123.91738,
-   "sog_kn": 0,
-   "cog": 60.3,
-   "heading": 511,
-   "updated": "2026-12-01 11:25:10.33309161 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-01T11:54:32Z",
+ "status": "error",
+ "note": "AISStream collection failed: The read operation timed out",
+ "ships": []
 }
