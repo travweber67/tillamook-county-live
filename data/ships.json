@@ -1,65 +1,65 @@
 {
- "fetched_at": "2026-12-01T13:54:33Z",
+ "fetched_at": "2026-12-01T14:24:33Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367353590,
-   "lat": 46.16722,
-   "lon": -123.91704,
+   "mmsi": 367176750,
+   "lat": 46.16726,
+   "lon": -123.91684,
    "sog_kn": 0,
-   "cog": 195.3,
+   "cog": 9.1,
    "heading": 511,
-   "updated": "2026-12-01 13:55:32.643558266 +0000 UTC"
+   "updated": "2026-12-01 14:25:26.034514104 +0000 UTC"
   },
   {
-   "mmsi": 368396890,
-   "lat": 46.16798,
-   "lon": -123.92021,
+   "mmsi": 367617080,
+   "lat": 46.16742,
+   "lon": -123.91532,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 260,
-   "updated": "2026-12-01 13:55:16.48686291 +0000 UTC"
+   "cog": 301.8,
+   "heading": 511,
+   "updated": "2026-12-01 14:25:06.229685181 +0000 UTC"
   },
   {
-   "mmsi": 367605150,
-   "name": "ASTORIA",
-   "lat": 46.16939,
-   "lon": -123.91482,
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16723,
+   "lon": -123.91793,
    "sog_kn": 0,
-   "cog": 90.7,
-   "heading": 196,
-   "updated": "2026-12-01 13:55:09.885280792 +0000 UTC"
+   "cog": 194.6,
+   "heading": 177,
+   "updated": "2026-12-01 14:25:18.770232795 +0000 UTC"
   },
   {
    "mmsi": 367450580,
    "name": "GRUMPY J",
-   "lat": 46.16871,
-   "lon": -123.91402,
+   "lat": 46.16872,
+   "lon": -123.914,
    "sog_kn": 0,
-   "cog": 113.4,
-   "heading": 96,
-   "updated": "2026-12-01 13:55:21.635024322 +0000 UTC"
+   "cog": 350.4,
+   "heading": 99,
+   "updated": "2026-12-01 14:25:11.547701787 +0000 UTC"
   },
   {
-   "mmsi": 538009597,
-   "name": "HONG QING",
-   "lat": 46.25181,
-   "lon": -124.08464,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "KR YOS",
-   "updated": "2026-12-01 13:55:21.162807515 +0000 UTC"
-  },
-  {
-   "mmsi": 367070360,
-   "name": "SOJOURN",
-   "lat": 46.16719,
-   "lon": -123.91742,
-   "sog_kn": 0,
-   "cog": 60.3,
+   "mmsi": 367161930,
+   "name": "PACIFIC CONQUEST",
+   "lat": 46.16889,
+   "lon": -123.91389,
+   "sog_kn": 0.2,
+   "cog": 212.1,
    "heading": 511,
-   "updated": "2026-12-01 13:55:10.132909038 +0000 UTC"
+   "updated": "2026-12-01 14:25:07.170743048 +0000 UTC"
+  },
+  {
+   "mmsi": 368499770,
+   "name": "SHUTTLEWORTH52",
+   "lat": 46.18744,
+   "lon": -123.86221,
+   "sog_kn": 0.1,
+   "cog": 360,
+   "heading": 32,
+   "updated": "2026-12-01 14:25:28.254086412 +0000 UTC"
   }
  ]
 }
