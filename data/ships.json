@@ -1,6 +1,47 @@
 {
- "fetched_at": "2026-12-01T08:24:29Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-01T08:54:29Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 367182290,
+   "name": "LONG SHOT",
+   "lat": 46.30517,
+   "lon": -124.04029,
+   "sog_kn": 0,
+   "cog": 92.6,
+   "heading": 511,
+   "updated": "2026-12-01 08:55:28.988204932 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19991,
+   "lon": -123.76044,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "ASTORIA JAUN",
+   "updated": "2026-12-01 08:55:12.955464815 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18816,
+   "lon": -123.86174,
+   "sog_kn": 0,
+   "cog": 182.2,
+   "heading": 309,
+   "updated": "2026-12-01 08:55:10.148512041 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16846,
+   "lon": -123.91403,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-01 08:55:36.127889849 +0000 UTC"
+  }
+ ]
 }
