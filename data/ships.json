@@ -1,66 +1,17 @@
 {
- "fetched_at": "2026-12-01T09:24:30Z",
+ "fetched_at": "2026-12-01T09:54:30Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 1 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367617080,
-   "lat": 46.16741,
-   "lon": -123.91532,
-   "sog_kn": 0,
-   "cog": 301.8,
-   "heading": 511,
-   "updated": "2026-12-01 09:25:09.055715027 +0000 UTC"
-  },
-  {
-   "mmsi": 374590000,
-   "name": "BORACAY ISLAND",
-   "lat": 46.21847,
-   "lon": -123.76321,
-   "sog_kn": 10.6,
-   "cog": 244.5,
-   "heading": 244,
-   "updated": "2026-12-01 09:25:13.276596899 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16559,
-   "lon": -123.92194,
-   "sog_kn": 0,
-   "cog": 179.1,
-   "heading": 511,
-   "updated": "2026-12-01 09:25:18.521229269 +0000 UTC"
-  },
-  {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 46.18859,
-   "lon": -123.86256,
-   "sog_kn": 0,
-   "cog": 262.7,
-   "heading": 309,
-   "updated": "2026-12-01 09:25:11.170938766 +0000 UTC"
-  },
-  {
-   "mmsi": 636017943,
-   "name": "STAR CHARIS",
-   "lat": 46.2069,
-   "lon": -123.81018,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US KAM",
-   "updated": "2026-12-01 09:25:14.309839401 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18809,
-   "lon": -123.86168,
-   "sog_kn": 0,
-   "cog": 233,
-   "heading": 308,
-   "updated": "2026-12-01 09:25:18.365191535 +0000 UTC"
+   "mmsi": 352005664,
+   "name": "ARIES MIZUKI",
+   "lat": 46.20209,
+   "lon": -124.80407,
+   "sog_kn": 9.5,
+   "cog": 87.9,
+   "heading": 94,
+   "updated": "2026-12-01 09:55:29.319102069 +0000 UTC"
   }
  ]
 }
