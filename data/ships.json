@@ -1,93 +1,66 @@
 {
- "fetched_at": "2026-12-01T00:24:25Z",
+ "fetched_at": "2026-12-01T00:54:25Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367059190,
-   "lat": 46.1901,
-   "lon": -123.85583,
-   "sog_kn": 0.1,
-   "cog": 158.9,
-   "heading": 511,
-   "updated": "2026-12-01 00:25:10.35262537 +0000 UTC"
-  },
-  {
    "mmsi": 367070360,
-   "lat": 46.16724,
-   "lon": -123.91738,
+   "lat": 46.1672,
+   "lon": -123.9174,
    "sog_kn": 0,
    "cog": 60.3,
    "heading": 511,
-   "updated": "2026-12-01 00:25:09.566995574 +0000 UTC"
+   "updated": "2026-12-01 00:55:08.625846321 +0000 UTC"
   },
   {
-   "mmsi": 367084780,
-   "lat": 46.18686,
-   "lon": -123.86377,
-   "sog_kn": 0,
-   "cog": 76.6,
-   "heading": 511,
-   "updated": "2026-12-01 00:24:56.32511857 +0000 UTC"
-  },
-  {
-   "mmsi": 367617080,
-   "lat": 46.16743,
-   "lon": -123.91533,
+   "mmsi": 366954430,
+   "name": "CAPT RYAN",
+   "lat": 46.188,
+   "lon": -123.85821,
    "sog_kn": 0.1,
-   "cog": 301.8,
+   "cog": 216,
+   "heading": 45,
+   "updated": "2026-12-01 00:55:00.971607454 +0000 UTC"
+  },
+  {
+   "mmsi": 369493291,
+   "name": "CG47217",
+   "lat": 46.20795,
+   "lon": -123.79085,
+   "sog_kn": 20.4,
+   "cog": 60,
+   "heading": 56,
+   "updated": "2026-12-01 00:55:04.056941013 +0000 UTC"
+  },
+  {
+   "mmsi": 369970121,
+   "name": "ELTON",
+   "lat": 46.19055,
+   "lon": -123.85705,
+   "sog_kn": 0,
+   "cog": 238.2,
    "heading": 511,
-   "updated": "2026-12-01 00:25:05.470308014 +0000 UTC"
+   "updated": "2026-12-01 00:55:04.964612397 +0000 UTC"
   },
   {
-   "mmsi": 367605150,
-   "name": "ASTORIA",
-   "lat": 46.16837,
-   "lon": -123.91861,
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30464,
+   "lon": -124.04026,
    "sog_kn": 0,
-   "cog": 355.5,
-   "heading": 348,
-   "updated": "2026-12-01 00:25:05.788107602 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16561,
-   "lon": -123.92197,
-   "sog_kn": 0,
-   "cog": 2.9,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-01 00:25:19.381212592 +0000 UTC"
+   "updated": "2026-12-01 00:55:06.183739257 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16723,
-   "lon": -123.91792,
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 46.18859,
+   "lon": -123.86256,
    "sog_kn": 0,
-   "cog": 152.6,
-   "heading": 177,
-   "updated": "2026-12-01 00:24:59.00603312 +0000 UTC"
-  },
-  {
-   "mmsi": 367037240,
-   "name": "IRON LADY",
-   "lat": 46.16813,
-   "lon": -123.91425,
-   "sog_kn": 0,
-   "cog": 5.5,
-   "heading": 511,
-   "updated": "2026-12-01 00:25:09.095434331 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18814,
-   "lon": -123.86176,
-   "sog_kn": 0.1,
-   "cog": 201.5,
-   "heading": 308,
-   "updated": "2026-12-01 00:24:58.872945653 +0000 UTC"
+   "cog": 228.6,
+   "heading": 309,
+   "updated": "2026-12-01 00:55:11.448428118 +0000 UTC"
   }
  ]
 }
