@@ -1,64 +1,67 @@
 {
- "fetched_at": "2026-12-01T22:24:41Z",
+ "fetched_at": "2026-12-01T22:54:41Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338213512,
-   "lat": 46.28266,
-   "lon": -124.04815,
-   "sog_kn": 2.9,
-   "cog": 309.4,
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16854,
+   "lon": -123.91402,
+   "sog_kn": 0,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-01 22:25:37.693769511 +0000 UTC"
+   "updated": "2026-12-01 22:55:27.539271446 +0000 UTC"
   },
   {
-   "mmsi": 367353590,
-   "lat": 46.16723,
-   "lon": -123.91702,
-   "sog_kn": 0,
-   "cog": 195.3,
-   "heading": 511,
-   "updated": "2026-12-01 22:25:37.376930654 +0000 UTC"
-  },
-  {
-   "mmsi": 367662190,
-   "lat": 46.16718,
-   "lon": -123.91841,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-01 22:25:15.025091797 +0000 UTC"
-  },
-  {
-   "mmsi": 367059190,
-   "name": "BLUE DOLPHIN",
-   "lat": 46.1901,
-   "lon": -123.85583,
-   "sog_kn": 0,
-   "cog": 307,
-   "heading": 511,
-   "updated": "2026-12-01 22:25:08.607814655 +0000 UTC"
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.25775,
+   "lon": -123.98907,
+   "sog_kn": 0.1,
+   "cog": 102.8,
+   "heading": 72,
+   "updated": "2026-12-01 22:55:14.449659954 +0000 UTC"
   },
   {
    "mmsi": 366954430,
    "name": "CAPT RYAN",
-   "lat": 46.16725,
-   "lon": -123.91593,
+   "lat": 46.16724,
+   "lon": -123.9159,
    "type_code": 30,
    "type": "Fishing",
    "destination": "",
-   "updated": "2026-12-01 22:25:16.801671828 +0000 UTC"
+   "updated": "2026-12-01 22:55:40.388355572 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16561,
+   "lon": -123.92198,
    "sog_kn": 0,
-   "cog": 350.8,
-   "heading": 177,
-   "updated": "2026-12-01 22:25:20.095160581 +0000 UTC"
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-01 22:55:21.367906959 +0000 UTC"
+  },
+  {
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 46.18862,
+   "lon": -123.86256,
+   "sog_kn": 0,
+   "cog": 347.1,
+   "heading": 309,
+   "updated": "2026-12-01 22:55:32.078235371 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16778,
+   "lon": -123.91439,
+   "sog_kn": 0,
+   "cog": 257.4,
+   "heading": 511,
+   "updated": "2026-12-01 22:55:42.769213056 +0000 UTC"
   }
  ]
 }
