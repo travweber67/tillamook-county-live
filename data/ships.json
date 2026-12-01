@@ -1,27 +1,36 @@
 {
- "fetched_at": "2026-12-01T03:54:26Z",
+ "fetched_at": "2026-12-01T04:24:27Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
-   "sog_kn": 0,
-   "cog": 240.1,
-   "heading": 177,
-   "updated": "2026-12-01 03:55:08.469851167 +0000 UTC"
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16854,
+   "lon": -123.91402,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-01 04:25:01.957890018 +0000 UTC"
   },
   {
-   "mmsi": 249190000,
-   "name": "SALINE",
-   "lat": 46.21177,
-   "lon": -123.79179,
-   "sog_kn": 0.3,
-   "cog": 146.3,
-   "heading": 72,
-   "updated": "2026-12-01 03:55:12.02576655 +0000 UTC"
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30464,
+   "lon": -124.04029,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-01 04:24:56.079865703 +0000 UTC"
+  },
+  {
+   "mmsi": 367740820,
+   "name": "RELIEF",
+   "lat": 46.18994,
+   "lon": -123.85416,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "destination": "ASTORIA NARBOR OPS",
+   "updated": "2026-12-01 04:24:48.187386438 +0000 UTC"
   }
  ]
 }
