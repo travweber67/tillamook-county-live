@@ -1,47 +1,75 @@
 {
- "fetched_at": "2026-12-01T16:54:36Z",
+ "fetched_at": "2026-12-01T17:24:36Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
    "mmsi": 367176750,
-   "lat": 46.16721,
+   "lat": 46.16724,
    "lon": -123.91682,
    "sog_kn": 0,
    "cog": 9.1,
    "heading": 511,
-   "updated": "2026-12-01 16:55:26.651671462 +0000 UTC"
+   "updated": "2026-12-01 17:25:27.146250576 +0000 UTC"
   },
   {
-   "mmsi": 367605150,
-   "name": "ASTORIA",
-   "lat": 46.16843,
-   "lon": -123.9186,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-01 16:55:41.056396966 +0000 UTC",
-   "sog_kn": 0,
-   "cog": 0.2,
-   "heading": 349
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19048,
-   "lon": -123.82972,
-   "type_code": 57,
-   "type": "Vessel",
-   "updated": "2026-12-01 16:55:15.801307525 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19995,
-   "lon": -123.76048,
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16856,
+   "lon": -123.91402,
    "sog_kn": 0,
    "cog": 0,
    "heading": 511,
-   "updated": "2026-12-01 16:55:21.41878021 +0000 UTC"
+   "updated": "2026-12-01 17:25:36.691549766 +0000 UTC"
+  },
+  {
+   "mmsi": 366999466,
+   "name": "CG47240",
+   "lat": 46.28128,
+   "lon": -124.04679,
+   "sog_kn": 0,
+   "cog": 205.5,
+   "heading": 511,
+   "updated": "2026-12-01 17:25:43.09363011 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.91792,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "WARRENTON,OREGON",
+   "updated": "2026-12-01 17:25:31.242232868 +0000 UTC"
+  },
+  {
+   "mmsi": 538009597,
+   "name": "HONG QING",
+   "lat": 46.23167,
+   "lon": -124.75696,
+   "sog_kn": 7.8,
+   "cog": 274.2,
+   "heading": 277,
+   "updated": "2026-12-01 17:25:41.088925589 +0000 UTC"
+  },
+  {
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 46.18862,
+   "lon": -123.86254,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-01 17:25:22.318490462 +0000 UTC"
+  },
+  {
+   "mmsi": 367002210,
+   "name": "RACHELEBRUSCO",
+   "lat": 46.32282,
+   "lon": -124.22873,
+   "sog_kn": 6,
+   "cog": 355.9,
+   "heading": 350,
+   "updated": "2026-12-01 17:25:32.768378353 +0000 UTC"
   }
  ]
 }
