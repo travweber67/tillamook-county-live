@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T01:25:28Z",
+ "fetched_at": "2026-12-01T01:55:32Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -13,6 +13,15 @@
   }
  ],
  "stories": [
+  {
+   "title": "Search continues for Misty Aalto and Cyrus Buchholz",
+   "source": "Headlight Herald",
+   "url": "https://www.tillamookheadlightherald.com/news/search-continues-for-misty-aalto-and-cyrus-buchholz/article_7dbbb7af-d7f3-545a-b4fe-66844ce73600.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/b/96/b96e9b5d-37da-5fa4-a7e8-608f16567b7a/6b0da4bcc281f.image.png?resize=300%2C219",
+   "date": "2026-12-01",
+   "summary": "Update: The Tillamook County Sheriff's Office Search and Rescue (SAR) team continues its efforts to locate Misty Aalto and Cyrus Buchholz, who remain missing in the Otis area.",
+   "tier": "high"
+  },
   {
    "title": "Green Coast Market Adding a Second Store in Nehalem",
    "source": "Tillamook County Live",
@@ -224,15 +233,6 @@
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/03/Fulcrumletterheadlogo-300x71.png",
    "date": "2026-11-27",
    "summary": "Fulcrum Community Resources and the Tillamook County Pioneer are pleased to present this 10th annual publication, to provide information and encouragement to support these vitally important organizations. Each hour and dollar...",
-   "tier": "routine"
-  },
-  {
-   "title": "Search underway for two people missing near Otis",
-   "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/search-underway-for-two-people-missing-near-otis/article_f57f8c22-a58a-5fd4-8be7-f1cc656d31b0.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/f/3b/f3bdbaf8-0cfc-56d8-9f72-b5b7fbcd58e4/6b0a2b28eec7b.image.png?resize=300%2C307",
-   "date": "2026-11-27",
-   "summary": "The Tillamook County Sheriff’s Office (TCSO) is currently conducting an investigation involving two missing individuals in the Savage Road area of Otis.",
    "tier": "routine"
   }
  ]
