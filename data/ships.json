@@ -1,55 +1,65 @@
 {
- "fetched_at": "2026-12-01T13:24:33Z",
+ "fetched_at": "2026-12-01T13:54:33Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
+   "mmsi": 367353590,
+   "lat": 46.16722,
+   "lon": -123.91704,
+   "sog_kn": 0,
+   "cog": 195.3,
+   "heading": 511,
+   "updated": "2026-12-01 13:55:32.643558266 +0000 UTC"
+  },
+  {
+   "mmsi": 368396890,
+   "lat": 46.16798,
+   "lon": -123.92021,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 260,
+   "updated": "2026-12-01 13:55:16.48686291 +0000 UTC"
+  },
+  {
+   "mmsi": 367605150,
+   "name": "ASTORIA",
+   "lat": 46.16939,
+   "lon": -123.91482,
+   "sog_kn": 0,
+   "cog": 90.7,
+   "heading": 196,
+   "updated": "2026-12-01 13:55:09.885280792 +0000 UTC"
+  },
+  {
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16871,
+   "lon": -123.91402,
+   "sog_kn": 0,
+   "cog": 113.4,
+   "heading": 96,
+   "updated": "2026-12-01 13:55:21.635024322 +0000 UTC"
+  },
+  {
+   "mmsi": 538009597,
+   "name": "HONG QING",
+   "lat": 46.25181,
+   "lon": -124.08464,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "KR YOS",
+   "updated": "2026-12-01 13:55:21.162807515 +0000 UTC"
+  },
+  {
    "mmsi": 367070360,
-   "lat": 46.16724,
-   "lon": -123.91738,
+   "name": "SOJOURN",
+   "lat": 46.16719,
+   "lon": -123.91742,
    "sog_kn": 0,
    "cog": 60.3,
    "heading": 511,
-   "updated": "2026-12-01 13:25:08.838138086 +0000 UTC"
-  },
-  {
-   "mmsi": 367662190,
-   "lat": 46.16717,
-   "lon": -123.91838,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-01 13:25:14.150461177 +0000 UTC"
-  },
-  {
-   "mmsi": 369970121,
-   "name": "ELTON",
-   "lat": 46.19057,
-   "lon": -123.85698,
-   "sog_kn": 0,
-   "cog": 158.7,
-   "heading": 511,
-   "updated": "2026-12-01 13:25:08.68067445 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19992,
-   "lon": -123.76045,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "ASTORIA JAUN",
-   "updated": "2026-12-01 13:25:28.177145239 +0000 UTC"
-  },
-  {
-   "mmsi": 367740820,
-   "name": "RELIEF",
-   "lat": 46.18997,
-   "lon": -123.85418,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "destination": "ASTORIA NARBOR OPS",
-   "updated": "2026-12-01 13:25:16.773194928 +0000 UTC"
+   "updated": "2026-12-01 13:55:10.132909038 +0000 UTC"
   }
  ]
 }
