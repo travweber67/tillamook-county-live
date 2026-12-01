@@ -1,74 +1,47 @@
 {
- "fetched_at": "2026-12-01T14:54:34Z",
+ "fetched_at": "2026-12-01T15:24:35Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367182290,
-   "lat": 46.30516,
-   "lon": -124.04029,
-   "sog_kn": 0,
-   "cog": 92.6,
-   "heading": 511,
-   "updated": "2026-12-01 14:55:32.154486794 +0000 UTC"
+   "mmsi": 369970121,
+   "name": "ELTON",
+   "lat": 46.19274,
+   "lon": -123.85366,
+   "sog_kn": 12.1,
+   "cog": 52.9,
+   "heading": 53,
+   "updated": "2026-12-01 15:25:14.851039526 +0000 UTC"
   },
   {
-   "mmsi": 368499770,
-   "lat": 46.18743,
-   "lon": -123.86221,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 34,
-   "updated": "2026-12-01 14:55:29.218225642 +0000 UTC"
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "WARRENTON,OREGON",
+   "updated": "2026-12-01 15:25:21.377071938 +0000 UTC"
   },
   {
-   "mmsi": 368396890,
-   "name": "ARROW NO. 2",
-   "lat": 46.16798,
-   "lon": -123.92022,
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16873,
+   "lon": -123.91403,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 260,
-   "updated": "2026-12-01 14:55:16.897072768 +0000 UTC"
-  },
-  {
-   "mmsi": 368155260,
-   "name": "FLASHER",
-   "lat": 46.27017,
-   "lon": -123.94625,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-01 14:55:10.160647338 +0000 UTC"
+   "cog": 246.8,
+   "heading": 96,
+   "updated": "2026-12-01 15:25:21.695890745 +0000 UTC"
   },
   {
    "mmsi": 367544180,
    "name": "JEANNE ARAIN",
-   "lat": 46.30465,
+   "lat": 46.30463,
    "lon": -124.04025,
    "sog_kn": 0,
    "cog": 0,
    "heading": 511,
-   "updated": "2026-12-01 14:55:26.058288038 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19995,
-   "lon": -123.76048,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "ASTORIA JAUN",
-   "updated": "2026-12-01 14:55:14.150611585 +0000 UTC"
-  },
-  {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16777,
-   "lon": -123.91442,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-01 14:55:35.258873554 +0000 UTC"
+   "updated": "2026-12-01 15:25:15.097713103 +0000 UTC"
   }
  ]
 }
