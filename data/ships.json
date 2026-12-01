@@ -1,6 +1,65 @@
 {
- "fetched_at": "2026-12-01T02:24:26Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-01T02:54:26Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 366999892,
+   "lat": 46.28188,
+   "lon": -124.04752,
+   "sog_kn": 0.7,
+   "cog": 184.3,
+   "heading": 319,
+   "updated": "2026-12-01 02:55:22.339818502 +0000 UTC"
+  },
+  {
+   "mmsi": 368396890,
+   "lat": 46.16799,
+   "lon": -123.92024,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 260,
+   "updated": "2026-12-01 02:55:15.783269446 +0000 UTC"
+  },
+  {
+   "mmsi": 369970121,
+   "name": "ELTON",
+   "lat": 46.19051,
+   "lon": -123.857,
+   "sog_kn": 0,
+   "cog": 195.1,
+   "heading": 511,
+   "updated": "2026-12-01 02:55:00.101616496 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19991,
+   "lon": -123.76048,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "ASTORIA JAUN",
+   "updated": "2026-12-01 02:55:20.153598971 +0000 UTC"
+  },
+  {
+   "mmsi": 367161930,
+   "name": "PACIFIC CONQUEST",
+   "lat": 46.16889,
+   "lon": -123.91386,
+   "sog_kn": 0.4,
+   "cog": 41.6,
+   "heading": 511,
+   "updated": "2026-12-01 02:54:55.401662493 +0000 UTC"
+  },
+  {
+   "mmsi": 367070360,
+   "name": "SOJOURN",
+   "lat": 46.16721,
+   "lon": -123.91739,
+   "sog_kn": 0,
+   "cog": 60.3,
+   "heading": 511,
+   "updated": "2026-12-01 02:55:09.802936206 +0000 UTC"
+  }
+ ]
 }
