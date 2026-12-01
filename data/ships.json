@@ -1,6 +1,46 @@
 {
- "fetched_at": "2026-12-01T19:24:38Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-01T19:54:38Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 367059190,
+   "lat": 46.19009,
+   "lon": -123.85582,
+   "sog_kn": 0,
+   "cog": 307,
+   "heading": 511,
+   "updated": "2026-12-01 19:55:10.414909017 +0000 UTC"
+  },
+  {
+   "mmsi": 368396890,
+   "name": "ARROW NO. 2",
+   "lat": 46.16798,
+   "lon": -123.92024,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-01 19:55:17.648989495 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16838,
+   "lon": -123.91834,
+   "sog_kn": 0,
+   "cog": 21.4,
+   "heading": 350,
+   "updated": "2026-12-01 19:54:58.333351798 +0000 UTC"
+  },
+  {
+   "mmsi": 367023320,
+   "name": "SWIFT",
+   "lat": 46.19033,
+   "lon": -123.82951,
+   "sog_kn": 0.1,
+   "cog": 337.6,
+   "heading": 116,
+   "updated": "2026-12-01 19:55:07.835051425 +0000 UTC"
+  }
+ ]
 }
