@@ -1,47 +1,46 @@
 {
- "fetched_at": "2026-12-01T12:24:32Z",
+ "fetched_at": "2026-12-01T12:54:33Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 369970121,
-   "name": "ELTON",
-   "lat": 46.19054,
-   "lon": -123.85696,
+   "mmsi": 367070360,
+   "lat": 46.16722,
+   "lon": -123.91741,
    "sog_kn": 0,
-   "cog": 196.8,
+   "cog": 60.3,
    "heading": 511,
-   "updated": "2026-12-01 12:25:11.626461695 +0000 UTC"
+   "updated": "2026-12-01 12:55:08.793656273 +0000 UTC"
   },
   {
-   "mmsi": 538009597,
-   "name": "HONG QING",
-   "lat": 46.19571,
-   "lon": -123.8277,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "KR YOS",
-   "updated": "2026-12-01 12:25:19.783033532 +0000 UTC"
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19078,
+   "lon": -123.82441,
+   "sog_kn": 10.6,
+   "cog": 74.2,
+   "heading": 71,
+   "updated": "2026-12-01 12:55:29.908856818 +0000 UTC"
   },
   {
    "mmsi": 367638480,
    "name": "OCEAN HUNTER",
-   "lat": 46.1999,
-   "lon": -123.76048,
+   "lat": 46.19996,
+   "lon": -123.76049,
    "sog_kn": 0,
-   "cog": 244.3,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-01 12:25:21.445103678 +0000 UTC"
+   "updated": "2026-12-01 12:55:30.22255181 +0000 UTC"
   },
   {
    "mmsi": 366264360,
    "name": "WESTERN   DAWN",
-   "lat": 46.18812,
-   "lon": -123.86174,
-   "sog_kn": 0,
-   "cog": 207.9,
-   "heading": 308,
-   "updated": "2026-12-01 12:25:38.42859699 +0000 UTC"
+   "lat": 46.18813,
+   "lon": -123.86175,
+   "sog_kn": 0.1,
+   "cog": 300.5,
+   "heading": 306,
+   "updated": "2026-12-01 12:55:08.166771131 +0000 UTC"
   }
  ]
 }
