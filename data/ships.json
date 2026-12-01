@@ -1,54 +1,6 @@
 {
- "fetched_at": "2026-12-01T07:24:28Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": [
-  {
-   "mmsi": 366970430,
-   "lat": 46.18971,
-   "lon": -123.85402,
-   "sog_kn": 0,
-   "cog": 25.4,
-   "heading": 511,
-   "updated": "2026-12-01 07:24:48.184769324 +0000 UTC"
-  },
-  {
-   "mmsi": 368444690,
-   "lat": 46.16646,
-   "lon": -123.91725,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-01 07:24:52.598852885 +0000 UTC"
-  },
-  {
-   "mmsi": 368449610,
-   "lat": 46.30388,
-   "lon": -124.04113,
-   "sog_kn": 0,
-   "cog": 59.6,
-   "heading": 511,
-   "updated": "2026-12-01 07:25:14.270818336 +0000 UTC"
-  },
-  {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.91792,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "WARRENTON,OREGON",
-   "updated": "2026-12-01 07:25:04.818950788 +0000 UTC"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30464,
-   "lon": -124.04024,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-01 07:25:05.647692508 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-01T07:54:29Z",
+ "status": "error",
+ "note": "AISStream collection failed: The read operation timed out",
+ "ships": []
 }
