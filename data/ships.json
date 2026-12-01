@@ -1,6 +1,47 @@
 {
- "fetched_at": "2026-12-01T16:24:35Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-01T16:54:36Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 367176750,
+   "lat": 46.16721,
+   "lon": -123.91682,
+   "sog_kn": 0,
+   "cog": 9.1,
+   "heading": 511,
+   "updated": "2026-12-01 16:55:26.651671462 +0000 UTC"
+  },
+  {
+   "mmsi": 367605150,
+   "name": "ASTORIA",
+   "lat": 46.16843,
+   "lon": -123.9186,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-12-01 16:55:41.056396966 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 0.2,
+   "heading": 349
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19048,
+   "lon": -123.82972,
+   "type_code": 57,
+   "type": "Vessel",
+   "updated": "2026-12-01 16:55:15.801307525 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19995,
+   "lon": -123.76048,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-01 16:55:21.41878021 +0000 UTC"
+  }
+ ]
 }

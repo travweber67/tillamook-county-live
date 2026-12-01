@@ -1,117 +1,157 @@
 {
- "fetched_at": "2026-12-01T16:24:35Z",
+ "fetched_at": "2026-12-01T16:54:36Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
  "aircraft": [
   {
-   "hex": "ab10d4",
-   "callsign": "ASA1306",
-   "type": "B38M",
-   "alt_ft": 35450,
-   "gs_kn": 499.2,
-   "track": 181.49,
-   "lat": 45.824999,
-   "lon": -123.263718
-  },
-  {
-   "hex": "a6be24",
-   "callsign": "N5331Y",
-   "type": "PA44",
-   "alt_ft": 6500,
-   "gs_kn": 82.8,
-   "track": 208.11,
-   "lat": 45.432587,
-   "lon": -123.173283
-  },
-  {
-   "hex": "a89bfb",
-   "callsign": "N654EA",
-   "type": "B06",
-   "alt_ft": 1100,
-   "gs_kn": 23.4,
-   "track": 350.13,
-   "lat": 45.071644,
-   "lon": -123.134029
-  },
-  {
-   "hex": "a1334b",
-   "callsign": "N177BD",
-   "type": "C152",
-   "alt_ft": 3650,
-   "gs_kn": 95.3,
-   "track": 184.81,
-   "lat": 45.109537,
-   "lon": -123.077824
-  },
-  {
-   "hex": "a6c586",
-   "callsign": "N5351L",
-   "type": "C152",
-   "alt_ft": 1850,
-   "gs_kn": 90.0,
-   "track": 270.64,
-   "lat": 45.566254,
-   "lon": -123.042722
+   "hex": "~2baa78",
+   "callsign": "",
+   "type": "",
+   "alt_ft": 1500,
+   "gs_kn": 75.0,
+   "track": 180.76,
+   "lat": 44.977066,
+   "lon": -123.209577
   },
   {
    "hex": "a47303",
    "callsign": "EJA386",
    "type": "E55P",
-   "alt_ft": null,
-   "gs_kn": 0.0,
-   "track": null,
-   "lat": 45.543205,
-   "lon": -122.956238
+   "alt_ft": 23000,
+   "gs_kn": 386.0,
+   "track": 180.89,
+   "lat": 45.034681,
+   "lon": -123.208722
   },
   {
-   "hex": "ab6471",
-   "callsign": "N833KX",
-   "type": "C172",
-   "alt_ft": 3975,
-   "gs_kn": 78.1,
-   "track": 182.94,
-   "lat": 45.482002,
-   "lon": -122.951682
-  },
-  {
-   "hex": "a873ae",
-   "callsign": "N6437A",
-   "type": "C182",
-   "alt_ft": 225,
-   "gs_kn": 52.8,
-   "track": 37.3,
-   "lat": 45.424301,
-   "lon": -122.946232
+   "hex": "a84a55",
+   "callsign": "QXE2037",
+   "type": "E75L",
+   "alt_ft": 31000,
+   "gs_kn": 459.2,
+   "track": 178.13,
+   "lat": 45.651918,
+   "lon": -123.150215
   },
   {
    "hex": "a472ac",
    "callsign": "N386ME",
    "type": "C172",
+   "alt_ft": 700,
+   "gs_kn": 76.7,
+   "track": 187.5,
+   "lat": 45.184616,
+   "lon": -123.147191
+  },
+  {
+   "hex": "ad9a71",
+   "callsign": "CFS8686",
+   "type": "C208",
+   "alt_ft": 9050,
+   "gs_kn": 173.5,
+   "track": 202.72,
+   "lat": 45.141769,
+   "lon": -123.112597
+  },
+  {
+   "hex": "a6c586",
+   "callsign": "N5351L",
+   "type": "C152",
+   "alt_ft": 2150,
+   "gs_kn": 61.9,
+   "track": 301.12,
+   "lat": 45.29989,
+   "lon": -123.102343
+  },
+  {
+   "hex": "ab6471",
+   "callsign": "N833KX",
+   "type": "C172",
+   "alt_ft": 4000,
+   "gs_kn": 91.1,
+   "track": 92.52,
+   "lat": 45.282898,
+   "lon": -123.065498
+  },
+  {
+   "hex": "a4fe6e",
+   "callsign": "N4203P",
+   "type": "C72R",
+   "alt_ft": 2800,
+   "gs_kn": 73.7,
+   "track": 318.3,
+   "lat": 45.594406,
+   "lon": -123.015323
+  },
+  {
+   "hex": "a10f2f",
+   "callsign": "N1678R",
+   "type": "C185",
+   "alt_ft": 4025,
+   "gs_kn": 103.8,
+   "track": 166.63,
+   "lat": 45.21577,
+   "lon": -122.977541
+  },
+  {
+   "hex": "a6be24",
+   "callsign": "N5331Y",
+   "type": "PA44",
+   "alt_ft": 7600,
+   "gs_kn": 85.1,
+   "track": 272.02,
+   "lat": 45.301392,
+   "lon": -122.97069
+  },
+  {
+   "hex": "a89751",
+   "callsign": "N65259",
+   "type": "C172",
    "alt_ft": null,
    "gs_kn": 0.0,
-   "track": 53.44,
-   "lat": 45.535421,
-   "lon": -122.945972
+   "track": null,
+   "lat": 45.534565,
+   "lon": -122.946298
   },
   {
    "hex": "ab5951",
    "callsign": "N830KX",
    "type": "C172",
    "alt_ft": null,
-   "gs_kn": 2.2,
-   "track": 264.38,
-   "lat": 45.533455,
-   "lon": -122.945251
+   "gs_kn": 0.0,
+   "track": null,
+   "lat": 45.535386,
+   "lon": -122.946039
+  },
+  {
+   "hex": "a33ead",
+   "callsign": "N308SU",
+   "type": "C172",
+   "alt_ft": null,
+   "gs_kn": 0.0,
+   "track": null,
+   "lat": 45.533306,
+   "lon": -122.945104
   },
   {
    "hex": "a37eca",
    "callsign": "N324SP",
    "type": "C172",
-   "alt_ft": 25,
-   "gs_kn": 61.2,
-   "track": 168.69,
-   "lat": 45.776026,
-   "lon": -122.863266
+   "alt_ft": 0,
+   "gs_kn": 63.4,
+   "track": 168.16,
+   "lat": 45.776871,
+   "lon": -122.863524
+  },
+  {
+   "hex": "a22b0b",
+   "callsign": "EJM239",
+   "type": "GLF5",
+   "alt_ft": 3025,
+   "gs_kn": 168.0,
+   "track": 323.47,
+   "lat": 45.423752,
+   "lon": -122.827802
   }
  ]
 }
