@@ -1,12 +1,26 @@
 {
- "fetched_at": "2026-12-02T16:24:53Z",
+ "fetched_at": "2026-12-02T16:54:54Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "0 incidents in the county scope; 37 active statewide."
+   "note": "1 incidents in the county scope; 37 active statewide."
   }
  ],
- "incidents": [],
+ "incidents": [
+  {
+   "title": "Obstruction \u2014 Downed Power Lines",
+   "desc": "Downed power lines are causing minimal delay to traffics. Use caution. No to Minimum Delay.",
+   "impact": "No to Minimum Delay",
+   "place": "US26, 5 miles East of Elsie",
+   "route": "US26",
+   "milepost": 25.0,
+   "lat": 45.83378,
+   "lon": -123.50769,
+   "start": "2026-12-02T08:33:00.353-08:00",
+   "updated": "2026-12-02T08:44:19-08:00",
+   "source": "ODOT TripCheck"
+  }
+ ],
  "odot_active_statewide": 37
 }
