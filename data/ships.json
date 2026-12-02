@@ -1,45 +1,97 @@
 {
- "fetched_at": "2026-12-02T21:24:56Z",
+ "fetched_at": "2026-12-02T21:54:57Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367375750,
-   "lat": 46.18856,
-   "lon": -123.85977,
-   "sog_kn": 0.1,
-   "cog": 226.5,
+   "mmsi": 303324000,
+   "lat": 46.1683,
+   "lon": -123.91415,
+   "sog_kn": 0,
+   "cog": 85.8,
    "heading": 511,
-   "updated": "2026-12-02 21:26:22.813426457 +0000 UTC"
+   "updated": "2026-12-02 21:55:36.856730852 +0000 UTC"
   },
   {
-   "mmsi": 368155260,
-   "lat": 46.26067,
-   "lon": -123.97927,
-   "sog_kn": 3.3,
-   "cog": 37.1,
+   "mmsi": 367008550,
+   "lat": 46.20442,
+   "lon": -123.76286,
+   "sog_kn": 0.2,
+   "cog": 272.9,
    "heading": 511,
-   "updated": "2026-12-02 21:26:13.895891319 +0000 UTC"
+   "updated": "2026-12-02 21:55:27.528006453 +0000 UTC"
   },
   {
-   "mmsi": 441824000,
-   "name": "CK ANGIE",
-   "lat": 46.23589,
-   "lon": -123.72918,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "USA_KALAMA",
-   "updated": "2026-12-02 21:26:12.816802607 +0000 UTC"
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16856,
+   "lon": -123.91402,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-02 21:55:46.61315186 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 6.3,
+   "heading": 511
+  },
+  {
+   "mmsi": 369493024,
+   "name": "CG47223",
+   "lat": 45.68052,
+   "lon": -124.00054,
+   "sog_kn": 21.5,
+   "cog": 357.9,
+   "heading": 511,
+   "updated": "2026-12-02 21:56:02.655944514 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30462,
+   "lon": -124.04027,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-02 21:55:27.699750023 +0000 UTC"
+  },
+  {
+   "mmsi": 367384460,
+   "name": "MAVERICK",
+   "lat": 46.16709,
+   "lon": -123.91809,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-02 21:55:33.324350683 +0000 UTC"
+  },
+  {
+   "mmsi": 636025760,
+   "name": "MSC GABRIELLA",
+   "lat": 46.27691,
+   "lon": -125.37587,
+   "sog_kn": 16,
+   "cog": 3.2,
+   "heading": 359,
+   "updated": "2026-12-02 21:56:01.605352873 +0000 UTC"
   },
   {
    "mmsi": 367347000,
    "name": "WENDY SEAA",
-   "lat": 46.24789,
-   "lon": -124.00664,
-   "sog_kn": 5.3,
-   "cog": 132.7,
-   "heading": 132,
-   "updated": "2026-12-02 21:26:21.071058462 +0000 UTC"
+   "lat": 46.21892,
+   "lon": -123.9619,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "CATHLAMET WA",
+   "updated": "2026-12-02 21:55:27.230661145 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16846,
+   "lon": -123.91408,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-02 21:55:28.83780921 +0000 UTC"
   }
  ]
 }
