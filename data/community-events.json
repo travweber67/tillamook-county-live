@@ -368,6 +368,17 @@
    "url": "https://www.signupgenius.com/go/20F0C4DAAA92AA1FFC52-67443231-community"
   },
   {
+   "date": "2026-11-26",
+   "img": "img/events/ev-thanksgiving.jpg",
+   "location": "Netarts Cafe, Netarts",
+   "note": "Free community Thanksgiving dinner hosted by Netarts Cafe in Netarts, starting at 4 PM. Bring a dish to share if you can — the cafe will have plenty of food.",
+   "paid": false,
+   "source": "Facebook",
+   "time": "4:00 PM",
+   "title": "Free Community Thanksgiving Dinner (Netarts Cafe)",
+   "url": "https://facebook.com/groups/143847239569000/permalink/2137757510177953/"
+  },
+  {
    "date": "2026-11-27",
    "img": "img/bg/bg-day-4.jpg",
    "location": "34600 Cape Kiwanda Dr, Pacific City",
@@ -473,6 +484,28 @@
    "time": "4:00 PM",
    "title": "CREATE & Gather: Christmas Card Making - FREE EVENT",
    "url": "https://www.facebook.com/events/968502882736468/"
+  },
+  {
+   "date": "2026-12-01",
+   "img": "img/events/ev-storytime.jpg",
+   "location": "Manzanita Library, Manzanita",
+   "note": "The North Tillamook Library Friends Art in the Library series: linocut prints by Yvana Iovino are on display at the Manzanita Library through December, free to view during library hours. Iovino is a Manzanita printmaker, a self-taught linocut artist since 2020, whose work draws on the ocean and the garden.",
+   "paid": false,
+   "source": "Facebook",
+   "time": "All month",
+   "title": "NTLF Art in the Library: Yvana Iovino Linocuts",
+   "url": "https://facebook.com/groups/NorthCountyNews/permalink/4741670029387203/"
+  },
+  {
+   "date": "2026-12-01",
+   "img": "img/events/ev-storytime.jpg",
+   "location": "Neskowin Valley School, Neskowin",
+   "note": "A Giving Tuesday appeal for Neskowin Valley School, the small independent nonprofit school in Neskowin, from Head of School Sara Gurath. Suggested gifts of $26, $260, or $2,600 in honor of 2026. Give at neskowinvalleyschool.com/giving.",
+   "paid": false,
+   "source": "Facebook",
+   "time": "All day",
+   "title": "Neskowin Valley School Giving Tuesday Appeal",
+   "url": "https://facebook.com/groups/483819849022590/permalink/2449951485742740/"
   },
   {
    "date": "2026-12-03",
@@ -688,7 +721,7 @@
    "date": "2026-12-05",
    "img": "img/events/ev-crab.jpg",
    "location": "5150 Hayes Oyster Dr, Bay City",
-   "note": "A chowder event in Bay City, at 5150 Hayes Oyster Dr. Billed on Facebook as a free event.",
+   "note": "The Fish Peddler’s Chowder & Cheer open house in Bay City, at 5150 Hayes Oyster Dr. Breakfast with Santa runs 8 to 11 AM, with a new breakfast menu and a hot cocoa bar. Ornament decorating and holiday photo ops all day, plus free seafood samples. Billed on Facebook as a free event.",
    "paid": false,
    "source": "Facebook",
    "time": "8:00 AM",
@@ -715,6 +748,17 @@
    "time": "1:00 PM",
    "title": "River Barn Holiday Open House",
    "url": "https://facebook.com/groups/tillamooknorthcountyhappenings/permalink/2703157443528858/"
+  },
+  {
+   "date": "2026-12-06",
+   "img": "img/events/ev-gamenight.jpg",
+   "location": "Kelley’s Place, 210 3rd St, Garibaldi",
+   "note": "Paint Days at Kelley’s Place in Garibaldi: paint a Cardinal with supplies and instruction included, and the design drawn out for you. $40 per person. Reserve by texting Jill Collar at 503-756-1218.",
+   "paid": true,
+   "source": "Facebook",
+   "time": "2:00 PM",
+   "title": "Paint Days at Kelley’s Place: Cardinal",
+   "url": "https://facebook.com/groups/143847239569000/permalink/2145143139439390/"
   },
   {
    "date": "2026-12-08",
@@ -747,6 +791,17 @@
    "time": "5:00 PM",
    "title": "Paint and Pints",
    "url": "https://www.facebook.com/events/1446815993615330/"
+  },
+  {
+   "date": "2026-12-09",
+   "img": "img/events/ev-meeting.jpg",
+   "location": "Manzanita City Hall, 655 Manzanita Ave, Manzanita",
+   "note": "Manzanita City Council regular session at City Hall, with a farewell reception after the meeting for Mayor Stock, Council President Kozlowski, and Councilor Hart. The meeting is also watchable live at ci.manzanita.or.us/broadcast or via Zoom.",
+   "paid": false,
+   "source": "Facebook",
+   "time": "6:00 PM",
+   "title": "Manzanita City Council Regular Session",
+   "url": "https://facebook.com/groups/NorthCountyNews/permalink/4741445002743039/"
   },
   {
    "date": "2026-12-10",
@@ -863,6 +918,17 @@
    "time": "1:00 PM",
    "title": "Paint and Sip December 13th",
    "url": "https://www.facebook.com/events/4469003416687945/"
+  },
+  {
+   "date": "2026-12-13",
+   "img": "img/events/ev-gamenight.jpg",
+   "location": "Kelley’s Place, 210 3rd St, Garibaldi",
+   "note": "Paint Days at Kelley’s Place in Garibaldi: paint a Sea Horse with supplies and instruction included, and the design drawn out for you. $40 per person. Reserve by texting Jill Collar at 503-756-1218.",
+   "paid": true,
+   "source": "Facebook",
+   "time": "2:00 PM",
+   "title": "Paint Days at Kelley’s Place: Sea Horse",
+   "url": "https://facebook.com/groups/143847239569000/permalink/2145143139439390/"
   },
   {
    "date": "2026-12-15",
@@ -1010,6 +1076,28 @@
    "url": "https://www.facebook.com/events/2635606490196476/"
   },
   {
+   "date": "2026-12-20",
+   "img": "img/events/ev-gamenight.jpg",
+   "location": "Kelley’s Place, 210 3rd St, Garibaldi",
+   "note": "Paint Days at Kelley’s Place in Garibaldi: paint a Winter Raccoon with supplies and instruction included, and the design drawn out for you. $40 per person. Reserve by texting Jill Collar at 503-756-1218.",
+   "paid": true,
+   "source": "Facebook",
+   "time": "2:00 PM",
+   "title": "Paint Days at Kelley’s Place: Winter Raccoon",
+   "url": "https://facebook.com/groups/143847239569000/permalink/2145143139439390/"
+  },
+  {
+   "date": "2026-12-27",
+   "img": "img/events/ev-gamenight.jpg",
+   "location": "Kelley’s Place, 210 3rd St, Garibaldi",
+   "note": "Paint Days at Kelley’s Place in Garibaldi: paint a Snowman with supplies and instruction included, and the design drawn out for you. $40 per person. Reserve by texting Jill Collar at 503-756-1218.",
+   "paid": true,
+   "source": "Facebook",
+   "time": "2:00 PM",
+   "title": "Paint Days at Kelley’s Place: Snowman",
+   "url": "https://facebook.com/groups/143847239569000/permalink/2145143139439390/"
+  },
+  {
    "date": "2026-12-31",
    "img": "img/events/ev-meeting.jpg",
    "location": "Life Change Christian Fellowship, 3500 Alder Lane, Tillamook",
@@ -1018,17 +1106,6 @@
    "time": "7:00 PM",
    "title": "New Year's Eve Upper Room Worship Night",
    "url": "https://facebook.com/groups/143847239569000/permalink/2134446783842359/"
-  },
-  {
-   "date": "2026-11-26",
-   "img": "img/events/ev-thanksgiving.jpg",
-   "location": "Netarts Cafe, Netarts",
-   "note": "Free community Thanksgiving dinner hosted by Netarts Cafe in Netarts, starting at 4 PM. Bring a dish to share if you can — the cafe will have plenty of food.",
-   "paid": false,
-   "source": "Facebook",
-   "time": "4:00 PM",
-   "title": "Free Community Thanksgiving Dinner (Netarts Cafe)",
-   "url": "https://facebook.com/groups/143847239569000/permalink/2137757510177953/"
   }
  ]
 }
