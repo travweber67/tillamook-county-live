@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T10:55:38Z",
+ "fetched_at": "2026-12-02T11:26:02Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -14,12 +14,12 @@
  ],
  "stories": [
   {
-   "title": "Search continues for Misty Aalto and Cyrus Buchholz",
-   "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/search-continues-for-misty-aalto-and-cyrus-buchholz/article_7dbbb7af-d7f3-545a-b4fe-66844ce73600.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/b/96/b96e9b5d-37da-5fa4-a7e8-608f16567b7a/6b0da4bcc281f.image.png?resize=300%2C219",
-   "date": "2026-12-01",
-   "summary": "Update: The Tillamook County Sheriff's Office Search and Rescue (SAR) team continues its efforts to locate Misty Aalto and Cyrus Buchholz, who remain missing in the Otis area.",
+   "title": "TILLAMOOK COUNTY SHERIFF’S OFFICE: SEARCH CONTINUES FOR MISTY AALTO AND CYRUS BUCHHOLZ",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/tillamook-county-sheriffs-office-search-continues-for-misty-aalto-and-cyrus-buchholz/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/TCSOTruckSalmonRiver11.30-1200x658.jpg",
+   "date": "2026-12-02",
+   "summary": "The Tillamook County Sheriff’s Office Search and Rescue (SAR) team continues its efforts to locate Misty Aalto and Cyrus Buchholz, who remain missing in the Otis area. TCSO Search and Rescue...",
    "tier": "high"
   },
   {
@@ -31,6 +31,15 @@
    "summary": "New temporary signs from Tillamook County Parks have gone up on the Barview Jetty road, on the way to the Coast Guard tower parking lot. The signs read: “Caution — King Tide Warning, Sudden High Waves, Drowning Hazard, Keep off the Jetty.” Access to the jetty is prohibited except for Emergency Services, Commercial Fishermen, the U.S. Coast Guard, and Tillamook County Parks. King tides bring the highest water of the year to Tillamook Bay, and waves can break over the jetty without warning. Watch the surf from high ground, and stay off the jetty.",
    "img_origin": "licensed",
    "img_credit": "Photo of the Tillamook Bay jetties at Barview by M.O. Stevens via Wikimedia Commons, CC BY-SA 3.0 (licensed photo, Tillamook County Live original, 2026-12-01).",
+   "tier": "high"
+  },
+  {
+   "title": "Search continues for Misty Aalto and Cyrus Buchholz",
+   "source": "Headlight Herald",
+   "url": "https://www.tillamookheadlightherald.com/news/search-continues-for-misty-aalto-and-cyrus-buchholz/article_7dbbb7af-d7f3-545a-b4fe-66844ce73600.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/b/96/b96e9b5d-37da-5fa4-a7e8-608f16567b7a/6b0da4bcc281f.image.png?resize=300%2C219",
+   "date": "2026-11-30",
+   "summary": "Update: The Tillamook County Sheriff's Office Search and Rescue (SAR) team continues its efforts to locate Misty Aalto and Cyrus Buchholz, who remain missing in the Otis area.",
    "tier": "high"
   },
   {
@@ -144,11 +153,29 @@
    "tier": "high"
   },
   {
+   "title": "OREGON DEPT. OF FISH & WILDLIFE: Recreational crab fishery closed from Cape Lookout to Tahkenitch Creek",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/oregon-dept-of-fish-wildlife-recreational-crab-fishery-closed-from-cape-lookout-to-tahkenitch-creek/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2025/12/DungessCrabUpdateLocalOcean11.25-e1766257797710.jpg",
+   "date": "2026-12-02",
+   "summary": "(SALEM, OR) – Recreational crabbing is now closed in the ocean and bays from Cape Lookout to Tahkenitch Creek (just north of Reedsport), the Oregon Department of Agriculture and the Oregon...",
+   "tier": "useful"
+  },
+  {
+   "title": "C-Line Road closed within a Tillamook State Forest timber sale",
+   "source": "Salmonberry Magazine",
+   "url": "https://www.salmonberrytrail.com/c-line-road-closed-within-a-tillamook-state-forest-timber-sale/",
+   "img": "https://storage.ghost.io/c/65/10/65101974-f4c8-4f52-a984-a571db8c259b/content/images/2026/12/closure-39-map.png",
+   "date": "2026-12-01",
+   "summary": "C-Line Road is closed within the Upper Bound timber sale for about one to two months, according to the Oregon Department of Forestry.",
+   "tier": "useful"
+  },
+  {
    "title": "Major TSD bond projects underway",
    "source": "Headlight Herald",
    "url": "https://www.tillamookheadlightherald.com/news/major-tsd-bond-projects-underway/article_77c20b65-653c-411a-9f64-6a018404fb7e.html",
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/9/8e/98e0570f-687e-405a-8e00-a5687d5510d4/6b05a8561ec61.image.jpg?resize=300%2C225",
-   "date": "2026-12-01",
+   "date": "2026-11-30",
    "summary": "Following the completion of several smaller projects this summer, work has begun on a new fieldhouse at Tillamook High School and new gymnasiums at East Elementary School and Tillamook Junior",
    "tier": "useful"
   },
@@ -162,30 +189,21 @@
    "tier": "useful"
   },
   {
-   "title": "ADVENT BENEFIT CONCERT FOR NORTH COUNTY FOOD BANK DEC. 5th at ST. CATHERINE’S EPISCOPAL CHURCH",
+   "title": "TILLAMOOK FAMILY COUNSELING CENTER: Supporting Mental Health Through Individualized Medication Management at TFCC",
    "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/advent-benefit-concert-for-north-county-food-bank-dec-5th-at-st-catherines-episcopal-church/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/DebMontgomeryAdventConcert12.5.png",
-   "date": "2026-11-28",
-   "summary": "Here is a special way to embrace the season and benefit a local charity – the North County Food Bank as they build their new home, right next to St. Catherine’s Episcopal...",
-   "tier": "useful"
+   "url": "https://www.tillamookcountypioneer.net/tillamook-family-counseling-center-supporting-mental-health-through-individualized-medication-management-at-tfcc/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/Lauren-Wilks-Headshot-225x300.jpg",
+   "date": "2026-12-02",
+   "summary": "Mental health treatment looks different for everyone. For some people, psychiatric medication can help manage symptoms, improve daily functioning, and make it possible to engage more fully in life. At Tillamook...",
+   "tier": "routine"
   },
   {
    "title": "This Giving Tuesday, Please Donate to United Paws",
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/this-giving-tuesday-please-donate-to-united-paws/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/IMG_6425.png",
-   "date": "2026-12-02",
-   "summary": "Giving Tuesday is upon us! Please consider making a donation of time or money (or both!) to a local nonprofit that alleviates animal suffering in our small community. At United Paws,...",
-   "tier": "routine"
-  },
-  {
-   "title": "Oregon’s 2026-2030 State Plan on Aging",
-   "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/oregon-s-2026-2030-state-plan-on-aging/article_948ceae5-be12-543d-a897-1a6905954e85.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/7/42/742f535a-875e-53f5-bcb3-49235eb65f59/6b0bc7b538a4c.image.png?resize=300%2C205",
    "date": "2026-12-01",
-   "summary": "Oregon’s 2026-2030 State Plan on Aging has been approved by the Administration for Community Living.",
+   "summary": "Giving Tuesday is upon us! Please consider making a donation of time or money (or both!) to a local nonprofit that alleviates animal suffering in our small community. At United Paws,...",
    "tier": "routine"
   },
   {
@@ -198,30 +216,12 @@
    "tier": "routine"
   },
   {
-   "title": "Two species of Pacific Northwest Salamander proposed for threatened listing",
-   "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/two-species-of-pacific-northwest-salamander-proposed-for-threatened-listing/article_9832207a-beda-5595-8d7f-92ad41521d80.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/e/67/e6773e07-d663-508d-b9f6-186003a065b3/6b0bc7b29e300.image.png?resize=300%2C215",
-   "date": "2026-11-29",
-   "summary": "The U.S. Fish and Wildlife Service is proposing to list the Columbia and Cascade species of torrent salamanders, both found in Washington and Oregon, as threatened species under the Endangered Species Act.",
-   "tier": "routine"
-  },
-  {
    "title": "ADVENT TRADITION – Four Candles Lit on the Four Sundays Prior to Christmas; First Candle Lit Nov. 29th",
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/advent-tradition-four-candles-lit-on-the-four-sundays-prior-to-christmas-first-candle-lit-nov-29th/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/FirstSundayAdvent11.29.jpg",
    "date": "2026-11-29",
    "summary": "Today, the first candle of Advent is lit—the candle of hope. The Advent tradition begins with four candles, lit one by one on the Sundays leading up to Christmas. They represent...",
-   "tier": "routine"
-  },
-  {
-   "title": "State timber auction Dec. 18 for 72-acre clearcut west of Buxton",
-   "source": "Salmonberry Magazine",
-   "url": "https://www.salmonberrytrail.com/state-timber-auction-dec-18-72-acre-clearcut-west-of-buxton/",
-   "img": "https://storage.ghost.io/c/65/10/65101974-f4c8-4f52-a984-a571db8c259b/content/images/2026/11/FG-341-2027-W01334-01-exhibit-a-map.png",
-   "date": "2026-11-28",
-   "summary": "The Oregon Department of Forestry will open sealed bids Dec. 18 on Three Divides, a planned 72-acre clearcut of mostly 90-year-old Douglas-fir and western red cedar off Strassel Road.",
    "tier": "routine"
   }
  ]
