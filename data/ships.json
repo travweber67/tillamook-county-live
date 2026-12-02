@@ -1,36 +1,6 @@
 {
- "fetched_at": "2026-12-02T03:54:45Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": [
-  {
-   "mmsi": 368506960,
-   "lat": 45.88425,
-   "lon": -124.18708,
-   "sog_kn": 8.7,
-   "cog": 178,
-   "heading": 511,
-   "updated": "2026-12-02 03:55:38.563737151 +0000 UTC"
-  },
-  {
-   "mmsi": 367701130,
-   "name": "CAP ELZA",
-   "lat": 46.27065,
-   "lon": -123.94645,
-   "sog_kn": 0.1,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-02 03:55:46.008506893 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16846,
-   "lon": -123.91406,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-02 03:55:37.488257814 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-02T04:24:45Z",
+ "status": "error",
+ "note": "AISStream collection failed: The read operation timed out",
+ "ships": []
 }
