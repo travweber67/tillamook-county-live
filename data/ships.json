@@ -1,45 +1,36 @@
 {
- "fetched_at": "2026-12-02T03:24:44Z",
+ "fetched_at": "2026-12-02T03:54:45Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999892,
-   "lat": 46.28147,
-   "lon": -124.04688,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-02 03:25:46.525271481 +0000 UTC"
+   "mmsi": 368506960,
+   "lat": 45.88425,
+   "lon": -124.18708,
+   "sog_kn": 8.7,
+   "cog": 178,
+   "heading": 511,
+   "updated": "2026-12-02 03:55:38.563737151 +0000 UTC"
   },
   {
-   "mmsi": 303284000,
-   "name": "DISCOVERY",
-   "lat": 46.1974,
-   "lon": -123.76311,
+   "mmsi": 367701130,
+   "name": "CAP ELZA",
+   "lat": 46.27065,
+   "lon": -123.94645,
+   "sog_kn": 0.1,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-02 03:55:46.008506893 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16846,
+   "lon": -123.91406,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-02 03:25:38.268144155 +0000 UTC"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.3046,
-   "lon": -124.04028,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-02 03:25:36.174495622 +0000 UTC"
-  },
-  {
-   "mmsi": 367516350,
-   "name": "MISS MOLLY",
-   "lat": 46.19025,
-   "lon": -123.85678,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-02 03:25:28.803653409 +0000 UTC"
+   "updated": "2026-12-02 03:55:37.488257814 +0000 UTC"
   }
  ]
 }
