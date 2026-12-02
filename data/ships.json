@@ -1,6 +1,36 @@
 {
- "fetched_at": "2026-12-02T05:24:46Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-02T05:54:46Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 366999922,
+   "name": "CG47284",
+   "lat": 46.28132,
+   "lon": -124.04677,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-02 05:55:38.577928979 +0000 UTC"
+  },
+  {
+   "mmsi": 338926456,
+   "name": "CGC DAVID DUREN",
+   "lat": 46.20267,
+   "lon": -123.76349,
+   "sog_kn": 0,
+   "cog": 255.6,
+   "heading": 252,
+   "updated": "2026-12-02 05:55:42.021333337 +0000 UTC"
+  },
+  {
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 45.55018,
+   "lon": -124.44595,
+   "sog_kn": 8.4,
+   "cog": 200.6,
+   "heading": 198,
+   "updated": "2026-12-02 05:55:27.525645551 +0000 UTC"
+  }
+ ]
 }
