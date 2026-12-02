@@ -1,6 +1,17 @@
 {
- "fetched_at": "2026-12-02T07:24:47Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-02T07:54:47Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 1 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
+   "sog_kn": 0,
+   "cog": 158.3,
+   "heading": 178,
+   "updated": "2026-12-02 07:55:29.857784686 +0000 UTC"
+  }
+ ]
 }
