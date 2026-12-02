@@ -10644,6 +10644,7 @@ function renderNewsList() {
   list.innerHTML = newsStoriesCache.map((st, i) => {
     const paras = String(st.summary || '').split(/\n\s*\n/).map(p => p.trim()).filter(Boolean)
       .map(p => '<p>' + esc(p) + '</p>').join('');
+    const credit = st.img_credit ? '<p class="news-photo-credit">' + esc(st.img_credit) + '</p>' : '';
     const foot = newsIsOriginal(st)
       ? '<p class="news-original"><span class="news-original-tag">' + (es ? 'Original de Tillamook County Live' : 'Tillamook County Live original') + '</span></p>'
       : '<p class="news-story-credit">' + (es ? 'Historia de ' : 'Story from ') + esc(st.source || '') + (es ? ', reunida por Oregon Civic Newsstand.' : ', gathered by the Oregon Civic Newsstand.') + '</p>'
@@ -10654,7 +10655,7 @@ function renderNewsList() {
       + '<span class="news-row-main"><span class="nws-when">' + esc(newsWhen(st)) + (st.source ? ' \u00b7 ' + esc(st.source) : '') + '</span>'
       + '<span class="news-row-title">' + esc(st.title || '') + '</span></span>'
       + '<span class="news-row-arrow" aria-hidden="true">\u203a</span></button>'
-      + '<div class="news-expand" hidden><div class="news-expand-text">' + paras + '</div>' + foot + '</div>'
+      + '<div class="news-expand" hidden><div class="news-expand-text">' + paras + '</div>' + credit + foot + '</div>'
       + '<button class="news-more" type="button" data-news-more="' + i + '" aria-expanded="false">' + (es ? 'Ver m\u00e1s' : 'See more') + ' <span aria-hidden="true">\u25be</span></button>'
       + '</div>';
   }).join('');
@@ -10694,6 +10695,7 @@ function openNewsStory(i) {
   const es = (typeof langCur !== 'undefined' && langCur === 'es');
   box.innerHTML = '<button class="news-back" type="button" id="news-back-btn">' + (es ? '\u2039 Todas las historias' : '\u2039 All stories') + '</button>'
     + (st.img ? '<img class="news-story-img" src="' + esc(st.img) + '" alt="">' : '')
+    + (st.img_credit ? '<p class="news-photo-credit">' + esc(st.img_credit) + '</p>' : '')
     + '<h3 class="news-story-title">' + esc(st.title || '') + '</h3>'
     + '<p class="news-story-meta">' + esc(newsWhen(st)) + (st.source ? ' \u00b7 ' + esc(st.source) : '') + '</p>'
     + (st.summary ? '<p class="news-story-summary">' + esc(st.summary) + '</p>' : '')

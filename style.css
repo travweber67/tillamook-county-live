@@ -4487,6 +4487,7 @@ body.tcl-rd .news-story-title{font-size:1.35rem;line-height:1.25;margin:6px 0 4p
 body.tcl-rd .news-story-meta{color:var(--muted);font-size:.85rem;margin:0 0 10px}
 body.tcl-rd .news-story-summary{font-size:1rem;line-height:1.55}
 body.tcl-rd .news-story-credit{color:var(--muted);font-size:.82rem}
+body.tcl-rd .news-photo-credit{color:var(--muted);font-size:.78rem}
 body.tcl-rd .news-readfull{
   display:inline-block;margin-top:8px;font-weight:800;color:#7a3c00;
   background:linear-gradient(rgba(255,252,246,.45),rgba(255,252,246,.45)),url("img/founding-paint.jpg") center/cover no-repeat;
