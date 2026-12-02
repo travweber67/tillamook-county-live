@@ -1,36 +1,57 @@
 {
- "fetched_at": "2026-12-02T09:24:48Z",
+ "fetched_at": "2026-12-02T09:54:48Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367516350,
-   "lat": 46.19028,
-   "lon": -123.85675,
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16852,
+   "lon": -123.91403,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 6.2,
    "heading": 511,
-   "updated": "2026-12-02 09:25:20.069092432 +0000 UTC"
+   "updated": "2026-12-02 09:55:27.805718061 +0000 UTC"
+  },
+  {
+   "mmsi": 366954430,
+   "name": "CAPT RYAN",
+   "lat": 46.16724,
+   "lon": -123.91594,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "",
+   "updated": "2026-12-02 09:55:25.246385483 +0000 UTC"
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19049,
+   "lon": -123.8297,
+   "sog_kn": 0,
+   "cog": 24.7,
+   "heading": 168,
+   "updated": "2026-12-02 09:55:41.365731223 +0000 UTC"
   },
   {
    "mmsi": 367544180,
    "name": "JEANNE ARAIN",
    "lat": 46.30463,
-   "lon": -124.04027,
+   "lon": -124.04023,
    "sog_kn": 0,
    "cog": 0,
    "heading": 511,
-   "updated": "2026-12-02 09:25:44.564583654 +0000 UTC"
+   "updated": "2026-12-02 09:55:24.639755449 +0000 UTC"
   },
   {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19991,
-   "lon": -123.76043,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "ASTORIA JAUN",
-   "updated": "2026-12-02 09:25:31.290548851 +0000 UTC"
+   "mmsi": 368449610,
+   "name": "LISA GAYLE",
+   "lat": 46.30385,
+   "lon": -124.04113,
+   "sog_kn": 0.1,
+   "cog": 199,
+   "heading": 511,
+   "updated": "2026-12-02 09:55:40.435455875 +0000 UTC"
   }
  ]
 }
