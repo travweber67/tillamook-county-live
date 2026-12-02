@@ -1,47 +1,27 @@
 {
- "fetched_at": "2026-12-01T23:54:42Z",
+ "fetched_at": "2026-12-02T00:24:42Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16841,
-   "lon": -123.91839,
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19996,
+   "lon": -123.76049,
    "sog_kn": 0,
-   "cog": 21.4,
-   "heading": 350,
-   "updated": "2026-12-01 23:55:39.760199451 +0000 UTC"
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19049,
-   "lon": -123.82971,
-   "sog_kn": 0.2,
-   "cog": 107.5,
-   "heading": 168,
-   "updated": "2026-12-01 23:55:15.521477181 +0000 UTC"
-  },
-  {
-   "mmsi": 367516350,
-   "name": "MISS MOLLY",
-   "lat": 46.19027,
-   "lon": -123.85674,
-   "sog_kn": 0,
-   "cog": 151.5,
+   "cog": 193.1,
    "heading": 511,
-   "updated": "2026-12-01 23:55:24.647565588 +0000 UTC"
+   "updated": "2026-12-02 00:25:30.926055385 +0000 UTC"
   },
   {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16932,
-   "lon": -123.91489,
-   "sog_kn": 0,
-   "cog": 254,
-   "heading": 511,
-   "updated": "2026-12-01 23:55:33.631289278 +0000 UTC"
+   "mmsi": 636017943,
+   "name": "STAR CHARIS",
+   "lat": 46.21029,
+   "lon": -123.7952,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US KAM",
+   "updated": "2026-12-02 00:25:36.40737249 +0000 UTC"
   }
  ]
 }

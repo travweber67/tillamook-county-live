@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-01T23:55:52Z",
+ "fetched_at": "2026-12-02T00:25:56Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -9,7 +9,7 @@
   {
    "name": "Second-chance pictures (agent pass)",
    "status": "ok",
-   "note": "12 stories from data/news-extra.json merged: real local stories that had no source photo, given a sourced openly-licensed photo or a generated generic subject image by the agent pass (Travis, 2026-11-21). Each carries img_origin / img_credit in its record."
+   "note": "10 stories from data/news-extra.json merged: real local stories that had no source photo, given a sourced openly-licensed photo or a generated generic subject image by the agent pass (Travis, 2026-11-21). Each carries img_origin / img_credit in its record."
   }
  ],
  "stories": [
@@ -18,7 +18,7 @@
    "source": "Headlight Herald",
    "url": "https://www.tillamookheadlightherald.com/news/search-continues-for-misty-aalto-and-cyrus-buchholz/article_7dbbb7af-d7f3-545a-b4fe-66844ce73600.html",
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/b/96/b96e9b5d-37da-5fa4-a7e8-608f16567b7a/6b0da4bcc281f.image.png?resize=300%2C219",
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "summary": "Update: The Tillamook County Sheriff's Office Search and Rescue (SAR) team continues its efforts to locate Misty Aalto and Cyrus Buchholz, who remain missing in the Otis area.",
    "tier": "high"
   },
@@ -133,33 +133,11 @@
    "tier": "high"
   },
   {
-   "title": "King tides meet a Super El Niño: 30-to-40-foot waves, a coastal flood warning, and a sneaker wave at Oceanside that went viral",
-   "source": "Register-Guard",
-   "url": "https://www.registerguard.com/story/weather/2026/11/21/oregon-coast-king-tides-kelvin-waves-super-el-nino-converge/92862190007/",
-   "img": "img/news/king-tide-waves.jpg",
-   "date": "2026-11-21",
-   "summary": "The season's first king tides run Nov. 23–27, supercharged by a record-strong Super El Niño and slow-moving Kelvin waves that are already pushing 30-to-40-plus-foot surf onto the Oregon coast. A coastal flood warning runs Tuesday through Friday morning, with up to two feet of water possible above ground in low spots — and a TikTok video of a sneaker wave knocking a woman off her feet on the Oceanside Beach staircase has gone viral as the warning made waves. Locally, Netarts Bay's highest tide of the window hits at 1:02 p.m. on Thanksgiving Day (8.30 feet), and the season's top tide comes at noon on Christmas Eve.",
-   "img_origin": "licensed",
-   "img_credit": "Photo of king tides and big waves at Shore Acres on the Oregon coast by Bonnie Moreland via Wikimedia Commons, public domain (licensed photo, News Scout batch 2, 2026-11-23).",
-   "tier": "high"
-  },
-  {
-   "title": "Tillamook YMCA to offer after-hours access for shift workers",
-   "source": "Tillamook Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/tillamook-ymca-to-offer-after-hours-access/article_44e338f9-8a4a-4700-8232-16974387131a.html",
-   "img": "img/news/ymca-treadmills.jpg",
-   "date": "2026-11-21",
-   "summary": "For Tillamook workers on non-traditional hours, recreation options after closing time have long been scarce. The Tillamook YMCA is readying round-the-clock keycard access for its members — CEO Steve Claus said other facilities' after-hours keycard access inspired the move, and he is working to roll the offering out by the end of the year.",
-   "img_origin": "licensed",
-   "img_credit": "Photo of a gym cardio zone with treadmills in front of panoramic windows by Nikolai Panchenko via Wikimedia Commons, CC BY-SA 4.0 (licensed photo, 2026-11-24).",
-   "tier": "high"
-  },
-  {
    "title": "Major TSD bond projects underway",
    "source": "Headlight Herald",
    "url": "https://www.tillamookheadlightherald.com/news/major-tsd-bond-projects-underway/article_77c20b65-653c-411a-9f64-6a018404fb7e.html",
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/9/8e/98e0570f-687e-405a-8e00-a5687d5510d4/6b05a8561ec61.image.jpg?resize=300%2C225",
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "summary": "Following the completion of several smaller projects this summer, work has begun on a new fieldhouse at Tillamook High School and new gymnasiums at East Elementary School and Tillamook Junior",
    "tier": "useful"
   },
@@ -186,7 +164,7 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/this-giving-tuesday-please-donate-to-united-paws/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/IMG_6425.png",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "summary": "Giving Tuesday is upon us! Please consider making a donation of time or money (or both!) to a local nonprofit that alleviates animal suffering in our small community. At United Paws,...",
    "tier": "routine"
   },
@@ -195,7 +173,7 @@
    "source": "Headlight Herald",
    "url": "https://www.tillamookheadlightherald.com/news/oregon-s-2026-2030-state-plan-on-aging/article_948ceae5-be12-543d-a897-1a6905954e85.html",
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/7/42/742f535a-875e-53f5-bcb3-49235eb65f59/6b0bc7b538a4c.image.png?resize=300%2C205",
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "summary": "Oregon’s 2026-2030 State Plan on Aging has been approved by the Administration for Community Living.",
    "tier": "routine"
   },
