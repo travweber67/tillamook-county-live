@@ -1,6 +1,55 @@
 {
- "fetched_at": "2026-12-02T13:24:51Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-02T13:54:51Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 367182290,
+   "lat": 46.30517,
+   "lon": -124.0403,
+   "sog_kn": 0,
+   "cog": 92.6,
+   "heading": 511,
+   "updated": "2026-12-02 13:55:31.369468684 +0000 UTC"
+  },
+  {
+   "mmsi": 367662190,
+   "lat": 46.16717,
+   "lon": -123.91841,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-02 13:55:29.909912149 +0000 UTC"
+  },
+  {
+   "mmsi": 303284000,
+   "name": "DISCOVERY",
+   "lat": 46.19736,
+   "lon": -123.76311,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-02 13:55:39.56767515 +0000 UTC"
+  },
+  {
+   "mmsi": 441701000,
+   "name": "SM LONG BEACH",
+   "lat": 46.17473,
+   "lon": -124.20062,
+   "sog_kn": 13.6,
+   "cog": 19,
+   "heading": 20,
+   "updated": "2026-12-02 13:55:15.622776882 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16847,
+   "lon": -123.91405,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-02 13:55:27.035724012 +0000 UTC"
+  }
+ ]
 }
