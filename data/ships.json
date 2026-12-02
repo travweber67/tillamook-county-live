@@ -1,57 +1,65 @@
 {
- "fetched_at": "2026-12-02T01:24:43Z",
+ "fetched_at": "2026-12-02T01:54:43Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367662190,
-   "name": "CASSANDRA ANN",
-   "lat": 46.16718,
-   "lon": -123.91839,
-   "sog_kn": 0,
-   "cog": 360,
+   "mmsi": 367161930,
+   "lat": 46.16903,
+   "lon": -123.91421,
+   "sog_kn": 0.8,
+   "cog": 308.6,
    "heading": 511,
-   "updated": "2026-12-02 01:25:15.03843444 +0000 UTC"
+   "updated": "2026-12-02 01:55:25.445257344 +0000 UTC"
+  },
+  {
+   "mmsi": 368506960,
+   "lat": 46.15907,
+   "lon": -124.16216,
+   "sog_kn": 9.2,
+   "cog": 208,
+   "heading": 511,
+   "updated": "2026-12-02 01:55:10.928257612 +0000 UTC"
+  },
+  {
+   "mmsi": 369493291,
+   "name": "CG47217",
+   "lat": 46.22266,
+   "lon": -124.11862,
+   "sog_kn": 4.1,
+   "cog": 209.5,
+   "heading": 200,
+   "updated": "2026-12-02 01:55:19.362474822 +0000 UTC"
   },
   {
    "mmsi": 367327250,
    "name": "ENDEAVOR",
-   "lat": 46.16562,
-   "lon": -123.92194,
+   "lat": 46.16558,
+   "lon": -123.92196,
    "sog_kn": 0,
-   "cog": 11.9,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-02 01:25:32.616494396 +0000 UTC"
+   "updated": "2026-12-02 01:55:22.635349955 +0000 UTC"
   },
   {
-   "mmsi": 368506960,
-   "name": "JUDY",
-   "lat": 46.22129,
-   "lon": -124.12285,
-   "sog_kn": 8.2,
-   "cog": 198,
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.16812,
+   "lon": -123.91423,
+   "sog_kn": 0,
+   "cog": 28.5,
    "heading": 511,
-   "updated": "2026-12-02 01:25:38.265878948 +0000 UTC"
+   "updated": "2026-12-02 01:55:09.61849519 +0000 UTC"
   },
   {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19999,
-   "lon": -123.7604,
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.3046,
+   "lon": -124.04023,
    "sog_kn": 0,
-   "cog": 10.5,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-02 01:25:31.295229345 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18812,
-   "lon": -123.86175,
-   "sog_kn": 0,
-   "cog": 200.5,
-   "heading": 307,
-   "updated": "2026-12-02 01:25:37.531993129 +0000 UTC"
+   "updated": "2026-12-02 01:55:25.727979052 +0000 UTC"
   }
  ]
 }
