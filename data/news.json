@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T22:55:43Z",
+ "fetched_at": "2026-12-02T23:26:41Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -189,6 +189,15 @@
    "tier": "useful"
   },
   {
+   "title": "Oregon State University app measures slash piles with an iPhone or iPad",
+   "source": "Salmonberry Magazine",
+   "url": "https://www.salmonberrytrail.com/oregon-state-university-app-measures-slash-piles-with-an-iphone-or-ipad/",
+   "img": "https://storage.ghost.io/c/65/10/65101974-f4c8-4f52-a984-a571db8c259b/content/images/2026/12/slashscan-slash-pile-forest-service.jpg",
+   "date": "2026-12-02",
+   "summary": "SlashScan, an app built by researchers at Oregon State University and the U.S. Forest Service, measures the volume of a slash pile while a forester walks around it holding an iPhone or iPad.",
+   "tier": "routine"
+  },
+  {
    "title": "TILLAMOOK FAMILY COUNSELING CENTER: Supporting Mental Health Through Individualized Medication Management at TFCC",
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/tillamook-family-counseling-center-supporting-mental-health-through-individualized-medication-management-at-tfcc/",
@@ -213,15 +222,6 @@
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/TCSOMissingPersonsMistyCyrusSecCamera11.26.jpg",
    "date": "2026-11-29",
    "summary": "The Tillamook County Sheriff’s Office continues its investigation into the disappearance of two individuals, Misty Aalto, 49, and Cyrus Buchholz, 50, in the Savage Road area of Otis, Oregon. Aalto and...",
-   "tier": "routine"
-  },
-  {
-   "title": "ADVENT TRADITION – Four Candles Lit on the Four Sundays Prior to Christmas; First Candle Lit Nov. 29th",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/advent-tradition-four-candles-lit-on-the-four-sundays-prior-to-christmas-first-candle-lit-nov-29th/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/FirstSundayAdvent11.29.jpg",
-   "date": "2026-11-29",
-   "summary": "Today, the first candle of Advent is lit—the candle of hope. The Advent tradition begins with four candles, lit one by one on the Sundays leading up to Christmas. They represent...",
    "tier": "routine"
   }
  ]
