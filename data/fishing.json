@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T22:24:57Z",
+ "fetched_at": "2026-12-02T22:54:58Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions",
  "places": [
   {
@@ -9,10 +9,10 @@
    "status": "ok",
    "wind_now": {
     "mph": 25,
-    "gust_mph": 31,
-    "dir_deg": 180,
+    "gust_mph": 29,
+    "dir_deg": 190,
     "src": "buoy",
-    "t": 1796248200000
+    "t": 1796250000000
    },
    "wind_series": [
     {
@@ -1464,17 +1464,17 @@
    ],
    "wave_now": {
     "ft": 7.9,
-    "dir_deg": 275,
+    "dir_deg": 262,
     "period_s": 11.0,
     "src": "buoy",
-    "t": 1796248200000
+    "t": 1796250000000
    },
    "wave_series": [],
    "tides": [
     {
      "label": "Garibaldi",
      "state": "rising",
-     "cur_ft": 2.7,
+     "cur_ft": 2.9,
      "next": {
       "type": "H",
       "v": 6.338,
@@ -1483,22 +1483,22 @@
     },
     {
      "label": "Netarts",
-     "state": "falling",
+     "state": "rising",
      "cur_ft": 1.7,
      "next": {
-      "type": "L",
-      "v": 1.622,
-      "t": 1796250600000
+      "type": "H",
+      "v": 4.973,
+      "t": 1796269860000
      }
     },
     {
      "label": "Nehalem",
-     "state": "falling",
+     "state": "rising",
      "cur_ft": 1.5,
      "next": {
-      "type": "L",
-      "v": 1.431,
-      "t": 1796251680000
+      "type": "H",
+      "v": 5.227,
+      "t": 1796269860000
      }
     }
    ],
@@ -1509,8 +1509,8 @@
      "text": "S wind 15 to 20 kt with gusts up to 25 kt. Seas 6 to 8 ft. Wave Detail: S 4 ft at 6 seconds and W 7 ft at 14 seconds. A chance of rain early this evening, then rain late this evening and overnight."
     },
     {
-     "name": "Cape Falcon to Cape Foulweather \u2014 Today",
-     "text": "SE wind 5 to 10 kt, veering to S this afternoon. Seas 5 to 6 ft. Wave Detail: S 2 ft at 4 seconds and NW 6 ft at 13 seconds. A slight chance of rain late."
+     "name": "Cape Falcon to Cape Foulweather \u2014 Tonight",
+     "text": "S wind 10 to 15 kt, rising to 15 to 20 kt late this evening and overnight. Seas 6 to 8 ft. Wave Detail: W 2 ft at 3 seconds, S 4 ft at 5 seconds and W 7 ft at 13 seconds. A slight chance of rain early this evening, then rain late this evening and overnight."
     }
    ]
   }
