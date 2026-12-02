@@ -1,36 +1,45 @@
 {
- "fetched_at": "2026-12-02T11:54:49Z",
+ "fetched_at": "2026-12-02T12:24:50Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367662190,
-   "lat": 46.16716,
-   "lon": -123.9184,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-02 11:55:27.931395708 +0000 UTC"
+   "mmsi": 367605150,
+   "name": "ASTORIA",
+   "lat": 46.16834,
+   "lon": -123.91863,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-12-02 12:25:36.995780949 +0000 UTC"
   },
   {
-   "mmsi": 367701130,
-   "name": "CAP ELZA",
-   "lat": 46.27066,
-   "lon": -123.94643,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-02 11:55:47.558496998 +0000 UTC"
+   "mmsi": 366999922,
+   "name": "CG47284",
+   "lat": 46.28132,
+   "lon": -124.04677,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-02 12:25:39.972082134 +0000 UTC"
   },
   {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.1905,
-   "lon": -123.8297,
-   "sog_kn": 0,
-   "cog": 337.5,
-   "heading": 169,
-   "updated": "2026-12-02 11:55:41.579417552 +0000 UTC"
+   "mmsi": 538006893,
+   "name": "CHEM STELLAR",
+   "lat": 45.951,
+   "lon": -124.73149,
+   "sog_kn": 1.6,
+   "cog": 127.7,
+   "heading": 185,
+   "updated": "2026-12-02 12:25:42.149452184 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18812,
+   "lon": -123.86174,
+   "sog_kn": 0.1,
+   "cog": 243.2,
+   "heading": 306,
+   "updated": "2026-12-02 12:25:37.675663341 +0000 UTC"
   }
  ]
 }
