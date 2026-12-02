@@ -1,36 +1,76 @@
 {
- "fetched_at": "2026-12-02T05:54:46Z",
+ "fetched_at": "2026-12-02T06:24:46Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999922,
-   "name": "CG47284",
-   "lat": 46.28132,
-   "lon": -124.04677,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-02 05:55:38.577928979 +0000 UTC"
+   "mmsi": 367516350,
+   "lat": 46.19028,
+   "lon": -123.85672,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-02 06:25:22.706137442 +0000 UTC"
+  },
+  {
+   "mmsi": 367662190,
+   "name": "CASSANDRA ANN",
+   "lat": 46.16718,
+   "lon": -123.91837,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-02 06:25:28.396010299 +0000 UTC"
   },
   {
    "mmsi": 338926456,
    "name": "CGC DAVID DUREN",
    "lat": 46.20267,
-   "lon": -123.76349,
+   "lon": -123.76352,
    "sog_kn": 0,
    "cog": 255.6,
    "heading": 252,
-   "updated": "2026-12-02 05:55:42.021333337 +0000 UTC"
+   "updated": "2026-12-02 06:25:43.201667986 +0000 UTC"
   },
   {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 45.55018,
-   "lon": -124.44595,
-   "sog_kn": 8.4,
-   "cog": 200.6,
-   "heading": 198,
-   "updated": "2026-12-02 05:55:27.525645551 +0000 UTC"
+   "mmsi": 538006893,
+   "name": "CHEM STELLAR",
+   "lat": 46.02222,
+   "lon": -124.89917,
+   "sog_kn": 2.1,
+   "cog": 74.3,
+   "heading": 75,
+   "updated": "2026-12-02 06:25:32.210805455 +0000 UTC"
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19049,
+   "lon": -123.82972,
+   "sog_kn": 0,
+   "cog": 141.9,
+   "heading": 168,
+   "updated": "2026-12-02 06:25:21.775723681 +0000 UTC"
+  },
+  {
+   "mmsi": 311008600,
+   "name": "VIOLET RAY",
+   "lat": 46.1584,
+   "lon": -124.40384,
+   "sog_kn": 15.9,
+   "cog": 246.9,
+   "heading": 244,
+   "updated": "2026-12-02 06:25:45.087314086 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18814,
+   "lon": -123.86172,
+   "sog_kn": 0,
+   "cog": 236.2,
+   "heading": 307,
+   "updated": "2026-12-02 06:25:38.290977233 +0000 UTC"
   }
  ]
 }
