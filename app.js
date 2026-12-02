@@ -3175,7 +3175,7 @@ function mergeCommunityInto(events, cSnap) {
     seen.add(key);
     out.push({ date: ev.date, time: ev.time || '', title: ev.title, source: ev.source || 'Facebook',
                url: ev.url || '', location: ev.location || '', note: ev.note || '',
-               img: ev.img || '', community: true, kind: 'comm',
+               img: ev.img || '', img_origin: ev.img_origin || '', img_credit: ev.img_credit || '', community: true, kind: 'comm',
                featured: !!ev.featured, paid: !!ev.paid });
   });
   return out;
@@ -3240,6 +3240,7 @@ function cevCard(ev, today) {
   if (ev.location) h += '<p class="cev-place">' + esc(ev.location) + '</p>';
   if (ev.note) h += '<p class="cev-note">' + esc(ev.note) + '</p>';
   if (ev.img) h += '<img class="cev-photo" src="' + esc(ev.img) + '" alt="' + esc(ev.title) + '" loading="lazy" decoding="async">';
+  if (ev.img && ev.img_credit) h += '<p class="cev-photo-credit">' + esc(ev.img_credit) + '</p>';
   h += '<div class="cev-actions">';
   if (!evcalIsCancelled(ev)) {
     h += '<button type="button" class="evcal-btn" data-evcal="' + esc(evcalKeyOf(ev))
