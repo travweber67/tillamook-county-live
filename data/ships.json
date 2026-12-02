@@ -1,45 +1,6 @@
 {
- "fetched_at": "2026-12-02T04:54:45Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": [
-  {
-   "mmsi": 367059190,
-   "lat": 46.1901,
-   "lon": -123.85582,
-   "sog_kn": 0,
-   "cog": 307,
-   "heading": 511,
-   "updated": "2026-12-02 04:55:13.970195651 +0000 UTC"
-  },
-  {
-   "mmsi": 367617080,
-   "lat": 46.16742,
-   "lon": -123.91535,
-   "sog_kn": 0,
-   "cog": 301.8,
-   "heading": 511,
-   "updated": "2026-12-02 04:55:05.278909157 +0000 UTC"
-  },
-  {
-   "mmsi": 367197230,
-   "name": "BUCK N ANN",
-   "lat": 46.16929,
-   "lon": -123.91364,
-   "sog_kn": 0,
-   "cog": 23.9,
-   "heading": 511,
-   "updated": "2026-12-02 04:55:22.326496965 +0000 UTC"
-  },
-  {
-   "mmsi": 367023320,
-   "name": "SWIFT",
-   "lat": 46.19031,
-   "lon": -123.82952,
-   "sog_kn": 0.2,
-   "cog": 12.6,
-   "heading": 116,
-   "updated": "2026-12-02 04:55:12.370861714 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-02T05:24:46Z",
+ "status": "error",
+ "note": "AISStream collection failed: The read operation timed out",
+ "ships": []
 }
