@@ -1,84 +1,46 @@
 {
- "fetched_at": "2026-12-02T23:24:58Z",
+ "fetched_at": "2026-12-02T23:54:59Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367176750,
-   "lat": 46.28276,
-   "lon": -124.213,
-   "sog_kn": 9,
-   "cog": 344.1,
-   "heading": 511,
-   "updated": "2026-12-02 23:26:29.227367977 +0000 UTC"
-  },
-  {
-   "mmsi": 367498220,
-   "lat": 46.16726,
-   "lon": -123.91628,
+   "mmsi": 367662190,
+   "lat": 46.16716,
+   "lon": -123.91839,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-02 23:26:14.804457433 +0000 UTC"
+   "updated": "2026-12-02 23:55:29.294778047 +0000 UTC"
   },
   {
-   "mmsi": 366979360,
-   "name": "ARTHUR FOSS",
-   "lat": 46.20059,
-   "lon": -123.7584,
-   "type_code": 31,
-   "type": "Towing",
-   "destination": "SEATTLE",
-   "updated": "2026-12-02 23:26:10.760825665 +0000 UTC"
-  },
-  {
-   "mmsi": 367603130,
-   "name": "CAPE WINDY",
-   "lat": 46.16723,
-   "lon": -123.91631,
+   "mmsi": 441824000,
+   "name": "CK ANGIE",
+   "lat": 46.23613,
+   "lon": -123.72979,
    "sog_kn": 0,
-   "cog": 180,
-   "heading": 511,
-   "updated": "2026-12-02 23:26:17.60078164 +0000 UTC"
+   "cog": 169.4,
+   "heading": 73,
+   "updated": "2026-12-02 23:55:51.248583797 +0000 UTC"
   },
   {
-   "mmsi": 368155260,
-   "name": "FLASHER",
-   "lat": 46.26357,
-   "lon": -123.99177,
-   "sog_kn": 0.2,
-   "cog": 124.3,
-   "heading": 511,
-   "updated": "2026-12-02 23:26:28.14238245 +0000 UTC"
-  },
-  {
-   "mmsi": 367037240,
-   "name": "IRON LADY",
-   "lat": 46.16812,
-   "lon": -123.91424,
+   "mmsi": 303284000,
+   "name": "DISCOVERY",
+   "lat": 46.19738,
+   "lon": -123.76311,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-02 23:26:09.772450446 +0000 UTC"
+   "updated": "2026-12-02 23:55:37.009609958 +0000 UTC"
   },
   {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19993,
-   "lon": -123.76047,
+   "mmsi": 367347000,
+   "name": "WENDY SEAA",
+   "lat": 46.18799,
+   "lon": -123.85822,
    "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-02 23:26:12.013423699 +0000 UTC"
-  },
-  {
-   "mmsi": 367023320,
-   "name": "SWIFT",
-   "lat": 46.19034,
-   "lon": -123.82951,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-02 23:26:18.57940221 +0000 UTC"
+   "cog": 87.6,
+   "heading": 44,
+   "updated": "2026-12-02 23:55:30.240259322 +0000 UTC"
   }
  ]
 }
