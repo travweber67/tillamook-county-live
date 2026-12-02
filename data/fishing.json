@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T08:54:48Z",
+ "fetched_at": "2026-12-02T09:24:48Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions",
  "places": [
   {
@@ -9,18 +9,12 @@
    "status": "ok",
    "wind_now": {
     "mph": 9,
-    "gust_mph": 13,
-    "dir_deg": 250,
+    "gust_mph": 11,
+    "dir_deg": 240,
     "src": "buoy",
-    "t": 1796198400000
+    "t": 1796202000000
    },
    "wind_series": [
-    {
-     "t": 1796198400000,
-     "mph": 2,
-     "gust_mph": 6,
-     "dir_deg": 90
-    },
     {
      "t": 1796202000000,
      "mph": 2,
@@ -167,9 +161,9 @@
     },
     {
      "t": 1796288400000,
-     "mph": 12,
-     "gust_mph": 23,
-     "dir_deg": 141
+     "mph": 8,
+     "gust_mph": 15,
+     "dir_deg": 180
     },
     {
      "t": 1796292000000,
@@ -1460,21 +1454,27 @@
      "mph": 10,
      "gust_mph": 11,
      "dir_deg": 109
+    },
+    {
+     "t": 1797066000000,
+     "mph": 10,
+     "gust_mph": 11,
+     "dir_deg": 114
     }
    ],
    "wave_now": {
-    "ft": 8.5,
-    "dir_deg": 297,
-    "period_s": null,
+    "ft": 8.2,
+    "dir_deg": 298,
+    "period_s": 14.0,
     "src": "buoy",
-    "t": 1796198400000
+    "t": 1796201400000
    },
    "wave_series": [],
    "tides": [
     {
      "label": "Garibaldi",
      "state": "rising",
-     "cur_ft": 1.4,
+     "cur_ft": 1.7,
      "next": {
       "type": "H",
       "v": 8.09,
@@ -1483,12 +1483,12 @@
     },
     {
      "label": "Netarts",
-     "state": "falling",
-     "cur_ft": 0.8,
+     "state": "rising",
+     "cur_ft": 0.9,
      "next": {
-      "type": "L",
-      "v": 0.764,
-      "t": 1796202540000
+      "type": "H",
+      "v": 6.646,
+      "t": 1796225940000
      }
     },
     {
@@ -1509,8 +1509,8 @@
      "text": "W wind around 5 kt, backing to S late. Seas 7 to 9 ft, subsiding to 6 to 7 ft. Wave Detail: NW 2 ft at 4 seconds and NW 8 ft at 14 seconds."
     },
     {
-     "name": "Cape Falcon to Cape Foulweather \u2014 Rest Of Tonight",
-     "text": "N wind around 5 kt, veering to E around 5 kt late. Seas 6 to 9 ft. Wave Detail: NW 2 ft at 4 seconds and NW 9 ft at 14 seconds."
+     "name": "Cape Falcon to Cape Foulweather \u2014 Today",
+     "text": "SE wind 5 to 10 kt, veering to S this afternoon. Seas 5 to 6 ft. Wave Detail: S 2 ft at 4 seconds and NW 6 ft at 13 seconds. A slight chance of rain late."
     }
    ]
   }

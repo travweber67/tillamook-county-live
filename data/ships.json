@@ -1,37 +1,36 @@
 {
- "fetched_at": "2026-12-02T08:54:48Z",
+ "fetched_at": "2026-12-02T09:24:48Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367605150,
-   "name": "ASTORIA",
-   "lat": 46.1684,
-   "lon": -123.91858,
+   "mmsi": 367516350,
+   "lat": 46.19028,
+   "lon": -123.85675,
    "sog_kn": 0,
-   "cog": 0.2,
-   "heading": 350,
-   "updated": "2026-12-02 08:55:47.642203482 +0000 UTC"
-  },
-  {
-   "mmsi": 366999466,
-   "name": "CG47240",
-   "lat": 46.28128,
-   "lon": -124.04681,
-   "sog_kn": 0,
-   "cog": 205.5,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-02 08:55:41.8634475 +0000 UTC"
+   "updated": "2026-12-02 09:25:20.069092432 +0000 UTC"
   },
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25733,
-   "lon": -123.98359,
-   "sog_kn": 0.5,
-   "cog": 127.3,
-   "heading": 144,
-   "updated": "2026-12-02 08:55:33.644443328 +0000 UTC"
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30463,
+   "lon": -124.04027,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-02 09:25:44.564583654 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19991,
+   "lon": -123.76043,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "ASTORIA JAUN",
+   "updated": "2026-12-02 09:25:31.290548851 +0000 UTC"
   }
  ]
 }
