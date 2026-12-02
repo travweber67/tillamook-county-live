@@ -1,85 +1,57 @@
 {
- "fetched_at": "2026-12-02T00:54:43Z",
+ "fetched_at": "2026-12-02T01:24:43Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368396890,
-   "lat": 46.168,
-   "lon": -123.92022,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 258,
-   "updated": "2026-12-02 00:55:17.107668238 +0000 UTC"
-  },
-  {
-   "mmsi": 368444690,
-   "lat": 46.16647,
-   "lon": -123.91726,
+   "mmsi": 367662190,
+   "name": "CASSANDRA ANN",
+   "lat": 46.16718,
+   "lon": -123.91839,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-02 00:54:48.962394298 +0000 UTC"
+   "updated": "2026-12-02 01:25:15.03843444 +0000 UTC"
   },
   {
-   "mmsi": 366979360,
-   "name": "ARTHUR FOSS",
-   "lat": 46.20059,
-   "lon": -123.7584,
-   "type_code": 31,
-   "type": "Towing",
-   "destination": "SEATTLE",
-   "updated": "2026-12-02 00:54:58.258486753 +0000 UTC"
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19011,
-   "lon": -123.82585,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16562,
+   "lon": -123.92194,
    "sog_kn": 0,
-   "cog": 284.6,
-   "heading": 171,
-   "updated": "2026-12-02 00:54:42.738586465 +0000 UTC"
+   "cog": 11.9,
+   "heading": 511,
+   "updated": "2026-12-02 01:25:32.616494396 +0000 UTC"
+  },
+  {
+   "mmsi": 368506960,
+   "name": "JUDY",
+   "lat": 46.22129,
+   "lon": -124.12285,
+   "sog_kn": 8.2,
+   "cog": 198,
+   "heading": 511,
+   "updated": "2026-12-02 01:25:38.265878948 +0000 UTC"
   },
   {
    "mmsi": 367638480,
    "name": "OCEAN HUNTER",
-   "lat": 46.19994,
-   "lon": -123.76043,
+   "lat": 46.19999,
+   "lon": -123.7604,
    "sog_kn": 0,
-   "cog": 15.1,
+   "cog": 10.5,
    "heading": 511,
-   "updated": "2026-12-02 00:54:52.764989734 +0000 UTC"
+   "updated": "2026-12-02 01:25:31.295229345 +0000 UTC"
   },
   {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.22422,
-   "lon": -123.96518,
-   "sog_kn": 7.7,
-   "cog": 313.6,
-   "heading": 511,
-   "updated": "2026-12-02 00:55:11.548636228 +0000 UTC"
-  },
-  {
-   "mmsi": 366766530,
-   "name": "SALVAGE CHIEF",
-   "lat": 46.19637,
-   "lon": -123.79705,
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18812,
+   "lon": -123.86175,
    "sog_kn": 0,
-   "cog": 174,
-   "heading": 511,
-   "updated": "2026-12-02 00:54:42.863173784 +0000 UTC"
-  },
-  {
-   "mmsi": 636017943,
-   "name": "STAR CHARIS",
-   "lat": 46.21057,
-   "lon": -123.79534,
-   "sog_kn": 0,
-   "cog": 354.3,
-   "heading": 254,
-   "updated": "2026-12-02 00:54:45.310622569 +0000 UTC"
+   "cog": 200.5,
+   "heading": 307,
+   "updated": "2026-12-02 01:25:37.531993129 +0000 UTC"
   }
  ]
 }
