@@ -1,6 +1,44 @@
 {
- "fetched_at": "2026-12-02T17:24:54Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-02T17:54:54Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 366999892,
+   "lat": 46.28158,
+   "lon": -124.04685,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-02 17:55:47.761501424 +0000 UTC"
+  },
+  {
+   "mmsi": 367176750,
+   "lat": 46.16913,
+   "lon": -123.91495,
+   "sog_kn": 0,
+   "cog": 202.3,
+   "heading": 511,
+   "updated": "2026-12-02 17:55:37.570053258 +0000 UTC"
+  },
+  {
+   "mmsi": 366979360,
+   "name": "ARTHUR FOSS",
+   "lat": 46.20061,
+   "lon": -123.7584,
+   "type_code": 31,
+   "type": "Towing",
+   "destination": "SEATTLE",
+   "updated": "2026-12-02 17:55:44.42055185 +0000 UTC"
+  },
+  {
+   "mmsi": 636017943,
+   "name": "STAR CHARIS",
+   "lat": 46.20885,
+   "lon": -123.80129,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US KAM",
+   "updated": "2026-12-02 17:55:52.528407928 +0000 UTC"
+  }
+ ]
 }
