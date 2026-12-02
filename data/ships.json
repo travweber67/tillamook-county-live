@@ -1,6 +1,45 @@
 {
- "fetched_at": "2026-12-02T20:54:56Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-02T21:24:56Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 367375750,
+   "lat": 46.18856,
+   "lon": -123.85977,
+   "sog_kn": 0.1,
+   "cog": 226.5,
+   "heading": 511,
+   "updated": "2026-12-02 21:26:22.813426457 +0000 UTC"
+  },
+  {
+   "mmsi": 368155260,
+   "lat": 46.26067,
+   "lon": -123.97927,
+   "sog_kn": 3.3,
+   "cog": 37.1,
+   "heading": 511,
+   "updated": "2026-12-02 21:26:13.895891319 +0000 UTC"
+  },
+  {
+   "mmsi": 441824000,
+   "name": "CK ANGIE",
+   "lat": 46.23589,
+   "lon": -123.72918,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "USA_KALAMA",
+   "updated": "2026-12-02 21:26:12.816802607 +0000 UTC"
+  },
+  {
+   "mmsi": 367347000,
+   "name": "WENDY SEAA",
+   "lat": 46.24789,
+   "lon": -124.00664,
+   "sog_kn": 5.3,
+   "cog": 132.7,
+   "heading": 132,
+   "updated": "2026-12-02 21:26:21.071058462 +0000 UTC"
+  }
+ ]
 }

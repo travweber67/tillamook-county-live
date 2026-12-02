@@ -1,57 +1,6 @@
 {
- "fetched_at": "2026-12-02T20:54:56Z",
- "status": "ok",
- "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
- "aircraft": [
-  {
-   "hex": "869560",
-   "callsign": "ANA7",
-   "type": "B77W",
-   "alt_ft": 32000,
-   "gs_kn": 501.5,
-   "track": 2.63,
-   "lat": 45.789573,
-   "lon": -123.622559
-  },
-  {
-   "hex": "ac1f1a",
-   "callsign": "N880P",
-   "type": "C56X",
-   "alt_ft": 28050,
-   "gs_kn": 406.2,
-   "track": 199.86,
-   "lat": 44.970067,
-   "lon": -123.406744
-  },
-  {
-   "hex": "aad22d",
-   "callsign": "N797BP",
-   "type": "B407",
-   "alt_ft": 5800,
-   "gs_kn": 125.2,
-   "track": 223.38,
-   "lat": 45.266512,
-   "lon": -123.242552
-  },
-  {
-   "hex": "a7687b",
-   "callsign": "ASA655",
-   "type": "B738",
-   "alt_ft": 37000,
-   "gs_kn": 434.0,
-   "track": 183.96,
-   "lat": 45.561356,
-   "lon": -123.221048
-  },
-  {
-   "hex": "a11ce5",
-   "callsign": "N171AA",
-   "type": "C510",
-   "alt_ft": null,
-   "gs_kn": 7.2,
-   "track": null,
-   "lat": 45.540562,
-   "lon": -122.953769
-  }
- ]
+ "fetched_at": "2026-12-02T21:24:56Z",
+ "status": "error",
+ "note": "adsb.fi returned HTTP 0.",
+ "aircraft": []
 }
