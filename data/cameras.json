@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-02T07:54:47Z",
+ "fetched_at": "2026-12-02T08:24:47Z",
  "status": "ok",
- "note": "16 cameras verified live from the TripCheck inventory.",
+ "note": "15 cameras verified live from the TripCheck inventory. Dropped (listed in the inventory but the still image does not resolve): OR6 at Lees Camp.",
  "cameras": [
   {
    "name": "Barview Jetty Lookout (USCG)",
@@ -23,13 +23,6 @@
    "lon": -123.24407,
    "route": "OR6",
    "image_url": "https://www.tripcheck.com/roadcams/cams/ORE6%20at%20Gales%20Creek%20Rd_pid4554.jpg"
-  },
-  {
-   "name": "OR6 at Lees Camp",
-   "lat": 45.58953,
-   "lon": -123.53511,
-   "route": "OR6",
-   "image_url": "https://www.tripcheck.com/roadcams/cams/Lees%20Camp_pid1655.JPG"
   },
   {
    "name": "OR6 at Fairview WB",
