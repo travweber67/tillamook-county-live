@@ -1,60 +1,6 @@
 {
- "fetched_at": "2026-12-02T10:24:48Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": [
-  {
-   "mmsi": 367662190,
-   "name": "CASSANDRA ANN",
-   "lat": 46.16715,
-   "lon": -123.9184,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-02 10:25:29.156467666 +0000 UTC"
-  },
-  {
-   "mmsi": 366999466,
-   "name": "CG47240",
-   "lat": 46.28128,
-   "lon": -124.04682,
-   "sog_kn": 0,
-   "cog": 205.5,
-   "heading": 511,
-   "updated": "2026-12-02 10:25:41.308641308 +0000 UTC"
-  },
-  {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
-   "sog_kn": 0,
-   "cog": 338.7,
-   "heading": 177,
-   "updated": "2026-12-02 10:25:24.635959315 +0000 UTC",
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "WARRENTON,OREGON"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25803,
-   "lon": -123.98742,
-   "sog_kn": 0.8,
-   "cog": 280.9,
-   "heading": 98,
-   "updated": "2026-12-02 10:25:42.892678425 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18806,
-   "lon": -123.86164,
-   "sog_kn": 0,
-   "cog": 334.3,
-   "heading": 306,
-   "updated": "2026-12-02 10:25:38.418322064 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-02T10:54:49Z",
+ "status": "error",
+ "note": "AISStream collection failed: The read operation timed out",
+ "ships": []
 }
