@@ -1,65 +1,85 @@
 {
- "fetched_at": "2026-12-03T13:20:24Z",
+ "fetched_at": "2026-12-03T13:50:25Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367353590,
-   "lat": 46.16722,
-   "lon": -123.91701,
+   "mmsi": 366970430,
+   "lat": 46.18972,
+   "lon": -123.85403,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 55,
    "heading": 511,
-   "updated": "2026-12-03 13:21:18.847185658 +0000 UTC"
+   "updated": "2026-12-03 13:51:16.374238878 +0000 UTC"
   },
   {
-   "mmsi": 538006893,
-   "name": "CHEM STELLAR",
-   "lat": 46.19916,
-   "lon": -123.82811,
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.25817,
+   "lon": -123.98924,
+   "sog_kn": 0,
+   "cog": 301,
+   "heading": 105,
+   "updated": "2026-12-03 13:50:54.016826807 +0000 UTC"
+  },
+  {
+   "mmsi": 269736000,
+   "name": "BLUE PETER",
+   "lat": 46.18841,
+   "lon": -123.73199,
    "sog_kn": 0.3,
-   "cog": 158.6,
-   "heading": 237,
-   "updated": "2026-12-03 13:21:02.883084687 +0000 UTC"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30462,
-   "lon": -124.04029,
-   "sog_kn": 0,
-   "cog": 0,
+   "cog": 179.1,
    "heading": 511,
-   "updated": "2026-12-03 13:21:05.128067759 +0000 UTC"
+   "updated": "2026-12-03 13:51:31.065236998 +0000 UTC"
   },
   {
-   "mmsi": 367439830,
-   "name": "KELTIE",
-   "lat": 46.16881,
-   "lon": -123.91389,
-   "sog_kn": 0,
-   "cog": 360,
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.20174,
+   "lon": -123.80881,
+   "type_code": 57,
+   "type": "Vessel",
+   "updated": "2026-12-03 13:50:55.259255522 +0000 UTC"
+  },
+  {
+   "mmsi": 368505520,
+   "name": "NIP N TUCK",
+   "lat": 46.18945,
+   "lon": -123.86445,
+   "sog_kn": 4.6,
+   "cog": 166.8,
    "heading": 511,
-   "updated": "2026-12-03 13:21:09.193179291 +0000 UTC"
+   "updated": "2026-12-03 13:50:54.017425104 +0000 UTC"
   },
   {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 46.18859,
-   "lon": -123.86253,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-03 13:20:46.810116941 +0000 UTC"
+   "mmsi": 352006947,
+   "name": "NORSE SEAGULL",
+   "lat": 45.95506,
+   "lon": -124.81747,
+   "sog_kn": 9.1,
+   "cog": 59.9,
+   "heading": 71,
+   "updated": "2026-12-03 13:50:54.793953005 +0000 UTC"
   },
   {
    "mmsi": 367740820,
    "name": "RELIEF",
-   "lat": 46.18997,
-   "lon": -123.85433,
+   "lat": 46.18992,
+   "lon": -123.8542,
    "sog_kn": 0,
-   "cog": 219.8,
+   "cog": 137,
    "heading": 511,
-   "updated": "2026-12-03 13:21:20.302609427 +0000 UTC"
+   "updated": "2026-12-03 13:51:17.931040514 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18811,
+   "lon": -123.8617,
+   "sog_kn": 0,
+   "cog": 265,
+   "heading": 308,
+   "updated": "2026-12-03 13:50:57.82277152 +0000 UTC"
   }
  ]
 }
