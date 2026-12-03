@@ -1,6 +1,45 @@
 {
- "fetched_at": "2026-12-03T11:50:23Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-03T12:20:23Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 367439830,
+   "lat": 46.16883,
+   "lon": -123.91388,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-03 12:21:07.624031326 +0000 UTC"
+  },
+  {
+   "mmsi": 366999922,
+   "name": "CG47284",
+   "lat": 46.28132,
+   "lon": -124.04677,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-03 12:20:54.947712511 +0000 UTC"
+  },
+  {
+   "mmsi": 367648110,
+   "name": "JEANNIE IRENE",
+   "lat": 46.30462,
+   "lon": -124.04255,
+   "sog_kn": 0,
+   "cog": 356.3,
+   "heading": 511,
+   "updated": "2026-12-03 12:21:05.172927945 +0000 UTC"
+  },
+  {
+   "mmsi": 368505520,
+   "name": "NIP N TUCK",
+   "lat": 46.24026,
+   "lon": -124.10849,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "ASTORIA,OR",
+   "updated": "2026-12-03 12:20:48.014554035 +0000 UTC"
+  }
+ ]
 }
