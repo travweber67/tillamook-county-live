@@ -1,57 +1,87 @@
 {
- "fetched_at": "2026-12-03T18:50:28Z",
+ "fetched_at": "2026-12-03T19:20:28Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
  "aircraft": [
   {
-   "hex": "a33ead",
-   "callsign": "N308SU",
-   "type": "C172",
-   "alt_ft": 3200,
-   "gs_kn": 79.2,
-   "track": 142.7,
-   "lat": 45.692001,
-   "lon": -123.109711
+   "hex": "ae6896",
+   "callsign": "",
+   "type": "P8",
+   "alt_ft": 33000,
+   "gs_kn": 368.6,
+   "track": 190.0,
+   "lat": 46.109061,
+   "lon": -123.679825
   },
   {
-   "hex": "a85e74",
-   "callsign": "N63843",
-   "type": "C172",
-   "alt_ft": 4150,
-   "gs_kn": 73.8,
-   "track": 192.53,
-   "lat": 45.404572,
-   "lon": -122.971606
+   "hex": "a5aa3a",
+   "callsign": "UAL1372",
+   "type": "A320",
+   "alt_ft": 36975,
+   "gs_kn": 436.1,
+   "track": 178.82,
+   "lat": 45.256317,
+   "lon": -123.350942
+  },
+  {
+   "hex": "c04550",
+   "callsign": "BOE337",
+   "type": "B78X",
+   "alt_ft": 39000,
+   "gs_kn": 499.7,
+   "track": 97.01,
+   "lat": 45.070633,
+   "lon": -123.15615
   },
   {
    "hex": "ab5951",
    "callsign": "N830KX",
    "type": "C172",
-   "alt_ft": 2500,
-   "gs_kn": 72.7,
-   "track": 238.5,
-   "lat": 45.27269,
-   "lon": -122.970559
+   "alt_ft": 3375,
+   "gs_kn": 82.9,
+   "track": 146.31,
+   "lat": 45.696887,
+   "lon": -123.112724
+  },
+  {
+   "hex": "a85e74",
+   "callsign": "N63843",
+   "type": "C172",
+   "alt_ft": 4100,
+   "gs_kn": 93.9,
+   "track": 341.37,
+   "lat": 45.259781,
+   "lon": -123.10573
   },
   {
    "hex": "a8ad09",
    "callsign": "N65813",
    "type": "C172",
-   "alt_ft": 1100,
-   "gs_kn": 66.3,
-   "track": 168.69,
-   "lat": 45.412216,
-   "lon": -122.957676
+   "alt_ft": 2550,
+   "gs_kn": 71.7,
+   "track": 239.86,
+   "lat": 45.259598,
+   "lon": -122.998483
   },
   {
    "hex": "ad42db",
    "callsign": "N9535H",
    "type": "C172",
-   "alt_ft": 1225,
-   "gs_kn": 84.0,
-   "track": 359.32,
-   "lat": 45.772162,
-   "lon": -122.852211
+   "alt_ft": null,
+   "gs_kn": 10.2,
+   "track": 182.81,
+   "lat": 45.541843,
+   "lon": -122.952576
+  },
+  {
+   "hex": "ab6471",
+   "callsign": "N833KX",
+   "type": "C172",
+   "alt_ft": null,
+   "gs_kn": 0.0,
+   "track": null,
+   "lat": 45.534645,
+   "lon": -122.946396
   }
  ]
 }
