@@ -1,35 +1,26 @@
 {
- "fetched_at": "2026-12-03T09:20:21Z",
+ "fetched_at": "2026-12-03T09:50:21Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367439830,
-   "lat": 46.16881,
-   "lon": -123.9139,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-03 09:21:11.140208197 +0000 UTC"
-  },
-  {
    "mmsi": 367762190,
-   "lat": 46.27032,
-   "lon": -123.9472,
+   "lat": 46.27034,
+   "lon": -123.94719,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-03 09:21:06.811477222 +0000 UTC"
+   "updated": "2026-12-03 09:51:06.795987823 +0000 UTC"
   },
   {
-   "mmsi": 368063210,
-   "name": "AKVAVIT",
-   "lat": 46.18732,
-   "lon": -123.86454,
+   "mmsi": 367439830,
+   "name": "KELTIE",
+   "lat": 46.16883,
+   "lon": -123.91389,
    "sog_kn": 0,
-   "cog": 129.8,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-03 09:20:57.197537802 +0000 UTC"
+   "updated": "2026-12-03 09:51:08.089579845 +0000 UTC"
   }
  ]
 }
