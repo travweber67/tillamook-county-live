@@ -1,58 +1,6 @@
 {
- "fetched_at": "2026-12-03T22:50:30Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": [
-  {
-   "mmsi": 367187080,
-   "lat": 46.16905,
-   "lon": -123.91376,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-03 22:51:19.079778045 +0000 UTC"
-  },
-  {
-   "mmsi": 367762190,
-   "lat": 46.27036,
-   "lon": -123.94719,
-   "sog_kn": 0,
-   "cog": 37.2,
-   "heading": 511,
-   "updated": "2026-12-03 22:51:33.778844518 +0000 UTC"
-  },
-  {
-   "mmsi": 368505520,
-   "name": "NIP N TUCK",
-   "lat": 46.18844,
-   "lon": -123.86227,
-   "sog_kn": 0,
-   "cog": 101.6,
-   "heading": 511,
-   "updated": "2026-12-03 22:51:14.518089168 +0000 UTC"
-  },
-  {
-   "mmsi": 366979610,
-   "name": "PACIFIC DYNASTY",
-   "lat": 46.23236,
-   "lon": -124.15925,
-   "sog_kn": 5.3,
-   "cog": 132.6,
-   "heading": 103,
-   "updated": "2026-12-03 22:51:39.36072807 +0000 UTC"
-  },
-  {
-   "mmsi": 538004093,
-   "name": "PELLA",
-   "lat": 46.23167,
-   "lon": -123.73672,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US KAM",
-   "updated": "2026-12-03 22:51:38.025786633 +0000 UTC",
-   "sog_kn": 0.1,
-   "cog": 164.3,
-   "heading": 69
-  }
- ]
+ "fetched_at": "2026-12-03T23:20:31Z",
+ "status": "error",
+ "note": "AISStream collection failed: The read operation timed out",
+ "ships": []
 }
