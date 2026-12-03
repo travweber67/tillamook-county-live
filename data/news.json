@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T15:21:16Z",
+ "fetched_at": "2026-12-03T15:51:19Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -13,6 +13,15 @@
   }
  ],
  "stories": [
+  {
+   "title": "Tree-mendous Holiday Tradition at Tillamook County Pioneer Museum – 22nd Annual Festival of Trees",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/tree-mendous-holiday-tradition-at-tillamook-county-pioneer-museum-22nd-annual-festival-of-trees/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/935720635_1503500481699864_1956244675048770572_n.png-2-225x300.jpeg",
+   "date": "2026-12-02",
+   "summary": "It’s that time of year that the Tillamook County Pioneer Museum (TCPM) branches out, spruces up, and is ready for festive time that you won’t want to miss. The 22nd annual...",
+   "tier": "high"
+  },
   {
    "title": "TILLAMOOK COUNTY SHERIFF’S OFFICE: SEARCH CONTINUES FOR MISTY AALTO AND CYRUS BUCHHOLZ",
    "source": "Tillamook County Pioneer",
@@ -42,15 +51,6 @@
    "summary": "New temporary signs from Tillamook County Parks have gone up on the Barview Jetty road, on the way to the Coast Guard tower parking lot. The signs read: “Caution — King Tide Warning, Sudden High Waves, Drowning Hazard, Keep off the Jetty.” Access to the jetty is prohibited except for Emergency Services, Commercial Fishermen, the U.S. Coast Guard, and Tillamook County Parks. King tides bring the highest water of the year to Tillamook Bay, and waves can break over the jetty without warning. Watch the surf from high ground, and stay off the jetty.",
    "img_origin": "licensed",
    "img_credit": "Photo of the Tillamook Bay jetties at Barview by M.O. Stevens via Wikimedia Commons, CC BY-SA 3.0 (licensed photo, Tillamook County Live original, 2026-12-01).",
-   "tier": "high"
-  },
-  {
-   "title": "Search continues for Misty Aalto and Cyrus Buchholz",
-   "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/search-continues-for-misty-aalto-and-cyrus-buchholz/article_7dbbb7af-d7f3-545a-b4fe-66844ce73600.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/b/96/b96e9b5d-37da-5fa4-a7e8-608f16567b7a/6b0da4bcc281f.image.png?resize=300%2C219",
-   "date": "2026-11-30",
-   "summary": "Update: The Tillamook County Sheriff's Office Search and Rescue (SAR) team continues its efforts to locate Misty Aalto and Cyrus Buchholz, who remain missing in the Otis area.",
    "tier": "high"
   },
   {
@@ -142,6 +142,15 @@
    "tier": "high"
   },
   {
+   "title": "HOLIDAY ART MARKET AT OLD WHEELER HOTEL DEC. 4, 5 & 6 – SANTA VISITS SUN. DEC. 6",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/holiday-art-market-at-old-wheeler-hotel-dec-4-5-6-santa-visits-sun-dec-6/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/OWHHolidayMarket12.26.jpg",
+   "date": "2026-12-03",
+   "summary": "We hope you will join us this weekend for our annual Artisan Market and Santa visit – Friday December 4, Saturday December 5th and Sunday December 6th. There will be unique...",
+   "tier": "useful"
+  },
+  {
    "title": "OREGON DEPT. OF FISH & WILDLIFE: Recreational crab fishery closed from Cape Lookout to Tahkenitch Creek",
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/oregon-dept-of-fish-wildlife-recreational-crab-fishery-closed-from-cape-lookout-to-tahkenitch-creek/",
@@ -151,31 +160,22 @@
    "tier": "useful"
   },
   {
-   "title": "C-Line Road closed within a Tillamook State Forest timber sale",
-   "source": "Salmonberry Magazine",
-   "url": "https://www.salmonberrytrail.com/c-line-road-closed-within-a-tillamook-state-forest-timber-sale/",
-   "img": "https://storage.ghost.io/c/65/10/65101974-f4c8-4f52-a984-a571db8c259b/content/images/2026/12/closure-39-map.png",
-   "date": "2026-12-01",
-   "summary": "C-Line Road is closed within the Upper Bound timber sale for about one to two months, according to the Oregon Department of Forestry.",
-   "tier": "useful"
-  },
-  {
-   "title": "Major TSD bond projects underway",
-   "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/major-tsd-bond-projects-underway/article_77c20b65-653c-411a-9f64-6a018404fb7e.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/9/8e/98e0570f-687e-405a-8e00-a5687d5510d4/6b05a8561ec61.image.jpg?resize=300%2C225",
-   "date": "2026-11-30",
-   "summary": "Following the completion of several smaller projects this summer, work has begun on a new fieldhouse at Tillamook High School and new gymnasiums at East Elementary School and Tillamook Junior",
-   "tier": "useful"
-  },
-  {
-   "title": "WHITE CLOVER GRANGE ANNUAL HOLIDAY BAZAAR DEC. 5TH",
+   "title": "St. Joseph Catholic Church Christmas Bazaar Sat. Dec. 5 in Cloverdale",
    "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/white-clover-grange-annual-holiday-bazaar-dec-5th/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/grange-holiday-2026-revised.png",
-   "date": "2026-11-29",
-   "summary": "Join us on Saturday December 5th from 11am-3pm for the annual White Clover Grange Holiday Bazaar This traditional and ever popular event will feature a variety of homemade sweet treats, craft...",
+   "url": "https://www.tillamookcountypioneer.net/st-joseph-catholic-church-christmas-bazaar-sat-dec-5-in-cloverdale/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/20261113_124544-scaled.jpg",
+   "date": "2026-12-02",
+   "summary": "Back for its 67th year, the St. Joseph Catholic Church Old Fashioned Christmas Bazaar in Cloverdale is this Saturday, December 5 from 9 am to 3 pm. To raise funds for...",
    "tier": "useful"
+  },
+  {
+   "title": "Rockaway Beach 2026 Tree Lighting – Doing the Holidays Right in Rockaway Beach – Videos & Photos",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/rockaway-beach-2026-tree-lighting-doing-the-holidays-right-in-rockaway-beach-videos-photos/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/untitled-4565-200x300.jpg",
+   "date": "2026-12-03",
+   "summary": "EDITOR’S NOTE: SHE’S BACK!! It’s a delight to have Robin Swain back on scene with live videos of Rockaway Beach events. And everyone was thrilled to have her back. Be sure...",
+   "tier": "routine"
   },
   {
    "title": "Oregon State University app measures slash piles with an iPhone or iPad",
@@ -196,21 +196,21 @@
    "tier": "routine"
   },
   {
-   "title": "This Giving Tuesday, Please Donate to United Paws",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/this-giving-tuesday-please-donate-to-united-paws/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/IMG_6425.png",
-   "date": "2026-12-01",
-   "summary": "Giving Tuesday is upon us! Please consider making a donation of time or money (or both!) to a local nonprofit that alleviates animal suffering in our small community. At United Paws,...",
+   "title": "Fraudulent investment websites shutdown in multi-state enforcement",
+   "source": "Headlight Herald",
+   "url": "https://www.tillamookheadlightherald.com/news/fraudulent-investment-websites-shutdown-in-multi-state-enforcement/article_e3997a32-e10a-5c5f-86d1-b3221ff67e7c.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/a/9e/a9e4ea0c-ce58-5c14-8103-b7602788da95/6b10c7512ba75.image.png?resize=300%2C217",
+   "date": "2026-12-02",
+   "summary": "Regulators have successfully shut down 30 fraudulent investment websites to protect investors as part of an aggressive enforcement effort to combat sophisticated online investment scams, according to the Oregon Division of Financial Regulation (DFR).",
    "tier": "routine"
   },
   {
-   "title": "TILLAMOOK COUNTY SHERIFF’S OFFICE: UPDATE MISSING PERSONS SEARCH – Search Continues for Two Missing Individuals in Otis Area",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/tillamook-county-sheriffs-office-update-missing-persons-search-search-continues-for-two-missing-individuals-in-otis-area/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/TCSOMissingPersonsMistyCyrusSecCamera11.26.jpg",
-   "date": "2026-11-29",
-   "summary": "The Tillamook County Sheriff’s Office continues its investigation into the disappearance of two individuals, Misty Aalto, 49, and Cyrus Buchholz, 50, in the Savage Road area of Otis, Oregon. Aalto and...",
+   "title": "Statewide study on utility wildfire accountability and customer affordability",
+   "source": "Headlight Herald",
+   "url": "https://www.tillamookheadlightherald.com/news/statewide-study-on-utility-wildfire-accountability-and-customer-affordability/article_b63223e7-1c77-5d07-9617-891cf6b07f05.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/8/a7/8a7dcc83-1f20-50c9-a083-f279ee25030f/6b1055a263f72.image.png?resize=300%2C343",
+   "date": "2026-12-02",
+   "summary": "The Oregon Public Utility Commission (PUC) has released a statewide study outlining how Oregon can protect both utility customer affordability and community safety.",
    "tier": "routine"
   }
  ]
