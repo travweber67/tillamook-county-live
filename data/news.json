@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-02T23:56:05Z",
+ "fetched_at": "2026-12-03T00:26:16Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -9,7 +9,7 @@
   {
    "name": "Second-chance pictures (agent pass)",
    "status": "ok",
-   "note": "11 stories from data/news-extra.json merged: real local stories that had no source photo, given a sourced openly-licensed photo or a generated generic subject image by the agent pass (Travis, 2026-11-21). Each carries img_origin / img_credit in its record."
+   "note": "9 stories from data/news-extra.json merged: real local stories that had no source photo, given a sourced openly-licensed photo or a generated generic subject image by the agent pass (Travis, 2026-11-21). Each carries img_origin / img_credit in its record."
   }
  ],
  "stories": [
@@ -18,7 +18,7 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/tillamook-county-sheriffs-office-search-continues-for-misty-aalto-and-cyrus-buchholz/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/TCSOTruckSalmonRiver11.30-1200x658.jpg",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "summary": "The Tillamook County Sheriff’s Office Search and Rescue (SAR) team continues its efforts to locate Misty Aalto and Cyrus Buchholz, who remain missing in the Otis area. TCSO Search and Rescue...",
    "tier": "high"
   },
@@ -131,33 +131,11 @@
    "tier": "high"
   },
   {
-   "title": "Wheeler wants your mural — on two shipping containers in Upper Park",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/wheeler-mural-project-call-for-design-entries-by-1-8-27/",
-   "img": "img/news/mural-wall.jpg",
-   "date": "2026-11-22",
-   "summary": "The City of Wheeler is calling for design entries to paint murals on two conex shipping containers in Upper Park. Wheeler residents are encouraged to apply, but the call is open to anyone interested — entries are due by January 8, 2027.",
-   "img_origin": "licensed",
-   "img_credit": "Photo of a colorful small-town history mural on a general store wall in Trinidad, Texas, by Carol M. Highsmith via Wikimedia Commons, public domain (licensed photo, News Scout batch 2, 2026-11-23).",
-   "tier": "high"
-  },
-  {
-   "title": "Renovation begins at the old Kimmel True Value — a restaurant and studios are coming to First and Ivy",
-   "source": "Tillamook Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/renovation-begins-at-ex-kimmel-true-value/article_1b18dde2-66f5-4c7d-bc73-cc5c848e0446.html",
-   "img": "img/news/kimmel-renovation.jpg",
-   "date": "2026-11-22",
-   "summary": "Work has begun to convert the building that formerly housed Kimmel True Value, at the corner of First Street and Ivy Avenue in downtown Tillamook, into a mixed-use space featuring a restaurant and studios — a long-empty hardware store starting its second life in the middle of town.",
-   "img_origin": "source",
-   "img_credit": "Photo: Sam Wilson via Wikimedia Commons, CC BY-SA 2.0",
-   "tier": "high"
-  },
-  {
    "title": "OREGON DEPT. OF FISH & WILDLIFE: Recreational crab fishery closed from Cape Lookout to Tahkenitch Creek",
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/oregon-dept-of-fish-wildlife-recreational-crab-fishery-closed-from-cape-lookout-to-tahkenitch-creek/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2025/12/DungessCrabUpdateLocalOcean11.25-e1766257797710.jpg",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "summary": "(SALEM, OR) – Recreational crabbing is now closed in the ocean and bays from Cape Lookout to Tahkenitch Creek (just north of Reedsport), the Oregon Department of Agriculture and the Oregon...",
    "tier": "useful"
   },
@@ -166,7 +144,7 @@
    "source": "Salmonberry Magazine",
    "url": "https://www.salmonberrytrail.com/c-line-road-closed-within-a-tillamook-state-forest-timber-sale/",
    "img": "https://storage.ghost.io/c/65/10/65101974-f4c8-4f52-a984-a571db8c259b/content/images/2026/12/closure-39-map.png",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "summary": "C-Line Road is closed within the Upper Bound timber sale for about one to two months, according to the Oregon Department of Forestry.",
    "tier": "useful"
   },
@@ -193,7 +171,7 @@
    "source": "Salmonberry Magazine",
    "url": "https://www.salmonberrytrail.com/oregon-state-university-app-measures-slash-piles-with-an-iphone-or-ipad/",
    "img": "https://storage.ghost.io/c/65/10/65101974-f4c8-4f52-a984-a571db8c259b/content/images/2026/12/slashscan-slash-pile-forest-service.jpg",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "summary": "SlashScan, an app built by researchers at Oregon State University and the U.S. Forest Service, measures the volume of a slash pile while a forester walks around it holding an iPhone or iPad.",
    "tier": "routine"
   },
@@ -202,7 +180,7 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/tillamook-family-counseling-center-supporting-mental-health-through-individualized-medication-management-at-tfcc/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/Lauren-Wilks-Headshot-225x300.jpg",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "summary": "Mental health treatment looks different for everyone. For some people, psychiatric medication can help manage symptoms, improve daily functioning, and make it possible to engage more fully in life. At Tillamook...",
    "tier": "routine"
   },
@@ -211,7 +189,7 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/this-giving-tuesday-please-donate-to-united-paws/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/11/IMG_6425.png",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "summary": "Giving Tuesday is upon us! Please consider making a donation of time or money (or both!) to a local nonprofit that alleviates animal suffering in our small community. At United Paws,...",
    "tier": "routine"
   },
