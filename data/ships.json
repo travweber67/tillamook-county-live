@@ -1,56 +1,94 @@
 {
- "fetched_at": "2026-12-03T02:25:02Z",
+ "fetched_at": "2026-12-03T02:55:02Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367397450,
+   "mmsi": 367197230,
+   "lat": 46.1693,
+   "lon": -123.91361,
+   "sog_kn": 0,
+   "cog": 21.9,
+   "heading": 511,
+   "updated": "2026-12-03 02:56:08.004321094 +0000 UTC"
+  },
+  {
+   "mmsi": 367617080,
+   "lat": 46.16949,
+   "lon": -123.91357,
+   "sog_kn": 0,
+   "cog": 170.8,
+   "heading": 511,
+   "updated": "2026-12-03 02:55:56.732186761 +0000 UTC"
+  },
+  {
+   "mmsi": 366979360,
+   "name": "ARTHUR FOSS",
+   "lat": 46.20059,
+   "lon": -123.7584,
+   "type_code": 31,
+   "type": "Towing",
+   "destination": "SEATTLE",
+   "updated": "2026-12-03 02:56:15.819375768 +0000 UTC"
+  },
+  {
+   "mmsi": 441824000,
+   "name": "CK ANGIE",
+   "lat": 46.23806,
+   "lon": -123.72858,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "USA_KALAMA",
+   "updated": "2026-12-03 02:56:13.746670873 +0000 UTC"
+  },
+  {
+   "mmsi": 311000304,
+   "name": "EVER GRACE",
+   "lat": 46.21809,
+   "lon": -123.77686,
+   "sog_kn": 0.5,
+   "cog": 46.9,
+   "heading": 243,
+   "updated": "2026-12-03 02:56:26.346881217 +0000 UTC"
+  },
+  {
+   "mmsi": 368017810,
+   "name": "FV CHARLEY",
    "lat": 46.16721,
-   "lon": -123.91719,
+   "lon": -123.91832,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-03 02:26:13.812856603 +0000 UTC"
+   "updated": "2026-12-03 02:56:13.398979647 +0000 UTC"
   },
   {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.25539,
-   "lon": -123.99008,
-   "sog_kn": 1.9,
-   "cog": 344.4,
-   "heading": 251,
-   "updated": "2026-12-03 02:26:16.792853415 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25708,
-   "lon": -123.98295,
-   "sog_kn": 0.6,
-   "cog": 232.1,
-   "heading": 280,
-   "updated": "2026-12-03 02:26:03.141937276 +0000 UTC"
-  },
-  {
-   "mmsi": 563253800,
-   "name": "ORIENT POINT",
-   "lat": 46.20775,
-   "lon": -123.80479,
+   "mmsi": 367516350,
+   "name": "MISS MOLLY",
+   "lat": 46.19025,
+   "lon": -123.85677,
    "sog_kn": 0,
-   "cog": 160.3,
-   "heading": 216,
-   "updated": "2026-12-03 02:26:02.267337463 +0000 UTC"
+   "cog": 152.7,
+   "heading": 511,
+   "updated": "2026-12-03 02:56:02.844907796 +0000 UTC"
   },
   {
-   "mmsi": 367161930,
-   "name": "PACIFIC CONQUEST",
-   "lat": 46.16897,
-   "lon": -123.91387,
-   "sog_kn": 0.2,
-   "cog": 305.7,
-   "heading": 511,
-   "updated": "2026-12-03 02:26:07.862967215 +0000 UTC"
+   "mmsi": 338458681,
+   "name": "OMEGA 3",
+   "lat": 46.30468,
+   "lon": -124.03694,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 71,
+   "updated": "2026-12-03 02:56:24.714964313 +0000 UTC"
+  },
+  {
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 45.79523,
+   "lon": -124.21682,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-03 02:56:08.469687317 +0000 UTC"
   }
  ]
 }

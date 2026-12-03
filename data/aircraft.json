@@ -1,6 +1,37 @@
 {
- "fetched_at": "2026-12-03T02:25:02Z",
- "status": "error",
- "note": "adsb.fi returned HTTP 0.",
- "aircraft": []
+ "fetched_at": "2026-12-03T02:55:02Z",
+ "status": "ok",
+ "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
+ "aircraft": [
+  {
+   "hex": "a59cee",
+   "callsign": "N4607F",
+   "type": "T206",
+   "alt_ft": 3625,
+   "gs_kn": 118.7,
+   "track": 186.29,
+   "lat": 45.310922,
+   "lon": -123.017935
+  },
+  {
+   "hex": "a192d7",
+   "callsign": "N200JM",
+   "type": "F2TH",
+   "alt_ft": 10725,
+   "gs_kn": 339.4,
+   "track": 195.55,
+   "lat": 45.330195,
+   "lon": -122.93594
+  },
+  {
+   "hex": "a5521c",
+   "callsign": "ASA1490",
+   "type": "B739",
+   "alt_ft": 3800,
+   "gs_kn": 217.3,
+   "track": 30.1,
+   "lat": 45.650335,
+   "lon": -122.880501
+  }
+ ]
 }
