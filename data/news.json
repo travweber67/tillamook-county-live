@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T03:25:49Z",
+ "fetched_at": "2026-12-03T03:51:05Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -9,7 +9,7 @@
   {
    "name": "Second-chance pictures (agent pass)",
    "status": "ok",
-   "note": "9 stories from data/news-extra.json merged: real local stories that had no source photo, given a sourced openly-licensed photo or a generated generic subject image by the agent pass (Travis, 2026-11-21). Each carries img_origin / img_credit in its record."
+   "note": "10 stories from data/news-extra.json merged: real local stories that had no source photo, given a sourced openly-licensed photo or a generated generic subject image by the agent pass (Travis, 2026-11-21). Each carries img_origin / img_credit in its record."
   }
  ],
  "stories": [
@@ -20,6 +20,17 @@
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/TCSOTruckSalmonRiver11.30-1200x658.jpg",
    "date": "2026-12-03",
    "summary": "The Tillamook County Sheriff’s Office Search and Rescue (SAR) team continues its efforts to locate Misty Aalto and Cyrus Buchholz, who remain missing in the Otis area. TCSO Search and Rescue...",
+   "tier": "high"
+  },
+  {
+   "title": "Crabbing Closed in Nestucca Bay; Netarts and Tillamook Bays Still Open",
+   "source": "Tillamook County Live",
+   "url": "https://myodfw.com/recreation-report/crabbing-clamming-report/marine-zone",
+   "img": "img/news/crab-closure.jpg",
+   "date": "2026-12-02",
+   "summary": "Recreational crabbing is closed in Nestucca Bay, and in all ocean and bay waters from Cape Lookout south to Tahkenitch Creek, after Dungeness crab samples came back with domoic acid above the safety threshold, the Oregon Department of Agriculture and the Oregon Department of Fish and Wildlife announced Wednesday. Crabbing stays open from the Washington border to Cape Lookout, which includes Tillamook Bay and Netarts Bay. Cooking does not remove the toxin, and reopening an area takes two consecutive tests below the safety limit. Before harvesting any shellfish, call the Shellfish Safety Hotline at 1-800-448-2474 or check the ODA recreational shellfish biotoxin closures page for the latest status.",
+   "img_origin": "licensed",
+   "img_credit": "Photo of a Dungeness crab by Dan Boone via Wikimedia Commons, public domain (Tillamook County Live, 2026-12-02).",
    "tier": "high"
   },
   {
