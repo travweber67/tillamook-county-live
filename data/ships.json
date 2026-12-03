@@ -1,6 +1,106 @@
 {
- "fetched_at": "2026-12-03T05:20:18Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-03T05:50:18Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 367788590,
+   "lat": 46.18863,
+   "lon": -123.85525,
+   "sog_kn": 0,
+   "cog": 197,
+   "heading": 511,
+   "updated": "2026-12-03 05:50:59.649455455 +0000 UTC"
+  },
+  {
+   "mmsi": 366999934,
+   "name": "47241",
+   "lat": 46.28137,
+   "lon": -124.04671,
+   "sog_kn": 0,
+   "cog": 308.7,
+   "heading": 511,
+   "updated": "2026-12-03 05:50:42.484596362 +0000 UTC"
+  },
+  {
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.23262,
+   "lon": -123.98155,
+   "sog_kn": 9.2,
+   "cog": 312,
+   "heading": 315,
+   "updated": "2026-12-03 05:51:03.227863229 +0000 UTC"
+  },
+  {
+   "mmsi": 538006893,
+   "name": "CHEM STELLAR",
+   "lat": 46.19871,
+   "lon": -123.83206,
+   "sog_kn": 0.3,
+   "cog": 63.2,
+   "heading": 84,
+   "updated": "2026-12-03 05:51:02.883922218 +0000 UTC"
+  },
+  {
+   "mmsi": 366999936,
+   "name": "MLB 47283",
+   "lat": 46.28158,
+   "lon": -124.04678,
+   "sog_kn": 0,
+   "cog": 222.8,
+   "heading": 511,
+   "updated": "2026-12-03 05:50:39.8139672 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19996,
+   "lon": -123.76046,
+   "sog_kn": 0,
+   "cog": 350.2,
+   "heading": 511,
+   "updated": "2026-12-03 05:50:41.86522489 +0000 UTC"
+  },
+  {
+   "mmsi": 366608000,
+   "name": "SEAWARD EXPLORER",
+   "lat": 46.18807,
+   "lon": -123.85908,
+   "sog_kn": 0,
+   "cog": 230.3,
+   "heading": 131,
+   "updated": "2026-12-03 05:50:40.321825651 +0000 UTC"
+  },
+  {
+   "mmsi": 366970430,
+   "name": "TRIUMPH II",
+   "lat": 46.1897,
+   "lon": -123.85401,
+   "sog_kn": 0,
+   "cog": 55,
+   "heading": 511,
+   "updated": "2026-12-03 05:51:17.683930704 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18813,
+   "lon": -123.86175,
+   "sog_kn": 0,
+   "cog": 271.9,
+   "heading": 307,
+   "updated": "2026-12-03 05:50:59.135374062 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16847,
+   "lon": -123.91406,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-03 05:51:17.839733648 +0000 UTC"
+  }
+ ]
 }
