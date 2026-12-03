@@ -1,6 +1,86 @@
 {
- "fetched_at": "2026-12-03T15:50:26Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-03T16:20:27Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 367762190,
+   "lat": 46.27034,
+   "lon": -123.94719,
+   "sog_kn": 0,
+   "cog": 37.2,
+   "heading": 511,
+   "updated": "2026-12-03 16:21:33.095362459 +0000 UTC"
+  },
+  {
+   "mmsi": 366979360,
+   "name": "ARTHUR FOSS",
+   "lat": 46.20061,
+   "lon": -123.7584,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 75,
+   "updated": "2026-12-03 16:21:28.032492715 +0000 UTC"
+  },
+  {
+   "mmsi": 305908000,
+   "name": "BBC RUBY",
+   "lat": 46.33374,
+   "lon": -124.38266,
+   "sog_kn": 14.2,
+   "cog": 328.9,
+   "heading": 329,
+   "updated": "2026-12-03 16:21:30.109098382 +0000 UTC"
+  },
+  {
+   "mmsi": 366999922,
+   "name": "CG47284",
+   "lat": 46.28131,
+   "lon": -124.04675,
+   "sog_kn": 0,
+   "cog": 305,
+   "heading": 511,
+   "updated": "2026-12-03 16:21:25.950440717 +0000 UTC"
+  },
+  {
+   "mmsi": 367384460,
+   "name": "MAVERICK",
+   "lat": 46.16708,
+   "lon": -123.91811,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-03 16:21:35.206771902 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25743,
+   "lon": -123.98327,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "XX XXX>?? ???",
+   "updated": "2026-12-03 16:21:33.663774196 +0000 UTC"
+  },
+  {
+   "mmsi": 367309370,
+   "name": "PACIFIC EAGLE",
+   "lat": 46.19168,
+   "lon": -123.92495,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 286,
+   "updated": "2026-12-03 16:21:30.110017055 +0000 UTC"
+  },
+  {
+   "mmsi": 538004093,
+   "name": "PELLA",
+   "lat": 46.23224,
+   "lon": -123.72966,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US KAM",
+   "updated": "2026-12-03 16:21:32.13963359 +0000 UTC"
+  }
+ ]
 }
