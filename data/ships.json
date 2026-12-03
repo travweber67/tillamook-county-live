@@ -1,75 +1,55 @@
 {
- "fetched_at": "2026-12-03T19:20:28Z",
+ "fetched_at": "2026-12-03T19:50:28Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367648110,
-   "lat": 46.30462,
-   "lon": -124.04256,
-   "sog_kn": 0,
-   "cog": 27.9,
+   "mmsi": 367516350,
+   "lat": 46.21683,
+   "lon": -123.78489,
+   "sog_kn": 15.4,
+   "cog": 65.1,
    "heading": 511,
-   "updated": "2026-12-03 19:21:05.418344815 +0000 UTC"
+   "updated": "2026-12-03 19:51:21.657185047 +0000 UTC"
   },
   {
-   "mmsi": 538006893,
-   "name": "CHEM STELLAR",
-   "lat": 46.19894,
-   "lon": -123.83023,
-   "sog_kn": 0.1,
-   "cog": 349.4,
-   "heading": 90,
-   "updated": "2026-12-03 19:21:03.35239774 +0000 UTC"
+   "mmsi": 367762190,
+   "lat": 46.27034,
+   "lon": -123.94716,
+   "sog_kn": 0,
+   "cog": 37.2,
+   "heading": 511,
+   "updated": "2026-12-03 19:51:32.932104844 +0000 UTC"
   },
   {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.20532,
-   "lon": -124.14265,
-   "sog_kn": 2.2,
-   "cog": 28.5,
-   "heading": 100,
-   "updated": "2026-12-03 19:21:03.994063324 +0000 UTC"
+   "mmsi": 366999466,
+   "name": "CG47240",
+   "lat": 46.28127,
+   "lon": -124.04681,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "destination": "YB",
+   "updated": "2026-12-03 19:51:24.491443702 +0000 UTC"
   },
   {
-   "mmsi": 367384460,
-   "name": "MAVERICK",
-   "lat": 46.16708,
-   "lon": -123.9181,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-03 19:21:37.709750078 +0000 UTC"
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25725,
+   "lon": -123.98365,
+   "sog_kn": 0.3,
+   "cog": 202.9,
+   "heading": 129,
+   "updated": "2026-12-03 19:51:23.298283721 +0000 UTC"
   },
   {
-   "mmsi": 538004093,
-   "name": "PELLA",
-   "lat": 46.23224,
-   "lon": -123.73672,
+   "mmsi": 311000847,
+   "name": "ORMOS",
+   "lat": 46.17254,
+   "lon": -124.19322,
    "type_code": 70,
    "type": "Cargo ship",
-   "destination": "US KAM",
-   "updated": "2026-12-03 19:21:31.526155805 +0000 UTC"
-  },
-  {
-   "mmsi": 368010320,
-   "name": "RICHARD O",
-   "lat": 46.22147,
-   "lon": -123.7538,
-   "type_code": 31,
-   "type": "Towing",
-   "destination": "PORTLAND OR ASHGROVE",
-   "updated": "2026-12-03 19:21:06.733909837 +0000 UTC"
-  },
-  {
-   "mmsi": 366608000,
-   "name": "SEAWARD EXPLORER",
-   "lat": 46.18809,
-   "lon": -123.85908,
-   "type_code": 0,
-   "type": "Vessel",
-   "destination": "ASTORIA,0R",
-   "updated": "2026-12-03 19:21:03.319152185 +0000 UTC"
+   "destination": "CNTXG=>USAST",
+   "updated": "2026-12-03 19:51:12.822640055 +0000 UTC"
   }
  ]
 }
