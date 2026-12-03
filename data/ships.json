@@ -1,6 +1,56 @@
 {
- "fetched_at": "2026-12-03T01:55:01Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-03T02:25:02Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 367397450,
+   "lat": 46.16721,
+   "lon": -123.91719,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-03 02:26:13.812856603 +0000 UTC"
+  },
+  {
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.25539,
+   "lon": -123.99008,
+   "sog_kn": 1.9,
+   "cog": 344.4,
+   "heading": 251,
+   "updated": "2026-12-03 02:26:16.792853415 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25708,
+   "lon": -123.98295,
+   "sog_kn": 0.6,
+   "cog": 232.1,
+   "heading": 280,
+   "updated": "2026-12-03 02:26:03.141937276 +0000 UTC"
+  },
+  {
+   "mmsi": 563253800,
+   "name": "ORIENT POINT",
+   "lat": 46.20775,
+   "lon": -123.80479,
+   "sog_kn": 0,
+   "cog": 160.3,
+   "heading": 216,
+   "updated": "2026-12-03 02:26:02.267337463 +0000 UTC"
+  },
+  {
+   "mmsi": 367161930,
+   "name": "PACIFIC CONQUEST",
+   "lat": 46.16897,
+   "lon": -123.91387,
+   "sog_kn": 0.2,
+   "cog": 305.7,
+   "heading": 511,
+   "updated": "2026-12-03 02:26:07.862967215 +0000 UTC"
+  }
+ ]
 }
