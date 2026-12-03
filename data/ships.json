@@ -1,54 +1,6 @@
 {
- "fetched_at": "2026-12-03T21:50:29Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": [
-  {
-   "mmsi": 367098090,
-   "lat": 46.16721,
-   "lon": -123.91662,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-03 21:51:09.795224382 +0000 UTC"
-  },
-  {
-   "mmsi": 367439830,
-   "lat": 46.16882,
-   "lon": -123.91389,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-03 21:51:08.222788778 +0000 UTC"
-  },
-  {
-   "mmsi": 367648110,
-   "lat": 46.30461,
-   "lon": -124.04254,
-   "sog_kn": 0,
-   "cog": 41.7,
-   "heading": 511,
-   "updated": "2026-12-03 21:51:05.646706642 +0000 UTC"
-  },
-  {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 46.19212,
-   "lon": -123.838,
-   "sog_kn": 0,
-   "cog": 309.7,
-   "heading": 105,
-   "updated": "2026-12-03 21:51:13.497436303 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18813,
-   "lon": -123.86172,
-   "sog_kn": 0,
-   "cog": 275,
-   "heading": 306,
-   "updated": "2026-12-03 21:51:29.198903438 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-03T22:20:30Z",
+ "status": "error",
+ "note": "AISStream collection failed: The read operation timed out",
+ "ships": []
 }
