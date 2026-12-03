@@ -1,86 +1,54 @@
 {
- "fetched_at": "2026-12-03T16:20:27Z",
+ "fetched_at": "2026-12-03T16:50:27Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367762190,
-   "lat": 46.27034,
-   "lon": -123.94719,
+   "mmsi": 367084780,
+   "lat": 46.18684,
+   "lon": -123.86378,
    "sog_kn": 0,
-   "cog": 37.2,
+   "cog": 76.6,
    "heading": 511,
-   "updated": "2026-12-03 16:21:33.095362459 +0000 UTC"
+   "updated": "2026-12-03 16:51:59.514074841 +0000 UTC"
   },
   {
-   "mmsi": 366979360,
-   "name": "ARTHUR FOSS",
-   "lat": 46.20061,
-   "lon": -123.7584,
+   "mmsi": 368343780,
+   "lat": 46.1681,
+   "lon": -123.91916,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 75,
-   "updated": "2026-12-03 16:21:28.032492715 +0000 UTC"
+   "heading": 79,
+   "updated": "2026-12-03 16:51:41.092787244 +0000 UTC"
   },
   {
-   "mmsi": 305908000,
-   "name": "BBC RUBY",
-   "lat": 46.33374,
-   "lon": -124.38266,
-   "sog_kn": 14.2,
-   "cog": 328.9,
-   "heading": 329,
-   "updated": "2026-12-03 16:21:30.109098382 +0000 UTC"
-  },
-  {
-   "mmsi": 366999922,
-   "name": "CG47284",
-   "lat": 46.28131,
-   "lon": -124.04675,
-   "sog_kn": 0,
-   "cog": 305,
-   "heading": 511,
-   "updated": "2026-12-03 16:21:25.950440717 +0000 UTC"
-  },
-  {
-   "mmsi": 367384460,
-   "name": "MAVERICK",
-   "lat": 46.16708,
-   "lon": -123.91811,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-03 16:21:35.206771902 +0000 UTC"
+   "mmsi": 369970121,
+   "name": "ELTON",
+   "lat": 46.19389,
+   "lon": -123.88416,
+   "sog_kn": 13.8,
+   "cog": 265.6,
+   "heading": 264,
+   "updated": "2026-12-03 16:51:34.20241584 +0000 UTC"
   },
   {
    "mmsi": 368486640,
    "name": "OCEAN JOY",
-   "lat": 46.25743,
-   "lon": -123.98327,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "XX XXX>?? ???",
-   "updated": "2026-12-03 16:21:33.663774196 +0000 UTC"
-  },
-  {
-   "mmsi": 367309370,
-   "name": "PACIFIC EAGLE",
-   "lat": 46.19168,
-   "lon": -123.92495,
+   "lat": 46.25726,
+   "lon": -123.9836,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 286,
-   "updated": "2026-12-03 16:21:30.110017055 +0000 UTC"
+   "cog": 254.4,
+   "heading": 152,
+   "updated": "2026-12-03 16:51:50.257712457 +0000 UTC"
   },
   {
-   "mmsi": 538004093,
-   "name": "PELLA",
-   "lat": 46.23224,
-   "lon": -123.72966,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US KAM",
-   "updated": "2026-12-03 16:21:32.13963359 +0000 UTC"
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16847,
+   "lon": -123.91407,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-03 16:51:52.685655708 +0000 UTC"
   }
  ]
 }
