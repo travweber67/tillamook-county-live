@@ -7225,6 +7225,12 @@ initAir();
    static chrome never does. No feed, no key, no library. */
 const LANG_KEY = 'tcl-lang-v1';
 const LANG_ES = {
+  supcap: 'Twin Rocks, Rockaway Beach',
+  suptitle: 'Impulsado por lectores como tú',
+  supline: 'Tillamook County Live es gratis para todos: los eventos del condado, las mareas y el estado de las carreteras, y las noticias locales, sin muro de pago. Si te resulta útil, aporta unos dólares para que siga funcionando.',
+  suphook: 'Hazte Colaborador Mensual desde <strong>$1/mes</strong>: se renueva automáticamente, cancela cuando quieras.',
+  supbtn: 'Apoya a Tillamook County Live &rarr;',
+  supfine: 'Tillamook County Live lo gestiona Nomad Development Group, una empresa con fines de lucro, no una organización benéfica. Tu apoyo ayuda a que el sitio siga gratis para todos, y no es deducible de impuestos.',
   __title: 'Tillamook County Live — Carreteras, ríos, mareas y clima para el condado de Tillamook, Oregón',
   tabtoday: 'Hoy',
   helpview: 'Ayuda comunitaria',
