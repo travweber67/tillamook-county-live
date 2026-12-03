@@ -1,6 +1,56 @@
 {
- "fetched_at": "2026-12-03T07:20:20Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-03T07:50:20Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 367648110,
+   "lat": 46.30463,
+   "lon": -124.04257,
+   "sog_kn": 0,
+   "cog": 318.5,
+   "heading": 511,
+   "updated": "2026-12-03 07:51:07.83802739 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16559,
+   "lon": -123.92195,
+   "sog_kn": 0,
+   "cog": 172.7,
+   "heading": 511,
+   "updated": "2026-12-03 07:50:52.800353716 +0000 UTC"
+  },
+  {
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 46.19629,
+   "lon": -123.92721,
+   "sog_kn": 5.3,
+   "cog": 108.3,
+   "heading": 111,
+   "updated": "2026-12-03 07:50:44.34878412 +0000 UTC"
+  },
+  {
+   "mmsi": 338160835,
+   "name": "PACIFIC ROAMER",
+   "lat": 46.16717,
+   "lon": -123.91804,
+   "sog_kn": 0.2,
+   "cog": 94.2,
+   "heading": 511,
+   "updated": "2026-12-03 07:51:08.724887837 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18812,
+   "lon": -123.86173,
+   "sog_kn": 0,
+   "cog": 305.2,
+   "heading": 307,
+   "updated": "2026-12-03 07:50:49.210098155 +0000 UTC"
+  }
+ ]
 }
