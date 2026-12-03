@@ -1,6 +1,47 @@
 {
- "fetched_at": "2026-12-03T18:20:27Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-03T18:50:28Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 269736000,
+   "name": "BLUE PETER",
+   "lat": 46.18846,
+   "lon": -123.73194,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-03 18:51:32.410379011 +0000 UTC"
+  },
+  {
+   "mmsi": 368288370,
+   "name": "LEGENDZ",
+   "lat": 46.30621,
+   "lon": -124.04439,
+   "sog_kn": 0.9,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-03 18:51:16.614286437 +0000 UTC"
+  },
+  {
+   "mmsi": 538004093,
+   "name": "PELLA",
+   "lat": 46.23246,
+   "lon": -123.73664,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US KAM",
+   "updated": "2026-12-03 18:51:32.070897312 +0000 UTC"
+  },
+  {
+   "mmsi": 249190000,
+   "name": "SALINE",
+   "lat": 46.2125,
+   "lon": -123.79212,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "PORTLAND OREGON USA",
+   "updated": "2026-12-03 18:51:36.738277374 +0000 UTC"
+  }
+ ]
 }
