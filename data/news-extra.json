@@ -1,6 +1,17 @@
 {
  "stories": [
   {
+   "date": "2026-12-02",
+   "img": "img/news/crab-closure.jpg",
+   "img_credit": "Photo of a Dungeness crab by Dan Boone via Wikimedia Commons, public domain (Tillamook County Live, 2026-12-02).",
+   "img_origin": "licensed",
+   "source": "Tillamook County Live",
+   "summary": "Recreational crabbing is closed in Nestucca Bay, and in all ocean and bay waters from Cape Lookout south to Tahkenitch Creek, after Dungeness crab samples came back with domoic acid above the safety threshold, the Oregon Department of Agriculture and the Oregon Department of Fish and Wildlife announced Wednesday. Crabbing stays open from the Washington border to Cape Lookout, which includes Tillamook Bay and Netarts Bay. Cooking does not remove the toxin, and reopening an area takes two consecutive tests below the safety limit. Before harvesting any shellfish, call the Shellfish Safety Hotline at 1-800-448-2474 or check the ODA recreational shellfish biotoxin closures page for the latest status.",
+   "tier": "high",
+   "title": "Crabbing Closed in Nestucca Bay; Netarts and Tillamook Bays Still Open",
+   "url": "https://myodfw.com/recreation-report/crabbing-clamming-report/marine-zone"
+  },
+  {
    "date": "2026-12-01",
    "img": "img/news/barview-jetty.jpg",
    "img_credit": "Photo of the Tillamook Bay jetties at Barview by M.O. Stevens via Wikimedia Commons, CC BY-SA 3.0 (licensed photo, Tillamook County Live original, 2026-12-01).",
@@ -276,5 +287,5 @@
    "url": "https://www.tillamookcountypioneer.net/all-hail-queen-sheba-united-paws-cat-of-the-week/"
   }
  ],
- "updated_at": "2026-12-02T03:22:42Z"
+ "updated_at": "2026-12-03T03:38:05Z"
 }

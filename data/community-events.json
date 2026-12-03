@@ -543,6 +543,29 @@
    "url": "https://www.facebook.com/events/1704264074415575/"
   },
   {
+   "date": "2026-12-03",
+   "img": "img/events/ev-juliet-yanko.jpg",
+   "location": "Hoffman Center for the Arts, 594 Laneda Ave, Manzanita",
+   "note": "An Evening of Story & Song: Juliet Yänko celebrates her debut solo album at the Hoffman Center. The album plays in full with the stories behind the songs, accompanying imagery and a music-video premiere, plus live performances of unreleased songs. Doors at 6:00 PM, show at 7:00 PM. Tickets are $25 general admission at hoffmanarts.org.",
+   "paid": true,
+   "source": "hoffmanarts.org",
+   "time": "6:00 PM",
+   "title": "Juliet Yänko New Album Release Event",
+   "url": "https://www.hoffmanarts.org/events/p/juliet-sings-new-album-release-event-",
+   "img_credit": "Photo: Hoffman Center for the Arts (event promo photo)"
+  },
+  {
+   "date": "2026-12-03",
+   "img": "img/events/ev-library-sale.jpg",
+   "location": "Rockaway Beach Library, 120 N Coral St, Rockaway Beach",
+   "note": "The Rockaway Beach Library's holiday sale runs through Christmas: holiday items by donation and books for $1. Proceeds benefit upkeep of the library building.",
+   "source": "Facebook",
+   "time": "All day",
+   "title": "Rockaway Beach Library Holiday Sale",
+   "url": "https://facebook.com/groups/685665618118328/permalink/29962730399985128/",
+   "img_credit": "Photo: UTC Library via Wikimedia Commons, CC BY 2.0"
+  },
+  {
    "date": "2026-12-04",
    "img": "img/events/ev-storytime.jpg",
    "location": "120 N Coral St, Rockaway Beach",
@@ -735,6 +758,28 @@
    "img_credit": "Photo: Ellin Beltz via Wikimedia Commons, CC BY-SA 3.0"
   },
   {
+   "date": "2026-12-05",
+   "img": "img/events/ev-cloverdale-bazaar.jpg",
+   "location": "St. Joseph Catholic Church, 34560 Parkway Dr, Cloverdale",
+   "note": "The 67th annual Christmas bazaar at St. Joseph Catholic Church in Cloverdale, the little white church one block off Highway 101: fresh cinnamon rolls, the famous Polish dogs and kraut, home-baked goods, jams, jellies and relish, holiday decorations and a quilt raffle. All proceeds are donated to South County Tillamook charities.",
+   "source": "Facebook",
+   "time": "9:00 AM",
+   "title": "St. Joseph Cloverdale Christmas Bazaar",
+   "url": "https://facebook.com/groups/143847239569000/permalink/2146089516011419/",
+   "img_credit": "Photo: DS Pugh via Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
+   "date": "2026-12-05",
+   "img": "img/events/ev-holly-dayz.jpg",
+   "location": "Nestucca K8 School, 36925 Hwy 101 S, Cloverdale",
+   "note": "The school's holiday bazaar at Nestucca K8 in Cloverdale: holiday shopping with unique gifts and local vendors. All are welcome.",
+   "source": "Facebook",
+   "time": "9:00 AM",
+   "title": "Nestucca K8 Holly Dayz Bazaar",
+   "url": "https://facebook.com/groups/483819849022590/permalink/2451334038937818/",
+   "img_credit": "Photo: Michael Garlick via Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
    "date": "2026-12-06",
    "img": "img/events/ev-music.jpg",
    "location": "Tillamook Association for the Performing Arts (TAPA)",
@@ -775,6 +820,17 @@
    "time": "2:00 PM",
    "title": "Adult Craft and Chat at Garibaldi Library",
    "url": "https://www.facebook.com/events/1775547387088548/"
+  },
+  {
+   "date": "2026-12-08",
+   "img": "img/events/ev-line-dancing.jpg",
+   "location": "Tillamook Elks Lodge #1437, Tillamook",
+   "note": "An all-ages line dancing night at the Tillamook Elks Lodge. Beginners are welcome, and the night is open to the public.",
+   "source": "Facebook",
+   "time": "7:00 PM",
+   "title": "Line Dancing Night at the Elks",
+   "url": "https://facebook.com/groups/143847239569000/permalink/2146211765999194/",
+   "img_credit": "Photo: Richardkiwi via Wikimedia Commons, CC BY-SA 3.0"
   },
   {
    "date": "2026-12-09",
@@ -1114,6 +1170,17 @@
    "time": "7:00 PM",
    "title": "New Year's Eve Upper Room Worship Night",
    "url": "https://facebook.com/groups/143847239569000/permalink/2134446783842359/"
+  },
+  {
+   "date": "2027-04-23",
+   "img": "img/events/ev-writers-rendezvous.jpg",
+   "location": "Rockaway Beach",
+   "note": "The fifth annual Rockaway Writers Rendezvous runs April 23-24 in Rockaway Beach, with workshops, speakers, readings and open mic. Its writing and art contests are open now: writing categories are poetry, fiction, non-fiction, journalism and music lyrics, for students in grades 7-12 and for adults, with cash prizes for students and winning entries published in the 2027 anthology. Entries close March 15, 2027 at 5:00 PM - rules and entry forms at rbwriters.com. Proceeds benefit the Neah-Kah-Nie High School Scholarship Fund.",
+   "source": "rbwriters.com",
+   "time": "All day",
+   "title": "Rockaway Writers Rendezvous",
+   "url": "https://www.rbwriters.com/2027-contest-rules",
+   "img_credit": "Photo: rawpixel.com via Wikimedia Commons, CC0"
   }
  ]
 }
