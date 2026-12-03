@@ -1,26 +1,65 @@
 {
- "fetched_at": "2026-12-03T12:50:24Z",
+ "fetched_at": "2026-12-03T13:20:24Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368155260,
-   "lat": 46.27015,
-   "lon": -123.94627,
+   "mmsi": 367353590,
+   "lat": 46.16722,
+   "lon": -123.91701,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-03 12:51:29.111183473 +0000 UTC"
+   "updated": "2026-12-03 13:21:18.847185658 +0000 UTC"
   },
   {
-   "mmsi": 366979360,
-   "name": "ARTHUR FOSS",
-   "lat": 46.20057,
-   "lon": -123.75841,
-   "type_code": 31,
-   "type": "Towing",
-   "destination": "SEATTLE",
-   "updated": "2026-12-03 12:51:20.599239855 +0000 UTC"
+   "mmsi": 538006893,
+   "name": "CHEM STELLAR",
+   "lat": 46.19916,
+   "lon": -123.82811,
+   "sog_kn": 0.3,
+   "cog": 158.6,
+   "heading": 237,
+   "updated": "2026-12-03 13:21:02.883084687 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30462,
+   "lon": -124.04029,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-03 13:21:05.128067759 +0000 UTC"
+  },
+  {
+   "mmsi": 367439830,
+   "name": "KELTIE",
+   "lat": 46.16881,
+   "lon": -123.91389,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-03 13:21:09.193179291 +0000 UTC"
+  },
+  {
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 46.18859,
+   "lon": -123.86253,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-03 13:20:46.810116941 +0000 UTC"
+  },
+  {
+   "mmsi": 367740820,
+   "name": "RELIEF",
+   "lat": 46.18997,
+   "lon": -123.85433,
+   "sog_kn": 0,
+   "cog": 219.8,
+   "heading": 511,
+   "updated": "2026-12-03 13:21:20.302609427 +0000 UTC"
   }
  ]
 }
