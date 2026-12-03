@@ -1,6 +1,35 @@
 {
- "fetched_at": "2026-12-03T08:20:20Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-03T08:50:21Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 367762190,
+   "lat": 46.27033,
+   "lon": -123.94717,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-03 08:51:07.467266954 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19993,
+   "lon": -123.76047,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "ASTORIA JAUN",
+   "updated": "2026-12-03 08:50:58.859228283 +0000 UTC"
+  },
+  {
+   "mmsi": 367023320,
+   "name": "SWIFT",
+   "lat": 46.19032,
+   "lon": -123.82954,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-12-03 08:51:25.766148297 +0000 UTC"
+  }
+ ]
 }
