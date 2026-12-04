@@ -1,54 +1,65 @@
 {
- "fetched_at": "2026-12-04T11:20:38Z",
+ "fetched_at": "2026-12-04T11:50:38Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367128220,
-   "lat": 46.16722,
-   "lon": -123.91696,
+   "mmsi": 303324000,
+   "lat": 46.16829,
+   "lon": -123.91413,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-04 11:21:25.658157565 +0000 UTC"
+   "updated": "2026-12-04 11:51:33.432113541 +0000 UTC"
   },
   {
-   "mmsi": 366999934,
-   "name": "47241",
-   "lat": 46.28138,
-   "lon": -124.04671,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-04 11:21:22.996580532 +0000 UTC"
+   "mmsi": 369970121,
+   "name": "ELTON",
+   "lat": 46.19055,
+   "lon": -123.85698,
+   "type_code": 35,
+   "type": "Military",
+   "updated": "2026-12-04 11:51:25.233979393 +0000 UTC"
   },
   {
-   "mmsi": 369493291,
-   "name": "CG47217",
-   "lat": 46.28137,
-   "lon": -124.04694,
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
    "sog_kn": 0,
-   "cog": 122.3,
-   "heading": 511,
-   "updated": "2026-12-04 11:21:46.952184678 +0000 UTC"
+   "cog": 123.3,
+   "heading": 177,
+   "updated": "2026-12-04 11:51:18.583140929 +0000 UTC"
   },
   {
-   "mmsi": 367384460,
-   "name": "MAVERICK",
-   "lat": 46.16708,
-   "lon": -123.91813,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-04 11:21:38.440982487 +0000 UTC"
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.17,
+   "lon": -123.91451,
+   "sog_kn": 0,
+   "cog": 342.3,
+   "heading": 187,
+   "updated": "2026-12-04 11:51:31.050236686 +0000 UTC"
   },
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.2574,
-   "lon": -123.9835,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "XX XXX>?? ???",
-   "updated": "2026-12-04 11:21:36.77546307 +0000 UTC"
+   "mmsi": 352003736,
+   "name": "NORD HOUSTON",
+   "lat": 45.55393,
+   "lon": -124.35543,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "SV AQJ>US PDX",
+   "updated": "2026-12-04 11:51:13.272654746 +0000 UTC"
+  },
+  {
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 46.18853,
+   "lon": -123.86245,
+   "sog_kn": 0,
+   "cog": 166.6,
+   "heading": 309,
+   "updated": "2026-12-04 11:51:14.554300658 +0000 UTC"
   }
  ]
 }

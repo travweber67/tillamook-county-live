@@ -1,15 +1,8 @@
 {
- "fetched_at": "2026-12-04T11:20:38Z",
+ "fetched_at": "2026-12-04T11:50:38Z",
  "status": "ok",
- "note": "16 cameras verified live from the TripCheck inventory.",
+ "note": "15 cameras verified live from the TripCheck inventory.",
  "cameras": [
-  {
-   "name": "Barview Jetty Lookout (USCG)",
-   "lat": 45.5703,
-   "lon": -123.95608,
-   "route": "LOCAL",
-   "image_url": "https://www.tripcheck.com/roadcams/cams/Barview%20Jetty%20Lookout_pid4457.jpg"
-  },
   {
    "name": "Cape Kiwanda Dr @ Webb Park Rd.",
    "lat": 45.21548,
