@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T03:21:43Z",
+ "fetched_at": "2026-12-04T03:51:36Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -14,21 +14,21 @@
  ],
  "stories": [
   {
-   "title": "KITCHEN MAVEN: Chanukah Oh Chanukah, Celebrating a Miracle of Life and Light – Dec. 4-12 (RECIPES)",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/kitchen-maven-chanukah-oh-chanukah-celebrating-a-miracle-of-life-and-light-dec-4-12-recipes/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/My-Latkes-2-300x198.jpg",
-   "date": "2026-12-04",
-   "summary": "By Judith Berman-Yamada, The Kitchen Maven My father was an American-born Ashkenazi Jew. Ashkenazi Jews are of Central or Eastern European descent and have traditionally spoken Yiddish. Dad was bilingual and...",
-   "tier": "high"
-  },
-  {
    "title": "WILDLIFE CENTER OF THE NORTH COAST PELICAN RESCUE ALERT",
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/wildlife-center-of-the-north-coast-pelican-rescue-alert/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/WildlifeCenterHowtoHelp-960x1200.jpg",
    "date": "2026-12-04",
    "summary": "In the last seven days, our Wildlife Rescue Hotline received 59 calls specifically reporting injured or debilitated brown pelicans along our coastal region, while having TEN already admitted in our hospital....",
+   "tier": "high"
+  },
+  {
+   "title": "KITCHEN MAVEN: Chanukah Oh Chanukah, Celebrating a Miracle of Life and Light – Dec. 4-12 (RECIPES)",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/kitchen-maven-chanukah-oh-chanukah-celebrating-a-miracle-of-life-and-light-dec-4-12-recipes/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/My-Latkes-2-300x198.jpg",
+   "date": "2026-12-04",
+   "summary": "By Judith Berman-Yamada, The Kitchen Maven My father was an American-born Ashkenazi Jew. Ashkenazi Jews are of Central or Eastern European descent and have traditionally spoken Yiddish. Dad was bilingual and...",
    "tier": "high"
   },
   {
@@ -114,30 +114,21 @@
    "tier": "useful"
   },
   {
+   "title": "St. Joseph Catholic Church Christmas Bazaar Sat. Dec. 5 in Cloverdale",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/st-joseph-catholic-church-christmas-bazaar-sat-dec-5-in-cloverdale/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/20261113_124544-scaled.jpg",
+   "date": "2026-12-03",
+   "summary": "Back for its 67th year, the St. Joseph Catholic Church Old Fashioned Christmas Bazaar in Cloverdale is this Saturday, December 5 from 9 am to 3 pm. To raise funds for...",
+   "tier": "useful"
+  },
+  {
    "title": "Rockaway Beach 2026 Tree Lighting – Doing the Holidays Right in Rockaway Beach – Videos & Photos",
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/rockaway-beach-2026-tree-lighting-doing-the-holidays-right-in-rockaway-beach-videos-photos/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/untitled-4565-200x300.jpg",
    "date": "2026-12-04",
    "summary": "EDITOR’S NOTE: SHE’S BACK!! It’s a delight to have Robin Swain back on scene with live videos of Rockaway Beach events. And everyone was thrilled to have her back. Be sure...",
-   "tier": "routine"
-  },
-  {
-   "title": "CALL TO ACTION: NEAL LEMERY’S LETTER TO GOVERNOR KOTEK REGARDING TILLAMOOK COUNTY DISTRICT ATTORNEY",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/call-to-action-neal-lemerys-letter-to-governor-kotek-regarding-tillamook-county-district-attorney/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/calltoaction.jpg",
-   "date": "2026-12-04",
-   "summary": "CALL TO ACTION: Below is a letter sent today by Neal Lemery to Governor Kotek with his recommendations regarding the Tillamook County District Attorney. Please send your own email, letter or...",
-   "tier": "routine"
-  },
-  {
-   "title": "PEOPLE OF TILLAMOOK COUNTY PROVIDE PRESS BRIEF TO CLARIFY INFORMATION, DISPEL MISINFORMATION & CALL TO ACTION BY COMMUNITY",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/people-of-tillamook-county-provide-press-brief-to-clarify-information-dispel-misinformation-call-to-action-by-community/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/PeopleofTClogo.png",
-   "date": "2026-12-04",
-   "summary": "EDITOR’S NOTE: Never doubt that a small group of thoughtful, committed, citizens can change the world. Indeed, it is the only thing that ever has. – Margaret Mead The People of...",
    "tier": "routine"
   },
   {
@@ -156,6 +147,15 @@
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/Lauren-Wilks-Headshot-225x300.jpg",
    "date": "2026-12-03",
    "summary": "Mental health treatment looks different for everyone. For some people, psychiatric medication can help manage symptoms, improve daily functioning, and make it possible to engage more fully in life. At Tillamook...",
+   "tier": "routine"
+  },
+  {
+   "title": "Fraudulent investment websites shutdown in multi-state enforcement",
+   "source": "Headlight Herald",
+   "url": "https://www.tillamookheadlightherald.com/news/fraudulent-investment-websites-shutdown-in-multi-state-enforcement/article_e3997a32-e10a-5c5f-86d1-b3221ff67e7c.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/a/9e/a9e4ea0c-ce58-5c14-8103-b7602788da95/6b10c7512ba75.image.png?resize=300%2C217",
+   "date": "2026-12-03",
+   "summary": "Regulators have successfully shut down 30 fraudulent investment websites to protect investors as part of an aggressive enforcement effort to combat sophisticated online investment scams, according to the Oregon Division of Financial Regulation (DFR).",
    "tier": "routine"
   }
  ]
