@@ -1,65 +1,6 @@
 {
- "fetched_at": "2026-12-04T09:20:37Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": [
-  {
-   "mmsi": 338570894,
-   "lat": 46.30364,
-   "lon": -124.04136,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-04 09:21:31.123026791 +0000 UTC"
-  },
-  {
-   "mmsi": 583512739,
-   "lat": 46.26839,
-   "lon": -124.60931,
-   "sog_kn": 1.5,
-   "cog": 313.7,
-   "heading": 511,
-   "updated": "2026-12-04 09:21:00.478676184 +0000 UTC"
-  },
-  {
-   "mmsi": 355534000,
-   "name": "AMIS BRAVE",
-   "lat": 46.38215,
-   "lon": -124.25022,
-   "sog_kn": 6.6,
-   "cog": 283.9,
-   "heading": 275,
-   "updated": "2026-12-04 09:21:06.025710458 +0000 UTC"
-  },
-  {
-   "mmsi": 366979360,
-   "name": "ARTHUR FOSS",
-   "lat": 46.20058,
-   "lon": -123.7584,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 78,
-   "updated": "2026-12-04 09:21:28.170234407 +0000 UTC"
-  },
-  {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.17003,
-   "lon": -123.91451,
-   "sog_kn": 0,
-   "cog": 221.5,
-   "heading": 187,
-   "updated": "2026-12-04 09:21:00.626310618 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19992,
-   "lon": -123.76051,
-   "sog_kn": 0,
-   "cog": 186.3,
-   "heading": 511,
-   "updated": "2026-12-04 09:21:01.047150315 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-04T09:50:37Z",
+ "status": "error",
+ "note": "AISStream collection failed: The read operation timed out",
+ "ships": []
 }
