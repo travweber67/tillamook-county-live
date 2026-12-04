@@ -3,6 +3,7 @@
   {
    "date": "2026-11-21",
    "img": "img/events/ev-market.jpg",
+   "img_origin": "generated",
    "location": "225 Laneda Ave, Manzanita",
    "note": "A holiday fair in Manzanita, at 225 Laneda Ave — one of two holiday fairs in town today.",
    "paid": true,
@@ -14,6 +15,7 @@
   {
    "date": "2026-11-21",
    "img": "img/events/ev-market.jpg",
+   "img_origin": "generated",
    "location": "Tillamook County Fairgrounds, 4603 Third St, Tillamook",
    "note": "The fairgrounds' big holiday market day, at the Tillamook County Fairgrounds in Tillamook. Free entry, as stated in the event listing.",
    "source": "Facebook",
@@ -24,6 +26,7 @@
   {
    "date": "2026-11-21",
    "img": "img/events/ev-market.jpg",
+   "img_origin": "generated",
    "location": "Manzanita",
    "note": "A holiday fair in Manzanita — one of two holiday fairs in town today.",
    "paid": true,
@@ -34,19 +37,21 @@
   },
   {
    "date": "2026-11-21",
-   "img": "img/events/ev-beachcleanup.jpg",
+   "img": "img/events/ev-planting.jpg",
+   "img_credit": "Photo: Azorbli via Wikimedia Commons, CC BY-SA 4.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
    "location": "Marine Drive & Hemlock Street, Wheeler",
    "note": "A volunteer work party planting along the Salmonberry Trail in Wheeler — the listing's own pitch is 'Help us Beautify Wheeler.' Meets at Marine Drive & Hemlock Street.",
    "paid": true,
    "source": "Facebook",
    "time": "10:00 AM",
    "title": "Salmonberry Trail Planting Party",
-   "url": "https://www.facebook.com/events/1585671379488575/",
-   "img_credit": "Photo: Ocean Blue Project, Inc. via Wikimedia Commons, CC BY-SA 4.0"
+   "url": "https://www.facebook.com/events/1585671379488575/"
   },
   {
    "date": "2026-11-21",
    "img": "img/events/ev-gamenight.jpg",
+   "img_origin": "generated",
    "location": "Wild Grocery & Cafe, 298 Laneda Ave, Manzanita",
    "note": "A scavenger hunt around Manzanita, starting from Wild Grocery & Cafe on Laneda Ave.",
    "paid": true,
@@ -58,6 +63,7 @@
   {
    "date": "2026-11-21",
    "img": "img/events/ev-gamenight.jpg",
+   "img_origin": "generated",
    "location": "Starbucks, 210 Ivy Ave, Tillamook",
    "note": "A scavenger hunt around Tillamook, starting from the Starbucks at 210 Ivy Ave.",
    "paid": true,
@@ -69,6 +75,7 @@
   {
    "date": "2026-11-21",
    "img": "img/events/ev-market.jpg",
+   "img_origin": "generated",
    "location": "123 Laneda Ave, Manzanita",
    "note": "A pop-up bracelet-making session at 123 Laneda Ave in Manzanita — make your own bracelet. Free, as stated in the event listing.",
    "source": "Facebook",
@@ -79,6 +86,7 @@
   {
    "date": "2026-11-21",
    "img": "img/events/ev-music.jpg",
+   "img_origin": "generated",
    "location": "1204 Ivy Ave, Tillamook",
    "note": "A performance of Into the Woods at 1204 Ivy Ave in Tillamook. Tickets from $10.",
    "paid": true,
@@ -90,6 +98,7 @@
   {
    "date": "2026-11-21",
    "img": "img/events/ev-storytime.jpg",
+   "img_origin": "generated",
    "location": "Pacific City Library, 6200 Camp St, Pacific City",
    "note": "A movie matinee at the Pacific City Library, 6200 Camp St. Free library program.",
    "source": "Facebook",
@@ -101,6 +110,7 @@
    "date": "2026-11-21",
    "img": "img/events/ev-movie.jpg",
    "img_credit": "Photo of a crowd watching a giant cinema screen at dusk, Kino unter Sternen open-air cinema, Augarten, Vienna, by After Image Productions via Wikimedia Commons, CC BY (licensed photo; generic movie-night art).",
+   "img_origin": "Wikimedia Commons, CC BY (license logged Dec 4, 2026)",
    "location": "Tillamook Coliseum Theater",
    "note": "A community awareness film screening at the Tillamook Coliseum Theater — the film is 'No Place to Grow Old,' CARE's awareness-night feature.",
    "paid": true,
@@ -112,6 +122,7 @@
   {
    "date": "2026-11-21",
    "img": "img/events/ev-music.jpg",
+   "img_origin": "generated",
    "location": "Nehalem Elementary School",
    "note": "A classical music concert at Nehalem Elementary School.",
    "paid": true,
@@ -123,6 +134,7 @@
   {
    "date": "2026-11-21",
    "img": "img/events/ev-gamenight.jpg",
+   "img_origin": "generated",
    "location": "34600 Hwy 101 S, Cloverdale",
    "note": "A game night in south county, at 34600 Hwy 101 S in Cloverdale. Free, as stated in the event listing.",
    "source": "Facebook",
@@ -133,6 +145,7 @@
   {
    "date": "2026-11-21",
    "img": "img/events/ev-thanksgiving.jpg",
+   "img_origin": "generated",
    "location": "Pacific Restaurant, Tillamook",
    "note": "Rotary's 'Pies For A Purpose' at Pacific Restaurant in Tillamook. Free, as stated in the event listing.",
    "source": "Facebook",
@@ -143,6 +156,7 @@
   {
    "date": "2026-11-21",
    "img": "img/events/ev-music.jpg",
+   "img_origin": "generated",
    "location": "San Dune, 127 Laneda Ave, Manzanita",
    "note": "An intimate solo acoustic performance by Winn Alexander at the San Dune in Manzanita, 7 to 10 PM — original music, folk, blues and rock 'n' roll. Ages 21 and over. No cover; tips appreciated.",
    "source": "Facebook",
@@ -153,6 +167,7 @@
   {
    "date": "2026-11-22",
    "img": "img/events/ev-meeting.jpg",
+   "img_origin": "generated",
    "location": "Swiss Hall",
    "note": "A continuation meeting at Swiss Hall in Tillamook.",
    "paid": true,
@@ -164,6 +179,7 @@
   {
    "date": "2026-11-22",
    "img": "img/events/ev-music.jpg",
+   "img_origin": "generated",
    "location": "1204 Ivy Ave, Tillamook",
    "note": "TAPA, the Tillamook Association for the Performing Arts, stages Stephen Sondheim's musical at the Barn theater, weaving Cinderella, Jack, Little Red Riding Hood and Rapunzel around a baker and his wife trying to break a curse. Paid event - tickets through the theater's website.",
    "paid": true,
@@ -175,18 +191,21 @@
   {
    "date": "2026-11-22",
    "img": "img/events/ev-crab.jpg",
+   "img_credit": "Photo: Ellin Beltz via Wikimedia Commons, CC BY-SA 3.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 3.0 (license logged Dec 4, 2026)",
    "location": "Bay City Kitchen, Bay City",
    "note": "A three-course night at Bay City Kitchen: Josi Farms kale Caesar with house smoked black cod, then your choice of a Dungeness crab bouillabaisse or a grilled porcini mushroom risotto, and a chocolate coconut budino for dessert. $35 per person, served 3 to 8 PM - call 971-287-2828 ahead to guarantee a seat.",
    "paid": true,
    "source": "Facebook",
    "time": "3:00 PM",
    "title": "Bouillabaisse or Risotto!",
-   "url": "https://www.facebook.com/events/1854249382376785/",
-   "img_credit": "Photo: Ellin Beltz via Wikimedia Commons, CC BY-SA 3.0"
+   "url": "https://www.facebook.com/events/1854249382376785/"
   },
   {
    "date": "2026-11-23",
-   "img": "img/bg/bg-day-4.jpg",
+   "img": "img/events/ev-yoga.jpg",
+   "img_credit": "Photo: Shixart1985 via Wikimedia Commons, CC BY 2.0",
+   "img_origin": "Wikimedia Commons, CC BY 2.0 (sourced Dec 4, 2026)",
    "location": "34600 Cape Kiwanda Dr, Pacific City",
    "note": "A yoga session with Dawn at the Kiawanda Community Center in Pacific City.",
    "paid": true,
@@ -198,6 +217,7 @@
   {
    "date": "2026-11-23",
    "img": "img/events/ev-meeting.jpg",
+   "img_origin": "generated",
    "location": "206 S. Marine Dr, Wheeler",
    "note": "A demo in Wheeler covering trigger point release and the 'Magical Spine,' at 206 S. Marine Dr. Free, as stated in the event listing.",
    "source": "Facebook",
@@ -208,31 +228,34 @@
   {
    "date": "2026-11-23",
    "featured": true,
-   "img": "img/events/ev-beachcleanup.jpg",
+   "img": "img/events/ev-sandbags.jpg",
+   "img_credit": "Photo: Jocelyn Augustino via Wikimedia Commons (public domain)",
+   "img_origin": "Wikimedia Commons, public domain (sourced Dec 4, 2026)",
    "location": "Rockaway Beach",
    "note": "Jason Hedler in Rockaway Beach is offering free sandbag help during the coastal flooding - a Coastal Flood Advisory is in effect now, and a Coastal Flood Warning runs from Tuesday through Friday morning (until 4 AM Fri Nov 27), with major flooding expected at high tides. He posted the offer in the Rockaway Beach Community group this morning; reach him through that post. Free help, no charge.",
    "paid": false,
    "source": "Facebook",
    "time": "6:06 AM",
    "title": "Free Sandbag Help in Rockaway Beach",
-   "url": "https://facebook.com/groups/685665618118328/permalink/29853574700900699/",
-   "img_credit": "Photo: Ocean Blue Project, Inc. via Wikimedia Commons, CC BY-SA 4.0"
+   "url": "https://facebook.com/groups/685665618118328/permalink/29853574700900699/"
   },
   {
    "date": "2026-11-23",
-   "img": "img/events/ev-beachcleanup.jpg",
+   "img": "img/events/ev-sandbags.jpg",
+   "img_credit": "Photo: Jocelyn Augustino via Wikimedia Commons (public domain)",
+   "img_origin": "Wikimedia Commons, public domain (sourced Dec 4, 2026)",
    "location": "Rockaway Beach",
    "note": "Terry Bryant of B Projects and Services LLC is offering sandbag help in Rockaway Beach during the coastal flooding - a Coastal Flood Advisory is in effect now, and a Coastal Flood Warning runs from Tuesday through Friday morning (until 4 AM Fri Nov 27). Call 503-451-9872.",
    "paid": false,
    "source": "Facebook",
    "time": "6:53 AM",
    "title": "Sandbag Help - B Projects and Services LLC",
-   "url": "https://facebook.com/groups/685665618118328/permalink/29854009270857242/",
-   "img_credit": "Photo: Ocean Blue Project, Inc. via Wikimedia Commons, CC BY-SA 4.0"
+   "url": "https://facebook.com/groups/685665618118328/permalink/29854009270857242/"
   },
   {
    "date": "2026-11-24",
    "img": "img/events/ev-storytime.jpg",
+   "img_origin": "generated",
    "location": "34600 Cape Kiwanda Dr, Pacific City",
    "note": "A stitching group meetup at the Kiawanda Community Center in Pacific City.",
    "paid": true,
@@ -244,6 +267,7 @@
   {
    "date": "2026-11-24",
    "img": "img/events/ev-market.jpg",
+   "img_origin": "generated",
    "location": "Perch Makers Table, 123 Laneda Ave, Manzanita",
    "note": "BYOP Night at Perch Makers Table, 123 Laneda Ave in Manzanita. Prices from $15.",
    "paid": true,
@@ -255,6 +279,7 @@
   {
    "date": "2026-11-24",
    "img": "img/events/ev-market.jpg",
+   "img_origin": "generated",
    "location": "4192 Hwy 101, Tillamook",
    "note": "An after-hours Christmas event at the ReStore, 4192 Hwy 101 in Tillamook. Prices from $10.",
    "paid": true,
@@ -267,6 +292,7 @@
    "date": "2026-11-24",
    "img": "img/events/ev-movie.jpg",
    "img_credit": "Photo of a crowd watching a giant cinema screen at dusk, Kino unter Sternen open-air cinema, Augarten, Vienna, by After Image Productions via Wikimedia Commons, CC BY (licensed photo; generic movie-night art).",
+   "img_origin": "Wikimedia Commons, CC BY (license logged Dec 4, 2026)",
    "location": "36155 9th St, Nehalem",
    "note": "A family movie night in Nehalem — Zootopia 2 on the big screen at 36155 9th St. Tickets from $2.",
    "paid": true,
@@ -278,6 +304,7 @@
   {
    "date": "2026-11-24",
    "img": "img/events/ev-gamenight.jpg",
+   "img_origin": "generated",
    "location": "Wild Grocery & Cafe, 298 Laneda Ave, Manzanita",
    "note": "A scavenger hunt in Manzanita, starting at Wild Grocery & Cafe on Laneda Ave.",
    "paid": false,
@@ -289,6 +316,7 @@
   {
    "date": "2026-11-24",
    "img": "img/events/ev-gamenight.jpg",
+   "img_origin": "generated",
    "location": "Starbucks, 210 Ivy Ave, Tillamook",
    "note": "A scavenger hunt in Tillamook, starting at the Starbucks on Ivy Ave.",
    "paid": false,
@@ -299,7 +327,9 @@
   },
   {
    "date": "2026-11-25",
-   "img": "img/bg/bg-day-4.jpg",
+   "img": "img/events/ev-yoga.jpg",
+   "img_credit": "Photo: Shixart1985 via Wikimedia Commons, CC BY 2.0",
+   "img_origin": "Wikimedia Commons, CC BY 2.0 (sourced Dec 4, 2026)",
    "location": "34600 Cape Kiwanda Dr, Pacific City",
    "note": "A yoga session with Dawn at the Kiawanda Community Center in Pacific City.",
    "paid": true,
@@ -311,6 +341,7 @@
   {
    "date": "2026-11-25",
    "img": "img/events/ev-thanksgiving.jpg",
+   "img_origin": "generated",
    "location": "Kiawanda Community Center, Pacific City",
    "note": "A community Thanksgiving lunch for seniors at the Kiawanda Community Center in Pacific City, through Senior Meals. Prices from $3.",
    "paid": true,
@@ -321,7 +352,9 @@
   },
   {
    "date": "2026-11-26",
-   "img": "img/bg/bg-day-4.jpg",
+   "img": "img/events/ev-fitness-wobble.jpg",
+   "img_credit": "Photo: Goodreg3 via Wikimedia Commons, CC BY-SA 4.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
    "location": "610 Stillwell Ave, Tillamook",
    "note": "A pre-Thanksgiving fitness event in Tillamook — the 'Pre-Gobble Wobble' — at 610 Stillwell Ave.",
    "paid": true,
@@ -332,7 +365,9 @@
   },
   {
    "date": "2026-11-26",
-   "img": "img/bg/bg-day-4.jpg",
+   "img": "img/events/ev-tai-chi.jpg",
+   "img_credit": "Photo: Uris via Wikimedia Commons, CC BY-SA 3.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 3.0 (sourced Dec 4, 2026)",
    "location": "34600 Cape Kiwanda Dr, Pacific City",
    "note": "A tai chi session at the Kiawanda Community Center in Pacific City. Free, as stated in the event listing.",
    "source": "Facebook",
@@ -343,6 +378,7 @@
   {
    "date": "2026-11-26",
    "img": "img/events/ev-thanksgiving.jpg",
+   "img_origin": "generated",
    "location": "7300 Alderbrook Rd, Tillamook",
    "note": "Thanksgiving dinner at the Bunker Grille in Tillamook, 7300 Alderbrook Rd. Prices from $5.",
    "paid": true,
@@ -354,6 +390,7 @@
   {
    "date": "2026-11-26",
    "img": "img/events/ev-thanksgiving.jpg",
+   "img_origin": "generated",
    "location": "Upstairs Bar & Grill, Tillamook",
    "note": "A Thanksgiving meal at Upstairs Bar & Grill in Tillamook, 11 AM to 4 PM — smoked turkey, mashed potatoes and gravy, green bean casserole, stuffing, cranberry sauce and a slice of pie. All meals are donation only, and proceeds go to Shop with a Cop. Need help with a meal? Call 503-815-1687.",
    "source": "Facebook",
@@ -364,6 +401,7 @@
   {
    "date": "2026-11-26",
    "img": "img/events/ev-thanksgiving.jpg",
+   "img_origin": "generated",
    "location": "Nehalem Bay Methodist Church, 36050 10th St, Nehalem",
    "note": "Free community Thanksgiving dinner, 2 to 4 PM at Nehalem Bay Methodist Church in Nehalem, hosted with Big Shaun's Smash Burgers. Everyone is welcome. Pick a seating time (2:00, 2:30, 3:00 or 3:30 PM, 45 seats each) at the sign-up link so they can seat everyone.",
    "source": "Facebook",
@@ -374,6 +412,7 @@
   {
    "date": "2026-11-26",
    "img": "img/events/ev-thanksgiving.jpg",
+   "img_origin": "generated",
    "location": "Netarts Cafe, Netarts",
    "note": "Free community Thanksgiving dinner hosted by Netarts Cafe in Netarts, starting at 4 PM. Bring a dish to share if you can — the cafe will have plenty of food.",
    "paid": false,
@@ -384,7 +423,9 @@
   },
   {
    "date": "2026-11-27",
-   "img": "img/bg/bg-day-4.jpg",
+   "img": "img/events/ev-yoga.jpg",
+   "img_credit": "Photo: Shixart1985 via Wikimedia Commons, CC BY 2.0",
+   "img_origin": "Wikimedia Commons, CC BY 2.0 (sourced Dec 4, 2026)",
    "location": "34600 Cape Kiwanda Dr, Pacific City",
    "note": "A yoga session with Dawn at the Kiawanda Community Center in Pacific City.",
    "paid": true,
@@ -396,6 +437,7 @@
   {
    "date": "2026-11-27",
    "img": "img/events/ev-market.jpg",
+   "img_origin": "generated",
    "location": "123 Laneda Ave, Manzanita",
    "note": "A felt-making class in Manzanita — 'Under the Mistletoe' — at 123 Laneda Ave. Prices from $35.",
    "paid": true,
@@ -407,6 +449,7 @@
   {
    "date": "2026-11-27",
    "img": "img/events/ev-market.jpg",
+   "img_origin": "generated",
    "location": "2203 Main Ave N Suite E, Tillamook",
    "note": "A Black Friday sale at Recycle Video Games in Tillamook, 2203 Main Ave N. Free, as stated in the event listing.",
    "source": "Facebook",
@@ -417,6 +460,7 @@
   {
    "date": "2026-11-28",
    "img": "img/events/ev-market.jpg",
+   "img_origin": "generated",
    "location": "208 Main Ave, Tillamook",
    "note": "Small Business Saturday in Tillamook, listed at 208 Main Ave — the shop-local day for small businesses.",
    "paid": true,
@@ -428,6 +472,7 @@
   {
    "date": "2026-11-28",
    "img": "img/events/ev-santa.jpg",
+   "img_origin": "generated",
    "location": "Cloverdale Cafe & Riverside Lounge, Cloverdale",
    "note": "Santa Claus comes to Cloverdale at the Cloverdale Cafe & Riverside Lounge — festivities start at 5:30 PM and Santa arrives at 6 PM. Free.",
    "source": "Facebook",
@@ -438,6 +483,7 @@
   {
    "date": "2026-11-28",
    "img": "img/events/ev-market.jpg",
+   "img_origin": "generated",
    "location": "2203 Main Ave N Suite E, Tillamook",
    "note": "Small Business Saturday at Recycle Video Games in Tillamook, 2203 Main Ave N. Free, as stated in the event listing.",
    "source": "Facebook",
@@ -448,6 +494,7 @@
   {
    "date": "2026-11-29",
    "img": "img/events/ev-market.jpg",
+   "img_origin": "generated",
    "location": "1110 Main Ave, Tillamook",
    "note": "A sewing class in Tillamook — make a Sew Together bag — at 1110 Main Ave. Prices from $75.",
    "paid": true,
@@ -459,6 +506,7 @@
   {
    "date": "2026-11-29",
    "img": "img/events/ev-gingerbread.jpg",
+   "img_origin": "generated",
    "location": "Kiawanda Community Center, Pacific City",
    "note": "The holiday tree lighting at the Kiawanda Community Center in Pacific City.",
    "paid": true,
@@ -469,7 +517,9 @@
   },
   {
    "date": "2026-11-30",
-   "img": "img/events/ev-meeting.jpg",
+   "img": "img/events/ev-yoga.jpg",
+   "img_credit": "Photo: Shixart1985 via Wikimedia Commons, CC BY 2.0",
+   "img_origin": "Wikimedia Commons, CC BY 2.0 (sourced Dec 4, 2026)",
    "location": "Kiawanda Community Center, 34600 Cape Kiwanda Dr, Pacific City",
    "note": "A yoga session with Dawn at the Kiawanda Community Center in Pacific City.",
    "paid": false,
@@ -481,6 +531,7 @@
   {
    "date": "2026-12-01",
    "img": "img/events/ev-gingerbread.jpg",
+   "img_origin": "generated",
    "location": "Tillamook County Library",
    "note": "The first CREATE & Gather meetup, in the Copeland Room at the Tillamook County Library — an afternoon of making Christmas cards together, 4:00 to 5:30 PM. All skill levels welcome; bring any favorite crafting supplies you'd like to use. Billed on Facebook as a free event.",
    "paid": false,
@@ -492,6 +543,7 @@
   {
    "date": "2026-12-01",
    "img": "img/events/ev-storytime.jpg",
+   "img_origin": "generated",
    "location": "Manzanita Library, Manzanita",
    "note": "The North Tillamook Library Friends Art in the Library series: linocut prints by Yvana Iovino are on display at the Manzanita Library through December, free to view during library hours. Iovino is a Manzanita printmaker, a self-taught linocut artist since 2020, whose work draws on the ocean and the garden.",
    "paid": false,
@@ -503,6 +555,7 @@
   {
    "date": "2026-12-01",
    "img": "img/events/ev-storytime.jpg",
+   "img_origin": "generated",
    "location": "Neskowin Valley School, Neskowin",
    "note": "A Giving Tuesday appeal for Neskowin Valley School, the small independent nonprofit school in Neskowin, from Head of School Sara Gurath. Suggested gifts of $26, $260, or $2,600 in honor of 2026. Give at neskowinvalleyschool.com/giving.",
    "paid": false,
@@ -514,6 +567,7 @@
   {
    "date": "2026-12-03",
    "img": "img/events/ev-storytime.jpg",
+   "img_origin": "generated",
    "location": "6200 Camp St, Pacific City",
    "note": "A language-learning conversation session at the Pacific City Library, 6200 Camp St. Free library program.",
    "source": "Facebook",
@@ -524,6 +578,7 @@
   {
    "date": "2026-12-03",
    "img": "img/events/ev-meeting.jpg",
+   "img_origin": "generated",
    "location": "206 S. Marine Dr, Wheeler",
    "note": "A session on 'Demystifying the NetworkSpinal Wave' in Wheeler, at 206 S. Marine Dr. Free, as stated in the event listing.",
    "source": "Facebook",
@@ -534,6 +589,7 @@
   {
    "date": "2026-12-03",
    "img": "img/events/ev-music.jpg",
+   "img_origin": "generated",
    "location": "2102 6th St, Tillamook",
    "note": "An evening of community carols at 2102 6th St in Tillamook.",
    "paid": false,
@@ -545,29 +601,33 @@
   {
    "date": "2026-12-03",
    "img": "img/events/ev-juliet-yanko.jpg",
+   "img_credit": "Photo: Hoffman Center for the Arts (event promo photo)",
+   "img_origin": "organizer",
    "location": "Hoffman Center for the Arts, 594 Laneda Ave, Manzanita",
    "note": "An Evening of Story & Song: Juliet Yänko celebrates her debut solo album at the Hoffman Center. The album plays in full with the stories behind the songs, accompanying imagery and a music-video premiere, plus live performances of unreleased songs. Doors at 6:00 PM, show at 7:00 PM. Tickets are $25 general admission at hoffmanarts.org.",
    "paid": true,
    "source": "hoffmanarts.org",
    "time": "6:00 PM",
    "title": "Juliet Yänko New Album Release Event",
-   "url": "https://www.hoffmanarts.org/events/p/juliet-sings-new-album-release-event-",
-   "img_credit": "Photo: Hoffman Center for the Arts (event promo photo)"
+   "url": "https://www.hoffmanarts.org/events/p/juliet-sings-new-album-release-event-"
   },
   {
    "date": "2026-12-03",
    "img": "img/events/ev-library-sale.jpg",
+   "img_credit": "Photo: UTC Library via Wikimedia Commons, CC BY 2.0",
+   "img_origin": "Wikimedia Commons, CC BY 2.0 (license logged Dec 4, 2026)",
    "location": "Rockaway Beach Library, 120 N Coral St, Rockaway Beach",
    "note": "The Rockaway Beach Library's holiday sale runs through Christmas: holiday items by donation and books for $1. Proceeds benefit upkeep of the library building.",
    "source": "Facebook",
    "time": "All day",
    "title": "Rockaway Beach Library Holiday Sale",
-   "url": "https://facebook.com/groups/685665618118328/permalink/29962730399985128/",
-   "img_credit": "Photo: UTC Library via Wikimedia Commons, CC BY 2.0"
+   "url": "https://facebook.com/groups/685665618118328/permalink/29962730399985128/"
   },
   {
    "date": "2026-12-04",
-   "img": "img/events/ev-storytime.jpg",
+   "img": "img/events/ev-tech-help.jpg",
+   "img_credit": "Generated illustration — generic subject art, not a photo of the event",
+   "img_origin": "generated",
    "location": "120 N Coral St, Rockaway Beach",
    "note": "Drop-in tech help at the Rockaway Beach Library, 120 N Coral St. Free library program.",
    "source": "Facebook",
@@ -577,7 +637,9 @@
   },
   {
    "date": "2026-12-04",
-   "img": "img/events/ev-music.jpg",
+   "img": "img/events/ev-music-jam.jpg",
+   "img_credit": "Photo: David E. Lucas via Wikimedia Commons (public domain)",
+   "img_origin": "Wikimedia Commons, public domain (sourced Dec 4, 2026)",
    "location": "35840 7th St, Nehalem",
    "note": "A community open music jam in Nehalem, at 35840 7th St.",
    "paid": true,
@@ -588,7 +650,9 @@
   },
   {
    "date": "2026-12-04",
-   "img": "img/events/ev-thanksgiving.jpg",
+   "img": "img/events/ev-lasagna.jpg",
+   "img_credit": "Photo: SamkelisiweNkosi via Wikimedia Commons, CC BY-SA 4.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
    "location": "Bay City Arts Center, 5680 A Street, Bay City",
    "note": "A call for volunteers for the Lasagnathon, the Bay City Arts Center's annual fundraiser — the fundraiser itself runs Dec 5. At the Arts Center, 5680 A Street in Bay City. Free; it's a volunteer signup.",
    "source": "Facebook",
@@ -598,7 +662,9 @@
   },
   {
    "date": "2026-12-04",
-   "img": "img/events/ev-gamenight.jpg",
+   "img": "img/events/ev-scavenger-hunt.jpg",
+   "img_credit": "Photo: Gpkp via Wikimedia Commons, CC BY-SA 4.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
    "location": "Wild Grocery & Cafe, 298 Laneda Ave, Manzanita",
    "note": "A scavenger hunt in Manzanita, starting at Wild Grocery & Cafe on Laneda Ave.",
    "paid": false,
@@ -609,7 +675,9 @@
   },
   {
    "date": "2026-12-05",
-   "img": "img/events/ev-market.jpg",
+   "img": "img/events/ev-kiawanda-bazaar.jpg",
+   "img_credit": "Photo: marsupium photography via Wikimedia Commons, CC BY-SA 2.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 2.0 (sourced Dec 4, 2026)",
    "location": "Kiawanda Community Center, Pacific City",
    "note": "A holiday bazaar at the Kiawanda Community Center in Pacific City.",
    "paid": true,
@@ -621,17 +689,20 @@
   {
    "date": "2026-12-05",
    "img": "img/events/ev-beachcleanup.jpg",
+   "img_credit": "Photo: Ocean Blue Project, Inc. via Wikimedia Commons, CC BY-SA 4.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (license logged Dec 4, 2026)",
    "location": "Cape Kiwanda Day Use Parking, Pacific City",
    "note": "A volunteer beach cleanup at Cape Kiwanda, meeting at the Cape Kiwanda Day Use Parking in Pacific City, hosted by Headlands. Runs 10 AM to noon. Free.",
    "source": "pacificcity.com",
    "time": "10:00 AM",
    "title": "Community Beach Cleanup",
-   "url": "https://pacificcity.com/events/list/page/29/",
-   "img_credit": "Photo: Ocean Blue Project, Inc. via Wikimedia Commons, CC BY-SA 4.0"
+   "url": "https://pacificcity.com/events/list/page/29/"
   },
   {
    "date": "2026-12-05",
-   "img": "img/events/ev-meeting.jpg",
+   "img": "img/events/ev-fafsa.jpg",
+   "img_credit": "Photo: Jan Vašek via Wikimedia Commons, CC0",
+   "img_origin": "Wikimedia Commons, CC0 1.0 public domain dedication (sourced Dec 4, 2026)",
    "location": "4301 3rd St, Tillamook",
    "note": "A workshop for help with the FAFSA and ORSAA college aid applications, at 4301 3rd St in Tillamook.",
    "paid": true,
@@ -642,7 +713,9 @@
   },
   {
    "date": "2026-12-05",
-   "img": "img/events/ev-market.jpg",
+   "img": "img/events/ev-first-saturdays.jpg",
+   "img_credit": "Photo: ColinofOxfordshire via Wikimedia Commons, CC BY-SA 3.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 3.0 (sourced Dec 4, 2026)",
    "location": "2105 Wilson River Loop Road, Tillamook",
    "note": "First Saturday's at 2105 Wilson River Loop Road in Tillamook, starting at 10:00 AM.",
    "paid": true,
@@ -653,7 +726,9 @@
   },
   {
    "date": "2026-12-05",
-   "img": "img/events/ev-gingerbread.jpg",
+   "img": "img/events/ev-gingerbread-party.jpg",
+   "img_credit": "Photo: Thegreatmutata via Wikimedia Commons, CC BY 4.0",
+   "img_origin": "Wikimedia Commons, CC BY 4.0 (sourced Dec 4, 2026)",
    "location": "18705 Hwy 101 N, Rockaway Beach",
    "note": "A gingerbread house party in Rockaway Beach — billed as a whole-family Christmas event — at 18705 Hwy 101 N. Free, as stated in the event listing.",
    "source": "Facebook",
@@ -663,7 +738,9 @@
   },
   {
    "date": "2026-12-05",
-   "img": "img/events/ev-market.jpg",
+   "img": "img/events/ev-crafternoon.jpg",
+   "img_credit": "Photo: Renata Apan via Wikimedia Commons, CC BY-SA 4.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
    "location": "Tillamook County Library, 1716 3rd St, Tillamook",
    "note": "A holiday craft afternoon at the Tillamook County Library, 1716 3rd St. Free library program.",
    "source": "Facebook",
@@ -673,7 +750,9 @@
   },
   {
    "date": "2026-12-05",
-   "img": "img/events/ev-gingerbread.jpg",
+   "img": "img/events/ev-twinkling-trees.jpg",
+   "img_credit": "Photo: Kolforn via Wikimedia Commons, CC BY-SA 4.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
    "location": "Pioneer Museum, 2106 2nd St, Tillamook",
    "note": "A family night among the decorated trees at the Pioneer Museum in Tillamook — it pairs with the city tree lighting and the Holiday Light Parade the same evening. Free admission, as stated in the event listing.",
    "source": "Facebook",
@@ -683,7 +762,9 @@
   },
   {
    "date": "2026-12-05",
-   "img": "img/events/ev-music.jpg",
+   "img": "img/events/ev-dinner-show.jpg",
+   "img_credit": "Photo: Krzysztof Popławski via Wikimedia Commons, CC BY-SA 4.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
    "location": "6760 South Prairie Rd, Tillamook",
    "note": "A Christmas dinner show with Jessie Leigh in Tillamook, at 6760 South Prairie Rd.",
    "paid": true,
@@ -694,7 +775,9 @@
   },
   {
    "date": "2026-12-05",
-   "img": "img/events/ev-music.jpg",
+   "img": "img/events/ev-live-music.jpg",
+   "img_credit": "Photo: Nataev via Wikimedia Commons, CC BY-SA 4.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
    "location": "7000 Floyd Ave, Cloverdale",
    "note": "Live music in Cloverdale with Tanner Cundy and Idea the Artist, at 7000 Floyd Ave.",
    "paid": true,
@@ -705,7 +788,9 @@
   },
   {
    "date": "2026-12-05",
-   "img": "img/events/ev-market.jpg",
+   "img": "img/events/ev-tas-market.jpg",
+   "img_credit": "Photo: Pierre Pericard via Wikimedia Commons, CC BY-SA 3.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 3.0 (sourced Dec 4, 2026)",
    "location": "4300 12th St, Tillamook",
    "note": "A school holiday market at 4300 12th St in Tillamook. Free entry, as stated in the event listing.",
    "source": "Facebook",
@@ -715,7 +800,9 @@
   },
   {
    "date": "2026-12-05",
-   "img": "img/events/ev-gingerbread.jpg",
+   "img": "img/events/ev-prime-rib.jpg",
+   "img_credit": "Photo: Acabashi via Wikimedia Commons, CC BY-SA 4.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
    "location": "Old Mill Event Hall, 210 3rd St, Garibaldi",
    "note": "A Christmas-themed Ducks Unlimited banquet at the Old Mill Event Hall in Garibaldi — smoked prime rib dinner with beverages, live and silent auctions, raffles and games. Doors at 5 PM, dinner served at 6:30. Tickets are $390 for a reserved table of 8; space is limited.",
    "paid": true,
@@ -726,7 +813,9 @@
   },
   {
    "date": "2026-12-05",
-   "img": "img/events/ev-gingerbread.jpg",
+   "img": "img/events/ev-light-parade-tillamook.jpg",
+   "img_credit": "Photo: NPS / Jonathan Shafer via Wikimedia Commons (public domain)",
+   "img_origin": "Wikimedia Commons, public domain (sourced Dec 4, 2026)",
    "location": "Downtown Tillamook",
    "note": "The Tillamook Holiday Light Parade through downtown, with the city tree lighting the same evening — the county's biggest December night.",
    "paid": true,
@@ -737,7 +826,9 @@
   },
   {
    "date": "2026-12-05",
-   "img": "img/events/ev-thanksgiving.jpg",
+   "img": "img/events/ev-lasagna.jpg",
+   "img_credit": "Photo: SamkelisiweNkosi via Wikimedia Commons, CC BY-SA 4.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
    "location": "Bay City Arts Center, 5680 A Street, Bay City",
    "note": "The Lasagnathon — the Bay City Arts Center's annual fundraiser — at 5680 A Street in Bay City. The event listing states it's free.",
    "source": "Facebook",
@@ -747,7 +838,9 @@
   },
   {
    "date": "2026-12-05",
-   "img": "img/events/ev-market.jpg",
+   "img": "img/events/ev-wreath-workshop.jpg",
+   "img_credit": "Photo: Peachyeung316 via Wikimedia Commons, CC BY-SA 4.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
    "location": "430 Laneda Ave, Manzanita",
    "note": "A wreath-making workshop in Manzanita, at 430 Laneda Ave. Prices from $60.",
    "paid": true,
@@ -759,51 +852,57 @@
   {
    "date": "2026-12-05",
    "img": "img/events/ev-crab.jpg",
+   "img_credit": "Photo: Ellin Beltz via Wikimedia Commons, CC BY-SA 3.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 3.0 (license logged Dec 4, 2026)",
    "location": "5150 Hayes Oyster Dr, Bay City",
    "note": "The Fish Peddler’s Chowder & Cheer open house in Bay City, at 5150 Hayes Oyster Dr. Breakfast with Santa runs 8 to 11 AM, with a new breakfast menu and a hot cocoa bar. Ornament decorating and holiday photo ops all day, plus free seafood samples. Billed on Facebook as a free event.",
    "paid": false,
    "source": "Facebook",
    "time": "8:00 AM",
    "title": "Chowder & Cheer",
-   "url": "https://www.facebook.com/events/1859147135284118/",
-   "img_credit": "Photo: Ellin Beltz via Wikimedia Commons, CC BY-SA 3.0"
+   "url": "https://www.facebook.com/events/1859147135284118/"
   },
   {
    "date": "2026-12-05",
    "img": "img/events/ev-cloverdale-bazaar.jpg",
+   "img_credit": "Photo: DS Pugh via Wikimedia Commons, CC BY-SA 2.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 2.0 (license logged Dec 4, 2026)",
    "location": "St. Joseph Catholic Church, 34560 Parkway Dr, Cloverdale",
    "note": "The 67th annual Christmas bazaar at St. Joseph Catholic Church in Cloverdale, the little white church one block off Highway 101: fresh cinnamon rolls, the famous Polish dogs and kraut, home-baked goods, jams, jellies and relish, holiday decorations and a quilt raffle. All proceeds are donated to South County Tillamook charities.",
    "source": "Facebook",
    "time": "9:00 AM",
    "title": "St. Joseph Cloverdale Christmas Bazaar",
-   "url": "https://facebook.com/groups/143847239569000/permalink/2146089516011419/",
-   "img_credit": "Photo: DS Pugh via Wikimedia Commons, CC BY-SA 2.0"
+   "url": "https://facebook.com/groups/143847239569000/permalink/2146089516011419/"
   },
   {
    "date": "2026-12-05",
    "img": "img/events/ev-holly-dayz.jpg",
+   "img_credit": "Photo: Michael Garlick via Wikimedia Commons, CC BY-SA 2.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 2.0 (license logged Dec 4, 2026)",
    "location": "Nestucca K8 School, 36925 Hwy 101 S, Cloverdale",
    "note": "The school's holiday bazaar at Nestucca K8 in Cloverdale: holiday shopping with unique gifts and local vendors. All are welcome.",
    "source": "Facebook",
    "time": "9:00 AM",
    "title": "Nestucca K8 Holly Dayz Bazaar",
-   "url": "https://facebook.com/groups/483819849022590/permalink/2451334038937818/",
-   "img_credit": "Photo: Michael Garlick via Wikimedia Commons, CC BY-SA 2.0"
+   "url": "https://facebook.com/groups/483819849022590/permalink/2451334038937818/"
   },
   {
    "date": "2026-12-05",
    "img": "img/events/ev-art-market.jpg",
+   "img_credit": "Photo: Eirian Evans via Wikimedia Commons, CC BY-SA 2.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 2.0 (license logged Dec 4, 2026)",
    "location": "Old Wheeler Hotel, 495 US Hwy 101, Wheeler",
    "note": "A holiday art market at the Old Wheeler Hotel in Wheeler, running December 5-6 from 11:00 AM to 4:00 PM. Meet the artists, and Santa visits from 1:00 to 4:00 PM on December 6.",
    "source": "Facebook",
    "time": "11:00 AM",
    "title": "Holiday Art Market at Old Wheeler Hotel",
-   "url": "https://facebook.com/groups/143847239569000/permalink/2147247652562272/",
-   "img_credit": "Photo: Eirian Evans via Wikimedia Commons, CC BY-SA 2.0"
+   "url": "https://facebook.com/groups/143847239569000/permalink/2147247652562272/"
   },
   {
    "date": "2026-12-06",
-   "img": "img/events/ev-music.jpg",
+   "img": "img/events/ev-yule-play.jpg",
+   "img_credit": "Photo: Jack1956 via Wikimedia Commons, CC0",
+   "img_origin": "Wikimedia Commons, CC0 1.0 public domain dedication (sourced Dec 4, 2026)",
    "location": "Tillamook Association for the Performing Arts (TAPA)",
    "note": "'Once Upon A Yule,' presented by OAT at the Tillamook Association for the Performing Arts (TAPA). Free, as stated in the event listing.",
    "source": "Facebook",
@@ -813,7 +912,9 @@
   },
   {
    "date": "2026-12-06",
-   "img": "img/events/ev-market.jpg",
+   "img": "img/events/ev-river-barn.jpg",
+   "img_credit": "Photo: JBTHEMILKER via Wikimedia Commons, CC BY-SA 4.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
    "location": "25 Fraser Rd, Tillamook",
    "note": "A holiday open house at the River Barn in Tillamook, hosted by Robyn Norwood - a gallery showing plus an auction fundraiser for concert hall performances.",
    "paid": false,
@@ -824,7 +925,9 @@
   },
   {
    "date": "2026-12-06",
-   "img": "img/events/ev-gamenight.jpg",
+   "img": "img/events/ev-paint-days.jpg",
+   "img_credit": "Photo: Comoore via Wikimedia Commons, CC BY 4.0",
+   "img_origin": "Wikimedia Commons, CC BY 4.0 (sourced Dec 4, 2026)",
    "location": "Kelley’s Place, 210 3rd St, Garibaldi",
    "note": "Paint Days at Kelley’s Place in Garibaldi: paint a Cardinal with supplies and instruction included, and the design drawn out for you. $40 per person. Reserve by texting Jill Collar at 503-756-1218.",
    "paid": true,
@@ -835,7 +938,9 @@
   },
   {
    "date": "2026-12-08",
-   "img": "img/events/ev-storytime.jpg",
+   "img": "img/events/ev-craft-chat.jpg",
+   "img_credit": "Photo: hobvias sudoneighm via Wikimedia Commons, CC BY 2.0",
+   "img_origin": "Wikimedia Commons, CC BY 2.0 (sourced Dec 4, 2026)",
    "location": "Garibaldi Library, 107 6th St, Garibaldi",
    "note": "A craft-and-chat session for adults at the Garibaldi Library, 107 6th St. Free library program.",
    "source": "Facebook",
@@ -846,17 +951,20 @@
   {
    "date": "2026-12-08",
    "img": "img/events/ev-line-dancing.jpg",
+   "img_credit": "Photo: Richardkiwi via Wikimedia Commons, CC BY-SA 3.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 3.0 (license logged Dec 4, 2026)",
    "location": "Tillamook Elks Lodge #1437, Tillamook",
    "note": "An all-ages line dancing night at the Tillamook Elks Lodge. Beginners are welcome, and the night is open to the public.",
    "source": "Facebook",
    "time": "7:00 PM",
    "title": "Line Dancing Night at the Elks",
-   "url": "https://facebook.com/groups/143847239569000/permalink/2146211765999194/",
-   "img_credit": "Photo: Richardkiwi via Wikimedia Commons, CC BY-SA 3.0"
+   "url": "https://facebook.com/groups/143847239569000/permalink/2146211765999194/"
   },
   {
    "date": "2026-12-09",
-   "img": "img/events/ev-gingerbread.jpg",
+   "img": "img/events/ev-pud-party.jpg",
+   "img_credit": "Photo: Rhododendrites via Wikimedia Commons, CC BY-SA 4.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
    "location": "1115 Pacific Ave, Tillamook",
    "note": "Tillamook PUD's drive-thru customer holiday party at 1115 Pacific Ave — a free gift and a light display for PUD customers, per the event listing.",
    "paid": true,
@@ -867,7 +975,9 @@
   },
   {
    "date": "2026-12-09",
-   "img": "img/events/ev-market.jpg",
+   "img": "img/events/ev-pint.jpg",
+   "img_credit": "Photo: Jongleur100 via Wikimedia Commons (public domain)",
+   "img_origin": "Wikimedia Commons, public domain (sourced Dec 4, 2026)",
    "location": "Pelican Brewing - Tillamook, 1708 1st St, Tillamook",
    "note": "Paint and Pints at Pelican Brewing in Tillamook, 1708 1st St. Prices from $45.",
    "paid": true,
@@ -878,7 +988,9 @@
   },
   {
    "date": "2026-12-09",
-   "img": "img/events/ev-meeting.jpg",
+   "img": "img/events/ev-city-council.jpg",
+   "img_credit": "Photo: Blogtrepreneur via Wikimedia Commons, CC BY 2.0",
+   "img_origin": "Wikimedia Commons, CC BY 2.0 (sourced Dec 4, 2026)",
    "location": "Manzanita City Hall, 655 Manzanita Ave, Manzanita",
    "note": "Manzanita City Council regular session at City Hall, with a farewell reception after the meeting for Mayor Stock, Council President Kozlowski, and Councilor Hart. The meeting is also watchable live at ci.manzanita.or.us/broadcast or via Zoom.",
    "paid": false,
@@ -889,7 +1001,9 @@
   },
   {
    "date": "2026-12-10",
-   "img": "img/events/ev-meeting.jpg",
+   "img": "img/events/ev-swiss-meeting.jpg",
+   "img_credit": "Photo: Cloudapple via Wikimedia Commons, CC BY-SA 4.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
    "location": "Swiss Hall",
    "note": "The Tillamook Swiss Society's monthly meeting, at Swiss Hall.",
    "paid": true,
@@ -900,7 +1014,9 @@
   },
   {
    "date": "2026-12-10",
-   "img": "img/events/ev-storytime.jpg",
+   "img": "img/events/ev-author-talk.jpg",
+   "img_credit": "Photo: Shixart1985 via Wikimedia Commons, CC BY 2.0",
+   "img_origin": "Wikimedia Commons, CC BY 2.0 (sourced Dec 4, 2026)",
    "location": "6200 Camp St, Pacific City",
    "note": "An author talk with David Frost at the Pacific City Library, 6200 Camp St. Free library program.",
    "source": "Facebook",
@@ -910,7 +1026,9 @@
   },
   {
    "date": "2026-12-10",
-   "img": "img/bg/bg-day-4.jpg",
+   "img": "img/events/ev-tai-chi.jpg",
+   "img_credit": "Photo: Uris via Wikimedia Commons, CC BY-SA 3.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 3.0 (sourced Dec 4, 2026)",
    "location": "34600 Cape Kiwanda Dr, Pacific City",
    "note": "A tai chi session at the Kiawanda Community Center in Pacific City. Free, as stated in the event listing.",
    "source": "Facebook",
@@ -921,17 +1039,20 @@
   {
    "date": "2026-12-10",
    "img": "img/events/ev-knitting.jpg",
+   "img_credit": "Photo: Olliss via Wikimedia Commons, CC0",
+   "img_origin": "Wikimedia Commons, CC0 1.0 public domain dedication (license logged Dec 4, 2026)",
    "location": "North Tillamook Library, 571 Laneda Ave, Manzanita",
    "note": "A knitting group at the North Tillamook Library in Manzanita, 571 Laneda Ave.",
    "source": "Facebook",
    "time": "3:00 PM",
    "title": "Knitting at Manzanita Library",
-   "url": "https://www.facebook.com/events/1527598185862995/",
-   "img_credit": "Photo: Olliss via Wikimedia Commons, CC0"
+   "url": "https://www.facebook.com/events/1527598185862995/"
   },
   {
    "date": "2026-12-10",
-   "img": "img/events/ev-storytime.jpg",
+   "img": "img/events/ev-language.jpg",
+   "img_credit": "Photo: MULTI LENGUAS via Wikimedia Commons, CC BY 4.0",
+   "img_origin": "Wikimedia Commons, CC BY 4.0 (sourced Dec 4, 2026)",
    "location": "6200 Camp St, Pacific City",
    "note": "A language-learning conversation session at the Pacific City Library, 6200 Camp St.",
    "source": "Facebook",
@@ -941,7 +1062,9 @@
   },
   {
    "date": "2026-12-11",
-   "img": "img/events/ev-gamenight.jpg",
+   "img": "img/events/ev-bowling.jpg",
+   "img_credit": "Photo: Bruce Raymond, U.S. Navy via Wikimedia Commons (public domain)",
+   "img_origin": "Wikimedia Commons, public domain (sourced Dec 4, 2026)",
    "location": "Pastega Activity Center, 3705 3rd St, Tillamook",
    "note": "Free bowling and a pasta dinner at the Pastega Activity Center in Tillamook, 4 to 7 PM, from Tillamook Family Counseling Center and Tillamook County Public Health. Dinner for the first 100 attendees, plus free safer-home supplies to pick up — overdose reversal kits, medication locks and lock boxes, and first aid kits. Free.",
    "source": "Facebook",
@@ -951,7 +1074,9 @@
   },
   {
    "date": "2026-12-11",
-   "img": "img/events/ev-market.jpg",
+   "img": "img/events/ev-sip-shop.jpg",
+   "img_credit": "Photo: Cjp24 via Wikimedia Commons, CC BY-SA 4.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
    "location": "Pioneer Museum, 2106 2nd St, Tillamook",
    "note": "The Pioneer Museum's December Sip+Shop in Tillamook, part of its Festival of Trees season, running 5 to 7 PM. Free admission and free sips, per the museum.",
    "source": "Pioneer Museum",
@@ -961,7 +1086,9 @@
   },
   {
    "date": "2026-12-11",
-   "img": "img/events/ev-music.jpg",
+   "img": "img/events/ev-nutcracker.jpg",
+   "img_credit": "Photo: Raul654 via Wikimedia Commons, CC BY-SA 3.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 3.0 (sourced Dec 4, 2026)",
    "location": "Tillamook High School – Don Whitney Auditorium, Tillamook",
    "note": "Oregon Coast Dance Center presents its 18th annual Nutcracker at the Don Whitney Auditorium, Tillamook High School. Two performances: Friday, December 11 at 7:00 PM and Saturday, December 12 at 2:00 PM. Proceeds benefit the Oregon Food Bank. Tickets are available at the link.",
    "paid": true,
@@ -972,7 +1099,9 @@
   },
   {
    "date": "2026-12-12",
-   "img": "img/events/ev-music.jpg",
+   "img": "img/events/ev-nutcracker.jpg",
+   "img_credit": "Photo: Raul654 via Wikimedia Commons, CC BY-SA 3.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 3.0 (sourced Dec 4, 2026)",
    "location": "Tillamook High School – Don Whitney Auditorium, Tillamook",
    "note": "Oregon Coast Dance Center presents its 18th annual Nutcracker at the Don Whitney Auditorium, Tillamook High School. Two performances: Friday, December 11 at 7:00 PM and Saturday, December 12 at 2:00 PM. Proceeds benefit the Oregon Food Bank. Tickets are available at the link.",
    "paid": true,
@@ -983,7 +1112,9 @@
   },
   {
    "date": "2026-12-12",
-   "img": "img/events/ev-santa.jpg",
+   "img": "img/events/ev-santa-hangar.jpg",
+   "img_credit": "Photo: National Photo Company Collection via Wikimedia Commons (public domain)",
+   "img_origin": "Wikimedia Commons, public domain (sourced Dec 4, 2026)",
    "location": "Tillamook Air Museum, 6030 Hangar Rd, Tillamook",
    "note": "Santa Claus and The Grinch at Hangar B, the Tillamook Air Museum — free Santa photos at the museum, 6030 Hangar Rd. Free, as stated in the event listing.",
    "source": "Facebook",
@@ -993,7 +1124,9 @@
   },
   {
    "date": "2026-12-12",
-   "img": "img/events/ev-music.jpg",
+   "img": "img/events/ev-czech-music.jpg",
+   "img_credit": "Photo: Shixart1985 via Wikimedia Commons, CC BY 2.0",
+   "img_origin": "Wikimedia Commons, CC BY 2.0 (sourced Dec 4, 2026)",
    "location": "1716 3rd St, Tillamook",
    "note": "Czech Christmas music with Greathouse of Music at the Tillamook Library, 1716 3rd St. Free library program.",
    "source": "Facebook",
@@ -1003,7 +1136,9 @@
   },
   {
    "date": "2026-12-12",
-   "img": "img/events/ev-gingerbread.jpg",
+   "img": "img/events/ev-festival-trees.jpg",
+   "img_credit": "Photo: Alhill42 via Wikimedia Commons, CC BY-SA 4.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
    "location": "Pioneer Museum, 2106 2nd St, Tillamook",
    "note": "The Pioneer Museum's signature fundraiser — the Festival of Trees Gala & Silent Auction — at 2106 2nd St in Tillamook. Tickets $30.",
    "paid": true,
@@ -1015,40 +1150,45 @@
   {
    "date": "2026-12-12",
    "img": "img/events/ev-light-parade.jpg",
+   "img_credit": "Photo: Michael Rivera via Wikimedia Commons, CC BY-SA",
+   "img_origin": "Wikimedia Commons, CC BY-SA (license logged Dec 4, 2026)",
    "location": "Manhattan Beach Wayside, Rockaway Beach",
    "note": "The 4th annual light parade, hosted by the Rockaway Beach Business Association. Decorated vehicles gather at Manhattan Beach Wayside at 5:00 PM and the parade rolls at 5:30 PM, following Lake Lytle and Cedar Creek to the Fire Station on Anchor St, with Santa arriving around 6:00 PM.",
    "source": "Facebook",
    "time": "5:30 PM",
    "title": "Rockaway Beach 4th Annual Light Parade",
-   "url": "https://facebook.com/groups/143847239569000/permalink/2147228305897540/",
-   "img_credit": "Photo: Michael Rivera via Wikimedia Commons, CC BY-SA"
+   "url": "https://facebook.com/groups/143847239569000/permalink/2147228305897540/"
   },
   {
    "date": "2026-12-12",
    "img": "img/events/ev-repair-cafe.jpg",
+   "img_credit": "Photo: Ilvy Njiokiktjien via Wikimedia Commons, CC BY-SA 3.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 3.0 (license logged Dec 4, 2026)",
    "location": "HoC Studio, 395 Nehalem Blvd, Wheeler",
    "note": "Volunteer fixers offer free repairs - clothing, small appliances, jewelry, vacuums, knife sharpening, bikes and lamp rewiring - from 3:00 to 5:00 PM at Heart of CARTM's HoC Studio in Wheeler. Register ahead at heartofcartm.org/repaircafe.",
    "source": "Facebook",
    "time": "3:00 PM",
    "title": "Repair Cafe, Heart of CARTM",
-   "url": "https://facebook.com/groups/NorthCountyNews/permalink/4744084112479128/",
-   "img_credit": "Photo: Ilvy Njiokiktjien via Wikimedia Commons, CC BY-SA 3.0"
+   "url": "https://facebook.com/groups/NorthCountyNews/permalink/4744084112479128/"
   },
   {
    "date": "2026-12-13",
-   "img": "img/events/ev-beachcleanup.jpg",
+   "img": "img/events/ev-hike-shuttle.jpg",
+   "img_credit": "Photo: Bobjgalindo via Wikimedia Commons, CC BY-SA 4.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
    "location": "Tillamook Head trailhead, Seaside",
    "note": "Onward Adventures shuttles you from the Tillamook Head trailhead in Seaside to Indian Beach at Ecola State Park, and you hike the coastal forest trail back to your car at your own pace. $10 per person; advance reservations required - call or text 503-741-9790. A shuttle service, not a guided hike.",
    "paid": true,
    "source": "Facebook",
    "time": "9:00 AM",
    "title": "Sunday Hike Shuttle: Tillamook Head Trail",
-   "url": "https://www.facebook.com/events/1030957449928931/",
-   "img_credit": "Photo: Ocean Blue Project, Inc. via Wikimedia Commons, CC BY-SA 4.0"
+   "url": "https://www.facebook.com/events/1030957449928931/"
   },
   {
    "date": "2026-12-13",
-   "img": "img/events/ev-gamenight.jpg",
+   "img": "img/events/ev-paint-pints.jpg",
+   "img_credit": "Photo: U.S. Navy photo by Petty Officer 1st Class Sean P Rinner via Wikimedia Commons (public domain)",
+   "img_origin": "Wikimedia Commons, public domain (sourced Dec 4, 2026)",
    "location": "The Winery at Manzanita, Manzanita",
    "note": "A boutique paint class at The Winery at Manzanita, with step-by-step instruction from a local artist - all skill levels welcome and all materials provided, plus a $10 credit toward your winery purchase. Paid event - see the event page for tickets.",
    "paid": true,
@@ -1059,7 +1199,9 @@
   },
   {
    "date": "2026-12-13",
-   "img": "img/events/ev-gamenight.jpg",
+   "img": "img/events/ev-paint-days.jpg",
+   "img_credit": "Photo: Comoore via Wikimedia Commons, CC BY 4.0",
+   "img_origin": "Wikimedia Commons, CC BY 4.0 (sourced Dec 4, 2026)",
    "location": "Kelley’s Place, 210 3rd St, Garibaldi",
    "note": "Paint Days at Kelley’s Place in Garibaldi: paint a Sea Horse with supplies and instruction included, and the design drawn out for you. $40 per person. Reserve by texting Jill Collar at 503-756-1218.",
    "paid": true,
@@ -1070,7 +1212,9 @@
   },
   {
    "date": "2026-12-15",
-   "img": "img/events/ev-meeting.jpg",
+   "img": "img/events/ev-realtor-party.jpg",
+   "img_credit": "Photo: Infrogmation of New Orleans via Wikimedia Commons, CC BY 2.0",
+   "img_origin": "Wikimedia Commons, CC BY 2.0 (sourced Dec 4, 2026)",
    "location": "Pacific Restaurant",
    "note": "A holiday get-together at Pacific Restaurant in Tillamook for REALTORS and their friends — favorite inspectors, lenders, photographers and other partners are welcome too. A casual night of community and snacks, with one quick raffle supporting the Tillamook Animal Shelter; donations of funds, food, treats, toys, or blankets and towels for the shelter are welcome.",
    "source": "Facebook",
@@ -1080,7 +1224,9 @@
   },
   {
    "date": "2026-12-16",
-   "img": "img/events/ev-meeting.jpg",
+   "img": "img/events/ev-blood-drive.jpg",
+   "img_credit": "Photo: Wakasui via Wikimedia Commons, CC0",
+   "img_origin": "Wikimedia Commons, CC0 1.0 public domain dedication (sourced Dec 4, 2026)",
    "location": "North County Recreation District, 36155 9th St, Nehalem",
    "note": "A Red Cross blood drive at the North County Recreation District in Nehalem, running 10 AM to 3 PM. Sign up to give blood.",
    "source": "Facebook",
@@ -1090,7 +1236,9 @@
   },
   {
    "date": "2026-12-17",
-   "img": "img/events/ev-gamenight.jpg",
+   "img": "img/events/ev-mahjong.jpg",
+   "img_credit": "Photo: Cangjie6 via Wikimedia Commons, CC BY-SA 4.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
    "location": "Manzanita Library, 571 Laneda Ave, Manzanita",
    "note": "Mahjong at the Manzanita Library, 571 Laneda Ave. Free library program.",
    "source": "Chamber calendar",
@@ -1100,7 +1248,9 @@
   },
   {
    "date": "2026-12-17",
-   "img": "img/events/ev-storytime.jpg",
+   "img": "img/events/ev-knitting-group.jpg",
+   "img_credit": "Photo: Friedrich Haag via Wikimedia Commons, CC BY-SA 4.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
    "location": "North Tillamook Library, 571 Laneda Ave, Manzanita",
    "note": "A knitting group at the North Tillamook Library in Manzanita, 571 Laneda Ave — the library lists the group on Thursdays, 4:00 to 5:30 PM. Free library program.",
    "source": "Chamber calendar",
@@ -1110,7 +1260,9 @@
   },
   {
    "date": "2026-12-18",
-   "img": "img/events/ev-storytime.jpg",
+   "img": "img/events/ev-storytime-goose.jpg",
+   "img_credit": "Photo: Webster & Stevens via Wikimedia Commons (public domain)",
+   "img_origin": "Wikimedia Commons, public domain (sourced Dec 4, 2026)",
    "location": "Tillamook Main Library, 1716 3rd St, Tillamook",
    "note": "Mother Goose on the Loose, a storytime at the Tillamook Main Library, 1716 3rd St. Free library program.",
    "source": "Chamber calendar",
@@ -1120,7 +1272,9 @@
   },
   {
    "date": "2026-12-18",
-   "img": "img/events/ev-gingerbread.jpg",
+   "img": "img/events/ev-teen-craft.jpg",
+   "img_credit": "Photo: Pfc. Trinity Carter via Wikimedia Commons (public domain)",
+   "img_origin": "Wikimedia Commons, public domain (sourced Dec 4, 2026)",
    "location": "Tillamook County Library, 1716 3rd St, Tillamook",
    "note": "Teens ages 12 to 19 make holiday ornaments at the Tillamook County Library. Free library program.",
    "source": "Facebook",
@@ -1130,7 +1284,9 @@
   },
   {
    "date": "2026-12-18",
-   "img": "img/events/ev-music.jpg",
+   "img": "img/events/ev-musicals-play.jpg",
+   "img_credit": "Photo: グリーンアイス via Wikimedia Commons, CC BY-SA 4.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
    "location": "Bay City Arts Center, 5680 A St, Bay City",
    "note": "The Bay City Arts Center's fall musical — a meta-comedy about a man who lands in a world where everyone bursts into song. Adults $20 ($15 for members), youth 12 to 17 $10; runs about 2 hours 15 minutes with a 10-minute intermission. The show has adult content some may not find suitable for children. All proceeds support the Bay City Arts Center.",
    "paid": true,
@@ -1141,7 +1297,9 @@
   },
   {
    "date": "2026-12-19",
-   "img": "img/events/ev-gamenight.jpg",
+   "img": "img/events/ev-dnd.jpg",
+   "img_credit": "Photo: Dark Elf Dice via Wikimedia Commons, CC BY-SA 4.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
    "location": "Tillamook County Library, 1716 3rd St, Tillamook",
    "note": "Dungeons & Dragons at the Tillamook County Library, 1716 3rd St. Free library program.",
    "source": "Chamber calendar",
@@ -1151,7 +1309,9 @@
   },
   {
    "date": "2026-12-19",
-   "img": "img/events/ev-storytime.jpg",
+   "img": "img/events/ev-family-fun.jpg",
+   "img_credit": "Photo: Staff Sgt. Marc Lane via Wikimedia Commons (public domain)",
+   "img_origin": "Wikimedia Commons, public domain (sourced Dec 4, 2026)",
    "location": "Pacific City Library, 6200 Camp St, Pacific City",
    "note": "Saturday morning family fun at the Pacific City Library, 6200 Camp St. Free library program.",
    "source": "Chamber calendar",
@@ -1161,7 +1321,9 @@
   },
   {
    "date": "2026-12-19",
-   "img": "img/events/ev-santa.jpg",
+   "img": "img/events/ev-meet-santa.jpg",
+   "img_credit": "Photo: Dough4872 via Wikimedia Commons, CC BY-SA 4.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
    "location": "The Little Lounge, 1902 First St, Tillamook",
    "note": "Festive play in Christmas Town plus Christmas crafts at The Little Lounge in Tillamook, with a special appearance from Santa — he arrives at 11:30 AM and the fun runs to 1 PM. Bring your camera for Santa photos. For ages 10 and under; one adult is included with each child's admission, socks are required for everyone entering the play space (included with the ticket), and spaces are limited — reserve ahead.",
    "source": "Facebook",
@@ -1173,6 +1335,7 @@
    "date": "2026-12-19",
    "img": "img/events/ev-movie.jpg",
    "img_credit": "Photo of a crowd watching a giant cinema screen at dusk, Kino unter Sternen open-air cinema, Augarten, Vienna, by After Image Productions via Wikimedia Commons, CC BY (licensed photo; generic movie-night art).",
+   "img_origin": "Wikimedia Commons, CC BY (license logged Dec 4, 2026)",
    "location": "Pacific City Library, 6200 Camp St, Pacific City",
    "note": "The 3rd Saturday movie matinee at the Pacific City Library. Free library program.",
    "source": "Facebook",
@@ -1182,7 +1345,9 @@
   },
   {
    "date": "2026-12-19",
-   "img": "img/events/ev-gingerbread.jpg",
+   "img": "img/events/ev-high-tea.jpg",
+   "img_credit": "Photo: Terragio67 via Wikimedia Commons, CC BY-SA 4.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
    "location": "Pacific Restaurant, Tillamook",
    "note": "The Tillamook County Pioneer Museum's Holiday High Tea at Pacific Restaurant in Tillamook, with two seatings at 11:00 AM and 2:00 PM. Each ticket includes unlimited tea plus high tea treats and goodies. Tickets are $30 to $50 in advance at tcpm.org (at the door, $35 for children and $55 for adults). Questions: call the museum at 503-842-4553.",
    "paid": true,
@@ -1193,19 +1358,22 @@
   },
   {
    "date": "2026-12-20",
-   "img": "img/events/ev-beachcleanup.jpg",
+   "img": "img/events/ev-hike-shuttle.jpg",
+   "img_credit": "Photo: Bobjgalindo via Wikimedia Commons, CC BY-SA 4.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
    "location": "Elk Flats Trailhead",
    "note": "Onward Adventures' monthly hike shuttle: park at the Elk Flats trailhead, ride to Manzanita, then hike the Oregon Coast Trail back to your car at your own pace. $10 per person; advance reservations required — call or text 503-741-9790. It is a shuttle service, not a guided hike.",
    "paid": true,
    "source": "Facebook",
    "time": "9:00 AM",
    "title": "SUNDAY HIKE SHUTTLE: NEAHKAHNIE–OREGON COAST TRAIL",
-   "url": "https://www.facebook.com/events/1803905680737536/",
-   "img_credit": "Photo: Ocean Blue Project, Inc. via Wikimedia Commons, CC BY-SA 4.0"
+   "url": "https://www.facebook.com/events/1803905680737536/"
   },
   {
    "date": "2026-12-20",
-   "img": "img/events/ev-meeting.jpg",
+   "img": "img/events/ev-meeting-table.jpg",
+   "img_credit": "Photo: Shixart1985 via Wikimedia Commons, CC BY 2.0",
+   "img_origin": "Wikimedia Commons, CC BY 2.0 (sourced Dec 4, 2026)",
    "location": "Swiss Hall, Tillamook",
    "note": "A continuation meeting at Swiss Hall in Tillamook. Per the Facebook listing, all ATU 757 members in good standing are welcome to attend the charter or any of the continuation meetings.",
    "paid": false,
@@ -1216,7 +1384,9 @@
   },
   {
    "date": "2026-12-20",
-   "img": "img/events/ev-gamenight.jpg",
+   "img": "img/events/ev-paint-days.jpg",
+   "img_credit": "Photo: Comoore via Wikimedia Commons, CC BY 4.0",
+   "img_origin": "Wikimedia Commons, CC BY 4.0 (sourced Dec 4, 2026)",
    "location": "Kelley’s Place, 210 3rd St, Garibaldi",
    "note": "Paint Days at Kelley’s Place in Garibaldi: paint a Winter Raccoon with supplies and instruction included, and the design drawn out for you. $40 per person. Reserve by texting Jill Collar at 503-756-1218.",
    "paid": true,
@@ -1228,17 +1398,20 @@
   {
    "date": "2026-12-24",
    "img": "img/events/ev-candle.jpg",
+   "img_credit": "Photo: David Monje via Wikimedia Commons, CC0",
+   "img_origin": "Wikimedia Commons, CC0 1.0 public domain dedication (license logged Dec 4, 2026)",
    "location": "Virtual (online)",
    "note": "A virtual grief support group hosted by Adventist Health Tillamook. Register at ahlink.org/tillamookgg.",
    "source": "Facebook",
    "time": "9:00 AM",
    "title": "Virtual Grief Group",
-   "url": "https://www.facebook.com/events/884830604013292/",
-   "img_credit": "Photo: David Monje via Wikimedia Commons, CC0"
+   "url": "https://www.facebook.com/events/884830604013292/"
   },
   {
    "date": "2026-12-27",
-   "img": "img/events/ev-gamenight.jpg",
+   "img": "img/events/ev-paint-days.jpg",
+   "img_credit": "Photo: Comoore via Wikimedia Commons, CC BY 4.0",
+   "img_origin": "Wikimedia Commons, CC BY 4.0 (sourced Dec 4, 2026)",
    "location": "Kelley’s Place, 210 3rd St, Garibaldi",
    "note": "Paint Days at Kelley’s Place in Garibaldi: paint a Snowman with supplies and instruction included, and the design drawn out for you. $40 per person. Reserve by texting Jill Collar at 503-756-1218.",
    "paid": true,
@@ -1249,7 +1422,9 @@
   },
   {
    "date": "2026-12-31",
-   "img": "img/events/ev-meeting.jpg",
+   "img": "img/events/ev-worship-night.jpg",
+   "img_credit": "Photo: Dietmar Rabich via Wikimedia Commons, CC BY-SA 4.0",
+   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
    "location": "Life Change Christian Fellowship, 3500 Alder Lane, Tillamook",
    "note": "A New Year's Eve worship night at Life Change Christian Fellowship in Tillamook, hosted by the Tillamook CountyWide Prayer Team. The group celebrates the New Year on East Coast time — bring a friend and a treat to share. Free.",
    "source": "Facebook",
@@ -1260,25 +1435,27 @@
   {
    "date": "2027-01-24",
    "img": "img/events/ev-baseball.jpg",
+   "img_credit": "Photo: William C. Shrout, U.S. EPA via National Archives (public domain)",
+   "img_origin": "National Archives, public domain (license logged Dec 4, 2026)",
    "location": "Neah-Kah-Nie High School Upper Gym, Rockaway Beach",
    "note": "A skills evaluation for Neah-Kah-Nie youth baseball (JBO) players at the Neah-Kah-Nie High School upper gym in Rockaway Beach. Youth registration is $200.",
    "paid": true,
    "source": "Facebook",
    "time": "All day",
    "title": "2027 Neah-Kah-Nie Baseball JBO Skills Evaluation",
-   "url": "https://facebook.com/groups/143847239569000/permalink/2147387555881615/",
-   "img_credit": "Photo: William C. Shrout, U.S. EPA via National Archives (public domain)"
+   "url": "https://facebook.com/groups/143847239569000/permalink/2147387555881615/"
   },
   {
    "date": "2027-04-23",
    "img": "img/events/ev-writers-rendezvous.jpg",
+   "img_credit": "Photo: rawpixel.com via Wikimedia Commons, CC0",
+   "img_origin": "Wikimedia Commons, CC0 1.0 public domain dedication (license logged Dec 4, 2026)",
    "location": "Rockaway Beach",
    "note": "The fifth annual Rockaway Writers Rendezvous runs April 23-24 in Rockaway Beach, with workshops, speakers, readings and open mic. Its writing and art contests are open now: writing categories are poetry, fiction, non-fiction, journalism and music lyrics, for students in grades 7-12 and for adults, with cash prizes for students and winning entries published in the 2027 anthology. Entries close March 15, 2027 at 5:00 PM - rules and entry forms at rbwriters.com. Proceeds benefit the Neah-Kah-Nie High School Scholarship Fund.",
    "source": "rbwriters.com",
    "time": "All day",
    "title": "Rockaway Writers Rendezvous",
-   "url": "https://www.rbwriters.com/2027-contest-rules",
-   "img_credit": "Photo: rawpixel.com via Wikimedia Commons, CC0"
+   "url": "https://www.rbwriters.com/2027-contest-rules"
   }
  ]
 }
