@@ -1,75 +1,56 @@
 {
- "fetched_at": "2026-12-04T00:20:32Z",
+ "fetched_at": "2026-12-04T00:50:32Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
+   "mmsi": 338570894,
+   "lat": 46.30358,
+   "lon": -124.04142,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-04 00:51:30.173437568 +0000 UTC"
+  },
+  {
+   "mmsi": 367353590,
+   "lat": 46.16721,
+   "lon": -123.91703,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-04 00:51:19.984767118 +0000 UTC"
+  },
+  {
    "mmsi": 367554430,
-   "lat": 46.18893,
+   "lat": 46.18895,
    "lon": -123.85601,
    "sog_kn": 0,
    "cog": 184.4,
    "heading": 511,
-   "updated": "2026-12-04 00:21:19.38063636 +0000 UTC"
+   "updated": "2026-12-04 00:51:16.950219248 +0000 UTC"
   },
   {
-   "mmsi": 368155260,
-   "lat": 46.26044,
-   "lon": -123.97975,
-   "sog_kn": 2.4,
-   "cog": 210.6,
-   "heading": 511,
-   "updated": "2026-12-04 00:21:08.403756686 +0000 UTC"
-  },
-  {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16854,
-   "lon": -123.91402,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16562,
+   "lon": -123.92195,
    "sog_kn": 0,
    "cog": 0,
    "heading": 511,
-   "updated": "2026-12-04 00:21:28.713754325 +0000 UTC"
-  },
-  {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16727,
-   "lon": -123.9179,
-   "sog_kn": 0,
-   "cog": 35.6,
-   "heading": 177,
-   "updated": "2026-12-04 00:21:28.358638525 +0000 UTC"
-  },
-  {
-   "mmsi": 367037240,
-   "name": "IRON LADY",
-   "lat": 46.16811,
-   "lon": -123.91423,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-04 00:21:09.031338309 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25858,
-   "lon": -123.98913,
-   "sog_kn": 0.5,
-   "cog": 75.1,
-   "heading": 88,
-   "updated": "2026-12-04 00:21:12.709852045 +0000 UTC"
+   "updated": "2026-12-04 00:51:32.425886354 +0000 UTC",
+   "type_code": 30,
+   "type": "Fishing"
   },
   {
    "mmsi": 538004093,
    "name": "PELLA",
-   "lat": 46.23165,
-   "lon": -123.73666,
+   "lat": 46.2317,
+   "lon": -123.73656,
    "type_code": 70,
    "type": "Cargo ship",
    "destination": "US KAM",
-   "updated": "2026-12-04 00:21:32.665833839 +0000 UTC"
+   "updated": "2026-12-04 00:51:32.574806568 +0000 UTC"
   }
  ]
 }
