@@ -1,6 +1,54 @@
 {
- "fetched_at": "2026-12-04T10:50:38Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-04T11:20:38Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 367128220,
+   "lat": 46.16722,
+   "lon": -123.91696,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-04 11:21:25.658157565 +0000 UTC"
+  },
+  {
+   "mmsi": 366999934,
+   "name": "47241",
+   "lat": 46.28138,
+   "lon": -124.04671,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-04 11:21:22.996580532 +0000 UTC"
+  },
+  {
+   "mmsi": 369493291,
+   "name": "CG47217",
+   "lat": 46.28137,
+   "lon": -124.04694,
+   "sog_kn": 0,
+   "cog": 122.3,
+   "heading": 511,
+   "updated": "2026-12-04 11:21:46.952184678 +0000 UTC"
+  },
+  {
+   "mmsi": 367384460,
+   "name": "MAVERICK",
+   "lat": 46.16708,
+   "lon": -123.91813,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-04 11:21:38.440982487 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.2574,
+   "lon": -123.9835,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "XX XXX>?? ???",
+   "updated": "2026-12-04 11:21:36.77546307 +0000 UTC"
+  }
+ ]
 }
