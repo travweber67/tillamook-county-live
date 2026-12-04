@@ -10538,7 +10538,33 @@ function evsImgFor(ev, used) {
      least-specific pool (a repeat beats a broken card). */
   return EVS_GENERIC[0];
 }
+/* Series date line (Travis, Dec 4, 2026): "Dec 5\u201320 \u00b7 Sat & Sun,
+   11 AM" \u2014 the range, the day pattern when the series does not run
+   daily, and the shared start time when every date agrees on one. */
+function evsSeriesWhen(ev) {
+  const dates = ev._seriesDates;
+  const f = d => new Date(d + 'T12:00:00');
+  const mon = d => new Intl.DateTimeFormat('en-US', { month: 'short' }).format(f(d));
+  const first = dates[0], last = dates[dates.length - 1];
+  let s;
+  if (mon(first) === mon(last) && f(first).getFullYear() === f(last).getFullYear())
+    s = mon(first) + ' ' + f(first).getDate() + '\u2013' + f(last).getDate();
+  else
+    s = mon(first) + ' ' + f(first).getDate() + ' \u2013 ' + mon(last) + ' ' + f(last).getDate();
+  const spanDays = Math.round((f(last) - f(first)) / 86400000) + 1;
+  if (dates.length < spanDays) {
+    const names = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+    const seenD = [];
+    for (const d of dates) { const w = f(d).getDay(); if (!seenD.includes(w)) seenD.push(w); }
+    const labels = seenD.map(w => names[w]);
+    s += ' \u00b7 ' + (labels.length === 1 ? labels[0]
+      : labels.slice(0, -1).join(', ') + ' & ' + labels[labels.length - 1]);
+  }
+  if (ev._seriesTime) s += ', ' + ev._seriesTime;
+  return s;
+}
 function evsWhen(ev) {
+  if (ev._seriesDates && ev._seriesDates.length > 1) return evsSeriesWhen(ev);
   try {
     const d = new Date(ev.date + 'T12:00:00');
     let s = new Intl.DateTimeFormat('en-US', { weekday: 'short', month: 'short', day: 'numeric' }).format(d);
@@ -10557,7 +10583,7 @@ function evsIsSpecial(ev) {
 function evsTier(ev) { return ev.featured ? 0 : (ev.paid ? 2 : 1); }
 function evsCardHtml(ev, used) {
   const img = evsImgFor(ev, used);
-  const key = esc(evcalKeyOf(ev));
+  const key = esc(ev._openKey || evcalKeyOf(ev));
   return '<a class="evs-card" href="#events-card" data-evkey="' + key + '">'
     + '<img class="evs-img" src="' + esc(img) + '" alt="" loading="lazy" decoding="async">'
     + '<span class="evs-body"><span class="evs-when">' + esc(evsWhen(ev))
@@ -10607,11 +10633,36 @@ function buildEventScroller() {
      screen and scroll through all of them. No filler, no
      duplicates, and the section stays hidden when there is
      nothing coming up. */
-  upcoming.sort((a, b) =>
+  /* Series grouping (Travis, Dec 4, 2026): a multi-day series gets
+     ONE scroller card. Records sharing a base title (any ": theme"
+     or " \u2014 subtitle" suffix stripped) and a location across
+     several dates collapse into a single card whose date line shows
+     the range plus the day pattern (see evsSeriesWhen). The
+     per-date records stay in the data and the calendar still shows
+     every day \u2014 this grouping lives only here in the scroller. */
+  const bySeries = new Map();
+  for (const ev of upcoming) {
+    const base = (ev.title || '').split(/\s+[:\u2014]\s+|:\s*/)[0].trim() || (ev.title || '').trim();
+    const gk = base + '|' + (ev.location || '').trim();
+    if (!bySeries.has(gk)) bySeries.set(gk, []);
+    bySeries.get(gk).push(ev);
+  }
+  const picks = [];
+  for (const group of bySeries.values()) {
+    const dates = [...new Set(group.map(e => e.date))].sort();
+    if (dates.length < 2) { picks.push(...group); continue; }
+    const first = group.find(e => e.date === dates[0]);
+    const merged = Object.assign({}, first, { _seriesDates: dates, _openKey: evcalKeyOf(first) });
+    if (group.some(e => (e.title || '').trim() !== (first.title || '').trim()))
+      merged.title = (first.title || '').split(/\s+[:\u2014]\s+|:\s*/)[0].trim();
+    const times = [...new Set(group.map(e => (e.time || '').trim()))];
+    if (times.length === 1 && times[0] && !/all day/i.test(times[0])) merged._seriesTime = times[0];
+    picks.push(merged);
+  }
+  picks.sort((a, b) =>
     (evsTier(a) - evsTier(b))
     || (a.date < b.date ? -1 : a.date > b.date ? 1 : 0)
     || (parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time)));
-  const picks = upcoming;
   if (!picks.length) { sec.hidden = true; return; }
   const used = new Set();
   track.innerHTML = picks.map(ev => evsCardHtml(ev, used)).join('');
