@@ -1,56 +1,65 @@
 {
- "fetched_at": "2026-12-04T08:50:37Z",
+ "fetched_at": "2026-12-04T09:20:37Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367128220,
-   "lat": 46.16719,
-   "lon": -123.91692,
+   "mmsi": 338570894,
+   "lat": 46.30364,
+   "lon": -124.04136,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-04 08:51:23.375893235 +0000 UTC"
+   "updated": "2026-12-04 09:21:31.123026791 +0000 UTC"
   },
   {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30464,
-   "lon": -124.04023,
-   "sog_kn": 0,
-   "cog": 0,
+   "mmsi": 583512739,
+   "lat": 46.26839,
+   "lon": -124.60931,
+   "sog_kn": 1.5,
+   "cog": 313.7,
    "heading": 511,
-   "updated": "2026-12-04 08:51:26.394400323 +0000 UTC"
+   "updated": "2026-12-04 09:21:00.478676184 +0000 UTC"
   },
   {
-   "mmsi": 368505520,
-   "name": "NIP N TUCK",
-   "lat": 46.18841,
-   "lon": -123.86226,
+   "mmsi": 355534000,
+   "name": "AMIS BRAVE",
+   "lat": 46.38215,
+   "lon": -124.25022,
+   "sog_kn": 6.6,
+   "cog": 283.9,
+   "heading": 275,
+   "updated": "2026-12-04 09:21:06.025710458 +0000 UTC"
+  },
+  {
+   "mmsi": 366979360,
+   "name": "ARTHUR FOSS",
+   "lat": 46.20058,
+   "lon": -123.7584,
    "sog_kn": 0,
-   "cog": 321.9,
-   "heading": 511,
-   "updated": "2026-12-04 08:51:13.652954914 +0000 UTC"
+   "cog": 360,
+   "heading": 78,
+   "updated": "2026-12-04 09:21:28.170234407 +0000 UTC"
   },
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25722,
-   "lon": -123.98369,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "XX XXX>?? ???",
-   "updated": "2026-12-04 08:51:37.073334603 +0000 UTC"
-  },
-  {
-   "mmsi": 367740820,
-   "name": "RELIEF",
-   "lat": 46.18999,
-   "lon": -123.85418,
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.17003,
+   "lon": -123.91451,
    "sog_kn": 0,
-   "cog": 165.4,
+   "cog": 221.5,
+   "heading": 187,
+   "updated": "2026-12-04 09:21:00.626310618 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19992,
+   "lon": -123.76051,
+   "sog_kn": 0,
+   "cog": 186.3,
    "heading": 511,
-   "updated": "2026-12-04 08:51:22.633613712 +0000 UTC"
+   "updated": "2026-12-04 09:21:01.047150315 +0000 UTC"
   }
  ]
 }
