@@ -1,65 +1,6 @@
 {
- "fetched_at": "2026-12-04T11:50:38Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": [
-  {
-   "mmsi": 303324000,
-   "lat": 46.16829,
-   "lon": -123.91413,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-04 11:51:33.432113541 +0000 UTC"
-  },
-  {
-   "mmsi": 369970121,
-   "name": "ELTON",
-   "lat": 46.19055,
-   "lon": -123.85698,
-   "type_code": 35,
-   "type": "Military",
-   "updated": "2026-12-04 11:51:25.233979393 +0000 UTC"
-  },
-  {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
-   "sog_kn": 0,
-   "cog": 123.3,
-   "heading": 177,
-   "updated": "2026-12-04 11:51:18.583140929 +0000 UTC"
-  },
-  {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.17,
-   "lon": -123.91451,
-   "sog_kn": 0,
-   "cog": 342.3,
-   "heading": 187,
-   "updated": "2026-12-04 11:51:31.050236686 +0000 UTC"
-  },
-  {
-   "mmsi": 352003736,
-   "name": "NORD HOUSTON",
-   "lat": 45.55393,
-   "lon": -124.35543,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "SV AQJ>US PDX",
-   "updated": "2026-12-04 11:51:13.272654746 +0000 UTC"
-  },
-  {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 46.18853,
-   "lon": -123.86245,
-   "sog_kn": 0,
-   "cog": 166.6,
-   "heading": 309,
-   "updated": "2026-12-04 11:51:14.554300658 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-04T12:20:38Z",
+ "status": "error",
+ "note": "AISStream collection failed: The read operation timed out",
+ "ships": []
 }
