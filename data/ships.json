@@ -1,6 +1,96 @@
 {
- "fetched_at": "2026-12-04T15:20:40Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-04T15:50:40Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 367187080,
+   "lat": 46.16907,
+   "lon": -123.91377,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-04 15:51:16.756504605 +0000 UTC"
+  },
+  {
+   "mmsi": 338570894,
+   "name": "BARBARA N",
+   "lat": 46.30357,
+   "lon": -124.04138,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-04 15:51:28.632877756 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.1656,
+   "lon": -123.92197,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-04 15:51:02.464149011 +0000 UTC"
+  },
+  {
+   "mmsi": 319160000,
+   "name": "ISLANDER",
+   "lat": 46.19472,
+   "lon": -124.25429,
+   "sog_kn": 8.4,
+   "cog": 163.9,
+   "heading": 155,
+   "updated": "2026-12-04 15:51:06.888941382 +0000 UTC"
+  },
+  {
+   "mmsi": 367648110,
+   "name": "JEANNIE IRENE",
+   "lat": 46.30461,
+   "lon": -124.04254,
+   "sog_kn": 0,
+   "cog": 14.3,
+   "heading": 511,
+   "updated": "2026-12-04 15:51:07.410691832 +0000 UTC"
+  },
+  {
+   "mmsi": 367770990,
+   "name": "MIN ZIDELL",
+   "lat": 46.11435,
+   "lon": -124.69232,
+   "sog_kn": 5.4,
+   "cog": 186,
+   "heading": 178,
+   "updated": "2026-12-04 15:50:59.644761139 +0000 UTC"
+  },
+  {
+   "mmsi": 352003736,
+   "name": "NORD HOUSTON",
+   "lat": 46.19505,
+   "lon": -124.16247,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "SV AQJ>US PDX",
+   "updated": "2026-12-04 15:51:24.047387435 +0000 UTC"
+  },
+  {
+   "mmsi": 367161930,
+   "name": "PACIFIC CONQUEST",
+   "lat": 46.16893,
+   "lon": -123.9138,
+   "sog_kn": 0,
+   "cog": 10.4,
+   "heading": 511,
+   "updated": "2026-12-04 15:51:19.67414107 +0000 UTC"
+  },
+  {
+   "mmsi": 338070316,
+   "name": "RIVER BUM",
+   "lat": 46.23569,
+   "lon": -123.95526,
+   "sog_kn": 3.1,
+   "cog": 287.7,
+   "heading": 511,
+   "updated": "2026-12-04 15:51:16.605460103 +0000 UTC"
+  }
+ ]
 }
