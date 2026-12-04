@@ -1,65 +1,6 @@
 {
- "fetched_at": "2026-12-04T19:50:44Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": [
-  {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16853,
-   "lon": -123.91405,
-   "sog_kn": 0,
-   "cog": 166.5,
-   "heading": 511,
-   "updated": "2026-12-04 19:51:47.109192741 +0000 UTC"
-  },
-  {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16839,
-   "lon": -123.91836,
-   "sog_kn": 0,
-   "cog": 34.1,
-   "heading": 350,
-   "updated": "2026-12-04 19:51:57.646286098 +0000 UTC"
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19047,
-   "lon": -123.82971,
-   "type_code": 57,
-   "type": "Vessel",
-   "updated": "2026-12-04 19:51:57.328798426 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18928,
-   "lon": -123.86379,
-   "sog_kn": 0,
-   "cog": 151.2,
-   "heading": 307,
-   "updated": "2026-12-04 19:51:48.425295725 +0000 UTC"
-  },
-  {
-   "mmsi": 368343780,
-   "name": "WESTERN SURF",
-   "lat": 46.16814,
-   "lon": -123.91919,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 81,
-   "updated": "2026-12-04 19:51:43.774620747 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16846,
-   "lon": -123.91404,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-04 19:51:54.352786553 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-04T20:20:44Z",
+ "status": "error",
+ "note": "AISStream collection failed: The read operation timed out",
+ "ships": []
 }
