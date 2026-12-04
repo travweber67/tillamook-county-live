@@ -597,6 +597,17 @@
    "url": "https://www.facebook.com/events/2185102722362666/"
   },
   {
+   "date": "2026-12-04",
+   "img": "img/events/ev-gamenight.jpg",
+   "location": "Wild Grocery & Cafe, 298 Laneda Ave, Manzanita",
+   "note": "A scavenger hunt in Manzanita, starting at Wild Grocery & Cafe on Laneda Ave.",
+   "paid": false,
+   "source": "Facebook",
+   "time": "11:00 AM",
+   "title": "Magical Manzanita Scavenger Hunt",
+   "url": "https://www.facebook.com/events/1446157343681985/"
+  },
+  {
    "date": "2026-12-05",
    "img": "img/events/ev-market.jpg",
    "location": "Kiawanda Community Center, Pacific City",
@@ -780,6 +791,17 @@
    "img_credit": "Photo: Michael Garlick via Wikimedia Commons, CC BY-SA 2.0"
   },
   {
+   "date": "2026-12-05",
+   "img": "img/events/ev-art-market.jpg",
+   "location": "Old Wheeler Hotel, 495 US Hwy 101, Wheeler",
+   "note": "A holiday art market at the Old Wheeler Hotel in Wheeler, running December 5-6 from 11:00 AM to 4:00 PM. Meet the artists, and Santa visits from 1:00 to 4:00 PM on December 6.",
+   "source": "Facebook",
+   "time": "11:00 AM",
+   "title": "Holiday Art Market at Old Wheeler Hotel",
+   "url": "https://facebook.com/groups/143847239569000/permalink/2147247652562272/",
+   "img_credit": "Photo: Eirian Evans via Wikimedia Commons, CC BY-SA 2.0"
+  },
+  {
    "date": "2026-12-06",
    "img": "img/events/ev-music.jpg",
    "location": "Tillamook Association for the Performing Arts (TAPA)",
@@ -887,6 +909,37 @@
    "url": "https://www.facebook.com/events/1828171401659954/"
   },
   {
+   "date": "2026-12-10",
+   "img": "img/bg/bg-day-4.jpg",
+   "location": "34600 Cape Kiwanda Dr, Pacific City",
+   "note": "A tai chi session at the Kiawanda Community Center in Pacific City. Free, as stated in the event listing.",
+   "source": "Facebook",
+   "time": "10:30 AM",
+   "title": "Tai Chi at The Kiawanda Community Center",
+   "url": "https://www.facebook.com/events/699669816489595/"
+  },
+  {
+   "date": "2026-12-10",
+   "img": "img/events/ev-knitting.jpg",
+   "location": "North Tillamook Library, 571 Laneda Ave, Manzanita",
+   "note": "A knitting group at the North Tillamook Library in Manzanita, 571 Laneda Ave.",
+   "source": "Facebook",
+   "time": "3:00 PM",
+   "title": "Knitting at Manzanita Library",
+   "url": "https://www.facebook.com/events/1527598185862995/",
+   "img_credit": "Photo: Olliss via Wikimedia Commons, CC0"
+  },
+  {
+   "date": "2026-12-10",
+   "img": "img/events/ev-storytime.jpg",
+   "location": "6200 Camp St, Pacific City",
+   "note": "A language-learning conversation session at the Pacific City Library, 6200 Camp St.",
+   "source": "Facebook",
+   "time": "4:00 PM",
+   "title": "Language Learning Conversations at Pacific City Library",
+   "url": "https://www.facebook.com/events/1144059604637950/"
+  },
+  {
    "date": "2026-12-11",
    "img": "img/events/ev-gamenight.jpg",
    "location": "Pastega Activity Center, 3705 3rd St, Tillamook",
@@ -958,6 +1011,28 @@
    "time": "5:00 PM",
    "title": "Festival of Trees Gala & Silent Auction",
    "url": "https://www.facebook.com/events/2694572320976432/"
+  },
+  {
+   "date": "2026-12-12",
+   "img": "img/events/ev-light-parade.jpg",
+   "location": "Manhattan Beach Wayside, Rockaway Beach",
+   "note": "The 4th annual light parade, hosted by the Rockaway Beach Business Association. Decorated vehicles gather at Manhattan Beach Wayside at 5:00 PM and the parade rolls at 5:30 PM, following Lake Lytle and Cedar Creek to the Fire Station on Anchor St, with Santa arriving around 6:00 PM.",
+   "source": "Facebook",
+   "time": "5:30 PM",
+   "title": "Rockaway Beach 4th Annual Light Parade",
+   "url": "https://facebook.com/groups/143847239569000/permalink/2147228305897540/",
+   "img_credit": "Photo: Michael Rivera via Wikimedia Commons, CC BY-SA"
+  },
+  {
+   "date": "2026-12-12",
+   "img": "img/events/ev-repair-cafe.jpg",
+   "location": "HoC Studio, 395 Nehalem Blvd, Wheeler",
+   "note": "Volunteer fixers offer free repairs - clothing, small appliances, jewelry, vacuums, knife sharpening, bikes and lamp rewiring - from 3:00 to 5:00 PM at Heart of CARTM's HoC Studio in Wheeler. Register ahead at heartofcartm.org/repaircafe.",
+   "source": "Facebook",
+   "time": "3:00 PM",
+   "title": "Repair Cafe, Heart of CARTM",
+   "url": "https://facebook.com/groups/NorthCountyNews/permalink/4744084112479128/",
+   "img_credit": "Photo: Ilvy Njiokiktjien via Wikimedia Commons, CC BY-SA 3.0"
   },
   {
    "date": "2026-12-13",
@@ -1151,6 +1226,17 @@
    "url": "https://facebook.com/groups/143847239569000/permalink/2145143139439390/"
   },
   {
+   "date": "2026-12-24",
+   "img": "img/events/ev-candle.jpg",
+   "location": "Virtual (online)",
+   "note": "A virtual grief support group hosted by Adventist Health Tillamook. Register at ahlink.org/tillamookgg.",
+   "source": "Facebook",
+   "time": "9:00 AM",
+   "title": "Virtual Grief Group",
+   "url": "https://www.facebook.com/events/884830604013292/",
+   "img_credit": "Photo: David Monje via Wikimedia Commons, CC0"
+  },
+  {
    "date": "2026-12-27",
    "img": "img/events/ev-gamenight.jpg",
    "location": "Kelley’s Place, 210 3rd St, Garibaldi",
@@ -1170,6 +1256,18 @@
    "time": "7:00 PM",
    "title": "New Year's Eve Upper Room Worship Night",
    "url": "https://facebook.com/groups/143847239569000/permalink/2134446783842359/"
+  },
+  {
+   "date": "2027-01-24",
+   "img": "img/events/ev-baseball.jpg",
+   "location": "Neah-Kah-Nie High School Upper Gym, Rockaway Beach",
+   "note": "A skills evaluation for Neah-Kah-Nie youth baseball (JBO) players at the Neah-Kah-Nie High School upper gym in Rockaway Beach. Youth registration is $200.",
+   "paid": true,
+   "source": "Facebook",
+   "time": "All day",
+   "title": "2027 Neah-Kah-Nie Baseball JBO Skills Evaluation",
+   "url": "https://facebook.com/groups/143847239569000/permalink/2147387555881615/",
+   "img_credit": "Photo: William C. Shrout, U.S. EPA via National Archives (public domain)"
   },
   {
    "date": "2027-04-23",
