@@ -1,106 +1,93 @@
 {
- "fetched_at": "2026-12-04T02:50:33Z",
+ "fetched_at": "2026-12-04T03:20:33Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338570894,
-   "lat": 46.30359,
-   "lon": -124.0414,
+   "mmsi": 367516350,
+   "lat": 46.19024,
+   "lon": -123.85677,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-04 03:21:06.129601312 +0000 UTC"
+  },
+  {
+   "mmsi": 367662190,
+   "lat": 46.16716,
+   "lon": -123.91838,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-04 02:51:29.078881396 +0000 UTC"
+   "updated": "2026-12-04 03:21:18.141427921 +0000 UTC"
   },
   {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.19199,
-   "lon": -123.87484,
-   "type_code": 33,
-   "type": "Dredging",
-   "destination": "USAST ASTORIA",
-   "updated": "2026-12-04 02:51:14.428656147 +0000 UTC"
+   "mmsi": 368396890,
+   "lat": 46.2229,
+   "lon": -123.76599,
+   "sog_kn": 2.8,
+   "cog": 234.6,
+   "heading": 229,
+   "updated": "2026-12-04 03:21:10.894440367 +0000 UTC"
   },
   {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.20653,
-   "lon": -124.1446,
-   "sog_kn": 5.1,
-   "cog": 8,
-   "heading": 35,
-   "updated": "2026-12-04 02:51:40.370633213 +0000 UTC"
+   "mmsi": 366979360,
+   "name": "ARTHUR FOSS",
+   "lat": 46.20058,
+   "lon": -123.7584,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 76,
+   "updated": "2026-12-04 03:21:27.915007717 +0000 UTC"
+  },
+  {
+   "mmsi": 441824000,
+   "name": "CK ANGIE",
+   "lat": 46.23783,
+   "lon": -123.72895,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "USA_KALAMA",
+   "updated": "2026-12-04 03:21:16.793867258 +0000 UTC"
   },
   {
    "mmsi": 367327250,
    "name": "ENDEAVOR",
-   "lat": 46.1656,
-   "lon": -123.92196,
+   "lat": 46.16558,
+   "lon": -123.922,
    "type_code": 30,
    "type": "Fishing",
-   "updated": "2026-12-04 02:51:32.723997118 +0000 UTC"
+   "updated": "2026-12-04 03:21:30.23582229 +0000 UTC"
+  },
+  {
+   "mmsi": 368084380,
+   "name": "FATE HUNTER",
+   "lat": 46.1922,
+   "lon": -123.90752,
+   "sog_kn": 7.6,
+   "cog": 289.8,
+   "heading": 511,
+   "updated": "2026-12-04 03:21:25.204755547 +0000 UTC"
   },
   {
    "mmsi": 367544180,
    "name": "JEANNE ARAIN",
    "lat": 46.30461,
-   "lon": -124.04027,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-04 02:51:20.791290466 +0000 UTC"
-  },
-  {
-   "mmsi": 367384460,
-   "name": "MAVERICK",
-   "lat": 46.16706,
-   "lon": -123.91809,
+   "lon": -124.0403,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 232.7,
    "heading": 511,
-   "updated": "2026-12-04 02:51:38.092784413 +0000 UTC",
-   "type_code": 30,
-   "type": "Fishing"
+   "updated": "2026-12-04 03:21:05.513773279 +0000 UTC"
   },
   {
-   "mmsi": 249190000,
-   "name": "SALINE",
-   "lat": 46.21159,
-   "lon": -123.7915,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "PORTLAND OREGON USA",
-   "updated": "2026-12-04 02:51:36.715733702 +0000 UTC"
-  },
-  {
-   "mmsi": 367353590,
-   "name": "SEA TOI",
-   "lat": 46.16723,
-   "lon": -123.917,
+   "mmsi": 367128220,
+   "name": "KATHY H",
+   "lat": 46.16721,
+   "lon": -123.91694,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 176.8,
    "heading": 511,
-   "updated": "2026-12-04 02:51:18.76904887 +0000 UTC"
-  },
-  {
-   "mmsi": 367725050,
-   "name": "SWELL RIDER",
-   "lat": 46.16774,
-   "lon": -123.91442,
-   "sog_kn": 0,
-   "cog": 296.7,
-   "heading": 511,
-   "updated": "2026-12-04 02:51:38.834740913 +0000 UTC"
-  },
-  {
-   "mmsi": 368343780,
-   "name": "WESTERN SURF",
-   "lat": 46.16811,
-   "lon": -123.91916,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 80,
-   "updated": "2026-12-04 02:51:41.249801714 +0000 UTC"
+   "updated": "2026-12-04 03:21:09.780022193 +0000 UTC"
   }
  ]
 }
