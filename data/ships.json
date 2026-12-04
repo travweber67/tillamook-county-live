@@ -1,65 +1,6 @@
 {
- "fetched_at": "2026-12-04T04:20:34Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": [
-  {
-   "mmsi": 367439830,
-   "lat": 46.1688,
-   "lon": -123.91391,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-04 04:21:08.132761377 +0000 UTC"
-  },
-  {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16854,
-   "lon": -123.91403,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-04 04:21:07.046890428 +0000 UTC"
-  },
-  {
-   "mmsi": 366999466,
-   "name": "CG47240",
-   "lat": 46.28128,
-   "lon": -124.04679,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "destination": "YB",
-   "updated": "2026-12-04 04:21:24.965609095 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.1656,
-   "lon": -123.92199,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-04 04:21:12.632247245 +0000 UTC"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30462,
-   "lon": -124.04027,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-04 04:21:21.203429439 +0000 UTC"
-  },
-  {
-   "mmsi": 366979610,
-   "name": "PACIFIC DYNASTY",
-   "lat": 46.32511,
-   "lon": -124.1054,
-   "sog_kn": 8.4,
-   "cog": 24.9,
-   "heading": 32,
-   "updated": "2026-12-04 04:21:18.935114505 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-04T04:50:34Z",
+ "status": "error",
+ "note": "AISStream collection failed: The read operation timed out",
+ "ships": []
 }
