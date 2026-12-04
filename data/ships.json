@@ -1,85 +1,65 @@
 {
- "fetched_at": "2026-12-04T03:50:33Z",
+ "fetched_at": "2026-12-04T04:20:34Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367187080,
-   "lat": 46.16907,
-   "lon": -123.91379,
+   "mmsi": 367439830,
+   "lat": 46.1688,
+   "lon": -123.91391,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-04 03:51:19.232572849 +0000 UTC"
+   "updated": "2026-12-04 04:21:08.132761377 +0000 UTC"
   },
   {
-   "mmsi": 367353590,
-   "lat": 46.16724,
-   "lon": -123.91702,
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16854,
+   "lon": -123.91403,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-04 03:51:18.65889145 +0000 UTC"
+   "updated": "2026-12-04 04:21:07.046890428 +0000 UTC"
   },
   {
-   "mmsi": 636018831,
-   "name": "IOANNIS K",
-   "lat": 46.21524,
-   "lon": -123.77287,
-   "sog_kn": 9.9,
-   "cog": 240.6,
-   "heading": 242,
-   "updated": "2026-12-04 03:50:52.622814552 +0000 UTC"
+   "mmsi": 366999466,
+   "name": "CG47240",
+   "lat": 46.28128,
+   "lon": -124.04679,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "destination": "YB",
+   "updated": "2026-12-04 04:21:24.965609095 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.1656,
+   "lon": -123.92199,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-04 04:21:12.632247245 +0000 UTC"
   },
   {
    "mmsi": 367544180,
    "name": "JEANNE ARAIN",
-   "lat": 46.30461,
+   "lat": 46.30462,
    "lon": -124.04027,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-04 03:50:55.370574576 +0000 UTC"
-  },
-  {
-   "mmsi": 368505520,
-   "name": "NIP N TUCK",
-   "lat": 46.18843,
-   "lon": -123.86225,
-   "sog_kn": 0,
-   "cog": 236.3,
-   "heading": 511,
-   "updated": "2026-12-04 03:51:14.888347889 +0000 UTC"
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-04 04:21:21.203429439 +0000 UTC"
   },
   {
    "mmsi": 366979610,
    "name": "PACIFIC DYNASTY",
-   "lat": 46.26299,
-   "lon": -124.14326,
-   "sog_kn": 8.7,
-   "cog": 1.4,
-   "heading": 7,
-   "updated": "2026-12-04 03:51:06.026568491 +0000 UTC"
-  },
-  {
-   "mmsi": 249190000,
-   "name": "SALINE",
-   "lat": 46.21367,
-   "lon": -123.78699,
-   "sog_kn": 0,
-   "cog": 20.4,
-   "heading": 276,
-   "updated": "2026-12-04 03:50:50.276935132 +0000 UTC"
-  },
-  {
-   "mmsi": 366608000,
-   "name": "SEAWARD EXPLORER",
-   "lat": 46.18807,
-   "lon": -123.85905,
-   "type_code": 0,
-   "type": "Vessel",
-   "destination": "ASTORIA,0R",
-   "updated": "2026-12-04 03:51:03.758917762 +0000 UTC"
+   "lat": 46.32511,
+   "lon": -124.1054,
+   "sog_kn": 8.4,
+   "cog": 24.9,
+   "heading": 32,
+   "updated": "2026-12-04 04:21:18.935114505 +0000 UTC"
   }
  ]
 }
