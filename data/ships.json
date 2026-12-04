@@ -1,56 +1,65 @@
 {
- "fetched_at": "2026-12-04T00:50:32Z",
+ "fetched_at": "2026-12-04T01:20:32Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338570894,
-   "lat": 46.30358,
-   "lon": -124.04142,
+   "mmsi": 368449610,
+   "lat": 46.30389,
+   "lon": -124.04106,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 216.2,
    "heading": 511,
-   "updated": "2026-12-04 00:51:30.173437568 +0000 UTC"
+   "updated": "2026-12-04 01:21:16.124240316 +0000 UTC"
   },
   {
-   "mmsi": 367353590,
-   "lat": 46.16721,
-   "lon": -123.91703,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-04 00:51:19.984767118 +0000 UTC"
+   "mmsi": 366999934,
+   "name": "47241",
+   "lat": 46.28138,
+   "lon": -124.04672,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-04 01:21:03.664230031 +0000 UTC"
   },
   {
-   "mmsi": 367554430,
-   "lat": 46.18895,
-   "lon": -123.85601,
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
    "sog_kn": 0,
-   "cog": 184.4,
-   "heading": 511,
-   "updated": "2026-12-04 00:51:16.950219248 +0000 UTC"
+   "cog": 313.3,
+   "heading": 177,
+   "updated": "2026-12-04 01:21:29.369953684 +0000 UTC"
   },
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16562,
-   "lon": -123.92195,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-04 00:51:32.425886354 +0000 UTC",
-   "type_code": 30,
-   "type": "Fishing"
+   "mmsi": 368049580,
+   "name": "NOLA GAIL",
+   "lat": 46.2419,
+   "lon": -124.1131,
+   "sog_kn": 8.7,
+   "cog": 249.5,
+   "heading": 240,
+   "updated": "2026-12-04 01:21:21.45239809 +0000 UTC"
   },
   {
-   "mmsi": 538004093,
-   "name": "PELLA",
-   "lat": 46.2317,
-   "lon": -123.73656,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US KAM",
-   "updated": "2026-12-04 00:51:32.574806568 +0000 UTC"
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19997,
+   "lon": -123.76044,
+   "sog_kn": 0,
+   "cog": 14,
+   "heading": 511,
+   "updated": "2026-12-04 01:21:12.044017639 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.2572,
+   "lon": -123.98798,
+   "sog_kn": 1,
+   "cog": 117.7,
+   "heading": 109,
+   "updated": "2026-12-04 01:21:03.179044245 +0000 UTC"
   }
  ]
 }
