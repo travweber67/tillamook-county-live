@@ -1,6 +1,17 @@
 {
- "fetched_at": "2026-12-04T13:20:38Z",
+ "fetched_at": "2026-12-04T13:50:39Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
- "aircraft": []
+ "aircraft": [
+  {
+   "hex": "c06558",
+   "callsign": "ROU1784",
+   "type": "B38M",
+   "alt_ft": 38000,
+   "gs_kn": 429.7,
+   "track": 24.18,
+   "lat": 45.786267,
+   "lon": -123.706398
+  }
+ ]
 }
