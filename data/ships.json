@@ -1,6 +1,76 @@
 {
- "fetched_at": "2026-12-04T16:50:41Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-04T17:20:41Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 338230023,
+   "lat": 46.18972,
+   "lon": -123.86116,
+   "sog_kn": 0.8,
+   "cog": 286.1,
+   "heading": 511,
+   "updated": "2026-12-04 17:21:30.674238828 +0000 UTC"
+  },
+  {
+   "mmsi": 368449610,
+   "lat": 46.30386,
+   "lon": -124.04114,
+   "sog_kn": 0,
+   "cog": 14.3,
+   "heading": 511,
+   "updated": "2026-12-04 17:21:47.334692862 +0000 UTC"
+  },
+  {
+   "mmsi": 366979360,
+   "name": "ARTHUR FOSS",
+   "lat": 46.20061,
+   "lon": -123.75841,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 75,
+   "updated": "2026-12-04 17:21:27.061289723 +0000 UTC"
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19187,
+   "lon": -123.82408,
+   "type_code": 57,
+   "type": "Vessel",
+   "updated": "2026-12-04 17:21:47.981543251 +0000 UTC",
+   "sog_kn": 8.5,
+   "cog": 222.5,
+   "heading": 218
+  },
+  {
+   "mmsi": 319160000,
+   "name": "ISLANDER",
+   "lat": 45.98267,
+   "lon": -124.17945,
+   "sog_kn": 8.9,
+   "cog": 168.8,
+   "heading": 174,
+   "updated": "2026-12-04 17:21:20.297372831 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19996,
+   "lon": -123.76048,
+   "sog_kn": 0,
+   "cog": 5.8,
+   "heading": 511,
+   "updated": "2026-12-04 17:21:41.919575208 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16847,
+   "lon": -123.91407,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-04 17:21:47.530896423 +0000 UTC"
+  }
+ ]
 }
