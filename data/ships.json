@@ -1,37 +1,66 @@
 {
- "fetched_at": "2026-12-05T22:51:03Z",
+ "fetched_at": "2026-12-05T23:21:03Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30463,
-   "lon": -124.04026,
-   "sog_kn": 0,
-   "cog": 3,
+   "mmsi": 260500914,
+   "lat": 46.31824,
+   "lon": -124.64825,
+   "sog_kn": 2.8,
+   "cog": 244.7,
    "heading": 511,
-   "updated": "2026-12-05 22:51:54.685747199 +0000 UTC"
+   "updated": "2026-12-05 23:21:57.495347823 +0000 UTC"
   },
   {
-   "mmsi": 372148000,
-   "name": "LONDON HIGHWAY",
-   "lat": 46.06103,
-   "lon": -124.53851,
-   "sog_kn": 0.6,
-   "cog": 256.1,
-   "heading": 244,
-   "updated": "2026-12-05 22:51:44.596439729 +0000 UTC"
+   "mmsi": 367070360,
+   "lat": 46.16721,
+   "lon": -123.91737,
+   "sog_kn": 0,
+   "cog": 60.3,
+   "heading": 511,
+   "updated": "2026-12-05 23:22:08.765902543 +0000 UTC"
   },
   {
-   "mmsi": 212578000,
-   "name": "POWER GLOBE",
-   "lat": 46.2545,
-   "lon": -124.0178,
-   "sog_kn": 7.2,
-   "cog": 121.6,
-   "heading": 120,
-   "updated": "2026-12-05 22:51:53.09440974 +0000 UTC"
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19048,
+   "lon": -123.82971,
+   "type_code": 57,
+   "type": "Vessel",
+   "updated": "2026-12-05 23:22:05.030787267 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 201.1,
+   "heading": 168
+  },
+  {
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.19148,
+   "lon": -123.9247,
+   "sog_kn": 0.1,
+   "cog": 51.4,
+   "heading": 291,
+   "updated": "2026-12-05 23:22:00.197023359 +0000 UTC"
+  },
+  {
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16869,
+   "lon": -123.91402,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-05 23:21:41.741813517 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18812,
+   "lon": -123.86173,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "SEATTLE",
+   "updated": "2026-12-05 23:21:53.303890822 +0000 UTC"
   }
  ]
 }
