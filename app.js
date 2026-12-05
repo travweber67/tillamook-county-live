@@ -9422,7 +9422,7 @@ const PHOTO_FORM_URL = ''; // TCL v1: photo submissions ride the email route onl
     { en: 'Tillamook County Live — free, from official public sources, by Nomad Development Group',
       es: 'Tillamook County Live — gratis, de fuentes públicas oficiales, por Nomad Development Group' },
     { en: 'These photographs come from the county itself — share yours from the Events & News tab',
-      es: 'Estas fotografías vienen del propio condado — comparte la tuya desde la pestaña Eventos y Más' },
+      es: 'Estas fotografías vienen del propio condado — comparte la tuya desde la pestaña Eventos y noticias' },
     null /* a beat of nothing — the quiet line rests every third photo */
   ];
   /* v6: the quiet line is a rotation marched by the PHOTOS, not a
@@ -9644,7 +9644,7 @@ const PHOTO_FORM_URL = ''; // TCL v1: photo submissions ride the email route onl
       wrap.innerHTML = '<div class="saver-answer saver-answer-none"><div class="saver-answer-val">'
         + (langCur === 'es' ? 'Sin respuestas fijadas' : 'No answers pinned') + '</div>'
         + '<div class="saver-answer-sub">'
-        + (langCur === 'es' ? 'Fija las tuyas desde la pestaña Eventos y Más' : 'Pin yours from the Events &amp; More tab') + '</div></div>';
+        + (langCur === 'es' ? 'Fija las tuyas desde la pestaña Eventos y noticias' : 'Pin yours from the Events &amp; News tab') + '</div></div>';
       return;
     }
     var sig = shown.map(function (a) { return a.id; }).join(',') + '|' + langCur;
