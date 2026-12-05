@@ -1,36 +1,6 @@
 {
- "fetched_at": "2026-12-05T20:51:02Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": [
-  {
-   "mmsi": 366999934,
-   "name": "47241",
-   "lat": 46.25484,
-   "lon": -124.03692,
-   "sog_kn": 15.7,
-   "cog": 355.7,
-   "heading": 511,
-   "updated": "2026-12-05 20:51:55.969963164 +0000 UTC"
-  },
-  {
-   "mmsi": 367648240,
-   "name": "REDEEMER",
-   "lat": 46.30389,
-   "lon": -124.04084,
-   "sog_kn": 0,
-   "cog": 156.8,
-   "heading": 511,
-   "updated": "2026-12-05 20:52:09.905789267 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16845,
-   "lon": -123.91407,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-05 20:51:56.42086269 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-05T21:21:02Z",
+ "status": "error",
+ "note": "AISStream collection failed: The read operation timed out",
+ "ships": []
 }

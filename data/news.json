@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T20:52:22Z",
+ "fetched_at": "2026-12-05T21:21:52Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -76,21 +76,21 @@
    "tier": "high"
   },
   {
-   "title": "TIS THE SEASON – NEHALEM BAY UNITED METHODIST CHURCH ANNUAL CHRISTMAS BAZAAR & CLAM CHOWDER LUNCH SATURDAY DEC. 5",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/tis-the-season-nehalem-bay-united-methodist-church-annual-christmas-bazaar-clam-chowder-lunch-saturday-dec-5/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/NBUMCBazaarChowderLunch12.5.jpg",
-   "date": "2026-12-05",
-   "summary": "Tomorrow, Saturday December 5th is the Nehalem Bay United Methodist Church Women of Faith Christmas Bazaar. Along with lots of great hand made items and bake shop goodies for sale there...",
-   "tier": "useful"
-  },
-  {
    "title": "CITY OF TILLAMOOK TREE LIGHTING & LIGHT PARADE SATURDAY DEC. 5",
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/city-of-tillamook-tree-lighting-light-parade-saturday-dec-5/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/tillamook_holiday_tree_lighting_poster.jpg.webp",
    "date": "2026-12-05",
    "summary": "Join us in downtown Tillamook Saturday, December 5 from 3 to 6 pm at Tillamook City Hall at 210 Laurel for our annual Christmas Tree Lighting Ceremony and Chamber Light Parade!Bring...",
+   "tier": "useful"
+  },
+  {
+   "title": "TIS THE SEASON – NEHALEM BAY UNITED METHODIST CHURCH ANNUAL CHRISTMAS BAZAAR & CLAM CHOWDER LUNCH SATURDAY DEC. 5",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/tis-the-season-nehalem-bay-united-methodist-church-annual-christmas-bazaar-clam-chowder-lunch-saturday-dec-5/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/NBUMCBazaarChowderLunch12.5.jpg",
+   "date": "2026-12-05",
+   "summary": "Tomorrow, Saturday December 5th is the Nehalem Bay United Methodist Church Women of Faith Christmas Bazaar. Along with lots of great hand made items and bake shop goodies for sale there...",
    "tier": "useful"
   },
   {
