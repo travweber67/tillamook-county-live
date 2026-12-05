@@ -1,6 +1,44 @@
 {
- "fetched_at": "2026-12-05T09:20:54Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-05T09:50:54Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 367161930,
+   "lat": 46.16891,
+   "lon": -123.91384,
+   "sog_kn": 0.2,
+   "cog": 84.5,
+   "heading": 511,
+   "updated": "2026-12-05 09:51:02.503166575 +0000 UTC"
+  },
+  {
+   "mmsi": 366999922,
+   "name": "CG47284",
+   "lat": 46.28133,
+   "lon": -124.04678,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-05 09:51:12.942746681 +0000 UTC"
+  },
+  {
+   "mmsi": 368084380,
+   "name": "FATE HUNTER",
+   "lat": 46.3501,
+   "lon": -124.61536,
+   "sog_kn": 2.5,
+   "cog": 295.4,
+   "heading": 511,
+   "updated": "2026-12-05 09:51:38.556293009 +0000 UTC"
+  },
+  {
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.1687,
+   "lon": -123.91403,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-05 09:51:24.098415224 +0000 UTC"
+  }
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T09:21:42Z",
+ "fetched_at": "2026-12-05T09:51:54Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -18,7 +18,7 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/wildlife-center-of-the-north-coast-pelican-rescue-alert/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/WildlifeCenterHowtoHelp-960x1200.jpg",
-   "date": "2026-12-04",
+   "date": "2026-12-03",
    "summary": "In the last seven days, our Wildlife Rescue Hotline received 59 calls specifically reporting injured or debilitated brown pelicans along our coastal region, while having TEN already admitted in our hospital....",
    "tier": "high"
   },
@@ -27,17 +27,8 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/kitchen-maven-chanukah-oh-chanukah-celebrating-a-miracle-of-life-and-light-dec-4-12-recipes/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/My-Latkes-2-300x198.jpg",
-   "date": "2026-12-04",
+   "date": "2026-12-03",
    "summary": "By Judith Berman-Yamada, The Kitchen Maven My father was an American-born Ashkenazi Jew. Ashkenazi Jews are of Central or Eastern European descent and have traditionally spoken Yiddish. Dad was bilingual and...",
-   "tier": "high"
-  },
-  {
-   "title": "Tree-mendous Holiday Tradition at Tillamook County Pioneer Museum – 22nd Annual Festival of Trees",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/tree-mendous-holiday-tradition-at-tillamook-county-pioneer-museum-22nd-annual-festival-of-trees/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/935720635_1503500481699864_1956244675048770572_n.png-2-225x300.jpeg",
-   "date": "2026-12-02",
-   "summary": "It’s that time of year that the Tillamook County Pioneer Museum (TCPM) branches out, spruces up, and is ready for festive time that you won’t want to miss. The 22nd annual...",
    "tier": "high"
   },
   {
@@ -85,57 +76,66 @@
    "tier": "high"
   },
   {
+   "title": "TIS THE SEASON – NEHALEM BAY UNITED METHODIST CHURCH ANNUAL CHRISTMAS BAZAAR & CLAM CHOWDER LUNCH SATURDAY DEC. 5",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/tis-the-season-nehalem-bay-united-methodist-church-annual-christmas-bazaar-clam-chowder-lunch-saturday-dec-5/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/NBUMCBazaarChowderLunch12.5.jpg",
+   "date": "2026-12-05",
+   "summary": "Tomorrow, Saturday December 5th is the Nehalem Bay United Methodist Church Women of Faith Christmas Bazaar. Along with lots of great hand made items and bake shop goodies for sale there...",
+   "tier": "useful"
+  },
+  {
+   "title": "CITY OF TILLAMOOK TREE LIGHTING & LIGHT PARADE SATURDAY DEC. 5",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/city-of-tillamook-tree-lighting-light-parade-saturday-dec-5/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/tillamook_holiday_tree_lighting_poster.jpg.webp",
+   "date": "2026-12-05",
+   "summary": "Join us in downtown Tillamook Saturday, December 5 from 3 to 6 pm at Tillamook City Hall at 210 Laurel for our annual Christmas Tree Lighting Ceremony and Chamber Light Parade!Bring...",
+   "tier": "useful"
+  },
+  {
    "title": "HOLIDAY ART MARKET AT OLD WHEELER HOTEL DEC. 4, 5 & 6 – SANTA VISITS SUN. DEC. 6",
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/holiday-art-market-at-old-wheeler-hotel-dec-4-5-6-santa-visits-sun-dec-6/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/OWHHolidayMarket12.26.jpg",
-   "date": "2026-12-04",
+   "date": "2026-12-03",
    "summary": "We hope you will join us this weekend for our annual Artisan Market and Santa visit – Friday December 4, Saturday December 5th and Sunday December 6th. There will be unique...",
    "tier": "useful"
   },
   {
-   "title": "OREGON DEPT. OF FISH & WILDLIFE: Recreational crab fishery closed from Cape Lookout to Tahkenitch Creek",
+   "title": "HUGGS TIME – Grief Support Group – Wednesday Dec. 9th at Old Wheeler Hotel",
    "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/oregon-dept-of-fish-wildlife-recreational-crab-fishery-closed-from-cape-lookout-to-tahkenitch-creek/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2025/12/DungessCrabUpdateLocalOcean11.25-e1766257797710.jpg",
-   "date": "2026-12-02",
-   "summary": "(SALEM, OR) – Recreational crabbing is now closed in the ocean and bays from Cape Lookout to Tahkenitch Creek (just north of Reedsport), the Oregon Department of Agriculture and the Oregon...",
-   "tier": "useful"
+   "url": "https://www.tillamookcountypioneer.net/huggs-time-grief-support-group-wednesday-dec-9th-at-old-wheeler-hotel/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/09/OldWheelerHotelCommonsRoom.jpg",
+   "date": "2026-12-05",
+   "summary": "HUGGS – Helping Us Give, Get Support is a grassroots community group that helps provide needed spaces for community well-being – conversations, support groups, Teen Night and more. Everyone could use...",
+   "tier": "routine"
   },
   {
-   "title": "St. Joseph Catholic Church Christmas Bazaar Sat. Dec. 5 in Cloverdale",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/st-joseph-catholic-church-christmas-bazaar-sat-dec-5-in-cloverdale/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/20261113_124544-scaled.jpg",
-   "date": "2026-12-02",
-   "summary": "Back for its 67th year, the St. Joseph Catholic Church Old Fashioned Christmas Bazaar in Cloverdale is this Saturday, December 5 from 9 am to 3 pm. To raise funds for...",
-   "tier": "useful"
+   "title": "Feds propose listing the Columbia torrent salamander as threatened",
+   "source": "Salmonberry Magazine",
+   "url": "https://www.salmonberrytrail.com/feds-propose-listing-the-columbia-torrent-salamander-as-threatened/",
+   "img": "https://storage.ghost.io/c/65/10/65101974-f4c8-4f52-a984-a571db8c259b/content/images/2026/12/usfws_columbia-torrent-salamander-1_chris-cousins.jpg",
+   "date": "2026-12-04",
+   "summary": "The U.S. Fish and Wildlife Service has proposed listing the Columbia torrent salamander, found only in the Coast Range of Oregon and Washington, as a threatened species.",
+   "tier": "routine"
   },
   {
    "title": "Rockaway Beach 2026 Tree Lighting – Doing the Holidays Right in Rockaway Beach – Videos & Photos",
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/rockaway-beach-2026-tree-lighting-doing-the-holidays-right-in-rockaway-beach-videos-photos/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/untitled-4565-200x300.jpg",
-   "date": "2026-12-04",
+   "date": "2026-12-03",
    "summary": "EDITOR’S NOTE: SHE’S BACK!! It’s a delight to have Robin Swain back on scene with live videos of Rockaway Beach events. And everyone was thrilled to have her back. Be sure...",
    "tier": "routine"
   },
   {
-   "title": "Oregon State University app measures slash piles with an iPhone or iPad",
-   "source": "Salmonberry Magazine",
-   "url": "https://www.salmonberrytrail.com/oregon-state-university-app-measures-slash-piles-with-an-iphone-or-ipad/",
-   "img": "https://storage.ghost.io/c/65/10/65101974-f4c8-4f52-a984-a571db8c259b/content/images/2026/12/slashscan-slash-pile-forest-service.jpg",
-   "date": "2026-12-02",
-   "summary": "SlashScan, an app built by researchers at Oregon State University and the U.S. Forest Service, measures the volume of a slash pile while a forester walks around it holding an iPhone or iPad.",
-   "tier": "routine"
-  },
-  {
-   "title": "TILLAMOOK FAMILY COUNSELING CENTER: Supporting Mental Health Through Individualized Medication Management at TFCC",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/tillamook-family-counseling-center-supporting-mental-health-through-individualized-medication-management-at-tfcc/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/Lauren-Wilks-Headshot-225x300.jpg",
-   "date": "2026-12-02",
-   "summary": "Mental health treatment looks different for everyone. For some people, psychiatric medication can help manage symptoms, improve daily functioning, and make it possible to engage more fully in life. At Tillamook...",
+   "title": "Brown pelicans linger on Oregon Coast later than usual",
+   "source": "Headlight Herald",
+   "url": "https://www.tillamookheadlightherald.com/news/brown-pelicans-linger-on-oregon-coast-later-than-usual/article_16834d37-774a-5046-af0a-e1b9724607e7.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/8/c3/8c319184-fea9-5963-9b66-feef7198f82a/6b11bd700c746.image.png?resize=300%2C186",
+   "date": "2026-12-03",
+   "summary": "Normally by this time of the year, most brown pelicans that have spent the summer along the Oregon Coast have already moved south to breeding areas off the coasts of southern California and Baja California, Mexico.",
    "tier": "routine"
   },
   {
@@ -143,7 +143,7 @@
    "source": "Headlight Herald",
    "url": "https://www.tillamookheadlightherald.com/news/fraudulent-investment-websites-shutdown-in-multi-state-enforcement/article_e3997a32-e10a-5c5f-86d1-b3221ff67e7c.html",
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/a/9e/a9e4ea0c-ce58-5c14-8103-b7602788da95/6b10c7512ba75.image.png?resize=300%2C217",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "summary": "Regulators have successfully shut down 30 fraudulent investment websites to protect investors as part of an aggressive enforcement effort to combat sophisticated online investment scams, according to the Oregon Division of Financial Regulation (DFR).",
    "tier": "routine"
   }

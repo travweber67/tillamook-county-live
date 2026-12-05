@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T09:20:54Z",
+ "fetched_at": "2026-12-05T09:50:54Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions",
  "places": [
   {
@@ -10,9 +10,9 @@
    "wind_now": {
     "mph": 13,
     "gust_mph": 16,
-    "dir_deg": 210,
+    "dir_deg": 220,
     "src": "buoy",
-    "t": 1796460600000
+    "t": 1796461800000
    },
    "wind_series": [
     {
@@ -1463,18 +1463,18 @@
     }
    ],
    "wave_now": {
-    "ft": 7.9,
-    "dir_deg": 290,
-    "period_s": 15.0,
+    "ft": 8.9,
+    "dir_deg": 296,
+    "period_s": null,
     "src": "buoy",
-    "t": 1796460600000
+    "t": 1796461800000
    },
    "wave_series": [],
    "tides": [
     {
      "label": "Garibaldi",
      "state": "falling",
-     "cur_ft": 4.3,
+     "cur_ft": 3.8,
      "next": {
       "type": "L",
       "v": 3.135,
@@ -1484,7 +1484,7 @@
     {
      "label": "Netarts",
      "state": "falling",
-     "cur_ft": 3.5,
+     "cur_ft": 3.1,
      "next": {
       "type": "L",
       "v": 2.376,
@@ -1494,7 +1494,7 @@
     {
      "label": "Nehalem",
      "state": "falling",
-     "cur_ft": 3.6,
+     "cur_ft": 3.2,
      "next": {
       "type": "L",
       "v": 2.097,
@@ -1509,8 +1509,8 @@
      "text": "SE wind 5 to 10 kt, rising to 10 to 15 kt late this morning, easing to 5 to 10 kt this afternoon. Seas 9 to 11 ft. Wave Detail: SE 3 ft at 4 seconds and W 11 ft at 15 seconds. A slight chance of showers this morning."
     },
     {
-     "name": "Cape Falcon to Cape Foulweather \u2014 Tonight",
-     "text": "NW wind around 5 kt, backing to S around 5 kt late. Seas 10 to 11 ft. Wave Detail: W 11 ft at 16 seconds."
+     "name": "Cape Falcon to Cape Foulweather \u2014 Today",
+     "text": "SE wind 5 to 10 kt. Seas 10 to 12 ft. Wave Detail: SE 2 ft at 4 seconds and W 12 ft at 15 seconds."
     }
    ]
   }
