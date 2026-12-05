@@ -1,6 +1,46 @@
 {
- "fetched_at": "2026-12-05T04:20:50Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-05T04:50:50Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 303324000,
+   "lat": 46.16829,
+   "lon": -123.91414,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-05 04:51:33.049786359 +0000 UTC"
+  },
+  {
+   "mmsi": 338570894,
+   "name": "BARBARA N",
+   "lat": 46.30356,
+   "lon": -124.04144,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-05 04:51:30.036478979 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16837,
+   "lon": -123.9184,
+   "sog_kn": 0,
+   "cog": 34.1,
+   "heading": 350,
+   "updated": "2026-12-05 04:51:28.631037226 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19993,
+   "lon": -123.76048,
+   "sog_kn": 0,
+   "cog": 355.8,
+   "heading": 511,
+   "updated": "2026-12-05 04:51:30.037512751 +0000 UTC"
+  }
+ ]
 }
