@@ -7268,6 +7268,7 @@ const LANG_ES = {
   tabtravel: 'Viajes',
   taboutdoors: 'Aire libre',
   tabmore: 'Eventos y noticias',
+  tabnewsh2: 'Noticias locales',
   fseyebrow: 'Presentado por nuestros patrocinadores fundadores',
   fslogohere: 'Tu logo aquí',
   fs1eyebrow: 'Patrocinador fundador · Lugar 1 de 4 — Disponible',
