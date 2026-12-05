@@ -3625,7 +3625,7 @@ function initShare() {
 /* ---------- the ONE install card (v5, PWA finish) ----------
    The browser's install offer is captured at the top of this file's
    share module (beforeinstallprompt → deferredInstallPrompt). This
-   card — in Events & More, the share bar's home — is the single
+   card — in Events & News, the share bar's home — is the single
    proactive surface for it: it appears only when an install is
    actually on offer, the page isn't already running installed, and
    the visitor hasn't dismissed it (the dismissal is remembered in
@@ -3672,7 +3672,7 @@ function initInstallCard() {
 
 /* ---------- get the app: the install sheet (v40) ----------
    The diagnosis (~/workspace/tcl-install-fix/DIAGNOSIS.md): the only
-   install doors lived in Events & More, and the proactive card only
+   install doors lived in Events & News, and the proactive card only
    appears when beforeinstallprompt fires — never inside Facebook's
    browser, never on iOS. Three neighbours told the 4C's group they
    "cannot see a button anywhere", and they were right. This sheet is
@@ -7267,7 +7267,7 @@ const LANG_ES = {
   dwhelpvets: 'Veteranos, legal y recuperación',
   tabtravel: 'Viajes',
   taboutdoors: 'Aire libre',
-  tabmore: 'Eventos y más',
+  tabmore: 'Eventos y noticias',
   fseyebrow: 'Presentado por nuestros patrocinadores fundadores',
   fslogohere: 'Tu logo aquí',
   fs1eyebrow: 'Patrocinador fundador · Lugar 1 de 4 — Disponible',
@@ -7539,7 +7539,7 @@ const LANG_ES = {
   signpostline: 'Eso es todo por Hoy — el resto del condado está a un toque:',
   signposttravel: 'Bahía y carreteras en Viajes',
   signpostoutdoors: 'Aire libre',
-  signpostmore: 'Eventos y más',
+  signpostmore: 'Eventos y noticias',
   dwdrive: 'Tu viaje — tiempos de manejo',
   dwcoast: 'Condiciones de la costa',
   dwgo: 'Antes de salir',
@@ -8389,7 +8389,7 @@ initPrint();
 /* ---------- view navigation (Redesign 2026-11-04) ----------
    Twenty rounds of features made the page a mile long; this module gives
    it rooms. Every card now lives in exactly one of four views — Today,
-   Travel, Outdoors, Events & More — switched by the tab bar (bottom bar
+   Travel, Outdoors, Events & News — switched by the tab bar (bottom bar
    on phones, top bar on desktop). Nothing was removed: every loader above
    still runs at boot, and hidden views keep updating on their timers; a
    view is a lens, not a shutdown. Cross-view jumps route through
@@ -8414,7 +8414,7 @@ function cclViewOf(el) {
 /* ---------- REDESIGN PORT (from Columbia County Live v124, items
    2c/2t/4i/4v): per-view header card + view slide transition. The
    header card changes with the view: logo button + wordmark always
-   stay; Travel / Outdoors / Events & More get their section name, a
+   stay; Travel / Outdoors / Events & News get their section name, a
    local tagline, and their own photo (Tillamook's own bg pool).
    Today keeps its headline, finder, and status spots; Travel keeps
    the finder too. On a tab switch the outgoing view slides off to
@@ -8430,12 +8430,12 @@ const HERO_VIEWS = {
   outdoors: { img: 'img/bg/bg-day-3.jpg', name: 'Outdoors',
     tag: 'Rivers, tides, trails and sky over the coast — what\u2019s running, what\u2019s flowing, and when to go.',
     esName: 'Al aire libre', esTag: 'Ríos, mareas, senderos y el cielo de la costa: qué corre, qué fluye y cuándo salir.' },
-  more: { img: 'img/bg/bg-day-5.jpg', name: 'Events & More',
+  more: { img: 'img/bg/bg-day-5.jpg', name: 'Events & News',
     tag: 'Markets, bazaars, festivals and get-togethers — everything going on around the county.',
-    esName: 'Eventos y más', esTag: 'Mercados, bazares, festivales y reuniones: todo lo que pasa en el condado.' },
+    esName: 'Eventos y noticias', esTag: 'Mercados, bazares, festivales y reuniones: todo lo que pasa en el condado.' },
   /* tcl-v19: the News view gets its own hero head (its own photo,
      bg-day-6, unused by the other views). It has NO tab of its own —
-     cclShowView lights the Events & More pill as its umbrella. */
+     cclShowView lights the Events & News pill as its umbrella. */
   news: { img: 'img/bg/bg-day-6.jpg', name: 'Local News',
     tag: 'Good news around the county — stories from the county\u2019s own newsrooms.',
     esName: 'Noticias locales', esTag: 'Buenas noticias del condado: historias de las propias redacciones del condado.' }
@@ -8474,7 +8474,7 @@ function heroSetContent(view) {
   }
   heroViewCur = cfg ? view : 'today';
 }
-/* Tab order is Today, Events & More, Travel, Outdoors — and the
+/* Tab order is Today, Events & News, Travel, Outdoors — and the
    slide animation follows that order: moving to a later tab slides
    forward (out left, in from the right, header from the top-right);
    moving to an earlier tab reverses it. */
@@ -8547,7 +8547,7 @@ function animateViewSwap(prev, name, token, dir) {
    freeze, backgrounding, a heavily throttled low-battery browser),
    the hero and the incoming view stay invisible while the fixed tab
    bar — which no animation touches — paints fine: a white screen
-   with working pills (Travis's Events & More report, 2026-11-21).
+   with working pills (Travis's Events & News report, 2026-11-21).
    This finisher completes any in-flight swap to its exact end
    state; it runs when the page becomes visible again and as a
    1600ms backstop on every animated swap. No swap in flight: no-op. */
@@ -8600,7 +8600,7 @@ function cclShowView(name) {
   }
   try { heroApplyView(name, wantAnim, slideDir); } catch (e) { /* hero swap is cosmetic */ }
   document.querySelectorAll('.tab-btn').forEach(b => {
-    /* tcl-v19: News has no pill of its own — the Events & More pill
+    /* tcl-v19: News has no pill of its own — the Events & News pill
        stays lit as its umbrella while the News view is open. */
     const tabName = name === 'news' ? 'more' : name;
     const on = !!(b.dataset && b.dataset.viewBtn === tabName);
@@ -9389,7 +9389,7 @@ langSet = function (lang) {
 
    Pins: every answer (the four glance answers — bridge / tides /
    weather / next event — plus the ferry) has a pin chip in the
-   Community Screensaver card on Events & More. (v8: the small 📌
+   Community Screensaver card on Events & News. (v8: the small 📌
    toggles that used to ride the scrolling strip are REMOVED —
    Travis found the amber pin discs on the marquee items ugly; the
    card's chips are the one answer-pin control now.) Pins live in the
@@ -9421,7 +9421,7 @@ const PHOTO_FORM_URL = ''; // TCL v1: photo submissions ride the email route onl
   var QUIET = [
     { en: 'Tillamook County Live — free, from official public sources, by Nomad Development Group',
       es: 'Tillamook County Live — gratis, de fuentes públicas oficiales, por Nomad Development Group' },
-    { en: 'These photographs come from the county itself — share yours from the Events & More tab',
+    { en: 'These photographs come from the county itself — share yours from the Events & News tab',
       es: 'Estas fotografías vienen del propio condado — comparte la tuya desde la pestaña Eventos y Más' },
     null /* a beat of nothing — the quiet line rests every third photo */
   ];
@@ -9536,7 +9536,7 @@ const PHOTO_FORM_URL = ''; // TCL v1: photo submissions ride the email route onl
      ugly and unnecessary. The buttons are gone — originals and
      clones alike carry only icon + label + value — and answer
      pinning lives solely in the chips above (the screensaver card
-     on Events & More), writing the same store, feeding the same
+     on Events & News), writing the same store, feeding the same
      saver stream. */
 
   /* ----- the photo pool ----- */
@@ -9788,7 +9788,7 @@ const PHOTO_FORM_URL = ''; // TCL v1: photo submissions ride the email route onl
 /* ============================================================
    LOCAL SERVICES DIRECTORY — category filter (micro-business
    tier, business plan §6 addendum, 2026-11-05). The rows are
-   static HTML in Events & More; this only shows/hides them.
+   static HTML in Events & News; this only shows/hides them.
    Empty categories get a per-category honest empty state
    (EN/ES, re-rendered on the language toggle via the same
    langSet wrap the saver module uses). No data is fetched and
@@ -10195,7 +10195,7 @@ const PHOTO_FORM_URL = ''; // TCL v1: photo submissions ride the email route onl
    listed business, read from the dir-item articles themselves
    (data-lat / data-lng in the markup — no data file; listings
    are added by hand after review, like sponsors). Built lazily
-   the first time the Events & More view opens (the card lives
+   the first time the Events & News view opens (the card lives
    in a hidden view; Leaflet needs a sized container), kept in
    step with the category filter by watching the rows' hidden
    state. Tapping a pin names the business and flashes its row.
@@ -10476,7 +10476,7 @@ function emWireCoords() {
    tcl-v19 (Travis, 2026-11-21) — TODAY'S EVENTS SCROLLER, THE LOCAL
    NEWS SYSTEM, AND THE DESKTOP EDGE ARROWS. Ported from Columbia
    County Live (its items 2j/2k/3l/3g/6), adapted to Tillamook's own
-   data, photos and wording. Nothing below touches the Events & More
+   data, photos and wording. Nothing below touches the Events & News
    calendar itself — the scroller is a picture front door into it.
    ===================================================================== */
 
