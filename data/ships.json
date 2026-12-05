@@ -1,6 +1,47 @@
 {
- "fetched_at": "2026-12-05T07:50:53Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-05T08:20:53Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 338376911,
+   "name": "AMERICAN GIRL",
+   "lat": 46.16613,
+   "lon": -123.91807,
+   "sog_kn": 0,
+   "cog": 289.1,
+   "heading": 511,
+   "updated": "2026-12-05 08:21:35.618167922 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16723,
+   "lon": -123.9179,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "WARRENTON,OREGON",
+   "updated": "2026-12-05 08:21:32.900412173 +0000 UTC"
+  },
+  {
+   "mmsi": 366608000,
+   "name": "SEAWARD EXPLORER",
+   "lat": 46.18805,
+   "lon": -123.85908,
+   "type_code": 0,
+   "type": "Vessel",
+   "destination": "ASTORIA,0R",
+   "updated": "2026-12-05 08:21:58.958472013 +0000 UTC"
+  },
+  {
+   "mmsi": 367084780,
+   "name": "TRIUMPH V",
+   "lat": 46.18685,
+   "lon": -123.86378,
+   "sog_kn": 0,
+   "cog": 76.6,
+   "heading": 511,
+   "updated": "2026-12-05 08:22:00.308887833 +0000 UTC"
+  }
+ ]
 }
