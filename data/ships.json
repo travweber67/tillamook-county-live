@@ -1,44 +1,76 @@
 {
- "fetched_at": "2026-12-05T13:20:58Z",
+ "fetched_at": "2026-12-05T13:50:58Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999892,
-   "lat": 46.28105,
-   "lon": -124.04637,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-05 13:21:45.344169623 +0000 UTC"
+   "mmsi": 338376911,
+   "lat": 46.16612,
+   "lon": -123.91808,
+   "sog_kn": 0,
+   "cog": 335.5,
+   "heading": 511,
+   "updated": "2026-12-05 13:51:35.578996805 +0000 UTC"
+  },
+  {
+   "mmsi": 269736000,
+   "name": "BLUE PETER",
+   "lat": 46.18834,
+   "lon": -123.73192,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-05 13:51:34.659936564 +0000 UTC"
   },
   {
    "mmsi": 367331730,
    "name": "COLUMBIA",
-   "lat": 46.1684,
-   "lon": -123.91838,
+   "lat": 46.16838,
+   "lon": -123.91837,
    "sog_kn": 0,
    "cog": 21.1,
    "heading": 350,
-   "updated": "2026-12-05 13:22:09.190875105 +0000 UTC"
+   "updated": "2026-12-05 13:51:59.699245916 +0000 UTC"
   },
   {
    "mmsi": 367529030,
    "name": "CONNOR FOSS",
-   "lat": 46.19048,
-   "lon": -123.82971,
-   "type_code": 57,
-   "type": "Vessel",
-   "updated": "2026-12-05 13:21:47.744303299 +0000 UTC"
+   "lat": 46.19049,
+   "lon": -123.8297,
+   "sog_kn": 0,
+   "cog": 106.5,
+   "heading": 168,
+   "updated": "2026-12-05 13:51:37.388310773 +0000 UTC"
   },
   {
-   "mmsi": 563253800,
-   "name": "ORIENT POINT",
-   "lat": 46.20579,
-   "lon": -123.81001,
-   "type_code": 79,
+   "mmsi": 368084380,
+   "name": "FATE HUNTER",
+   "lat": 46.25496,
+   "lon": -124.5047,
+   "sog_kn": 1.7,
+   "cog": 202.4,
+   "heading": 511,
+   "updated": "2026-12-05 13:51:37.261494231 +0000 UTC"
+  },
+  {
+   "mmsi": 205426000,
+   "name": "GOLDEN FRIEND",
+   "lat": 46.20904,
+   "lon": -123.8021,
+   "type_code": 70,
    "type": "Cargo ship",
-   "destination": "USKAM",
-   "updated": "2026-12-05 13:21:53.083645179 +0000 UTC"
+   "destination": "USKAL",
+   "updated": "2026-12-05 13:51:37.576485845 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16723,
+   "lon": -123.9179,
+   "sog_kn": 0,
+   "cog": 239.3,
+   "heading": 177,
+   "updated": "2026-12-05 13:51:38.562453281 +0000 UTC"
   }
  ]
 }
