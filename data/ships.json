@@ -1,113 +1,46 @@
 {
- "fetched_at": "2026-12-05T19:21:01Z",
+ "fetched_at": "2026-12-05T19:51:02Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 11 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338570894,
-   "lat": 46.30359,
-   "lon": -124.04143,
+   "mmsi": 368444690,
+   "lat": 46.16643,
+   "lon": -123.91727,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-05 19:21:27.699789838 +0000 UTC"
-  },
-  {
-   "mmsi": 366970430,
-   "lat": 46.20959,
-   "lon": -123.80164,
-   "sog_kn": 0.1,
-   "cog": 130.9,
-   "heading": 511,
-   "updated": "2026-12-05 19:21:29.470776876 +0000 UTC"
-  },
-  {
-   "mmsi": 366979360,
-   "name": "ARTHUR FOSS",
-   "lat": 46.2006,
-   "lon": -123.75841,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 74,
-   "updated": "2026-12-05 19:21:29.335434528 +0000 UTC"
-  },
-  {
-   "mmsi": 369493291,
-   "name": "CG47217",
-   "lat": 46.28135,
-   "lon": -124.04693,
-   "sog_kn": 0,
-   "cog": 120.1,
-   "heading": 511,
-   "updated": "2026-12-05 19:21:48.42138221 +0000 UTC"
-  },
-  {
-   "mmsi": 366999466,
-   "name": "CG47240",
-   "lat": 46.28128,
-   "lon": -124.04681,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "destination": "YB",
-   "updated": "2026-12-05 19:21:28.411189329 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.1656,
-   "lon": -123.92201,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-05 19:21:31.380040377 +0000 UTC"
-  },
-  {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "WARRENTON,OREGON",
-   "updated": "2026-12-05 19:21:32.59232863 +0000 UTC"
+   "updated": "2026-12-05 19:51:48.31357272 +0000 UTC"
   },
   {
    "mmsi": 367450580,
    "name": "GRUMPY J",
-   "lat": 46.1687,
+   "lat": 46.16869,
    "lon": -123.91403,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-05 19:21:39.358961921 +0000 UTC"
-  },
-  {
-   "mmsi": 563338800,
-   "name": "ISHIZUCHI STAR",
-   "lat": 46.08822,
-   "lon": -124.58446,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "YOS KR",
-   "updated": "2026-12-05 19:21:33.340432145 +0000 UTC"
-  },
-  {
-   "mmsi": 212578000,
-   "name": "POWER GLOBE",
-   "lat": 46.10098,
-   "lon": -124.85124,
-   "sog_kn": 6.5,
-   "cog": 68.3,
-   "heading": 74,
-   "updated": "2026-12-05 19:21:44.318517593 +0000 UTC"
-  },
-  {
-   "mmsi": 367740820,
-   "name": "RELIEF",
-   "lat": 46.18994,
-   "lon": -123.85418,
    "sog_kn": 0,
-   "cog": 286.4,
+   "cog": 246.1,
+   "heading": 99,
+   "updated": "2026-12-05 19:51:43.058686822 +0000 UTC"
+  },
+  {
+   "mmsi": 367070360,
+   "name": "SOJOURN",
+   "lat": 46.16721,
+   "lon": -123.91737,
+   "sog_kn": 0,
+   "cog": 60.3,
    "heading": 511,
-   "updated": "2026-12-05 19:21:30.777160206 +0000 UTC"
+   "updated": "2026-12-05 19:52:08.082226911 +0000 UTC"
+  },
+  {
+   "mmsi": 367023320,
+   "name": "SWIFT",
+   "lat": 46.19033,
+   "lon": -123.82951,
+   "sog_kn": 0.6,
+   "cog": 339.3,
+   "heading": 111,
+   "updated": "2026-12-05 19:52:06.874136545 +0000 UTC"
   }
  ]
 }
