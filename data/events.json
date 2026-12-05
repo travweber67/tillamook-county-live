@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-05T11:50:56Z",
+ "fetched_at": "2026-12-05T12:20:57Z",
  "sources": [
   {
    "name": "Tillamook County calendar (CivicPlus)",
    "status": "ok",
-   "note": "6 events in the next 14 days. 1 day page(s) failed to load and were skipped."
+   "note": "7 events in the next 14 days."
   },
   {
    "name": "City of Tillamook calendar (CivicPlus)",
@@ -40,6 +40,13 @@
    "title": "Board Briefing",
    "source": "Tillamook County",
    "url": "https://tillamookcounty.gov/Calendar.aspx?EID=718"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "8:00 AM",
+   "title": "Community Update",
+   "source": "Tillamook County",
+   "url": "https://tillamookcounty.gov/Calendar.aspx?EID=1084"
   },
   {
    "date": "2026-12-16",

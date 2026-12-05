@@ -1,37 +1,6 @@
 {
- "fetched_at": "2026-12-05T11:50:56Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": [
-  {
-   "mmsi": 205426000,
-   "name": "GOLDEN FRIEND",
-   "lat": 46.20881,
-   "lon": -123.80213,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "USKAL",
-   "updated": "2026-12-05 11:52:11.943925429 +0000 UTC"
-  },
-  {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16723,
-   "lon": -123.9179,
-   "sog_kn": 0,
-   "cog": 132,
-   "heading": 177,
-   "updated": "2026-12-05 11:52:19.230607563 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18812,
-   "lon": -123.86172,
-   "sog_kn": 0,
-   "cog": 59.3,
-   "heading": 306,
-   "updated": "2026-12-05 11:52:08.446179023 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-05T12:20:57Z",
+ "status": "error",
+ "note": "AISStream collection failed: The read operation timed out",
+ "ships": []
 }
