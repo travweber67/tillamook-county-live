@@ -1,27 +1,6 @@
 {
- "fetched_at": "2026-12-05T14:20:58Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": [
-  {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.19471,
-   "lon": -123.83437,
-   "sog_kn": 7.5,
-   "cog": 263.3,
-   "heading": 266,
-   "updated": "2026-12-05 14:21:48.790628404 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25712,
-   "lon": -123.98281,
-   "sog_kn": 0.4,
-   "cog": 123.1,
-   "heading": 279,
-   "updated": "2026-12-05 14:21:33.473676399 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-05T14:50:59Z",
+ "status": "error",
+ "note": "AISStream collection failed: The read operation timed out",
+ "ships": []
 }
