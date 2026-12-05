@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T10:50:55Z",
+ "fetched_at": "2026-12-05T11:20:56Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions",
  "places": [
   {
@@ -8,19 +8,13 @@
    "sub": "Garibaldi and the open water \u2014 all three bays work off this coast",
    "status": "ok",
    "wind_now": {
-    "mph": 9,
-    "gust_mph": 11,
-    "dir_deg": 210,
-    "src": "buoy",
-    "t": 1796466000000
+    "mph": 2,
+    "gust_mph": 7,
+    "dir_deg": 160,
+    "src": "forecast",
+    "t": 1796468400000
    },
    "wind_series": [
-    {
-     "t": 1796464800000,
-     "mph": 2,
-     "gust_mph": 6,
-     "dir_deg": 180
-    },
     {
      "t": 1796468400000,
      "mph": 2,
@@ -168,8 +162,8 @@
     {
      "t": 1796554800000,
      "mph": 3,
-     "gust_mph": 4,
-     "dir_deg": 102
+     "gust_mph": 7,
+     "dir_deg": 80
     },
     {
      "t": 1796558400000,
@@ -1460,31 +1454,37 @@
      "mph": 5,
      "gust_mph": 3,
      "dir_deg": 115
+    },
+    {
+     "t": 1797332400000,
+     "mph": 5,
+     "gust_mph": 3,
+     "dir_deg": 114
     }
    ],
    "wave_now": {
-    "ft": 8.9,
-    "dir_deg": 275,
-    "period_s": 16.0,
+    "ft": 9.8,
+    "dir_deg": 288,
+    "period_s": 15.0,
     "src": "buoy",
-    "t": 1796466000000
+    "t": 1796467200000
    },
    "wave_series": [],
    "tides": [
     {
      "label": "Garibaldi",
-     "state": "falling",
+     "state": "rising",
      "cur_ft": 3.2,
      "next": {
-      "type": "L",
-      "v": 3.135,
-      "t": 1796469060000
+      "type": "H",
+      "v": 8.902,
+      "t": 1796492340000
      }
     },
     {
      "label": "Netarts",
      "state": "falling",
-     "cur_ft": 2.6,
+     "cur_ft": 2.5,
      "next": {
       "type": "L",
       "v": 2.376,
@@ -1494,7 +1494,7 @@
     {
      "label": "Nehalem",
      "state": "falling",
-     "cur_ft": 2.5,
+     "cur_ft": 2.3,
      "next": {
       "type": "L",
       "v": 2.097,
