@@ -1,29 +1,6 @@
 {
- "fetched_at": "2026-12-05T16:21:00Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": [
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30461,
-   "lon": -124.04025,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-05 16:22:06.316841479 +0000 UTC",
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511
-  },
-  {
-   "mmsi": 563253800,
-   "name": "ORIENT POINT",
-   "lat": 46.20665,
-   "lon": -123.80304,
-   "type_code": 79,
-   "type": "Cargo ship",
-   "destination": "USKAM",
-   "updated": "2026-12-05 16:21:53.231690552 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-05T16:51:00Z",
+ "status": "error",
+ "note": "AISStream collection failed: The read operation timed out",
+ "ships": []
 }
