@@ -1,12 +1,26 @@
 {
- "fetched_at": "2026-12-05T05:50:51Z",
+ "fetched_at": "2026-12-05T06:20:52Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "0 incidents in the county scope; 41 active statewide."
+   "note": "1 incidents in the county scope; 41 active statewide."
   }
  ],
- "incidents": [],
+ "incidents": [
+  {
+   "title": "Obstruction \u2014 Animal Struck - Hazard",
+   "desc": "An animal that has been struck is creating a hazard. Prepare to slow. Estimated delay under 20 minutes.",
+   "impact": "Estimated delay under 20 minutes",
+   "place": "US101, 4 miles South of Cloverdale",
+   "route": "US101",
+   "milepost": 91.37,
+   "lat": 45.16512,
+   "lon": -123.93136,
+   "start": "2026-12-04T21:58:06.273-08:00",
+   "updated": "2026-12-04T22:03:16-08:00",
+   "source": "ODOT TripCheck"
+  }
+ ],
  "odot_active_statewide": 41
 }
