@@ -1,6 +1,57 @@
 {
- "fetched_at": "2026-12-05T21:21:02Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-05T21:51:03Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 352005664,
+   "name": "ARIES MIZUKI",
+   "lat": 46.24384,
+   "lon": -124.83712,
+   "sog_kn": 9.3,
+   "cog": 271.9,
+   "heading": 271,
+   "updated": "2026-12-05 21:51:45.950994502 +0000 UTC"
+  },
+  {
+   "mmsi": 369493291,
+   "name": "CG47217",
+   "lat": 46.28133,
+   "lon": -124.04694,
+   "sog_kn": 0,
+   "cog": 120.1,
+   "heading": 511,
+   "updated": "2026-12-05 21:51:47.473465767 +0000 UTC"
+  },
+  {
+   "mmsi": 205426000,
+   "name": "GOLDEN FRIEND",
+   "lat": 46.20891,
+   "lon": -123.80226,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "USKAL",
+   "updated": "2026-12-05 21:51:37.184425195 +0000 UTC"
+  },
+  {
+   "mmsi": 367740820,
+   "name": "RELIEF",
+   "lat": 46.18995,
+   "lon": -123.85417,
+   "sog_kn": 0,
+   "cog": 306.4,
+   "heading": 511,
+   "updated": "2026-12-05 21:51:34.655821666 +0000 UTC"
+  },
+  {
+   "mmsi": 366766530,
+   "name": "SALVAGE CHIEF",
+   "lat": 46.19638,
+   "lon": -123.79712,
+   "sog_kn": 0,
+   "cog": 62,
+   "heading": 511,
+   "updated": "2026-12-05 21:51:44.568214075 +0000 UTC"
+  }
+ ]
 }
