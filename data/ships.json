@@ -1,67 +1,37 @@
 {
- "fetched_at": "2026-12-05T22:21:03Z",
+ "fetched_at": "2026-12-05T22:51:03Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 352005664,
-   "name": "ARIES MIZUKI",
-   "lat": 46.24589,
-   "lon": -124.94928,
-   "sog_kn": 9.4,
-   "cog": 272.5,
-   "heading": 271,
-   "updated": "2026-12-05 22:22:06.81967404 +0000 UTC"
-  },
-  {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16837,
-   "lon": -123.91838,
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30463,
+   "lon": -124.04026,
    "sog_kn": 0,
-   "cog": 345.5,
-   "heading": 350,
-   "updated": "2026-12-05 22:22:07.811015512 +0000 UTC"
-  },
-  {
-   "mmsi": 367688470,
-   "name": "CUTTING EDGE",
-   "lat": 46.30422,
-   "lon": -124.03593,
-   "sog_kn": 0,
-   "cog": 128.9,
+   "cog": 3,
    "heading": 511,
-   "updated": "2026-12-05 22:21:52.450638734 +0000 UTC"
+   "updated": "2026-12-05 22:51:54.685747199 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
-   "sog_kn": 0,
-   "cog": 179.1,
-   "heading": 177,
-   "updated": "2026-12-05 22:22:08.942624763 +0000 UTC"
+   "mmsi": 372148000,
+   "name": "LONDON HIGHWAY",
+   "lat": 46.06103,
+   "lon": -124.53851,
+   "sog_kn": 0.6,
+   "cog": 256.1,
+   "heading": 244,
+   "updated": "2026-12-05 22:51:44.596439729 +0000 UTC"
   },
   {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19998,
-   "lon": -123.76051,
-   "sog_kn": 0.1,
-   "cog": 346.2,
-   "heading": 511,
-   "updated": "2026-12-05 22:22:08.998982089 +0000 UTC"
-  },
-  {
-   "mmsi": 366608000,
-   "name": "SEAWARD EXPLORER",
-   "lat": 46.18805,
-   "lon": -123.85909,
-   "type_code": 0,
-   "type": "Vessel",
-   "destination": "ASTORIA,0R",
-   "updated": "2026-12-05 22:22:05.476426677 +0000 UTC"
+   "mmsi": 212578000,
+   "name": "POWER GLOBE",
+   "lat": 46.2545,
+   "lon": -124.0178,
+   "sog_kn": 7.2,
+   "cog": 121.6,
+   "heading": 120,
+   "updated": "2026-12-05 22:51:53.09440974 +0000 UTC"
   }
  ]
 }
