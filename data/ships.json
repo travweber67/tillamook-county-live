@@ -1,57 +1,67 @@
 {
- "fetched_at": "2026-12-05T21:51:03Z",
+ "fetched_at": "2026-12-05T22:21:03Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
    "mmsi": 352005664,
    "name": "ARIES MIZUKI",
-   "lat": 46.24384,
-   "lon": -124.83712,
-   "sog_kn": 9.3,
-   "cog": 271.9,
+   "lat": 46.24589,
+   "lon": -124.94928,
+   "sog_kn": 9.4,
+   "cog": 272.5,
    "heading": 271,
-   "updated": "2026-12-05 21:51:45.950994502 +0000 UTC"
+   "updated": "2026-12-05 22:22:06.81967404 +0000 UTC"
   },
   {
-   "mmsi": 369493291,
-   "name": "CG47217",
-   "lat": 46.28133,
-   "lon": -124.04694,
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16837,
+   "lon": -123.91838,
    "sog_kn": 0,
-   "cog": 120.1,
-   "heading": 511,
-   "updated": "2026-12-05 21:51:47.473465767 +0000 UTC"
+   "cog": 345.5,
+   "heading": 350,
+   "updated": "2026-12-05 22:22:07.811015512 +0000 UTC"
   },
   {
-   "mmsi": 205426000,
-   "name": "GOLDEN FRIEND",
-   "lat": 46.20891,
-   "lon": -123.80226,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "USKAL",
-   "updated": "2026-12-05 21:51:37.184425195 +0000 UTC"
-  },
-  {
-   "mmsi": 367740820,
-   "name": "RELIEF",
-   "lat": 46.18995,
-   "lon": -123.85417,
+   "mmsi": 367688470,
+   "name": "CUTTING EDGE",
+   "lat": 46.30422,
+   "lon": -124.03593,
    "sog_kn": 0,
-   "cog": 306.4,
+   "cog": 128.9,
    "heading": 511,
-   "updated": "2026-12-05 21:51:34.655821666 +0000 UTC"
+   "updated": "2026-12-05 22:21:52.450638734 +0000 UTC"
   },
   {
-   "mmsi": 366766530,
-   "name": "SALVAGE CHIEF",
-   "lat": 46.19638,
-   "lon": -123.79712,
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
    "sog_kn": 0,
-   "cog": 62,
+   "cog": 179.1,
+   "heading": 177,
+   "updated": "2026-12-05 22:22:08.942624763 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19998,
+   "lon": -123.76051,
+   "sog_kn": 0.1,
+   "cog": 346.2,
    "heading": 511,
-   "updated": "2026-12-05 21:51:44.568214075 +0000 UTC"
+   "updated": "2026-12-05 22:22:08.998982089 +0000 UTC"
+  },
+  {
+   "mmsi": 366608000,
+   "name": "SEAWARD EXPLORER",
+   "lat": 46.18805,
+   "lon": -123.85909,
+   "type_code": 0,
+   "type": "Vessel",
+   "destination": "ASTORIA,0R",
+   "updated": "2026-12-05 22:22:05.476426677 +0000 UTC"
   }
  ]
 }
