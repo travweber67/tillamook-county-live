@@ -1,36 +1,44 @@
 {
- "fetched_at": "2026-12-05T12:50:57Z",
+ "fetched_at": "2026-12-05T13:20:58Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368444690,
-   "name": "ALYSSA ANN",
-   "lat": 46.16646,
-   "lon": -123.91726,
+   "mmsi": 366999892,
+   "lat": 46.28105,
+   "lon": -124.04637,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-05 13:21:45.344169623 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.1684,
+   "lon": -123.91838,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-05 12:51:49.393709739 +0000 UTC"
+   "cog": 21.1,
+   "heading": 350,
+   "updated": "2026-12-05 13:22:09.190875105 +0000 UTC"
   },
   {
    "mmsi": 367529030,
    "name": "CONNOR FOSS",
-   "lat": 46.19047,
-   "lon": -123.8297,
+   "lat": 46.19048,
+   "lon": -123.82971,
    "type_code": 57,
    "type": "Vessel",
-   "updated": "2026-12-05 12:51:57.7532417 +0000 UTC"
+   "updated": "2026-12-05 13:21:47.744303299 +0000 UTC"
   },
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16558,
-   "lon": -123.922,
-   "sog_kn": 0,
-   "cog": 180.6,
-   "heading": 511,
-   "updated": "2026-12-05 12:51:52.045270139 +0000 UTC"
+   "mmsi": 563253800,
+   "name": "ORIENT POINT",
+   "lat": 46.20579,
+   "lon": -123.81001,
+   "type_code": 79,
+   "type": "Cargo ship",
+   "destination": "USKAM",
+   "updated": "2026-12-05 13:21:53.083645179 +0000 UTC"
   }
  ]
 }
