@@ -1,44 +1,84 @@
 {
- "fetched_at": "2026-12-05T09:50:54Z",
+ "fetched_at": "2026-12-05T10:20:55Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367161930,
-   "lat": 46.16891,
-   "lon": -123.91384,
-   "sog_kn": 0.2,
-   "cog": 84.5,
+   "mmsi": 367358520,
+   "lat": 46.2366,
+   "lon": -124.30661,
+   "sog_kn": 6.6,
+   "cog": 73.7,
    "heading": 511,
-   "updated": "2026-12-05 09:51:02.503166575 +0000 UTC"
+   "updated": "2026-12-05 10:21:42.450348867 +0000 UTC"
   },
   {
-   "mmsi": 366999922,
-   "name": "CG47284",
-   "lat": 46.28133,
-   "lon": -124.04678,
+   "mmsi": 368399510,
+   "lat": 46.18438,
+   "lon": -123.86027,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-05 10:21:55.408698163 +0000 UTC"
+  },
+  {
+   "mmsi": 368444690,
+   "lat": 46.16642,
+   "lon": -123.91729,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-05 10:21:49.744163423 +0000 UTC"
+  },
+  {
+   "mmsi": 369493007,
+   "name": "CG47207",
+   "lat": 46.2815,
+   "lon": -124.04684,
    "type_code": 51,
    "type": "Search & rescue",
-   "updated": "2026-12-05 09:51:12.942746681 +0000 UTC"
+   "destination": "COLUMBIA RIVER",
+   "updated": "2026-12-05 10:21:44.407364963 +0000 UTC"
   },
   {
-   "mmsi": 368084380,
-   "name": "FATE HUNTER",
-   "lat": 46.3501,
-   "lon": -124.61536,
-   "sog_kn": 2.5,
-   "cog": 295.4,
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19994,
+   "lon": -123.7605,
+   "sog_kn": 0,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-05 09:51:38.556293009 +0000 UTC"
+   "updated": "2026-12-05 10:21:40.6023658 +0000 UTC"
   },
   {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.1687,
-   "lon": -123.91403,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-05 09:51:24.098415224 +0000 UTC"
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25725,
+   "lon": -123.98369,
+   "sog_kn": 0.4,
+   "cog": 18.4,
+   "heading": 78,
+   "updated": "2026-12-05 10:22:03.339634945 +0000 UTC"
+  },
+  {
+   "mmsi": 563253800,
+   "name": "ORIENT POINT",
+   "lat": 46.2058,
+   "lon": -123.81014,
+   "type_code": 79,
+   "type": "Cargo ship",
+   "destination": "USKAM",
+   "updated": "2026-12-05 10:21:52.975033978 +0000 UTC"
+  },
+  {
+   "mmsi": 366608000,
+   "name": "SEAWARD EXPLORER",
+   "lat": 46.18806,
+   "lon": -123.85908,
+   "type_code": 0,
+   "type": "Vessel",
+   "destination": "ASTORIA,0R",
+   "updated": "2026-12-05 10:21:52.251973464 +0000 UTC"
   }
  ]
 }
