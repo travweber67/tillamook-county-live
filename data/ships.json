@@ -1,102 +1,36 @@
 {
- "fetched_at": "2026-12-05T15:20:59Z",
+ "fetched_at": "2026-12-05T15:50:59Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.22997,
-   "lon": -123.97751,
-   "sog_kn": 6.3,
-   "cog": 311.8,
-   "heading": 316,
-   "updated": "2026-12-05 15:21:50.486067884 +0000 UTC"
-  },
-  {
-   "mmsi": 441824000,
-   "name": "CK ANGIE",
-   "lat": 46.23798,
-   "lon": -123.72698,
+   "mmsi": 352005664,
+   "name": "ARIES MIZUKI",
+   "lat": 46.22955,
+   "lon": -123.72909,
    "type_code": 70,
    "type": "Cargo ship",
-   "destination": "USA_KALAMA",
-   "updated": "2026-12-05 15:21:43.251789199 +0000 UTC"
+   "destination": "JP KUSHIRO",
+   "updated": "2026-12-05 15:52:10.003702635 +0000 UTC"
   },
   {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19102,
-   "lon": -123.82415,
-   "type_code": 57,
-   "type": "Vessel",
-   "updated": "2026-12-05 15:21:47.832169728 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16558,
-   "lon": -123.92197,
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16839,
+   "lon": -123.91836,
    "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-05 15:21:43.100617994 +0000 UTC"
-  },
-  {
-   "mmsi": 205426000,
-   "name": "GOLDEN FRIEND",
-   "lat": 46.21044,
-   "lon": -123.79656,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "USKAL",
-   "updated": "2026-12-05 15:21:37.150308563 +0000 UTC"
-  },
-  {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.1687,
-   "lon": -123.91403,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-05 15:21:39.934835965 +0000 UTC"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30462,
-   "lon": -124.04025,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-05 15:22:06.96932463 +0000 UTC"
-  },
-  {
-   "mmsi": 367384460,
-   "name": "MAVERICK",
-   "lat": 46.16708,
-   "lon": -123.91807,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-05 15:21:38.095438371 +0000 UTC"
-  },
-  {
-   "mmsi": 366766530,
-   "name": "SALVAGE CHIEF",
-   "lat": 46.19638,
-   "lon": -123.79705,
-   "sog_kn": 0,
-   "cog": 268,
-   "heading": 511,
-   "updated": "2026-12-05 15:21:45.910777426 +0000 UTC"
+   "cog": 21.1,
+   "heading": 350,
+   "updated": "2026-12-05 15:52:09.095861714 +0000 UTC"
   },
   {
    "mmsi": 367170860,
    "name": "WRANGLER",
-   "lat": 46.16849,
-   "lon": -123.91406,
+   "lat": 46.16844,
+   "lon": -123.91408,
    "type_code": 30,
    "type": "Fishing",
-   "updated": "2026-12-05 15:21:46.249762976 +0000 UTC"
+   "updated": "2026-12-05 15:51:52.249481789 +0000 UTC"
   }
  ]
 }
