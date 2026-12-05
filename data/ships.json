@@ -1,65 +1,6 @@
 {
- "fetched_at": "2026-12-05T06:50:52Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": [
-  {
-   "mmsi": 269736000,
-   "lat": 46.18856,
-   "lon": -123.73162,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-05 06:51:33.471660631 +0000 UTC"
-  },
-  {
-   "mmsi": 368444690,
-   "lat": 46.16645,
-   "lon": -123.91726,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-05 06:51:50.262901867 +0000 UTC"
-  },
-  {
-   "mmsi": 338570894,
-   "name": "BARBARA N",
-   "lat": 46.30361,
-   "lon": -124.04135,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-05 06:51:27.502754347 +0000 UTC"
-  },
-  {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "WARRENTON,OREGON",
-   "updated": "2026-12-05 06:51:33.320817478 +0000 UTC"
-  },
-  {
-   "mmsi": 352001183,
-   "name": "PAN MAJESTY",
-   "lat": 46.21155,
-   "lon": -124.16391,
-   "sog_kn": 11.8,
-   "cog": 56.8,
-   "heading": 48,
-   "updated": "2026-12-05 06:51:36.023609272 +0000 UTC"
-  },
-  {
-   "mmsi": 373079000,
-   "name": "PAN TOPAZ",
-   "lat": 46.17047,
-   "lon": -124.16813,
-   "sog_kn": 9.4,
-   "cog": 247,
-   "heading": 244,
-   "updated": "2026-12-05 06:51:53.858702333 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-05T07:20:53Z",
+ "status": "error",
+ "note": "AISStream collection failed: The read operation timed out",
+ "ships": []
 }
