@@ -1,66 +1,67 @@
 {
- "fetched_at": "2026-12-06T10:51:12Z",
+ "fetched_at": "2026-12-06T11:21:13Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367688470,
-   "name": "CUTTING EDGE",
-   "lat": 46.30417,
-   "lon": -124.03596,
-   "sog_kn": 0,
-   "cog": 128.9,
-   "heading": 511,
-   "updated": "2026-12-06 10:51:52.962725892 +0000 UTC"
+   "mmsi": 441824000,
+   "name": "CK ANGIE",
+   "lat": 46.23573,
+   "lon": -123.72953,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "USA_KALAMA",
+   "updated": "2026-12-06 11:21:52.320017181 +0000 UTC"
   },
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16766,
-   "lon": -123.9148,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.1656,
+   "lon": -123.922,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 177.4,
    "heading": 511,
-   "updated": "2026-12-06 10:51:49.397798459 +0000 UTC"
+   "updated": "2026-12-06 11:21:51.909299174 +0000 UTC"
   },
   {
    "mmsi": 367037240,
    "name": "IRON LADY",
-   "lat": 46.28207,
-   "lon": -124.65798,
-   "sog_kn": 2.9,
-   "cog": 195.7,
+   "lat": 46.25249,
+   "lon": -124.65971,
+   "sog_kn": 4.1,
+   "cog": 179,
    "heading": 511,
-   "updated": "2026-12-06 10:51:54.687114197 +0000 UTC"
+   "updated": "2026-12-06 11:21:54.662970074 +0000 UTC"
   },
   {
    "mmsi": 563253800,
    "name": "ORIENT POINT",
-   "lat": 46.20561,
-   "lon": -123.81111,
+   "lat": 46.20541,
+   "lon": -123.81104,
    "type_code": 79,
    "type": "Cargo ship",
    "destination": "USKAM",
-   "updated": "2026-12-06 10:51:53.11381888 +0000 UTC"
+   "updated": "2026-12-06 11:21:53.082856058 +0000 UTC"
   },
   {
-   "mmsi": 366766530,
-   "name": "SALVAGE CHIEF",
-   "lat": 46.19635,
-   "lon": -123.79717,
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 46.18856,
+   "lon": -123.86251,
    "sog_kn": 0,
-   "cog": 180,
-   "heading": 511,
-   "updated": "2026-12-06 10:51:45.946225059 +0000 UTC"
+   "cog": 16.3,
+   "heading": 312,
+   "updated": "2026-12-06 11:22:06.798042861 +0000 UTC"
   },
   {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16849,
-   "lon": -123.91405,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-06 10:51:55.794432263 +0000 UTC"
+   "mmsi": 212578000,
+   "name": "POWER GLOBE",
+   "lat": 46.21624,
+   "lon": -123.78264,
+   "sog_kn": 0,
+   "cog": 351.8,
+   "heading": 69,
+   "updated": "2026-12-06 11:22:00.430400173 +0000 UTC"
   }
  ]
 }
