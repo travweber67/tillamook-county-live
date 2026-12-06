@@ -1,56 +1,65 @@
 {
- "fetched_at": "2026-12-05T23:51:04Z",
+ "fetched_at": "2026-12-06T00:21:04Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368444690,
-   "lat": 46.16645,
-   "lon": -123.91726,
+   "mmsi": 367688470,
+   "lat": 46.30417,
+   "lon": -124.03585,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 128.9,
    "heading": 511,
-   "updated": "2026-12-05 23:51:48.007319869 +0000 UTC"
+   "updated": "2026-12-06 00:21:52.664662987 +0000 UTC"
   },
   {
-   "mmsi": 538008520,
-   "name": "KASSIOPI.GR",
-   "lat": 46.21569,
-   "lon": -123.76976,
-   "sog_kn": 9.3,
-   "cog": 64.5,
-   "heading": 67,
-   "updated": "2026-12-05 23:52:02.439770976 +0000 UTC"
+   "mmsi": 369990213,
+   "name": "CG29213",
+   "lat": 46.21851,
+   "lon": -123.76546,
+   "sog_kn": 26.6,
+   "cog": 58.7,
+   "heading": 511,
+   "updated": "2026-12-06 00:21:47.706200546 +0000 UTC"
   },
   {
-   "mmsi": 372148000,
-   "name": "LONDON HIGHWAY",
-   "lat": 46.07544,
-   "lon": -124.51167,
-   "sog_kn": 1.8,
-   "cog": 42.6,
-   "heading": 225,
-   "updated": "2026-12-05 23:51:55.352246379 +0000 UTC"
+   "mmsi": 366999922,
+   "name": "CG47284",
+   "lat": 46.28135,
+   "lon": -124.04675,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-06 00:21:49.209811687 +0000 UTC"
   },
   {
-   "mmsi": 367648240,
-   "name": "REDEEMER",
-   "lat": 46.30392,
-   "lon": -124.04084,
+   "mmsi": 441824000,
+   "name": "CK ANGIE",
+   "lat": 46.23557,
+   "lon": -123.72946,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "USA_KALAMA",
+   "updated": "2026-12-06 00:21:51.22426453 +0000 UTC"
+  },
+  {
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.19148,
+   "lon": -123.9247,
    "sog_kn": 0,
-   "cog": 156.8,
-   "heading": 511,
-   "updated": "2026-12-05 23:52:10.00127467 +0000 UTC"
+   "cog": 152.7,
+   "heading": 292,
+   "updated": "2026-12-06 00:22:09.633764415 +0000 UTC"
   },
   {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18811,
-   "lon": -123.8617,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "SEATTLE",
-   "updated": "2026-12-05 23:51:50.167442387 +0000 UTC"
+   "mmsi": 563253800,
+   "name": "ORIENT POINT",
+   "lat": 46.20523,
+   "lon": -123.81049,
+   "type_code": 79,
+   "type": "Cargo ship",
+   "destination": "USKAM",
+   "updated": "2026-12-06 00:21:53.117114432 +0000 UTC"
   }
  ]
 }
