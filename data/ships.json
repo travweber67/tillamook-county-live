@@ -1,57 +1,66 @@
 {
- "fetched_at": "2026-12-06T22:51:23Z",
+ "fetched_at": "2026-12-06T23:21:23Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 441824000,
-   "name": "CK ANGIE",
-   "lat": 46.2359,
-   "lon": -123.72962,
+   "mmsi": 367358520,
+   "lat": 46.16721,
+   "lon": -123.91753,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-06 23:22:13.762453371 +0000 UTC"
+  },
+  {
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16856,
+   "lon": -123.91399,
+   "sog_kn": 0,
+   "cog": 182.3,
+   "heading": 511,
+   "updated": "2026-12-06 23:21:57.701354175 +0000 UTC"
+  },
+  {
+   "mmsi": 368084380,
+   "name": "FATE HUNTER",
+   "lat": 46.25216,
+   "lon": -124.51724,
+   "sog_kn": 1.8,
+   "cog": 16,
+   "heading": 511,
+   "updated": "2026-12-06 23:22:05.149080197 +0000 UTC"
+  },
+  {
+   "mmsi": 314600000,
+   "name": "IT INFINITY",
+   "lat": 45.4952,
+   "lon": -125.13299,
+   "type_code": 90,
+   "type": "Other vessel",
+   "destination": "PABLB",
+   "updated": "2026-12-06 23:21:57.398330296 +0000 UTC"
+  },
+  {
+   "mmsi": 538004093,
+   "name": "PELLA",
+   "lat": 46.20232,
+   "lon": -124.4173,
    "type_code": 70,
    "type": "Cargo ship",
-   "destination": "USA_KALAMA",
-   "updated": "2026-12-06 22:51:53.759498173 +0000 UTC"
+   "destination": "JP KIS",
+   "updated": "2026-12-06 23:22:12.399101954 +0000 UTC"
   },
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16769,
-   "lon": -123.91474,
-   "sog_kn": 0,
-   "cog": 168.8,
-   "heading": 511,
-   "updated": "2026-12-06 22:52:15.808234186 +0000 UTC"
-  },
-  {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "WARRENTON,OREGON",
-   "updated": "2026-12-06 22:52:20.804695805 +0000 UTC"
-  },
-  {
-   "mmsi": 563253800,
-   "name": "ORIENT POINT",
-   "lat": 46.20533,
-   "lon": -123.81098,
-   "type_code": 79,
-   "type": "Cargo ship",
-   "destination": "USKAM",
-   "updated": "2026-12-06 22:52:08.090788291 +0000 UTC"
-  },
-  {
-   "mmsi": 538008526,
-   "name": "PROTEUS",
-   "lat": 46.03961,
-   "lon": -125.15771,
-   "sog_kn": 12.4,
-   "cog": 0.3,
-   "heading": 0,
-   "updated": "2026-12-06 22:52:15.819179939 +0000 UTC"
+   "mmsi": 372548000,
+   "name": "WESTERN HIGHWAY",
+   "lat": 46.25727,
+   "lon": -124.03093,
+   "type_code": 90,
+   "type": "Other vessel",
+   "destination": "USPDX",
+   "updated": "2026-12-06 23:22:16.177299262 +0000 UTC"
   }
  ]
 }
