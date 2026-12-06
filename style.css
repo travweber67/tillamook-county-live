@@ -4774,7 +4774,7 @@ html[data-theme="dark"] body.tcl-rd .sc-edge{
 }
 .nwsx-sharebtn svg{flex:none}
 .nwsx-sharebtn:active{transform:scale(.97)}
-.nwsx-topcard .nwsx-sharebtn{margin-top:10px}
+.nwsx-topcard .nwsx-sharebtn{margin-top:10px;align-self:flex-start}
 .nwsx-feature .nwsx-sharebtn{margin-left:10px;vertical-align:middle}
 
 .nwsx-readlink{font-weight:700;color:#b95e06;font-size:.85rem;text-decoration:none}
