@@ -1,106 +1,109 @@
 {
- "fetched_at": "2026-12-06T09:21:12Z",
+ "fetched_at": "2026-12-06T09:51:12Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367084780,
-   "lat": 46.18684,
-   "lon": -123.86378,
+   "mmsi": 367161930,
+   "lat": 46.16888,
+   "lon": -123.91381,
    "sog_kn": 0,
-   "cog": 76.6,
+   "cog": 161.7,
    "heading": 511,
-   "updated": "2026-12-06 09:21:56.603453733 +0000 UTC"
+   "updated": "2026-12-06 09:52:04.62962115 +0000 UTC"
   },
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16856,
-   "lon": -123.91398,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-06 09:22:07.377589594 +0000 UTC"
+   "mmsi": 366999466,
+   "name": "CG47240",
+   "lat": 46.28129,
+   "lon": -124.04681,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "destination": "YB",
+   "updated": "2026-12-06 09:52:17.759160022 +0000 UTC"
+  },
+  {
+   "mmsi": 441824000,
+   "name": "CK ANGIE",
+   "lat": 46.236,
+   "lon": -123.72969,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "USA_KALAMA",
+   "updated": "2026-12-06 09:51:54.549917668 +0000 UTC"
   },
   {
    "mmsi": 367331730,
    "name": "COLUMBIA",
    "lat": 46.1684,
-   "lon": -123.91836,
+   "lon": -123.91837,
    "sog_kn": 0,
    "cog": 4.8,
    "heading": 351,
-   "updated": "2026-12-06 09:21:59.19083953 +0000 UTC"
+   "updated": "2026-12-06 09:52:08.705553173 +0000 UTC"
   },
   {
-   "mmsi": 338616000,
-   "name": "DUBLIN SEA",
-   "lat": 46.21436,
-   "lon": -123.77628,
-   "sog_kn": 10.3,
-   "cog": 63.7,
-   "heading": 63,
-   "updated": "2026-12-06 09:22:02.643823045 +0000 UTC"
+   "mmsi": 367688470,
+   "name": "CUTTING EDGE",
+   "lat": 46.30423,
+   "lon": -124.03589,
+   "sog_kn": 0,
+   "cog": 128.9,
+   "heading": 511,
+   "updated": "2026-12-06 09:51:52.779493332 +0000 UTC"
   },
   {
    "mmsi": 367175590,
    "name": "FV  CHANDALAR",
-   "lat": 46.16764,
-   "lon": -123.91479,
+   "lat": 46.16769,
+   "lon": -123.91481,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 347.7,
    "heading": 511,
-   "updated": "2026-12-06 09:21:58.997983962 +0000 UTC"
+   "updated": "2026-12-06 09:52:19.089828863 +0000 UTC"
   },
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25719,
-   "lon": -123.98375,
-   "sog_kn": 0.3,
-   "cog": 227,
-   "heading": 92,
-   "updated": "2026-12-06 09:22:02.517815959 +0000 UTC"
-  },
-  {
-   "mmsi": 563253800,
-   "name": "ORIENT POINT",
-   "lat": 46.20551,
-   "lon": -123.8104,
-   "type_code": 79,
-   "type": "Cargo ship",
-   "destination": "USKAM",
-   "updated": "2026-12-06 09:21:53.018328368 +0000 UTC"
-  },
-  {
-   "mmsi": 367648240,
-   "name": "REDEEMER",
-   "lat": 46.30391,
-   "lon": -124.04083,
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16723,
+   "lon": -123.9179,
    "sog_kn": 0,
-   "cog": 156.8,
-   "heading": 511,
-   "updated": "2026-12-06 09:22:10.319131215 +0000 UTC"
-  },
-  {
-   "mmsi": 367023320,
-   "name": "SWIFT",
-   "lat": 46.19033,
-   "lon": -123.82949,
-   "sog_kn": 0.1,
-   "cog": 156.2,
-   "heading": 113,
-   "updated": "2026-12-06 09:22:10.469699008 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18812,
-   "lon": -123.86171,
+   "cog": 178.4,
+   "heading": 177,
+   "updated": "2026-12-06 09:52:12.724298463 +0000 UTC",
    "type_code": 30,
    "type": "Fishing",
-   "destination": "SEATTLE",
-   "updated": "2026-12-06 09:21:46.834185156 +0000 UTC"
+   "destination": "WARRENTON,OREGON"
+  },
+  {
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.30352,
+   "lon": -124.67443,
+   "sog_kn": 3.1,
+   "cog": 119.5,
+   "heading": 511,
+   "updated": "2026-12-06 09:51:55.198064069 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19999,
+   "lon": -123.76049,
+   "sog_kn": 0,
+   "cog": 356.7,
+   "heading": 511,
+   "updated": "2026-12-06 09:51:52.159179917 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16847,
+   "lon": -123.91406,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-06 09:51:56.123336739 +0000 UTC"
   }
  ]
 }
