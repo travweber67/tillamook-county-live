@@ -1,46 +1,85 @@
 {
- "fetched_at": "2026-12-06T18:51:19Z",
+ "fetched_at": "2026-12-06T19:21:19Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367358520,
-   "lat": 46.1672,
-   "lon": -123.91751,
+   "mmsi": 367070360,
+   "lat": 46.16721,
+   "lon": -123.91738,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 60.3,
    "heading": 511,
-   "updated": "2026-12-06 18:52:12.185099539 +0000 UTC"
+   "updated": "2026-12-06 19:22:08.599986587 +0000 UTC"
   },
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16561,
-   "lon": -123.92202,
+   "mmsi": 367161930,
+   "lat": 46.16898,
+   "lon": -123.91387,
+   "sog_kn": 0.5,
+   "cog": 312.2,
+   "heading": 511,
+   "updated": "2026-12-06 19:22:18.706883805 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.1684,
+   "lon": -123.91839,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 349.2,
+   "heading": 351,
+   "updated": "2026-12-06 19:22:18.857254476 +0000 UTC"
+  },
+  {
+   "mmsi": 338441427,
+   "name": "FIGHTING MARLIN",
+   "lat": 46.30238,
+   "lon": -124.04151,
+   "sog_kn": 4.8,
+   "cog": 56.6,
    "heading": 511,
-   "updated": "2026-12-06 18:52:20.869764014 +0000 UTC"
+   "updated": "2026-12-06 19:22:12.628457001 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16723,
-   "lon": -123.9179,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "WARRENTON,OREGON",
-   "updated": "2026-12-06 18:52:11.883465649 +0000 UTC"
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16871,
+   "lon": -123.91404,
+   "sog_kn": 0,
+   "cog": 292.4,
+   "heading": 98,
+   "updated": "2026-12-06 19:22:21.07992123 +0000 UTC"
   },
   {
-   "mmsi": 563253800,
-   "name": "ORIENT POINT",
-   "lat": 46.20639,
-   "lon": -123.80455,
-   "type_code": 79,
-   "type": "Cargo ship",
-   "destination": "USKAM",
-   "updated": "2026-12-06 18:52:21.36602118 +0000 UTC"
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 46.18854,
+   "lon": -123.86249,
+   "sog_kn": 0,
+   "cog": 322.1,
+   "heading": 310,
+   "updated": "2026-12-06 19:22:01.698393043 +0000 UTC"
+  },
+  {
+   "mmsi": 212578000,
+   "name": "POWER GLOBE",
+   "lat": 46.21866,
+   "lon": -123.78095,
+   "sog_kn": 0.2,
+   "cog": 189.2,
+   "heading": 129,
+   "updated": "2026-12-06 19:22:02.815810033 +0000 UTC"
+  },
+  {
+   "mmsi": 367023320,
+   "name": "SWIFT",
+   "lat": 46.19034,
+   "lon": -123.82951,
+   "sog_kn": 0.2,
+   "cog": 224.4,
+   "heading": 114,
+   "updated": "2026-12-06 19:21:53.712671021 +0000 UTC"
   }
  ]
 }
