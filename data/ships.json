@@ -1,6 +1,78 @@
 {
- "fetched_at": "2026-12-06T01:00:29Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-06T01:21:05Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 368444690,
+   "lat": 46.16645,
+   "lon": -123.91726,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-06 01:21:52.810610334 +0000 UTC"
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19496,
+   "lon": -123.81312,
+   "sog_kn": 11,
+   "cog": 63.6,
+   "heading": 62,
+   "updated": "2026-12-06 01:21:45.864158581 +0000 UTC"
+  },
+  {
+   "mmsi": 563253800,
+   "name": "ORIENT POINT",
+   "lat": 46.20568,
+   "lon": -123.8111,
+   "type_code": 79,
+   "type": "Cargo ship",
+   "destination": "USKAM",
+   "updated": "2026-12-06 01:21:53.734932898 +0000 UTC"
+  },
+  {
+   "mmsi": 538012840,
+   "name": "PARADISE BAY",
+   "lat": 46.24213,
+   "lon": -124.09862,
+   "sog_kn": 10.1,
+   "cog": 229.6,
+   "heading": 224,
+   "updated": "2026-12-06 01:21:49.90943557 +0000 UTC"
+  },
+  {
+   "mmsi": 212578000,
+   "name": "POWER GLOBE",
+   "lat": 46.21647,
+   "lon": -123.78269,
+   "sog_kn": 0,
+   "cog": 166.1,
+   "heading": 70,
+   "updated": "2026-12-06 01:22:12.109791452 +0000 UTC",
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US AST"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18813,
+   "lon": -123.86167,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "SEATTLE",
+   "updated": "2026-12-06 01:21:52.538903415 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16846,
+   "lon": -123.91409,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-06 01:21:48.629711857 +0000 UTC"
+  }
+ ]
 }
