@@ -1,46 +1,55 @@
 {
- "fetched_at": "2026-12-06T05:21:09Z",
+ "fetched_at": "2026-12-06T05:51:10Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.91788,
+   "mmsi": 367070360,
+   "lat": 46.16717,
+   "lon": -123.9174,
    "sog_kn": 0,
-   "cog": 179.9,
-   "heading": 177,
-   "updated": "2026-12-06 05:22:08.750747888 +0000 UTC"
+   "cog": 60.3,
+   "heading": 511,
+   "updated": "2026-12-06 05:52:07.54999158 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16837,
+   "lon": -123.91838,
+   "sog_kn": 0,
+   "cog": 4.8,
+   "heading": 350,
+   "updated": "2026-12-06 05:52:20.096325078 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16562,
+   "lon": -123.92194,
+   "sog_kn": 0,
+   "cog": 185.5,
+   "heading": 511,
+   "updated": "2026-12-06 05:52:03.398667216 +0000 UTC"
   },
   {
    "mmsi": 368010320,
    "name": "RICHARD O",
-   "lat": 46.25516,
-   "lon": -124.06752,
-   "sog_kn": 6,
-   "cog": 257.5,
-   "heading": 265,
-   "updated": "2026-12-06 05:22:06.884448713 +0000 UTC"
-  },
-  {
-   "mmsi": 366766530,
-   "name": "SALVAGE CHIEF",
-   "lat": 46.19633,
-   "lon": -123.79703,
-   "sog_kn": 0,
-   "cog": 139,
-   "heading": 511,
-   "updated": "2026-12-06 05:21:46.354129141 +0000 UTC"
+   "lat": 46.22143,
+   "lon": -124.13743,
+   "sog_kn": 8.3,
+   "cog": 225.2,
+   "heading": 228,
+   "updated": "2026-12-06 05:52:00.289117539 +0000 UTC"
   },
   {
    "mmsi": 367170860,
    "name": "WRANGLER",
-   "lat": 46.16848,
-   "lon": -123.91408,
+   "lat": 46.16847,
+   "lon": -123.91406,
    "type_code": 30,
    "type": "Fishing",
-   "updated": "2026-12-06 05:21:57.205110087 +0000 UTC",
+   "updated": "2026-12-06 05:52:07.198257542 +0000 UTC",
    "sog_kn": 0,
    "cog": 360,
    "heading": 511
