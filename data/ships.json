@@ -1,48 +1,106 @@
 {
- "fetched_at": "2026-12-06T17:51:18Z",
+ "fetched_at": "2026-12-06T18:21:19Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.241,
-   "lon": -123.9887,
-   "sog_kn": 6.7,
-   "cog": 331.5,
-   "heading": 328,
-   "updated": "2026-12-06 17:52:20.401149772 +0000 UTC"
+   "mmsi": 366970430,
+   "lat": 46.2007,
+   "lon": -123.82547,
+   "sog_kn": 20.1,
+   "cog": 242.1,
+   "heading": 511,
+   "updated": "2026-12-06 18:22:01.075768266 +0000 UTC"
+  },
+  {
+   "mmsi": 367084780,
+   "lat": 46.18684,
+   "lon": -123.86378,
+   "sog_kn": 0,
+   "cog": 76.6,
+   "heading": 511,
+   "updated": "2026-12-06 18:21:56.824932093 +0000 UTC"
+  },
+  {
+   "mmsi": 366999934,
+   "name": "47241",
+   "lat": 46.31583,
+   "lon": -124.08797,
+   "sog_kn": 2,
+   "cog": 234,
+   "heading": 511,
+   "updated": "2026-12-06 18:22:20.158665102 +0000 UTC"
   },
   {
    "mmsi": 367327250,
    "name": "ENDEAVOR",
-   "lat": 46.1656,
-   "lon": -123.92199,
-   "sog_kn": 0,
-   "cog": 6.1,
-   "heading": 511,
-   "updated": "2026-12-06 17:52:20.474556611 +0000 UTC",
-   "type_code": 30,
-   "type": "Fishing"
-  },
-  {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.91788,
+   "lat": 46.16562,
+   "lon": -123.922,
    "type_code": 30,
    "type": "Fishing",
-   "destination": "WARRENTON,OREGON",
-   "updated": "2026-12-06 17:52:04.757144334 +0000 UTC"
+   "updated": "2026-12-06 18:22:14.222292977 +0000 UTC"
+  },
+  {
+   "mmsi": 368084380,
+   "name": "FATE HUNTER",
+   "lat": 46.21789,
+   "lon": -123.95838,
+   "sog_kn": 7.6,
+   "cog": 306.5,
+   "heading": 511,
+   "updated": "2026-12-06 18:21:55.748215714 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16766,
+   "lon": -123.91482,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-06 18:22:09.532929234 +0000 UTC"
   },
   {
    "mmsi": 367544180,
    "name": "JEANNE ARAIN",
-   "lat": 46.30465,
-   "lon": -124.0403,
+   "lat": 46.30463,
+   "lon": -124.04028,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-06 18:22:07.98918311 +0000 UTC",
    "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-06 17:52:09.423775017 +0000 UTC"
+   "type": "Fishing"
+  },
+  {
+   "mmsi": 352006947,
+   "name": "NORSE SEAGULL",
+   "lat": 46.13432,
+   "lon": -124.54446,
+   "sog_kn": 10,
+   "cog": 254.5,
+   "heading": 252,
+   "updated": "2026-12-06 18:21:54.476181783 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19996,
+   "lon": -123.76052,
+   "sog_kn": 0,
+   "cog": 306,
+   "heading": 511,
+   "updated": "2026-12-06 18:22:10.086585191 +0000 UTC"
+  },
+  {
+   "mmsi": 367070360,
+   "name": "SOJOURN",
+   "lat": 46.16719,
+   "lon": -123.91741,
+   "sog_kn": 0,
+   "cog": 60.3,
+   "heading": 511,
+   "updated": "2026-12-06 18:22:08.737369775 +0000 UTC"
   }
  ]
 }
