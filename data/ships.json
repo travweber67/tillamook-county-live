@@ -1,66 +1,96 @@
 {
- "fetched_at": "2026-12-06T23:21:23Z",
+ "fetched_at": "2026-12-06T23:51:24Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367358520,
-   "lat": 46.16721,
-   "lon": -123.91753,
+   "mmsi": 366999892,
+   "lat": 46.28105,
+   "lon": -124.04637,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 269.1,
    "heading": 511,
-   "updated": "2026-12-06 23:22:13.762453371 +0000 UTC"
+   "updated": "2026-12-06 23:51:58.806872887 +0000 UTC"
   },
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16856,
-   "lon": -123.91399,
+   "mmsi": 367648240,
+   "lat": 46.30393,
+   "lon": -124.04084,
    "sog_kn": 0,
-   "cog": 182.3,
+   "cog": 156.8,
    "heading": 511,
-   "updated": "2026-12-06 23:21:57.701354175 +0000 UTC"
+   "updated": "2026-12-06 23:52:10.432978906 +0000 UTC"
   },
   {
-   "mmsi": 368084380,
-   "name": "FATE HUNTER",
-   "lat": 46.25216,
-   "lon": -124.51724,
-   "sog_kn": 1.8,
-   "cog": 16,
+   "mmsi": 369493291,
+   "name": "CG47217",
+   "lat": 46.28136,
+   "lon": -124.04694,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-06 23:52:11.746872368 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16724,
+   "lon": -123.91708,
+   "sog_kn": 0,
+   "cog": 192.8,
    "heading": 511,
-   "updated": "2026-12-06 23:22:05.149080197 +0000 UTC"
+   "updated": "2026-12-06 23:52:11.220116565 +0000 UTC"
   },
   {
-   "mmsi": 314600000,
-   "name": "IT INFINITY",
-   "lat": 45.4952,
-   "lon": -125.13299,
-   "type_code": 90,
-   "type": "Other vessel",
-   "destination": "PABLB",
-   "updated": "2026-12-06 23:21:57.398330296 +0000 UTC"
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16723,
+   "lon": -123.9179,
+   "sog_kn": 0,
+   "cog": 189.7,
+   "heading": 177,
+   "updated": "2026-12-06 23:52:18.337001188 +0000 UTC"
   },
   {
-   "mmsi": 538004093,
-   "name": "PELLA",
-   "lat": 46.20232,
-   "lon": -124.4173,
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30466,
+   "lon": -124.04024,
+   "sog_kn": 0,
+   "cog": 185.9,
+   "heading": 511,
+   "updated": "2026-12-06 23:52:20.431496902 +0000 UTC",
+   "type_code": 30,
+   "type": "Fishing"
+  },
+  {
+   "mmsi": 563324400,
+   "name": "MAIPO RIVER",
+   "lat": 46.18682,
+   "lon": -124.4433,
    "type_code": 70,
    "type": "Cargo ship",
-   "destination": "JP KIS",
-   "updated": "2026-12-06 23:22:12.399101954 +0000 UTC"
+   "destination": "US VAN",
+   "updated": "2026-12-06 23:51:58.957586342 +0000 UTC"
   },
   {
-   "mmsi": 372548000,
-   "name": "WESTERN HIGHWAY",
-   "lat": 46.25727,
-   "lon": -124.03093,
-   "type_code": 90,
-   "type": "Other vessel",
-   "destination": "USPDX",
-   "updated": "2026-12-06 23:22:16.177299262 +0000 UTC"
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25726,
+   "lon": -123.98373,
+   "sog_kn": 0.1,
+   "cog": 292.2,
+   "heading": 107,
+   "updated": "2026-12-06 23:52:03.456406804 +0000 UTC"
+  },
+  {
+   "mmsi": 367023320,
+   "name": "SWIFT",
+   "lat": 46.1903,
+   "lon": -123.82952,
+   "sog_kn": 0.1,
+   "cog": 194.9,
+   "heading": 113,
+   "updated": "2026-12-06 23:51:57.794235036 +0000 UTC"
   }
  ]
 }
