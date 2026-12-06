@@ -1,82 +1,85 @@
 {
- "fetched_at": "2026-12-06T06:21:10Z",
+ "fetched_at": "2026-12-06T06:51:10Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
+   "mmsi": 367059190,
+   "lat": 46.1901,
+   "lon": -123.85582,
+   "sog_kn": 0.1,
+   "cog": 330.4,
+   "heading": 511,
+   "updated": "2026-12-06 06:52:24.710919502 +0000 UTC"
+  },
+  {
    "mmsi": 367084780,
-   "lat": 46.18685,
+   "lat": 46.18684,
    "lon": -123.86378,
    "sog_kn": 0,
    "cog": 76.6,
    "heading": 511,
-   "updated": "2026-12-06 06:21:59.105064652 +0000 UTC"
+   "updated": "2026-12-06 06:51:58.839535966 +0000 UTC"
   },
   {
-   "mmsi": 367161930,
-   "lat": 46.16893,
-   "lon": -123.91386,
-   "sog_kn": 0.1,
-   "cog": 158.2,
-   "heading": 511,
-   "updated": "2026-12-06 06:21:56.147574165 +0000 UTC"
-  },
-  {
-   "mmsi": 367648240,
-   "lat": 46.3039,
-   "lon": -124.04082,
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16767,
+   "lon": -123.91479,
    "sog_kn": 0,
-   "cog": 156.8,
+   "cog": 353.4,
    "heading": 511,
-   "updated": "2026-12-06 06:22:10.015062169 +0000 UTC"
+   "updated": "2026-12-06 06:51:59.472597849 +0000 UTC"
   },
   {
-   "mmsi": 367688470,
-   "lat": 46.30421,
-   "lon": -124.03596,
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16871,
+   "lon": -123.91405,
    "sog_kn": 0,
-   "cog": 128.9,
-   "heading": 511,
-   "updated": "2026-12-06 06:21:53.91080096 +0000 UTC"
+   "cog": 277.3,
+   "heading": 98,
+   "updated": "2026-12-06 06:52:22.09395676 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16723,
-   "lon": -123.9179,
-   "sog_kn": 0,
-   "cog": 176.4,
-   "heading": 177,
-   "updated": "2026-12-06 06:22:19.107657347 +0000 UTC"
-  },
-  {
-   "mmsi": 367384460,
-   "name": "MAVERICK",
-   "lat": 46.1671,
-   "lon": -123.91813,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-06 06:22:11.786588579 +0000 UTC"
-  },
-  {
-   "mmsi": 563253800,
-   "name": "ORIENT POINT",
-   "lat": 46.20678,
-   "lon": -123.80442,
-   "type_code": 79,
-   "type": "Cargo ship",
-   "destination": "USKAM",
-   "updated": "2026-12-06 06:21:53.152266636 +0000 UTC"
+   "mmsi": 368010320,
+   "name": "RICHARD O",
+   "lat": 46.30466,
+   "lon": -124.23033,
+   "sog_kn": 8.5,
+   "cog": 355.7,
+   "heading": 359,
+   "updated": "2026-12-06 06:52:06.443242956 +0000 UTC"
   },
   {
    "mmsi": 636017943,
    "name": "STAR CHARIS",
-   "lat": 46.19123,
-   "lon": -124.50608,
-   "sog_kn": 9.5,
-   "cog": 269.1,
-   "heading": 267,
-   "updated": "2026-12-06 06:22:05.501164002 +0000 UTC"
+   "lat": 46.18798,
+   "lon": -124.62564,
+   "sog_kn": 10.1,
+   "cog": 265.7,
+   "heading": 265,
+   "updated": "2026-12-06 06:52:06.619400327 +0000 UTC"
+  },
+  {
+   "mmsi": 636025233,
+   "name": "VOLARE",
+   "lat": 46.31569,
+   "lon": -124.69816,
+   "sog_kn": 1.4,
+   "cog": 33,
+   "heading": 2,
+   "updated": "2026-12-06 06:52:12.63343912 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16847,
+   "lon": -123.91407,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-06 06:52:16.673233814 +0000 UTC"
   }
  ]
 }

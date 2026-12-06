@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-06T06:21:10Z",
+ "fetched_at": "2026-12-06T06:51:10Z",
  "sources": [
   {
    "name": "Tillamook County calendar (CivicPlus)",
    "status": "ok",
-   "note": "7 events in the next 14 days."
+   "note": "5 events in the next 14 days. 1 day page(s) failed to load and were skipped."
   },
   {
    "name": "City of Tillamook calendar (CivicPlus)",
@@ -13,20 +13,6 @@
   }
  ],
  "events": [
-  {
-   "date": "2026-12-08",
-   "time": "8:00 AM",
-   "title": "Community Update",
-   "source": "Tillamook County",
-   "url": "https://tillamookcounty.gov/Calendar.aspx?EID=1083"
-  },
-  {
-   "date": "2026-12-08",
-   "time": "10:00 AM",
-   "title": "Quarterly Financial Review - Budget Committee Meeting",
-   "source": "Tillamook County",
-   "url": "https://tillamookcounty.gov/Calendar.aspx?EID=1824"
-  },
   {
    "date": "2026-12-09",
    "time": "9:00 AM",
