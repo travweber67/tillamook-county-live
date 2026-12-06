@@ -1,64 +1,94 @@
 {
- "fetched_at": "2026-12-06T21:21:21Z",
+ "fetched_at": "2026-12-06T21:51:23Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367688470,
-   "lat": 46.30422,
-   "lon": -124.0359,
+   "mmsi": 366999892,
+   "lat": 46.28104,
+   "lon": -124.04637,
    "sog_kn": 0,
-   "cog": 128.9,
+   "cog": 269.1,
    "heading": 511,
-   "updated": "2026-12-06 21:21:52.937495877 +0000 UTC"
+   "updated": "2026-12-06 21:51:57.109876379 +0000 UTC"
   },
   {
-   "mmsi": 366999934,
-   "name": "47241",
-   "lat": 46.28139,
-   "lon": -124.04672,
+   "mmsi": 367161930,
+   "lat": 46.16896,
+   "lon": -123.91385,
    "sog_kn": 0,
-   "cog": 300.6,
+   "cog": 255.6,
    "heading": 511,
-   "updated": "2026-12-06 21:22:17.270280216 +0000 UTC"
+   "updated": "2026-12-06 21:51:57.606972148 +0000 UTC"
   },
   {
-   "mmsi": 369493291,
-   "name": "CG47217",
-   "lat": 46.28135,
-   "lon": -124.04694,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-06 21:22:03.890220731 +0000 UTC"
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16855,
+   "lon": -123.914,
+   "sog_kn": 0,
+   "cog": 10.3,
+   "heading": 511,
+   "updated": "2026-12-06 21:52:08.169845623 +0000 UTC"
   },
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16561,
-   "lon": -123.92198,
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.20004,
+   "lon": -123.81091,
+   "sog_kn": 0.5,
+   "cog": 67.4,
+   "heading": 63,
+   "updated": "2026-12-06 21:52:09.804080334 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
+   "sog_kn": 0,
+   "cog": 146.1,
+   "heading": 176,
+   "updated": "2026-12-06 21:51:58.982048685 +0000 UTC"
+  },
+  {
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.1687,
+   "lon": -123.91403,
+   "sog_kn": 0,
+   "cog": 336.9,
+   "heading": 99,
+   "updated": "2026-12-06 21:52:01.638241862 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30465,
+   "lon": -124.04026,
    "type_code": 30,
    "type": "Fishing",
-   "updated": "2026-12-06 21:22:11.83622792 +0000 UTC"
+   "updated": "2026-12-06 21:52:16.506031203 +0000 UTC"
   },
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16769,
-   "lon": -123.91474,
-   "sog_kn": 0,
-   "cog": 16.7,
-   "heading": 511,
-   "updated": "2026-12-06 21:21:59.143980189 +0000 UTC"
+   "mmsi": 563324400,
+   "name": "MAIPO RIVER",
+   "lat": 46.26336,
+   "lon": -124.98876,
+   "sog_kn": 12,
+   "cog": 103.2,
+   "heading": 105,
+   "updated": "2026-12-06 21:52:10.538328727 +0000 UTC"
   },
   {
-   "mmsi": 367023320,
-   "name": "SWIFT",
-   "lat": 46.19033,
-   "lon": -123.8295,
-   "sog_kn": 0,
-   "cog": 317,
-   "heading": 114,
-   "updated": "2026-12-06 21:21:58.992975007 +0000 UTC"
+   "mmsi": 372548000,
+   "name": "WESTERN HIGHWAY",
+   "lat": 46.04925,
+   "lon": -124.32988,
+   "type_code": 90,
+   "type": "Other vessel",
+   "destination": "USPDX",
+   "updated": "2026-12-06 21:52:16.088989698 +0000 UTC"
   }
  ]
 }
