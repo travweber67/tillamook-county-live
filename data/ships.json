@@ -1,85 +1,49 @@
 {
- "fetched_at": "2026-12-06T04:51:08Z",
+ "fetched_at": "2026-12-06T05:21:09Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367516350,
-   "lat": 46.19028,
-   "lon": -123.85677,
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.91788,
    "sog_kn": 0,
-   "cog": 157.6,
-   "heading": 511,
-   "updated": "2026-12-06 04:51:24.770270241 +0000 UTC"
+   "cog": 179.9,
+   "heading": 177,
+   "updated": "2026-12-06 05:22:08.750747888 +0000 UTC"
   },
   {
-   "mmsi": 366979360,
-   "name": "ARTHUR FOSS",
-   "lat": 46.20059,
-   "lon": -123.7584,
+   "mmsi": 368010320,
+   "name": "RICHARD O",
+   "lat": 46.25516,
+   "lon": -124.06752,
+   "sog_kn": 6,
+   "cog": 257.5,
+   "heading": 265,
+   "updated": "2026-12-06 05:22:06.884448713 +0000 UTC"
+  },
+  {
+   "mmsi": 366766530,
+   "name": "SALVAGE CHIEF",
+   "lat": 46.19633,
+   "lon": -123.79703,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 76,
-   "updated": "2026-12-06 04:51:26.880407522 +0000 UTC"
-  },
-  {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.25487,
-   "lon": -123.99155,
-   "sog_kn": 7.6,
-   "cog": 14.3,
-   "heading": 14,
-   "updated": "2026-12-06 04:51:25.533176529 +0000 UTC"
-  },
-  {
-   "mmsi": 538011885,
-   "name": "FORTUNE RISE",
-   "lat": 46.20052,
-   "lon": -123.81651,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US KAM",
-   "updated": "2026-12-06 04:51:24.168324782 +0000 UTC"
-  },
-  {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.19907,
-   "lon": -123.93105,
-   "sog_kn": 9.3,
-   "cog": 131.2,
+   "cog": 139,
    "heading": 511,
-   "updated": "2026-12-06 04:52:00.595627548 +0000 UTC"
+   "updated": "2026-12-06 05:21:46.354129141 +0000 UTC"
   },
   {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16871,
-   "lon": -123.91405,
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16848,
+   "lon": -123.91408,
    "type_code": 30,
    "type": "Fishing",
-   "updated": "2026-12-06 04:51:26.192032337 +0000 UTC"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30466,
-   "lon": -124.04028,
+   "updated": "2026-12-06 05:21:57.205110087 +0000 UTC",
    "sog_kn": 0,
-   "cog": 1.5,
-   "heading": 511,
-   "updated": "2026-12-06 04:51:26.426089029 +0000 UTC"
-  },
-  {
-   "mmsi": 209755000,
-   "name": "STAHLA",
-   "lat": 46.2151,
-   "lon": -123.78568,
-   "sog_kn": 0.1,
-   "cog": 154.7,
-   "heading": 257,
-   "updated": "2026-12-06 04:51:37.269413655 +0000 UTC"
+   "cog": 360,
+   "heading": 511
   }
  ]
 }
