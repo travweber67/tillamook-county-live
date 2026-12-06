@@ -1,94 +1,56 @@
 {
- "fetched_at": "2026-12-06T21:51:23Z",
+ "fetched_at": "2026-12-06T22:21:23Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999892,
-   "lat": 46.28104,
-   "lon": -124.04637,
+   "mmsi": 367688470,
+   "lat": 46.30428,
+   "lon": -124.03592,
    "sog_kn": 0,
-   "cog": 269.1,
+   "cog": 128.9,
    "heading": 511,
-   "updated": "2026-12-06 21:51:57.109876379 +0000 UTC"
+   "updated": "2026-12-06 22:21:54.158477527 +0000 UTC"
   },
   {
-   "mmsi": 367161930,
-   "lat": 46.16896,
-   "lon": -123.91385,
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.19148,
+   "lon": -123.92473,
    "sog_kn": 0,
-   "cog": 255.6,
+   "cog": 49.5,
+   "heading": 292,
+   "updated": "2026-12-06 22:22:10.30438584 +0000 UTC"
+  },
+  {
+   "mmsi": 205426000,
+   "name": "GOLDEN FRIEND",
+   "lat": 46.2087,
+   "lon": -123.80228,
+   "sog_kn": 0.1,
+   "cog": 146,
+   "heading": 70,
+   "updated": "2026-12-06 22:22:08.597899766 +0000 UTC"
+  },
+  {
+   "mmsi": 367089450,
+   "name": "JOHN M",
+   "lat": 46.19011,
+   "lon": -123.85658,
+   "sog_kn": 0,
+   "cog": 257.5,
    "heading": 511,
-   "updated": "2026-12-06 21:51:57.606972148 +0000 UTC"
+   "updated": "2026-12-06 22:21:52.776191033 +0000 UTC"
   },
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16855,
-   "lon": -123.914,
+   "mmsi": 367023320,
+   "name": "SWIFT",
+   "lat": 46.19033,
+   "lon": -123.82952,
    "sog_kn": 0,
-   "cog": 10.3,
-   "heading": 511,
-   "updated": "2026-12-06 21:52:08.169845623 +0000 UTC"
-  },
-  {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.20004,
-   "lon": -123.81091,
-   "sog_kn": 0.5,
-   "cog": 67.4,
-   "heading": 63,
-   "updated": "2026-12-06 21:52:09.804080334 +0000 UTC"
-  },
-  {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
-   "sog_kn": 0,
-   "cog": 146.1,
-   "heading": 176,
-   "updated": "2026-12-06 21:51:58.982048685 +0000 UTC"
-  },
-  {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.1687,
-   "lon": -123.91403,
-   "sog_kn": 0,
-   "cog": 336.9,
-   "heading": 99,
-   "updated": "2026-12-06 21:52:01.638241862 +0000 UTC"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30465,
-   "lon": -124.04026,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-06 21:52:16.506031203 +0000 UTC"
-  },
-  {
-   "mmsi": 563324400,
-   "name": "MAIPO RIVER",
-   "lat": 46.26336,
-   "lon": -124.98876,
-   "sog_kn": 12,
-   "cog": 103.2,
-   "heading": 105,
-   "updated": "2026-12-06 21:52:10.538328727 +0000 UTC"
-  },
-  {
-   "mmsi": 372548000,
-   "name": "WESTERN HIGHWAY",
-   "lat": 46.04925,
-   "lon": -124.32988,
-   "type_code": 90,
-   "type": "Other vessel",
-   "destination": "USPDX",
-   "updated": "2026-12-06 21:52:16.088989698 +0000 UTC"
+   "cog": 344.6,
+   "heading": 115,
+   "updated": "2026-12-06 22:21:58.818969649 +0000 UTC"
   }
  ]
 }
