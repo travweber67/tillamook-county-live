@@ -1,27 +1,36 @@
 {
- "fetched_at": "2026-12-06T12:21:13Z",
+ "fetched_at": "2026-12-06T12:51:14Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.25748,
-   "lon": -123.98597,
-   "sog_kn": 0,
-   "cog": 40.9,
-   "heading": 296,
-   "updated": "2026-12-06 12:21:58.312333282 +0000 UTC"
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16761,
+   "lon": -123.9148,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-06 12:51:49.266979633 +0000 UTC"
   },
   {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16848,
-   "lon": -123.91407,
+   "mmsi": 563253800,
+   "name": "ORIENT POINT",
+   "lat": 46.20538,
+   "lon": -123.811,
+   "type_code": 79,
+   "type": "Cargo ship",
+   "destination": "USKAM",
+   "updated": "2026-12-06 12:51:53.080123818 +0000 UTC"
+  },
+  {
+   "mmsi": 212578000,
+   "name": "POWER GLOBE",
+   "lat": 46.21625,
+   "lon": -123.78266,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-06 12:22:17.533461996 +0000 UTC"
+   "cog": 351.8,
+   "heading": 67,
+   "updated": "2026-12-06 12:52:06.233646532 +0000 UTC"
   }
  ]
 }
