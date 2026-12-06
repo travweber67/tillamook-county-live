@@ -1,44 +1,94 @@
 {
- "fetched_at": "2026-12-06T01:51:06Z",
+ "fetched_at": "2026-12-06T02:21:06Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
+   "mmsi": 367008550,
+   "lat": 46.20455,
+   "lon": -123.76285,
+   "sog_kn": 0.2,
+   "cog": 200.9,
+   "heading": 511,
+   "updated": "2026-12-06 02:22:00.017893615 +0000 UTC"
+  },
+  {
+   "mmsi": 367688470,
+   "lat": 46.30421,
+   "lon": -124.03596,
+   "sog_kn": 0,
+   "cog": 128.9,
+   "heading": 511,
+   "updated": "2026-12-06 02:21:52.331616356 +0000 UTC"
+  },
+  {
+   "mmsi": 369493291,
+   "name": "CG47217",
+   "lat": 46.28133,
+   "lon": -124.04692,
+   "sog_kn": 0,
+   "cog": 120.1,
+   "heading": 511,
+   "updated": "2026-12-06 02:21:47.112098894 +0000 UTC"
+  },
+  {
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 45.82074,
+   "lon": -124.63564,
+   "sog_kn": 8.7,
+   "cog": 1.5,
+   "heading": 0,
+   "updated": "2026-12-06 02:21:44.429330661 +0000 UTC"
+  },
+  {
+   "mmsi": 367070360,
+   "name": "SOJOURN",
+   "lat": 46.16721,
+   "lon": -123.91738,
+   "sog_kn": 0,
+   "cog": 60.3,
+   "heading": 511,
+   "updated": "2026-12-06 02:22:08.716212729 +0000 UTC"
+  },
+  {
    "mmsi": 367084780,
-   "lat": 46.18685,
-   "lon": -123.86376,
+   "name": "TRIUMPH V",
+   "lat": 46.18684,
+   "lon": -123.86377,
    "sog_kn": 0,
    "cog": 76.6,
    "heading": 511,
-   "updated": "2026-12-06 01:51:57.36175305 +0000 UTC"
+   "updated": "2026-12-06 02:21:56.287044692 +0000 UTC"
   },
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.1656,
-   "lon": -123.92196,
+   "mmsi": 636025233,
+   "name": "VOLARE",
+   "lat": 46.24949,
+   "lon": -124.72707,
+   "sog_kn": 8.3,
+   "cog": 180,
+   "heading": 180,
+   "updated": "2026-12-06 02:22:04.677736167 +0000 UTC"
+  },
+  {
+   "mmsi": 374553000,
+   "name": "WHISTLER",
+   "lat": 46.2294,
+   "lon": -123.97655,
+   "sog_kn": 12.8,
+   "cog": 313.5,
+   "heading": 314,
+   "updated": "2026-12-06 02:22:09.661074078 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16845,
+   "lon": -123.91408,
    "type_code": 30,
    "type": "Fishing",
-   "updated": "2026-12-06 01:52:07.383103659 +0000 UTC"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30463,
-   "lon": -124.04028,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-06 01:52:01.702583532 +0000 UTC"
-  },
-  {
-   "mmsi": 338230023,
-   "name": "ROSS ISLAND SANTIAM",
-   "lat": 46.18948,
-   "lon": -123.86119,
-   "sog_kn": 0.2,
-   "cog": 19.2,
-   "heading": 511,
-   "updated": "2026-12-06 01:52:06.177859407 +0000 UTC"
+   "updated": "2026-12-06 02:21:47.904184652 +0000 UTC"
   }
  ]
 }
