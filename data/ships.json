@@ -1,36 +1,95 @@
 {
- "fetched_at": "2026-12-06T12:51:14Z",
+ "fetched_at": "2026-12-06T13:21:14Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16761,
-   "lon": -123.9148,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-06 12:51:49.266979633 +0000 UTC"
-  },
-  {
-   "mmsi": 563253800,
-   "name": "ORIENT POINT",
-   "lat": 46.20538,
-   "lon": -123.811,
-   "type_code": 79,
-   "type": "Cargo ship",
-   "destination": "USKAM",
-   "updated": "2026-12-06 12:51:53.080123818 +0000 UTC"
-  },
-  {
-   "mmsi": 212578000,
-   "name": "POWER GLOBE",
-   "lat": 46.21625,
-   "lon": -123.78266,
+   "mmsi": 367688470,
+   "lat": 46.30426,
+   "lon": -124.03599,
    "sog_kn": 0,
-   "cog": 351.8,
-   "heading": 67,
-   "updated": "2026-12-06 12:52:06.233646532 +0000 UTC"
+   "cog": 128.9,
+   "heading": 511,
+   "updated": "2026-12-06 13:21:55.681722483 +0000 UTC"
+  },
+  {
+   "mmsi": 368444690,
+   "lat": 46.16644,
+   "lon": -123.91726,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-06 13:21:48.30978385 +0000 UTC"
+  },
+  {
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16854,
+   "lon": -123.91406,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-06 13:21:56.669630653 +0000 UTC"
+  },
+  {
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.25609,
+   "lon": -123.98685,
+   "sog_kn": 3.7,
+   "cog": 224.9,
+   "heading": 48,
+   "updated": "2026-12-06 13:22:12.114138058 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.1694,
+   "lon": -123.91485,
+   "sog_kn": 0,
+   "cog": 359.9,
+   "heading": 197,
+   "updated": "2026-12-06 13:22:00.345579185 +0000 UTC"
+  },
+  {
+   "mmsi": 311000304,
+   "name": "EVER GRACE",
+   "lat": 46.21028,
+   "lon": -123.78576,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "PHIGN",
+   "updated": "2026-12-06 13:21:54.478963189 +0000 UTC"
+  },
+  {
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.15753,
+   "lon": -124.75142,
+   "sog_kn": 4.3,
+   "cog": 227.8,
+   "heading": 511,
+   "updated": "2026-12-06 13:22:13.908274648 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30462,
+   "lon": -124.04028,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-06 13:22:06.039343057 +0000 UTC"
+  },
+  {
+   "mmsi": 636025233,
+   "name": "VOLARE",
+   "lat": 46.26166,
+   "lon": -124.41767,
+   "sog_kn": 5.7,
+   "cog": 133.2,
+   "heading": 136,
+   "updated": "2026-12-06 13:21:52.081353662 +0000 UTC"
   }
  ]
 }
