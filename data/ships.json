@@ -1,63 +1,68 @@
 {
- "fetched_at": "2026-12-06T15:51:17Z",
+ "fetched_at": "2026-12-06T16:21:17Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367084780,
-   "lat": 46.18685,
-   "lon": -123.86377,
-   "sog_kn": 0,
-   "cog": 76.6,
+   "mmsi": 367680750,
+   "lat": 46.18943,
+   "lon": -123.91434,
+   "sog_kn": 8.4,
+   "cog": 120.1,
    "heading": 511,
-   "updated": "2026-12-06 15:51:56.558401746 +0000 UTC"
+   "updated": "2026-12-06 16:22:03.493574732 +0000 UTC"
   },
   {
-   "mmsi": 367688470,
-   "lat": 46.30419,
-   "lon": -124.03592,
-   "sog_kn": 0,
-   "cog": 128.9,
-   "heading": 511,
-   "updated": "2026-12-06 15:51:52.782751053 +0000 UTC"
-  },
-  {
-   "mmsi": 368444690,
-   "lat": 46.16645,
-   "lon": -123.91727,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-06 15:51:49.388016679 +0000 UTC"
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.18067,
+   "lon": -123.90863,
+   "sog_kn": 9.7,
+   "cog": 199.9,
+   "heading": 199,
+   "updated": "2026-12-06 16:22:13.05268159 +0000 UTC"
   },
   {
    "mmsi": 311000304,
    "name": "EVER GRACE",
-   "lat": 46.21388,
-   "lon": -124.25967,
+   "lat": 46.21464,
+   "lon": -124.37898,
    "type_code": 70,
    "type": "Cargo ship",
    "destination": "PHIGN",
-   "updated": "2026-12-06 15:51:54.198048475 +0000 UTC"
+   "updated": "2026-12-06 16:21:54.160295479 +0000 UTC"
   },
   {
-   "mmsi": 563253800,
-   "name": "ORIENT POINT",
-   "lat": 46.20769,
-   "lon": -123.80645,
-   "type_code": 79,
-   "type": "Cargo ship",
-   "destination": "USKAM",
-   "updated": "2026-12-06 15:51:53.62127477 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16847,
-   "lon": -123.91406,
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.3046,
+   "lon": -124.04028,
    "type_code": 30,
    "type": "Fishing",
-   "updated": "2026-12-06 15:51:54.901683928 +0000 UTC"
+   "updated": "2026-12-06 16:22:02.188877864 +0000 UTC"
+  },
+  {
+   "mmsi": 212578000,
+   "name": "POWER GLOBE",
+   "lat": 46.21815,
+   "lon": -123.77532,
+   "sog_kn": 0.1,
+   "cog": 29.9,
+   "heading": 246,
+   "updated": "2026-12-06 16:22:08.279465626 +0000 UTC",
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US AST"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18813,
+   "lon": -123.86171,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "SEATTLE",
+   "updated": "2026-12-06 16:22:02.902655041 +0000 UTC"
   }
  ]
 }
