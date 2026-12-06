@@ -1,85 +1,56 @@
 {
- "fetched_at": "2026-12-06T03:51:07Z",
+ "fetched_at": "2026-12-06T04:21:08Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367688470,
-   "lat": 46.30423,
-   "lon": -124.03589,
+   "mmsi": 367070360,
+   "lat": 46.16719,
+   "lon": -123.91744,
    "sog_kn": 0,
-   "cog": 128.9,
+   "cog": 60.3,
    "heading": 511,
-   "updated": "2026-12-06 03:51:52.511936145 +0000 UTC"
+   "updated": "2026-12-06 04:22:07.884766295 +0000 UTC"
   },
   {
-   "mmsi": 368444690,
-   "lat": 46.16646,
-   "lon": -123.91725,
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16853,
+   "lon": -123.91404,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-06 03:51:48.701179727 +0000 UTC"
-  },
-  {
-   "mmsi": 260500914,
-   "name": "260500914",
-   "lat": 46.3204,
-   "lon": -124.64969,
-   "sog_kn": 2,
-   "cog": 324,
-   "heading": 511,
-   "updated": "2026-12-06 03:51:49.603959894 +0000 UTC"
+   "updated": "2026-12-06 04:22:07.250317925 +0000 UTC"
   },
   {
    "mmsi": 368486640,
    "name": "OCEAN JOY",
-   "lat": 46.25694,
-   "lon": -123.98316,
-   "sog_kn": 0.5,
-   "cog": 188.9,
-   "heading": 266,
-   "updated": "2026-12-06 03:52:15.084611122 +0000 UTC"
+   "lat": 46.25733,
+   "lon": -123.98287,
+   "sog_kn": 0.4,
+   "cog": 288.2,
+   "heading": 237,
+   "updated": "2026-12-06 04:22:23.106485335 +0000 UTC"
   },
   {
-   "mmsi": 366608000,
-   "name": "SEAWARD EXPLORER",
-   "lat": 46.18807,
-   "lon": -123.85909,
-   "type_code": 0,
-   "type": "Vessel",
-   "destination": "ASTORIA,0R",
-   "updated": "2026-12-06 03:52:07.054211314 +0000 UTC"
-  },
-  {
-   "mmsi": 367070360,
-   "name": "SOJOURN",
-   "lat": 46.1672,
-   "lon": -123.91738,
-   "sog_kn": 0,
-   "cog": 60.3,
-   "heading": 511,
-   "updated": "2026-12-06 03:52:08.795551125 +0000 UTC"
+   "mmsi": 538012840,
+   "name": "PARADISE BAY",
+   "lat": 46.18648,
+   "lon": -124.83038,
+   "sog_kn": 11.2,
+   "cog": 271.3,
+   "heading": 268,
+   "updated": "2026-12-06 04:22:10.728065712 +0000 UTC"
   },
   {
    "mmsi": 367023320,
    "name": "SWIFT",
-   "lat": 46.19033,
-   "lon": -123.82953,
+   "lat": 46.19031,
+   "lon": -123.82951,
    "sog_kn": 0.1,
-   "cog": 47.7,
+   "cog": 55.1,
    "heading": 114,
-   "updated": "2026-12-06 03:52:12.649020751 +0000 UTC"
-  },
-  {
-   "mmsi": 374553000,
-   "name": "WHISTLER",
-   "lat": 46.27505,
-   "lon": -124.26888,
-   "sog_kn": 11.1,
-   "cog": 327.6,
-   "heading": 327,
-   "updated": "2026-12-06 03:52:09.849957982 +0000 UTC"
+   "updated": "2026-12-06 04:22:11.954514781 +0000 UTC"
   }
  ]
 }
