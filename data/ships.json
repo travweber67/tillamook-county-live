@@ -1,56 +1,57 @@
 {
- "fetched_at": "2026-12-06T22:21:23Z",
+ "fetched_at": "2026-12-06T22:51:23Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367688470,
-   "lat": 46.30428,
-   "lon": -124.03592,
+   "mmsi": 441824000,
+   "name": "CK ANGIE",
+   "lat": 46.2359,
+   "lon": -123.72962,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "USA_KALAMA",
+   "updated": "2026-12-06 22:51:53.759498173 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16769,
+   "lon": -123.91474,
    "sog_kn": 0,
-   "cog": 128.9,
+   "cog": 168.8,
    "heading": 511,
-   "updated": "2026-12-06 22:21:54.158477527 +0000 UTC"
+   "updated": "2026-12-06 22:52:15.808234186 +0000 UTC"
   },
   {
-   "mmsi": 368410780,
-   "name": "GAMBLER",
-   "lat": 46.19148,
-   "lon": -123.92473,
-   "sog_kn": 0,
-   "cog": 49.5,
-   "heading": 292,
-   "updated": "2026-12-06 22:22:10.30438584 +0000 UTC"
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "WARRENTON,OREGON",
+   "updated": "2026-12-06 22:52:20.804695805 +0000 UTC"
   },
   {
-   "mmsi": 205426000,
-   "name": "GOLDEN FRIEND",
-   "lat": 46.2087,
-   "lon": -123.80228,
-   "sog_kn": 0.1,
-   "cog": 146,
-   "heading": 70,
-   "updated": "2026-12-06 22:22:08.597899766 +0000 UTC"
+   "mmsi": 563253800,
+   "name": "ORIENT POINT",
+   "lat": 46.20533,
+   "lon": -123.81098,
+   "type_code": 79,
+   "type": "Cargo ship",
+   "destination": "USKAM",
+   "updated": "2026-12-06 22:52:08.090788291 +0000 UTC"
   },
   {
-   "mmsi": 367089450,
-   "name": "JOHN M",
-   "lat": 46.19011,
-   "lon": -123.85658,
-   "sog_kn": 0,
-   "cog": 257.5,
-   "heading": 511,
-   "updated": "2026-12-06 22:21:52.776191033 +0000 UTC"
-  },
-  {
-   "mmsi": 367023320,
-   "name": "SWIFT",
-   "lat": 46.19033,
-   "lon": -123.82952,
-   "sog_kn": 0,
-   "cog": 344.6,
-   "heading": 115,
-   "updated": "2026-12-06 22:21:58.818969649 +0000 UTC"
+   "mmsi": 538008526,
+   "name": "PROTEUS",
+   "lat": 46.03961,
+   "lon": -125.15771,
+   "sog_kn": 12.4,
+   "cog": 0.3,
+   "heading": 0,
+   "updated": "2026-12-06 22:52:15.819179939 +0000 UTC"
   }
  ]
 }
