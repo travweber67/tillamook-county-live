@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T09:52:28Z",
+ "fetched_at": "2026-12-06T10:22:32Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -14,21 +14,21 @@
  ],
  "stories": [
   {
+   "title": "TILLAMOOK AIR MUSEUM HANGAR B RESTORATION UPDATE 12/4/26",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/tillamook-air-museum-hangar-b-restoration-update-12-4-26/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/TillamookAirMuseumRestorationUpdate12.4.jpg",
+   "date": "2026-12-05",
+   "summary": "Hey everyone! We wanted to share a little update on the progress of the much-needed repairs to historic Hangar B.We know many of you are excited to see progress and have...",
+   "tier": "high"
+  },
+  {
    "title": "WILDLIFE CENTER OF THE NORTH COAST PELICAN RESCUE ALERT",
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/wildlife-center-of-the-north-coast-pelican-rescue-alert/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/WildlifeCenterHowtoHelp-960x1200.jpg",
    "date": "2026-12-03",
    "summary": "In the last seven days, our Wildlife Rescue Hotline received 59 calls specifically reporting injured or debilitated brown pelicans along our coastal region, while having TEN already admitted in our hospital....",
-   "tier": "high"
-  },
-  {
-   "title": "KITCHEN MAVEN: Chanukah Oh Chanukah, Celebrating a Miracle of Life and Light – Dec. 4-12 (RECIPES)",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/kitchen-maven-chanukah-oh-chanukah-celebrating-a-miracle-of-life-and-light-dec-4-12-recipes/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/My-Latkes-2-300x198.jpg",
-   "date": "2026-12-03",
-   "summary": "By Judith Berman-Yamada, The Kitchen Maven My father was an American-born Ashkenazi Jew. Ashkenazi Jews are of Central or Eastern European descent and have traditionally spoken Yiddish. Dad was bilingual and...",
    "tier": "high"
   },
   {
@@ -112,6 +112,24 @@
    "tier": "routine"
   },
   {
+   "title": "Employers warned of fraudulent text messaging",
+   "source": "Headlight Herald",
+   "url": "https://www.tillamookheadlightherald.com/news/employers-warned-of-fraudulent-text-messaging/article_c0860759-e509-5c42-98a6-61c30fb51c1d.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/5/60/56051fa2-1ffb-5421-ad24-ceb4bcdb0259/6b13393051f9a.image.png?resize=300%2C201",
+   "date": "2026-12-05",
+   "summary": "The Oregon Occupational Safety and Health Division (Oregon OSHA) has received numerous reports of fraudulent text messages being sent to employers across the state and claiming to be from Oregon OSHA.",
+   "tier": "routine"
+  },
+  {
+   "title": "In the Garden: Set houseplants up for success: right plant, right place",
+   "source": "Headlight Herald",
+   "url": "https://www.tillamookheadlightherald.com/community/in-the-garden-set-houseplants-up-for-success-right-plant-right-place/article_adb60f8e-5b12-540f-a5da-c1e62faf366a.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/4/70/47066b23-d8b1-5de5-917c-2eba402c92bf/6aff62365d2e3.image.png?resize=300%2C192",
+   "date": "2026-12-05",
+   "summary": "Gardeners hear it often: right plant, right place.",
+   "tier": "routine"
+  },
+  {
    "title": "Feds propose listing the Columbia torrent salamander as threatened",
    "source": "Salmonberry Magazine",
    "url": "https://www.salmonberrytrail.com/feds-propose-listing-the-columbia-torrent-salamander-as-threatened/",
@@ -127,24 +145,6 @@
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/untitled-4565-200x300.jpg",
    "date": "2026-12-03",
    "summary": "EDITOR’S NOTE: SHE’S BACK!! It’s a delight to have Robin Swain back on scene with live videos of Rockaway Beach events. And everyone was thrilled to have her back. Be sure...",
-   "tier": "routine"
-  },
-  {
-   "title": "Brown pelicans linger on Oregon Coast later than usual",
-   "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/brown-pelicans-linger-on-oregon-coast-later-than-usual/article_16834d37-774a-5046-af0a-e1b9724607e7.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/8/c3/8c319184-fea9-5963-9b66-feef7198f82a/6b11bd700c746.image.png?resize=300%2C186",
-   "date": "2026-12-03",
-   "summary": "Normally by this time of the year, most brown pelicans that have spent the summer along the Oregon Coast have already moved south to breeding areas off the coasts of southern California and Baja California, Mexico.",
-   "tier": "routine"
-  },
-  {
-   "title": "Fraudulent investment websites shutdown in multi-state enforcement",
-   "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/fraudulent-investment-websites-shutdown-in-multi-state-enforcement/article_e3997a32-e10a-5c5f-86d1-b3221ff67e7c.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/a/9e/a9e4ea0c-ce58-5c14-8103-b7602788da95/6b10c7512ba75.image.png?resize=300%2C217",
-   "date": "2026-12-03",
-   "summary": "Regulators have successfully shut down 30 fraudulent investment websites to protect investors as part of an aggressive enforcement effort to combat sophisticated online investment scams, according to the Oregon Division of Financial Regulation (DFR).",
    "tier": "routine"
   }
  ]

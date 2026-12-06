@@ -1,109 +1,57 @@
 {
- "fetched_at": "2026-12-06T09:51:12Z",
+ "fetched_at": "2026-12-06T10:21:12Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
-  {
-   "mmsi": 367161930,
-   "lat": 46.16888,
-   "lon": -123.91381,
-   "sog_kn": 0,
-   "cog": 161.7,
-   "heading": 511,
-   "updated": "2026-12-06 09:52:04.62962115 +0000 UTC"
-  },
-  {
-   "mmsi": 366999466,
-   "name": "CG47240",
-   "lat": 46.28129,
-   "lon": -124.04681,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "destination": "YB",
-   "updated": "2026-12-06 09:52:17.759160022 +0000 UTC"
-  },
-  {
-   "mmsi": 441824000,
-   "name": "CK ANGIE",
-   "lat": 46.236,
-   "lon": -123.72969,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "USA_KALAMA",
-   "updated": "2026-12-06 09:51:54.549917668 +0000 UTC"
-  },
-  {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.1684,
-   "lon": -123.91837,
-   "sog_kn": 0,
-   "cog": 4.8,
-   "heading": 351,
-   "updated": "2026-12-06 09:52:08.705553173 +0000 UTC"
-  },
-  {
-   "mmsi": 367688470,
-   "name": "CUTTING EDGE",
-   "lat": 46.30423,
-   "lon": -124.03589,
-   "sog_kn": 0,
-   "cog": 128.9,
-   "heading": 511,
-   "updated": "2026-12-06 09:51:52.779493332 +0000 UTC"
-  },
-  {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16769,
-   "lon": -123.91481,
-   "sog_kn": 0,
-   "cog": 347.7,
-   "heading": 511,
-   "updated": "2026-12-06 09:52:19.089828863 +0000 UTC"
-  },
-  {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16723,
-   "lon": -123.9179,
-   "sog_kn": 0,
-   "cog": 178.4,
-   "heading": 177,
-   "updated": "2026-12-06 09:52:12.724298463 +0000 UTC",
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "WARRENTON,OREGON"
-  },
-  {
-   "mmsi": 367037240,
-   "name": "IRON LADY",
-   "lat": 46.30352,
-   "lon": -124.67443,
-   "sog_kn": 3.1,
-   "cog": 119.5,
-   "heading": 511,
-   "updated": "2026-12-06 09:51:55.198064069 +0000 UTC"
-  },
   {
    "mmsi": 367638480,
    "name": "OCEAN HUNTER",
-   "lat": 46.19999,
-   "lon": -123.76049,
+   "lat": 46.19995,
+   "lon": -123.7605,
    "sog_kn": 0,
-   "cog": 356.7,
+   "cog": 332.1,
    "heading": 511,
-   "updated": "2026-12-06 09:51:52.159179917 +0000 UTC"
+   "updated": "2026-12-06 10:22:09.647814843 +0000 UTC"
   },
   {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16847,
-   "lon": -123.91406,
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 46.18858,
+   "lon": -123.86253,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-06 09:51:56.123336739 +0000 UTC"
+   "cog": 6,
+   "heading": 312,
+   "updated": "2026-12-06 10:22:17.231696592 +0000 UTC"
+  },
+  {
+   "mmsi": 212578000,
+   "name": "POWER GLOBE",
+   "lat": 46.21671,
+   "lon": -123.78283,
+   "sog_kn": 0,
+   "cog": 179.8,
+   "heading": 79,
+   "updated": "2026-12-06 10:22:02.712966525 +0000 UTC"
+  },
+  {
+   "mmsi": 636022998,
+   "name": "SAIC ANJI HARMONY",
+   "lat": 46.03719,
+   "lon": -125.38952,
+   "sog_kn": 16.4,
+   "cog": 359.2,
+   "heading": 0,
+   "updated": "2026-12-06 10:22:18.633320152 +0000 UTC"
+  },
+  {
+   "mmsi": 636025233,
+   "name": "VOLARE",
+   "lat": 46.37802,
+   "lon": -124.62189,
+   "sog_kn": 1.3,
+   "cog": 42,
+   "heading": 350,
+   "updated": "2026-12-06 10:22:04.630500356 +0000 UTC"
   }
  ]
 }
