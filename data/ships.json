@@ -1,125 +1,48 @@
 {
- "fetched_at": "2026-12-06T17:21:18Z",
+ "fetched_at": "2026-12-06T17:51:18Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 12 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367648240,
-   "lat": 46.30391,
-   "lon": -124.04085,
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.241,
+   "lon": -123.9887,
+   "sog_kn": 6.7,
+   "cog": 331.5,
+   "heading": 328,
+   "updated": "2026-12-06 17:52:20.401149772 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.1656,
+   "lon": -123.92199,
    "sog_kn": 0,
-   "cog": 156.8,
+   "cog": 6.1,
    "heading": 511,
-   "updated": "2026-12-06 17:22:10.154737431 +0000 UTC"
+   "updated": "2026-12-06 17:52:20.474556611 +0000 UTC",
+   "type_code": 30,
+   "type": "Fishing"
   },
   {
-   "mmsi": 368444690,
-   "lat": 46.16644,
-   "lon": -123.91728,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-06 17:21:49.851538952 +0000 UTC"
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.91788,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "WARRENTON,OREGON",
+   "updated": "2026-12-06 17:52:04.757144334 +0000 UTC"
   },
   {
-   "mmsi": 366999934,
-   "name": "47241",
-   "lat": 46.25208,
-   "lon": -124.10034,
-   "sog_kn": 0.8,
-   "cog": 222,
-   "heading": 511,
-   "updated": "2026-12-06 17:22:17.192935624 +0000 UTC"
-  },
-  {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16855,
-   "lon": -123.91403,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-06 17:22:06.887578382 +0000 UTC"
-  },
-  {
-   "mmsi": 366999922,
-   "name": "CG47284",
-   "lat": 46.25237,
-   "lon": -124.10126,
-   "sog_kn": 5.6,
-   "cog": 269.9,
-   "heading": 511,
-   "updated": "2026-12-06 17:22:14.991401111 +0000 UTC"
-  },
-  {
-   "mmsi": 441824000,
-   "name": "CK ANGIE",
-   "lat": 46.23707,
-   "lon": -123.72365,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "USA_KALAMA",
-   "updated": "2026-12-06 17:21:51.947059035 +0000 UTC"
-  },
-  {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16839,
-   "lon": -123.91837,
-   "sog_kn": 0,
-   "cog": 349.2,
-   "heading": 350,
-   "updated": "2026-12-06 17:21:59.344911461 +0000 UTC"
-  },
-  {
-   "mmsi": 311000304,
-   "name": "EVER GRACE",
-   "lat": 46.21273,
-   "lon": -124.62314,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "PHIGN",
-   "updated": "2026-12-06 17:21:54.200464963 +0000 UTC"
-  },
-  {
-   "mmsi": 368084380,
-   "name": "FATE HUNTER",
-   "lat": 46.18797,
-   "lon": -123.85833,
-   "sog_kn": 0,
-   "cog": 11.5,
-   "heading": 511,
-   "updated": "2026-12-06 17:21:56.249495329 +0000 UTC"
-  },
-  {
-   "mmsi": 368410780,
-   "name": "GAMBLER",
-   "lat": 46.19148,
-   "lon": -123.92472,
-   "sog_kn": 0,
-   "cog": 186,
-   "heading": 293,
-   "updated": "2026-12-06 17:22:10.920329304 +0000 UTC"
-  },
-  {
-   "mmsi": 212578000,
-   "name": "POWER GLOBE",
-   "lat": 46.21796,
-   "lon": -123.77551,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US AST",
-   "updated": "2026-12-06 17:22:08.151484382 +0000 UTC"
-  },
-  {
-   "mmsi": 366608000,
-   "name": "SEAWARD EXPLORER",
-   "lat": 46.18806,
-   "lon": -123.85907,
-   "type_code": 0,
-   "type": "Vessel",
-   "destination": "ASTORIA,0R",
-   "updated": "2026-12-06 17:22:17.75186786 +0000 UTC"
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30465,
+   "lon": -124.0403,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-06 17:52:09.423775017 +0000 UTC"
   }
  ]
 }
