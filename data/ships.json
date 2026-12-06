@@ -1,65 +1,47 @@
 {
- "fetched_at": "2026-12-06T02:51:07Z",
+ "fetched_at": "2026-12-06T03:21:07Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367084780,
-   "lat": 46.18683,
-   "lon": -123.86379,
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16852,
+   "lon": -123.91403,
    "sog_kn": 0,
-   "cog": 76.6,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-06 02:51:57.248301872 +0000 UTC"
+   "updated": "2026-12-06 03:21:48.369219011 +0000 UTC"
+  },
+  {
+   "mmsi": 441824000,
+   "name": "CK ANGIE",
+   "lat": 46.23571,
+   "lon": -123.72947,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "USA_KALAMA",
+   "updated": "2026-12-06 03:21:53.147483705 +0000 UTC"
   },
   {
    "mmsi": 367331730,
    "name": "COLUMBIA",
-   "lat": 46.18693,
-   "lon": -123.90713,
-   "sog_kn": 17.1,
-   "cog": 149.2,
-   "heading": 147,
-   "updated": "2026-12-06 02:52:01.36789917 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25716,
-   "lon": -123.98281,
-   "sog_kn": 0.1,
-   "cog": 178.7,
-   "heading": 264,
-   "updated": "2026-12-06 02:52:03.104973039 +0000 UTC"
-  },
-  {
-   "mmsi": 212578000,
-   "name": "POWER GLOBE",
-   "lat": 46.21659,
-   "lon": -123.78253,
+   "lat": 46.1684,
+   "lon": -123.91837,
    "sog_kn": 0,
-   "cog": 354.6,
-   "heading": 72,
-   "updated": "2026-12-06 02:51:58.810410093 +0000 UTC"
+   "cog": 4.8,
+   "heading": 351,
+   "updated": "2026-12-06 03:21:49.816634171 +0000 UTC"
   },
   {
-   "mmsi": 366608000,
-   "name": "SEAWARD EXPLORER",
-   "lat": 46.18809,
-   "lon": -123.85908,
-   "type_code": 0,
-   "type": "Vessel",
-   "destination": "ASTORIA,0R",
-   "updated": "2026-12-06 02:52:11.748146691 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16845,
-   "lon": -123.91403,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-06 02:51:52.482234459 +0000 UTC"
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19992,
+   "lon": -123.76045,
+   "sog_kn": 0,
+   "cog": 193.2,
+   "heading": 511,
+   "updated": "2026-12-06 03:22:11.34360258 +0000 UTC"
   }
  ]
 }
