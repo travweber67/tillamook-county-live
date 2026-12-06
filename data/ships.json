@@ -1,96 +1,55 @@
 {
- "fetched_at": "2026-12-06T20:21:20Z",
+ "fetched_at": "2026-12-06T20:51:20Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368444690,
-   "lat": 46.16643,
-   "lon": -123.91726,
+   "mmsi": 367084780,
+   "lat": 46.18684,
+   "lon": -123.86377,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 76.6,
    "heading": 511,
-   "updated": "2026-12-06 20:21:49.783455947 +0000 UTC"
+   "updated": "2026-12-06 20:51:57.811765336 +0000 UTC"
   },
   {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19017,
-   "lon": -123.82582,
-   "sog_kn": 1.4,
-   "cog": 191.2,
-   "heading": 191,
-   "updated": "2026-12-06 20:22:01.238168865 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16559,
-   "lon": -123.92199,
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16855,
+   "lon": -123.91403,
    "sog_kn": 0,
-   "cog": 339.8,
+   "cog": 356.2,
    "heading": 511,
-   "updated": "2026-12-06 20:21:51.286652205 +0000 UTC"
+   "updated": "2026-12-06 20:51:58.07072635 +0000 UTC"
   },
   {
-   "mmsi": 205426000,
-   "name": "GOLDEN FRIEND",
-   "lat": 46.20936,
-   "lon": -123.80189,
-   "sog_kn": 0,
-   "cog": 185.2,
-   "heading": 87,
-   "updated": "2026-12-06 20:22:08.593447397 +0000 UTC"
+   "mmsi": 369970121,
+   "name": "ELTON",
+   "lat": 46.19054,
+   "lon": -123.85696,
+   "type_code": 35,
+   "type": "Military",
+   "updated": "2026-12-06 20:52:09.616920901 +0000 UTC"
   },
   {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19993,
-   "lon": -123.76048,
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 46.18852,
+   "lon": -123.86247,
    "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-06 20:22:08.894793672 +0000 UTC"
+   "cog": 102.2,
+   "heading": 309,
+   "updated": "2026-12-06 20:51:56.779426509 +0000 UTC"
   },
   {
    "mmsi": 538004093,
    "name": "PELLA",
-   "lat": 46.23172,
-   "lon": -123.72421,
+   "lat": 46.19406,
+   "lon": -123.8417,
    "type_code": 70,
    "type": "Cargo ship",
    "destination": "JP KIS",
-   "updated": "2026-12-06 20:22:14.137750794 +0000 UTC"
-  },
-  {
-   "mmsi": 367023320,
-   "name": "SWIFT",
-   "lat": 46.19033,
-   "lon": -123.82953,
-   "sog_kn": 0,
-   "cog": 321.1,
-   "heading": 113,
-   "updated": "2026-12-06 20:22:02.408197947 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18813,
-   "lon": -123.86171,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "SEATTLE",
-   "updated": "2026-12-06 20:21:56.452024884 +0000 UTC"
-  },
-  {
-   "mmsi": 372548000,
-   "name": "WESTERN HIGHWAY",
-   "lat": 45.7259,
-   "lon": -124.39863,
-   "sog_kn": 17,
-   "cog": 9,
-   "heading": 11,
-   "updated": "2026-12-06 20:21:58.514491623 +0000 UTC"
+   "updated": "2026-12-06 20:52:12.307074772 +0000 UTC"
   }
  ]
 }

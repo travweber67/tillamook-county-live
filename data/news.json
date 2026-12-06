@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T20:22:29Z",
+ "fetched_at": "2026-12-06T20:52:32Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -76,6 +76,15 @@
    "tier": "high"
   },
   {
+   "title": "Sheriff's Tip of the Week: Driving Drowsy",
+   "source": "Headlight Herald",
+   "url": "https://www.tillamookheadlightherald.com/news/sheriffs-tip-of-the-week-driving-drowsy/article_15c204a0-1a96-5b00-b71f-02755c9970aa.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/8/a8/8a8a0072-bf8b-5dd6-a1f3-3cf1bfb2544a/6b13392e21349.image.png?resize=300%2C249",
+   "date": "2026-12-05",
+   "summary": "It is always important to stay alert while driving, especially during this time of year when weather conditions can rapidly become hazardous.",
+   "tier": "useful"
+  },
+  {
    "title": "CITY OF TILLAMOOK TREE LIGHTING & LIGHT PARADE SATURDAY DEC. 5",
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/city-of-tillamook-tree-lighting-light-parade-saturday-dec-5/",
@@ -91,15 +100,6 @@
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/NBUMCBazaarChowderLunch12.5.jpg",
    "date": "2026-12-05",
    "summary": "Tomorrow, Saturday December 5th is the Nehalem Bay United Methodist Church Women of Faith Christmas Bazaar. Along with lots of great hand made items and bake shop goodies for sale there...",
-   "tier": "useful"
-  },
-  {
-   "title": "HOLIDAY ART MARKET AT OLD WHEELER HOTEL DEC. 4, 5 & 6 – SANTA VISITS SUN. DEC. 6",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/holiday-art-market-at-old-wheeler-hotel-dec-4-5-6-santa-visits-sun-dec-6/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/OWHHolidayMarket12.26.jpg",
-   "date": "2026-12-03",
-   "summary": "We hope you will join us this weekend for our annual Artisan Market and Santa visit – Friday December 4, Saturday December 5th and Sunday December 6th. There will be unique...",
    "tier": "useful"
   },
   {
