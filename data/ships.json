@@ -1,68 +1,58 @@
 {
- "fetched_at": "2026-12-06T16:21:17Z",
+ "fetched_at": "2026-12-06T16:51:17Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367680750,
-   "lat": 46.18943,
-   "lon": -123.91434,
-   "sog_kn": 8.4,
-   "cog": 120.1,
+   "mmsi": 260500914,
+   "lat": 46.32072,
+   "lon": -124.65198,
+   "sog_kn": 2.1,
+   "cog": 201.7,
    "heading": 511,
-   "updated": "2026-12-06 16:22:03.493574732 +0000 UTC"
+   "updated": "2026-12-06 16:51:59.896719566 +0000 UTC"
   },
   {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.18067,
-   "lon": -123.90863,
-   "sog_kn": 9.7,
-   "cog": 199.9,
-   "heading": 199,
-   "updated": "2026-12-06 16:22:13.05268159 +0000 UTC"
+   "mmsi": 366999934,
+   "name": "47241",
+   "lat": 46.28139,
+   "lon": -124.04672,
+   "sog_kn": 0,
+   "cog": 294.6,
+   "heading": 511,
+   "updated": "2026-12-06 16:52:11.046595594 +0000 UTC"
   },
   {
    "mmsi": 311000304,
    "name": "EVER GRACE",
-   "lat": 46.21464,
-   "lon": -124.37898,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "PHIGN",
-   "updated": "2026-12-06 16:21:54.160295479 +0000 UTC"
+   "lat": 46.21547,
+   "lon": -124.50081,
+   "sog_kn": 10.4,
+   "cog": 268.6,
+   "heading": 268,
+   "updated": "2026-12-06 16:52:03.797249745 +0000 UTC"
   },
   {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.3046,
-   "lon": -124.04028,
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.1687,
+   "lon": -123.91405,
    "type_code": 30,
    "type": "Fishing",
-   "updated": "2026-12-06 16:22:02.188877864 +0000 UTC"
+   "updated": "2026-12-06 16:52:02.486244326 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 304.1,
+   "heading": 98
   },
   {
-   "mmsi": 212578000,
-   "name": "POWER GLOBE",
-   "lat": 46.21815,
-   "lon": -123.77532,
-   "sog_kn": 0.1,
-   "cog": 29.9,
-   "heading": 246,
-   "updated": "2026-12-06 16:22:08.279465626 +0000 UTC",
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US AST"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18813,
-   "lon": -123.86171,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "SEATTLE",
-   "updated": "2026-12-06 16:22:02.902655041 +0000 UTC"
+   "mmsi": 366970430,
+   "name": "TRIUMPH II",
+   "lat": 46.19047,
+   "lon": -123.85538,
+   "sog_kn": 4.6,
+   "cog": 249.2,
+   "heading": 511,
+   "updated": "2026-12-06 16:52:17.114774722 +0000 UTC"
   }
  ]
 }
