@@ -1,85 +1,59 @@
 {
- "fetched_at": "2026-12-06T06:51:10Z",
+ "fetched_at": "2026-12-06T07:21:10Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367059190,
-   "lat": 46.1901,
-   "lon": -123.85582,
-   "sog_kn": 0.1,
-   "cog": 330.4,
-   "heading": 511,
-   "updated": "2026-12-06 06:52:24.710919502 +0000 UTC"
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25735,
+   "lon": -123.9836,
+   "sog_kn": 0.8,
+   "cog": 249.4,
+   "heading": 174,
+   "updated": "2026-12-06 07:21:59.487195874 +0000 UTC"
   },
   {
-   "mmsi": 367084780,
-   "lat": 46.18684,
-   "lon": -123.86378,
-   "sog_kn": 0,
-   "cog": 76.6,
-   "heading": 511,
-   "updated": "2026-12-06 06:51:58.839535966 +0000 UTC"
+   "mmsi": 563253800,
+   "name": "ORIENT POINT",
+   "lat": 46.2065,
+   "lon": -123.80433,
+   "type_code": 79,
+   "type": "Cargo ship",
+   "destination": "USKAM",
+   "updated": "2026-12-06 07:21:53.328996918 +0000 UTC"
   },
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16767,
-   "lon": -123.91479,
-   "sog_kn": 0,
-   "cog": 353.4,
-   "heading": 511,
-   "updated": "2026-12-06 06:51:59.472597849 +0000 UTC"
+   "mmsi": 212578000,
+   "name": "POWER GLOBE",
+   "lat": 46.21813,
+   "lon": -123.77661,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US AST",
+   "updated": "2026-12-06 07:22:08.143703281 +0000 UTC"
   },
   {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16871,
-   "lon": -123.91405,
-   "sog_kn": 0,
-   "cog": 277.3,
-   "heading": 98,
-   "updated": "2026-12-06 06:52:22.09395676 +0000 UTC"
-  },
-  {
-   "mmsi": 368010320,
-   "name": "RICHARD O",
-   "lat": 46.30466,
-   "lon": -124.23033,
-   "sog_kn": 8.5,
-   "cog": 355.7,
-   "heading": 359,
-   "updated": "2026-12-06 06:52:06.443242956 +0000 UTC"
-  },
-  {
-   "mmsi": 636017943,
-   "name": "STAR CHARIS",
-   "lat": 46.18798,
-   "lon": -124.62564,
-   "sog_kn": 10.1,
-   "cog": 265.7,
-   "heading": 265,
-   "updated": "2026-12-06 06:52:06.619400327 +0000 UTC"
-  },
-  {
-   "mmsi": 636025233,
-   "name": "VOLARE",
-   "lat": 46.31569,
-   "lon": -124.69816,
-   "sog_kn": 1.4,
-   "cog": 33,
-   "heading": 2,
-   "updated": "2026-12-06 06:52:12.63343912 +0000 UTC"
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18811,
+   "lon": -123.86171,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "SEATTLE",
+   "updated": "2026-12-06 07:21:51.624192355 +0000 UTC"
   },
   {
    "mmsi": 367170860,
    "name": "WRANGLER",
-   "lat": 46.16847,
-   "lon": -123.91407,
+   "lat": 46.16849,
+   "lon": -123.91404,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-06 07:22:07.768575691 +0000 UTC",
    "sog_kn": 0,
    "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-06 06:52:16.673233814 +0000 UTC"
+   "heading": 511
   }
  ]
 }
