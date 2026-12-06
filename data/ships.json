@@ -1,83 +1,76 @@
 {
- "fetched_at": "2026-12-06T14:21:15Z",
+ "fetched_at": "2026-12-06T14:51:15Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367070360,
-   "lat": 46.16721,
-   "lon": -123.91743,
-   "sog_kn": 0.1,
-   "cog": 60.3,
-   "heading": 511,
-   "updated": "2026-12-06 14:22:10.592753553 +0000 UTC"
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.19778,
+   "lon": -123.81657,
+   "sog_kn": 2.9,
+   "cog": 60.4,
+   "heading": 57,
+   "updated": "2026-12-06 14:52:09.472277831 +0000 UTC"
   },
   {
-   "mmsi": 367688470,
-   "lat": 46.30422,
-   "lon": -124.03599,
-   "sog_kn": 0,
-   "cog": 128.9,
-   "heading": 511,
-   "updated": "2026-12-06 14:21:52.325827316 +0000 UTC"
+   "mmsi": 369493291,
+   "name": "CG47217",
+   "lat": 46.26884,
+   "lon": -124.0299,
+   "sog_kn": 19.5,
+   "cog": 163,
+   "heading": 163,
+   "updated": "2026-12-06 14:51:55.971469703 +0000 UTC"
   },
   {
-   "mmsi": 366999466,
-   "name": "CG47240",
-   "lat": 46.28126,
-   "lon": -124.04681,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "destination": "YB",
-   "updated": "2026-12-06 14:22:12.774874146 +0000 UTC"
+   "mmsi": 311000304,
+   "name": "EVER GRACE",
+   "lat": 46.25486,
+   "lon": -124.07088,
+   "sog_kn": 8.2,
+   "cog": 254.4,
+   "heading": 252,
+   "updated": "2026-12-06 14:52:14.394129762 +0000 UTC"
   },
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16559,
-   "lon": -123.92197,
-   "sog_kn": 0,
-   "cog": 179.9,
-   "heading": 511,
-   "updated": "2026-12-06 14:21:52.77625106 +0000 UTC"
-  },
-  {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16871,
-   "lon": -123.91404,
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16762,
+   "lon": -123.91477,
    "type_code": 30,
    "type": "Fishing",
-   "updated": "2026-12-06 14:22:08.136032651 +0000 UTC"
+   "updated": "2026-12-06 14:52:01.21193045 +0000 UTC"
   },
   {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30462,
-   "lon": -124.04023,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-06 14:22:08.816558587 +0000 UTC"
+   "mmsi": 563253800,
+   "name": "ORIENT POINT",
+   "lat": 46.20557,
+   "lon": -123.81102,
+   "type_code": 79,
+   "type": "Cargo ship",
+   "destination": "USKAM",
+   "updated": "2026-12-06 14:51:53.578138413 +0000 UTC"
   },
   {
    "mmsi": 212578000,
    "name": "POWER GLOBE",
-   "lat": 46.21588,
-   "lon": -123.78222,
-   "sog_kn": 0,
-   "cog": 351.8,
-   "heading": 51,
-   "updated": "2026-12-06 14:22:07.663761778 +0000 UTC"
+   "lat": 46.21599,
+   "lon": -123.78229,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US AST",
+   "updated": "2026-12-06 14:52:17.720736359 +0000 UTC"
   },
   {
-   "mmsi": 367084780,
-   "name": "TRIUMPH V",
-   "lat": 46.18685,
-   "lon": -123.86377,
-   "sog_kn": 0,
-   "cog": 76.6,
-   "heading": 511,
-   "updated": "2026-12-06 14:21:57.778018679 +0000 UTC"
+   "mmsi": 636025233,
+   "name": "VOLARE",
+   "lat": 46.19422,
+   "lon": -124.20589,
+   "sog_kn": 10.7,
+   "cog": 91.3,
+   "heading": 74,
+   "updated": "2026-12-06 14:51:51.242037713 +0000 UTC"
   }
  ]
 }
