@@ -1,46 +1,27 @@
 {
- "fetched_at": "2026-12-06T11:51:13Z",
+ "fetched_at": "2026-12-06T12:21:13Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367070360,
-   "lat": 46.16719,
-   "lon": -123.91741,
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.25748,
+   "lon": -123.98597,
    "sog_kn": 0,
-   "cog": 60.3,
-   "heading": 511,
-   "updated": "2026-12-06 11:52:10.378892351 +0000 UTC"
+   "cog": 40.9,
+   "heading": 296,
+   "updated": "2026-12-06 12:21:58.312333282 +0000 UTC"
   },
   {
-   "mmsi": 368444690,
-   "name": "ALYSSA ANN",
-   "lat": 46.16646,
-   "lon": -123.91726,
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16848,
+   "lon": -123.91407,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-06 11:51:49.646752869 +0000 UTC"
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19049,
-   "lon": -123.82971,
-   "sog_kn": 0,
-   "cog": 72.6,
-   "heading": 168,
-   "updated": "2026-12-06 11:51:56.29112896 +0000 UTC"
-  },
-  {
-   "mmsi": 367037240,
-   "name": "IRON LADY",
-   "lat": 46.23558,
-   "lon": -124.67063,
-   "sog_kn": 2.5,
-   "cog": 230.4,
-   "heading": 511,
-   "updated": "2026-12-06 11:51:55.507285185 +0000 UTC"
+   "updated": "2026-12-06 12:22:17.533461996 +0000 UTC"
   }
  ]
 }
