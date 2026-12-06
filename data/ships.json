@@ -1,55 +1,64 @@
 {
- "fetched_at": "2026-12-06T20:51:20Z",
+ "fetched_at": "2026-12-06T21:21:21Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367084780,
-   "lat": 46.18684,
-   "lon": -123.86377,
+   "mmsi": 367688470,
+   "lat": 46.30422,
+   "lon": -124.0359,
    "sog_kn": 0,
-   "cog": 76.6,
+   "cog": 128.9,
    "heading": 511,
-   "updated": "2026-12-06 20:51:57.811765336 +0000 UTC"
+   "updated": "2026-12-06 21:21:52.937495877 +0000 UTC"
   },
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16855,
-   "lon": -123.91403,
+   "mmsi": 366999934,
+   "name": "47241",
+   "lat": 46.28139,
+   "lon": -124.04672,
    "sog_kn": 0,
-   "cog": 356.2,
+   "cog": 300.6,
    "heading": 511,
-   "updated": "2026-12-06 20:51:58.07072635 +0000 UTC"
+   "updated": "2026-12-06 21:22:17.270280216 +0000 UTC"
   },
   {
-   "mmsi": 369970121,
-   "name": "ELTON",
-   "lat": 46.19054,
-   "lon": -123.85696,
-   "type_code": 35,
-   "type": "Military",
-   "updated": "2026-12-06 20:52:09.616920901 +0000 UTC"
+   "mmsi": 369493291,
+   "name": "CG47217",
+   "lat": 46.28135,
+   "lon": -124.04694,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-06 21:22:03.890220731 +0000 UTC"
   },
   {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 46.18852,
-   "lon": -123.86247,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16561,
+   "lon": -123.92198,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-06 21:22:11.83622792 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16769,
+   "lon": -123.91474,
    "sog_kn": 0,
-   "cog": 102.2,
-   "heading": 309,
-   "updated": "2026-12-06 20:51:56.779426509 +0000 UTC"
+   "cog": 16.7,
+   "heading": 511,
+   "updated": "2026-12-06 21:21:59.143980189 +0000 UTC"
   },
   {
-   "mmsi": 538004093,
-   "name": "PELLA",
-   "lat": 46.19406,
-   "lon": -123.8417,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "JP KIS",
-   "updated": "2026-12-06 20:52:12.307074772 +0000 UTC"
+   "mmsi": 367023320,
+   "name": "SWIFT",
+   "lat": 46.19033,
+   "lon": -123.8295,
+   "sog_kn": 0,
+   "cog": 317,
+   "heading": 114,
+   "updated": "2026-12-06 21:21:58.992975007 +0000 UTC"
   }
  ]
 }
