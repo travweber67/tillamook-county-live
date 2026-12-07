@@ -1,56 +1,56 @@
 {
- "fetched_at": "2026-12-07T12:51:33Z",
+ "fetched_at": "2026-12-07T13:21:33Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999892,
-   "lat": 46.28105,
-   "lon": -124.04638,
+   "mmsi": 303679000,
+   "name": "DEFIANT",
+   "lat": 46.16937,
+   "lon": -123.9136,
    "sog_kn": 0,
-   "cog": 269.1,
+   "cog": 132.9,
    "heading": 511,
-   "updated": "2026-12-07 12:51:59.305564643 +0000 UTC"
+   "updated": "2026-12-07 13:22:09.657068191 +0000 UTC"
   },
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16851,
-   "lon": -123.91402,
+   "mmsi": 368084380,
+   "name": "FATE HUNTER",
+   "lat": 46.2457,
+   "lon": -124.52432,
+   "sog_kn": 0.2,
+   "cog": 227.4,
+   "heading": 511,
+   "updated": "2026-12-07 13:22:05.94244361 +0000 UTC"
+  },
+  {
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16871,
+   "lon": -123.91404,
    "sog_kn": 0,
-   "cog": 177.2,
-   "heading": 511,
-   "updated": "2026-12-07 12:51:57.899657743 +0000 UTC"
+   "cog": 76.4,
+   "heading": 97,
+   "updated": "2026-12-07 13:22:12.168899086 +0000 UTC"
   },
   {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.18365,
-   "lon": -124.21678,
-   "sog_kn": 26.3,
-   "cog": 44.1,
-   "heading": 47,
-   "updated": "2026-12-07 12:52:17.080138842 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19994,
-   "lon": -123.76049,
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30461,
+   "lon": -124.04029,
    "sog_kn": 0,
-   "cog": 172.8,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-07 12:52:01.127125412 +0000 UTC"
+   "updated": "2026-12-07 13:22:26.525904259 +0000 UTC"
   },
   {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 45.89251,
-   "lon": -124.63669,
-   "sog_kn": 3.8,
-   "cog": 264.4,
-   "heading": 291,
-   "updated": "2026-12-07 12:52:24.106444509 +0000 UTC"
+   "mmsi": 367384460,
+   "name": "MAVERICK",
+   "lat": 46.16709,
+   "lon": -123.91811,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-07 13:22:16.431462838 +0000 UTC"
   }
  ]
 }
