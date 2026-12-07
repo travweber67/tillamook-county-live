@@ -1,56 +1,36 @@
 {
- "fetched_at": "2026-12-07T05:21:27Z",
+ "fetched_at": "2026-12-07T05:51:27Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367070360,
-   "lat": 46.16721,
-   "lon": -123.9174,
+   "mmsi": 367089450,
+   "lat": 46.19012,
+   "lon": -123.85666,
    "sog_kn": 0,
-   "cog": 60.3,
+   "cog": 242.8,
    "heading": 511,
-   "updated": "2026-12-07 05:22:08.029443079 +0000 UTC"
+   "updated": "2026-12-07 05:51:55.140569405 +0000 UTC"
   },
   {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.22948,
-   "lon": -123.97671,
-   "sog_kn": 6,
-   "cog": 311.7,
-   "heading": 315,
-   "updated": "2026-12-07 05:21:58.209284306 +0000 UTC"
-  },
-  {
-   "mmsi": 441824000,
-   "name": "CK ANGIE",
-   "lat": 46.23829,
-   "lon": -123.72687,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "USA_KALAMA",
-   "updated": "2026-12-07 05:21:53.549555578 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19993,
-   "lon": -123.76048,
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16855,
+   "lon": -123.91403,
    "sog_kn": 0,
    "cog": 0,
    "heading": 511,
-   "updated": "2026-12-07 05:22:21.500943395 +0000 UTC"
+   "updated": "2026-12-07 05:52:06.869870677 +0000 UTC"
   },
   {
-   "mmsi": 366608000,
-   "name": "SEAWARD EXPLORER",
-   "lat": 46.18809,
-   "lon": -123.85906,
-   "type_code": 0,
-   "type": "Vessel",
-   "destination": "ASTORIA,0R",
-   "updated": "2026-12-07 05:22:01.299636737 +0000 UTC"
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16869,
+   "lon": -123.91401,
+   "sog_kn": 0,
+   "cog": 197,
+   "heading": 98,
+   "updated": "2026-12-07 05:52:01.396749036 +0000 UTC"
   }
  ]
 }
