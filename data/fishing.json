@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T21:21:39Z",
+ "fetched_at": "2026-12-07T21:51:39Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions",
  "places": [
   {
@@ -8,11 +8,11 @@
    "sub": "Garibaldi and the open water \u2014 all three bays work off this coast",
    "status": "ok",
    "wind_now": {
-    "mph": 20,
-    "gust_mph": 25,
+    "mph": 22,
+    "gust_mph": 27,
     "dir_deg": 210,
     "src": "buoy",
-    "t": 1796677200000
+    "t": 1796677800000
    },
    "wind_series": [
     {
@@ -1463,18 +1463,18 @@
     }
    ],
    "wave_now": {
-    "ft": 13.1,
-    "dir_deg": 272,
-    "period_s": 14.0,
+    "ft": 14.1,
+    "dir_deg": 281,
+    "period_s": null,
     "src": "buoy",
-    "t": 1796676600000
+    "t": 1796677800000
    },
    "wave_series": [],
    "tides": [
     {
      "label": "Garibaldi",
      "state": "falling",
-     "cur_ft": 6.7,
+     "cur_ft": 5.8,
      "next": {
       "type": "L",
       "v": -0.45,
@@ -1484,7 +1484,7 @@
     {
      "label": "Netarts",
      "state": "falling",
-     "cur_ft": 5.5,
+     "cur_ft": 4.8,
      "next": {
       "type": "L",
       "v": -0.485,
@@ -1494,7 +1494,7 @@
     {
      "label": "Nehalem",
      "state": "falling",
-     "cur_ft": 5.9,
+     "cur_ft": 5.2,
      "next": {
       "type": "L",
       "v": -0.428,
@@ -1509,8 +1509,8 @@
      "text": "SW wind 15 to 20 kt, becoming S 20 to 25 kt late. Seas 11 to 12 ft. Wave Detail: S 5 ft at 7 seconds and W 11 ft at 15 seconds. A slight chance of showers late this morning, then a chance of showers this afternoon."
     },
     {
-     "name": "Cape Falcon to Cape Foulweather \u2014 Today",
-     "text": "S wind 5 to 10 kt, rising to 10 to 15 kt late this morning and afternoon. Seas 10 to 12 ft. Wave Detail: S 3 ft at 4 seconds and W 12 ft at 15 seconds."
+     "name": "Cape Falcon to Cape Foulweather \u2014 Rest Of Today",
+     "text": "S wind 10 to 15 kt, rising to 15 to 20 kt late. Seas 11 to 12 ft. Wave Detail: S 4 ft at 5 seconds and W 11 ft at 15 seconds. A slight chance of showers early this afternoon. A chance of showers late."
     }
    ]
   }

@@ -1,47 +1,53 @@
 {
- "fetched_at": "2026-12-07T21:21:39Z",
+ "fetched_at": "2026-12-07T21:51:39Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338123766,
-   "lat": 46.27481,
-   "lon": -123.94725,
-   "sog_kn": 0.2,
-   "cog": 4.9,
-   "heading": 511,
-   "updated": "2026-12-07 21:22:28.56308058 +0000 UTC"
-  },
-  {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.1687,
-   "lon": -123.91403,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-07 21:22:21.052087425 +0000 UTC",
+   "mmsi": 368063210,
+   "lat": 46.18729,
+   "lon": -123.86452,
    "sog_kn": 0,
-   "cog": 300.3,
-   "heading": 99
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-07 21:52:28.823775347 +0000 UTC"
   },
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25728,
-   "lon": -123.98371,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "XX XXX>?? ???",
-   "updated": "2026-12-07 21:22:10.904983241 +0000 UTC"
+   "mmsi": 368449610,
+   "lat": 46.30386,
+   "lon": -124.04111,
+   "sog_kn": 0,
+   "cog": 170.6,
+   "heading": 511,
+   "updated": "2026-12-07 21:52:34.541164164 +0000 UTC"
   },
   {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16846,
-   "lon": -123.91406,
+   "mmsi": 367513140,
+   "name": "CLEARWATER",
+   "lat": 46.2012,
+   "lon": -123.75681,
+   "sog_kn": 1.4,
+   "cog": 48.5,
+   "heading": 252,
+   "updated": "2026-12-07 21:52:18.420271625 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16561,
+   "lon": -123.92196,
    "type_code": 30,
    "type": "Fishing",
-   "updated": "2026-12-07 21:22:17.749118716 +0000 UTC"
+   "updated": "2026-12-07 21:52:31.40163735 +0000 UTC"
+  },
+  {
+   "mmsi": 367384460,
+   "name": "MAVERICK",
+   "lat": 46.16712,
+   "lon": -123.91807,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-07 21:52:33.308403005 +0000 UTC"
   }
  ]
 }
