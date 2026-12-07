@@ -1,45 +1,26 @@
 {
- "fetched_at": "2026-12-07T02:21:25Z",
+ "fetched_at": "2026-12-07T02:51:25Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367084780,
-   "lat": 46.18685,
-   "lon": -123.86377,
+   "mmsi": 367358520,
+   "lat": 46.16721,
+   "lon": -123.91751,
    "sog_kn": 0,
-   "cog": 76.6,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-07 02:21:58.094064057 +0000 UTC"
+   "updated": "2026-12-07 02:52:12.344627135 +0000 UTC"
   },
   {
-   "mmsi": 367089450,
-   "lat": 46.19008,
-   "lon": -123.85668,
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16841,
+   "lon": -123.91833,
    "sog_kn": 0,
-   "cog": 265.6,
-   "heading": 511,
-   "updated": "2026-12-07 02:21:52.803079086 +0000 UTC"
-  },
-  {
-   "mmsi": 441824000,
-   "name": "CK ANGIE",
-   "lat": 46.23548,
-   "lon": -123.72937,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "USA_KALAMA",
-   "updated": "2026-12-07 02:21:53.714761134 +0000 UTC"
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19049,
-   "lon": -123.82972,
-   "sog_kn": 0,
-   "cog": 66.7,
-   "heading": 167,
-   "updated": "2026-12-07 02:22:14.105114114 +0000 UTC"
+   "cog": 354.1,
+   "heading": 349,
+   "updated": "2026-12-07 02:52:21.455379958 +0000 UTC"
   },
   {
    "mmsi": 368410780,
@@ -47,19 +28,9 @@
    "lat": 46.19148,
    "lon": -123.92472,
    "sog_kn": 0,
-   "cog": 178.2,
+   "cog": 212.9,
    "heading": 293,
-   "updated": "2026-12-07 02:22:09.048576566 +0000 UTC"
-  },
-  {
-   "mmsi": 367023320,
-   "name": "SWIFT",
-   "lat": 46.19038,
-   "lon": -123.82949,
-   "sog_kn": 0.1,
-   "cog": 138.4,
-   "heading": 113,
-   "updated": "2026-12-07 02:22:01.588392529 +0000 UTC"
+   "updated": "2026-12-07 02:52:20.084607205 +0000 UTC"
   }
  ]
 }
