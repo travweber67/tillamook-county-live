@@ -1,65 +1,93 @@
 {
- "fetched_at": "2026-12-07T15:51:35Z",
+ "fetched_at": "2026-12-07T16:21:36Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 303679000,
-   "lat": 46.16936,
-   "lon": -123.91361,
-   "sog_kn": 0,
-   "cog": 43,
+   "mmsi": 368155260,
+   "lat": 46.19049,
+   "lon": -123.86525,
+   "sog_kn": 23.4,
+   "cog": 76,
    "heading": 511,
-   "updated": "2026-12-07 15:52:12.629114627 +0000 UTC"
+   "updated": "2026-12-07 16:22:34.781243246 +0000 UTC"
   },
   {
-   "mmsi": 367070360,
-   "lat": 46.16719,
-   "lon": -123.91739,
+   "mmsi": 367762190,
+   "name": "BRANKO STORM",
+   "lat": 46.27036,
+   "lon": -123.94719,
    "sog_kn": 0,
-   "cog": 60.3,
+   "cog": 40.1,
    "heading": 511,
-   "updated": "2026-12-07 15:52:11.052692272 +0000 UTC"
+   "updated": "2026-12-07 16:22:43.358899683 +0000 UTC"
   },
   {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16838,
-   "lon": -123.91837,
+   "mmsi": 366999466,
+   "name": "CG47240",
+   "lat": 46.28127,
+   "lon": -124.04679,
    "sog_kn": 0,
-   "cog": 32.8,
-   "heading": 350,
-   "updated": "2026-12-07 15:52:29.798869069 +0000 UTC"
+   "cog": 233.1,
+   "heading": 511,
+   "updated": "2026-12-07 16:22:42.472992448 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
-   "sog_kn": 0,
-   "cog": 253.4,
-   "heading": 177,
-   "updated": "2026-12-07 15:52:19.3415119 +0000 UTC"
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16561,
+   "lon": -123.92195,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-07 16:22:14.141762582 +0000 UTC"
+  },
+  {
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.27701,
+   "lon": -124.74635,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-07 16:22:14.947753611 +0000 UTC"
+  },
+  {
+   "mmsi": 636017488,
+   "name": "KM VANCOUVER",
+   "lat": 46.18997,
+   "lon": -123.9001,
+   "sog_kn": 8.7,
+   "cog": 262.9,
+   "heading": 264,
+   "updated": "2026-12-07 16:22:18.398064462 +0000 UTC"
   },
   {
    "mmsi": 368486640,
    "name": "OCEAN JOY",
-   "lat": 46.25712,
-   "lon": -123.98279,
-   "sog_kn": 0.4,
-   "cog": 317,
-   "heading": 273,
-   "updated": "2026-12-07 15:52:23.110222258 +0000 UTC"
+   "lat": 46.25702,
+   "lon": -123.98284,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "XX XXX>?? ???",
+   "updated": "2026-12-07 16:22:21.181052847 +0000 UTC"
   },
   {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18812,
-   "lon": -123.86172,
-   "sog_kn": 0,
-   "cog": 278.5,
-   "heading": 306,
-   "updated": "2026-12-07 15:52:08.132182022 +0000 UTC"
+   "mmsi": 366608000,
+   "name": "SEAWARD EXPLORER",
+   "lat": 46.18806,
+   "lon": -123.85907,
+   "type_code": 0,
+   "type": "Vessel",
+   "destination": "ASTORIA,0R",
+   "updated": "2026-12-07 16:22:18.247862605 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16847,
+   "lon": -123.91405,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-07 16:22:33.343312783 +0000 UTC"
   }
  ]
 }
