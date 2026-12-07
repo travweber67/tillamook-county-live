@@ -1,27 +1,47 @@
 {
- "fetched_at": "2026-12-07T20:51:39Z",
+ "fetched_at": "2026-12-07T21:21:39Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338376911,
-   "name": "AMERICAN GIRL",
-   "lat": 46.16613,
-   "lon": -123.91808,
-   "sog_kn": 0,
-   "cog": 180.5,
+   "mmsi": 338123766,
+   "lat": 46.27481,
+   "lon": -123.94725,
+   "sog_kn": 0.2,
+   "cog": 4.9,
    "heading": 511,
-   "updated": "2026-12-07 20:52:34.423764215 +0000 UTC"
+   "updated": "2026-12-07 21:22:28.56308058 +0000 UTC"
   },
   {
-   "mmsi": 636017488,
-   "name": "KM VANCOUVER",
-   "lat": 46.19098,
-   "lon": -124.67951,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "KR PTK",
-   "updated": "2026-12-07 20:52:19.15263611 +0000 UTC"
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.1687,
+   "lon": -123.91403,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-07 21:22:21.052087425 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 300.3,
+   "heading": 99
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25728,
+   "lon": -123.98371,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "XX XXX>?? ???",
+   "updated": "2026-12-07 21:22:10.904983241 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16846,
+   "lon": -123.91406,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-07 21:22:17.749118716 +0000 UTC"
   }
  ]
 }
