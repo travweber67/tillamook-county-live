@@ -1,46 +1,56 @@
 {
- "fetched_at": "2026-12-07T04:51:27Z",
+ "fetched_at": "2026-12-07T05:21:27Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368444690,
-   "lat": 46.16645,
-   "lon": -123.91728,
+   "mmsi": 367070360,
+   "lat": 46.16721,
+   "lon": -123.9174,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 60.3,
    "heading": 511,
-   "updated": "2026-12-07 04:51:49.623922959 +0000 UTC"
+   "updated": "2026-12-07 05:22:08.029443079 +0000 UTC"
   },
   {
-   "mmsi": 368410780,
-   "name": "GAMBLER",
-   "lat": 46.19148,
-   "lon": -123.92472,
-   "sog_kn": 0,
-   "cog": 78.2,
-   "heading": 292,
-   "updated": "2026-12-07 04:51:49.47215856 +0000 UTC"
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.22948,
+   "lon": -123.97671,
+   "sog_kn": 6,
+   "cog": 311.7,
+   "heading": 315,
+   "updated": "2026-12-07 05:21:58.209284306 +0000 UTC"
   },
   {
-   "mmsi": 563253800,
-   "name": "ORIENT POINT",
-   "lat": 46.20428,
-   "lon": -123.80896,
-   "type_code": 79,
+   "mmsi": 441824000,
+   "name": "CK ANGIE",
+   "lat": 46.23829,
+   "lon": -123.72687,
+   "type_code": 70,
    "type": "Cargo ship",
-   "destination": "USKAM",
-   "updated": "2026-12-07 04:51:53.283122715 +0000 UTC"
+   "destination": "USA_KALAMA",
+   "updated": "2026-12-07 05:21:53.549555578 +0000 UTC"
   },
   {
-   "mmsi": 367084780,
-   "name": "TRIUMPH V",
-   "lat": 46.18684,
-   "lon": -123.86378,
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19993,
+   "lon": -123.76048,
    "sog_kn": 0,
-   "cog": 76.6,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-07 04:51:56.71800038 +0000 UTC"
+   "updated": "2026-12-07 05:22:21.500943395 +0000 UTC"
+  },
+  {
+   "mmsi": 366608000,
+   "name": "SEAWARD EXPLORER",
+   "lat": 46.18809,
+   "lon": -123.85906,
+   "type_code": 0,
+   "type": "Vessel",
+   "destination": "ASTORIA,0R",
+   "updated": "2026-12-07 05:22:01.299636737 +0000 UTC"
   }
  ]
 }
