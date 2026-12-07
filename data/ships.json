@@ -1,84 +1,26 @@
 {
- "fetched_at": "2026-12-07T03:21:26Z",
+ "fetched_at": "2026-12-07T03:51:26Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999892,
-   "lat": 46.28105,
-   "lon": -124.04638,
+   "mmsi": 367089450,
+   "lat": 46.19013,
+   "lon": -123.85665,
    "sog_kn": 0,
-   "cog": 269.1,
+   "cog": 284.7,
    "heading": 511,
-   "updated": "2026-12-07 03:21:57.139060658 +0000 UTC"
+   "updated": "2026-12-07 03:51:57.969664035 +0000 UTC"
   },
   {
-   "mmsi": 367059190,
-   "lat": 46.19011,
-   "lon": -123.85582,
-   "sog_kn": 0,
-   "cog": 330.4,
-   "heading": 511,
-   "updated": "2026-12-07 03:22:22.988348829 +0000 UTC"
-  },
-  {
-   "mmsi": 260500911,
-   "name": "260500911",
-   "lat": 46.22187,
-   "lon": -124.64115,
-   "sog_kn": 1.4,
-   "cog": 52.4,
-   "heading": 511,
-   "updated": "2026-12-07 03:21:58.659658525 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16558,
-   "lon": -123.92199,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-07 03:22:10.593443239 +0000 UTC"
-  },
-  {
-   "mmsi": 205426000,
-   "name": "GOLDEN FRIEND",
-   "lat": 46.20874,
-   "lon": -123.80236,
-   "sog_kn": 0.1,
-   "cog": 151.6,
-   "heading": 76,
-   "updated": "2026-12-07 03:22:08.531181181 +0000 UTC"
-  },
-  {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16869,
-   "lon": -123.91405,
-   "sog_kn": 0,
-   "cog": 249.8,
-   "heading": 99,
-   "updated": "2026-12-07 03:22:13.248421818 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25718,
-   "lon": -123.98281,
-   "sog_kn": 0.5,
-   "cog": 31.9,
-   "heading": 273,
-   "updated": "2026-12-07 03:22:21.582750524 +0000 UTC"
-  },
-  {
-   "mmsi": 367648240,
-   "name": "REDEEMER",
-   "lat": 46.3039,
-   "lon": -124.04084,
-   "sog_kn": 0,
-   "cog": 156.8,
-   "heading": 511,
-   "updated": "2026-12-07 03:22:11.248437247 +0000 UTC"
+   "mmsi": 563253800,
+   "name": "ORIENT POINT",
+   "lat": 46.20556,
+   "lon": -123.81137,
+   "type_code": 79,
+   "type": "Cargo ship",
+   "destination": "USKAM",
+   "updated": "2026-12-07 03:51:53.339889792 +0000 UTC"
   }
  ]
 }
