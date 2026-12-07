@@ -1,96 +1,56 @@
 {
- "fetched_at": "2026-12-07T12:21:33Z",
+ "fetched_at": "2026-12-07T12:51:33Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
+  {
+   "mmsi": 366999892,
+   "lat": 46.28105,
+   "lon": -124.04638,
+   "sog_kn": 0,
+   "cog": 269.1,
+   "heading": 511,
+   "updated": "2026-12-07 12:51:59.305564643 +0000 UTC"
+  },
   {
    "mmsi": 368188830,
    "name": "ANITA D",
-   "lat": 46.16856,
-   "lon": -123.914,
+   "lat": 46.16851,
+   "lon": -123.91402,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 177.2,
    "heading": 511,
-   "updated": "2026-12-07 12:22:06.479108142 +0000 UTC"
-  },
-  {
-   "mmsi": 366979360,
-   "name": "ARTHUR FOSS",
-   "lat": 46.20059,
-   "lon": -123.75841,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 75,
-   "updated": "2026-12-07 12:21:28.657516065 +0000 UTC"
-  },
-  {
-   "mmsi": 367358520,
-   "name": "ASHLYNE",
-   "lat": 46.16719,
-   "lon": -123.91752,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-07 12:22:12.761925253 +0000 UTC"
-  },
-  {
-   "mmsi": 366999466,
-   "name": "CG47240",
-   "lat": 46.28128,
-   "lon": -124.04681,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "destination": "YB",
-   "updated": "2026-12-07 12:22:03.934178692 +0000 UTC"
+   "updated": "2026-12-07 12:51:57.899657743 +0000 UTC"
   },
   {
    "mmsi": 367331730,
    "name": "COLUMBIA",
-   "lat": 46.22428,
-   "lon": -124.15088,
-   "sog_kn": 11,
-   "cog": 245.5,
-   "heading": 242,
-   "updated": "2026-12-07 12:22:07.52873405 +0000 UTC"
+   "lat": 46.18365,
+   "lon": -124.21678,
+   "sog_kn": 26.3,
+   "cog": 44.1,
+   "heading": 47,
+   "updated": "2026-12-07 12:52:17.080138842 +0000 UTC"
   },
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16557,
-   "lon": -123.92199,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-07 12:22:08.141647438 +0000 UTC"
-  },
-  {
-   "mmsi": 205426000,
-   "name": "GOLDEN FRIEND",
-   "lat": 46.20861,
-   "lon": -123.80232,
-   "sog_kn": 0.1,
-   "cog": 332.9,
-   "heading": 68,
-   "updated": "2026-12-07 12:22:08.594269096 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.2573,
-   "lon": -123.9837,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "XX XXX>?? ???",
-   "updated": "2026-12-07 12:21:36.131011109 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18812,
-   "lon": -123.86172,
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19994,
+   "lon": -123.76049,
    "sog_kn": 0,
-   "cog": 144.9,
-   "heading": 306,
-   "updated": "2026-12-07 12:21:28.655666349 +0000 UTC"
+   "cog": 172.8,
+   "heading": 511,
+   "updated": "2026-12-07 12:52:01.127125412 +0000 UTC"
+  },
+  {
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 45.89251,
+   "lon": -124.63669,
+   "sog_kn": 3.8,
+   "cog": 264.4,
+   "heading": 291,
+   "updated": "2026-12-07 12:52:24.106444509 +0000 UTC"
   }
  ]
 }
