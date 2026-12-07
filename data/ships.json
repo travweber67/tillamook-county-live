@@ -1,53 +1,56 @@
 {
- "fetched_at": "2026-12-07T21:51:39Z",
+ "fetched_at": "2026-12-07T22:21:40Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368063210,
-   "lat": 46.18729,
-   "lon": -123.86452,
+   "mmsi": 338376911,
+   "lat": 46.16613,
+   "lon": -123.91809,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 217,
    "heading": 511,
-   "updated": "2026-12-07 21:52:28.823775347 +0000 UTC"
-  },
-  {
-   "mmsi": 368449610,
-   "lat": 46.30386,
-   "lon": -124.04111,
-   "sog_kn": 0,
-   "cog": 170.6,
-   "heading": 511,
-   "updated": "2026-12-07 21:52:34.541164164 +0000 UTC"
+   "updated": "2026-12-07 22:22:33.906123147 +0000 UTC"
   },
   {
    "mmsi": 367513140,
    "name": "CLEARWATER",
-   "lat": 46.2012,
-   "lon": -123.75681,
-   "sog_kn": 1.4,
-   "cog": 48.5,
-   "heading": 252,
-   "updated": "2026-12-07 21:52:18.420271625 +0000 UTC"
+   "lat": 46.20113,
+   "lon": -123.75733,
+   "sog_kn": 0,
+   "cog": 277,
+   "heading": 157,
+   "updated": "2026-12-07 22:22:44.395249105 +0000 UTC"
   },
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16561,
-   "lon": -123.92196,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-07 21:52:31.40163735 +0000 UTC"
+   "mmsi": 303284000,
+   "name": "DISCOVERY",
+   "lat": 46.1974,
+   "lon": -123.76311,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-07 22:22:39.691978121 +0000 UTC"
   },
   {
    "mmsi": 367384460,
    "name": "MAVERICK",
-   "lat": 46.16712,
-   "lon": -123.91807,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-07 21:52:33.308403005 +0000 UTC"
+   "lat": 46.16711,
+   "lon": -123.91809,
+   "sog_kn": 0,
+   "cog": 346.1,
+   "heading": 511,
+   "updated": "2026-12-07 22:22:33.653402802 +0000 UTC"
+  },
+  {
+   "mmsi": 563253800,
+   "name": "ORIENT POINT",
+   "lat": 46.20493,
+   "lon": -123.81108,
+   "type_code": 79,
+   "type": "Cargo ship",
+   "destination": "USKAM",
+   "updated": "2026-12-07 22:22:39.759281386 +0000 UTC"
   }
  ]
 }
