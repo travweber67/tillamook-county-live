@@ -1,46 +1,57 @@
 {
- "fetched_at": "2026-12-07T07:51:29Z",
+ "fetched_at": "2026-12-07T08:21:30Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367070360,
-   "lat": 46.16722,
-   "lon": -123.91738,
+   "mmsi": 303679000,
+   "lat": 46.16936,
+   "lon": -123.91362,
    "sog_kn": 0,
-   "cog": 60.3,
+   "cog": 326.6,
    "heading": 511,
-   "updated": "2026-12-07 07:52:09.965593152 +0000 UTC"
+   "updated": "2026-12-07 08:22:09.78463766 +0000 UTC"
   },
   {
-   "mmsi": 366999934,
-   "name": "47241",
-   "lat": 46.28139,
-   "lon": -124.04671,
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19048,
+   "lon": -123.82971,
+   "type_code": 57,
+   "type": "Vessel",
+   "updated": "2026-12-07 08:22:24.998030606 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.1656,
+   "lon": -123.92195,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-07 08:22:27.988553505 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16723,
+   "lon": -123.9179,
    "sog_kn": 0,
-   "cog": 300.6,
-   "heading": 511,
-   "updated": "2026-12-07 07:52:20.554925997 +0000 UTC"
+   "cog": 212.3,
+   "heading": 178,
+   "updated": "2026-12-07 08:22:20.500822573 +0000 UTC",
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "WARRENTON,OREGON"
   },
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25724,
-   "lon": -123.98281,
-   "sog_kn": 0.4,
-   "cog": 276.6,
-   "heading": 243,
-   "updated": "2026-12-07 07:52:15.207542216 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18814,
-   "lon": -123.86172,
-   "sog_kn": 0,
-   "cog": 246.1,
-   "heading": 308,
-   "updated": "2026-12-07 07:52:17.418624682 +0000 UTC"
+   "mmsi": 372148000,
+   "name": "LONDON HIGHWAY",
+   "lat": 46.25551,
+   "lon": -124.27904,
+   "sog_kn": 15,
+   "cog": 319.7,
+   "heading": 319,
+   "updated": "2026-12-07 08:22:23.131968724 +0000 UTC"
   }
  ]
 }
