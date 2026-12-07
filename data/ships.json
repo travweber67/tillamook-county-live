@@ -1,37 +1,27 @@
 {
- "fetched_at": "2026-12-07T17:51:37Z",
+ "fetched_at": "2026-12-07T18:21:37Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19049,
-   "lon": -123.82971,
-   "sog_kn": 0.2,
-   "cog": 260,
-   "heading": 164,
-   "updated": "2026-12-07 17:52:16.815338709 +0000 UTC"
-  },
-  {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.1684,
+   "lon": -123.91836,
    "sog_kn": 0,
-   "cog": 223.2,
-   "heading": 176,
-   "updated": "2026-12-07 17:52:19.196626335 +0000 UTC"
+   "cog": 32.8,
+   "heading": 350,
+   "updated": "2026-12-07 18:22:19.776779685 +0000 UTC"
   },
   {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 46.0044,
-   "lon": -124.48826,
-   "sog_kn": 9.4,
-   "cog": 49.8,
-   "heading": 42,
-   "updated": "2026-12-07 17:52:30.397173739 +0000 UTC"
+   "mmsi": 636017488,
+   "name": "KM VANCOUVER",
+   "lat": 46.19457,
+   "lon": -124.20422,
+   "sog_kn": 9.1,
+   "cog": 239.4,
+   "heading": 246,
+   "updated": "2026-12-07 18:22:18.181937679 +0000 UTC"
   }
  ]
 }
