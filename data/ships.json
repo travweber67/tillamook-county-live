@@ -1,36 +1,87 @@
 {
- "fetched_at": "2026-12-07T05:51:27Z",
+ "fetched_at": "2026-12-07T06:21:28Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367089450,
-   "lat": 46.19012,
-   "lon": -123.85666,
-   "sog_kn": 0,
-   "cog": 242.8,
+   "mmsi": 367059190,
+   "lat": 46.19011,
+   "lon": -123.85583,
+   "sog_kn": 0.1,
+   "cog": 330.4,
    "heading": 511,
-   "updated": "2026-12-07 05:51:55.140569405 +0000 UTC"
+   "updated": "2026-12-07 06:22:22.95979313 +0000 UTC"
   },
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16855,
-   "lon": -123.91403,
+   "mmsi": 366999934,
+   "name": "47241",
+   "lat": 46.28138,
+   "lon": -124.04671,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 300.6,
    "heading": 511,
-   "updated": "2026-12-07 05:52:06.869870677 +0000 UTC"
+   "updated": "2026-12-07 06:22:17.502410707 +0000 UTC"
   },
   {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16869,
-   "lon": -123.91401,
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16842,
+   "lon": -123.91836,
    "sog_kn": 0,
-   "cog": 197,
-   "heading": 98,
-   "updated": "2026-12-07 05:52:01.396749036 +0000 UTC"
+   "cog": 354.1,
+   "heading": 350,
+   "updated": "2026-12-07 06:22:11.326439954 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16562,
+   "lon": -123.922,
+   "sog_kn": 0,
+   "cog": 359.4,
+   "heading": 511,
+   "updated": "2026-12-07 06:22:27.349944518 +0000 UTC",
+   "type_code": 30,
+   "type": "Fishing"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16723,
+   "lon": -123.9179,
+   "sog_kn": 0,
+   "cog": 178.4,
+   "heading": 177,
+   "updated": "2026-12-07 06:22:09.094755254 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30465,
+   "lon": -124.04024,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-07 06:22:15.345488902 +0000 UTC"
+  },
+  {
+   "mmsi": 372148000,
+   "name": "LONDON HIGHWAY",
+   "lat": 46.19139,
+   "lon": -123.88409,
+   "sog_kn": 11.7,
+   "cog": 264,
+   "heading": 264,
+   "updated": "2026-12-07 06:22:05.050590621 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25745,
+   "lon": -123.98318,
+   "sog_kn": 0.2,
+   "cog": 245.2,
+   "heading": 205,
+   "updated": "2026-12-07 06:22:23.340379608 +0000 UTC"
   }
  ]
 }
