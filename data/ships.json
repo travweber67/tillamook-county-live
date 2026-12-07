@@ -1,6 +1,37 @@
 {
- "fetched_at": "2026-12-07T17:21:37Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-07T17:51:37Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19049,
+   "lon": -123.82971,
+   "sog_kn": 0.2,
+   "cog": 260,
+   "heading": 164,
+   "updated": "2026-12-07 17:52:16.815338709 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
+   "sog_kn": 0,
+   "cog": 223.2,
+   "heading": 176,
+   "updated": "2026-12-07 17:52:19.196626335 +0000 UTC"
+  },
+  {
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 46.0044,
+   "lon": -124.48826,
+   "sog_kn": 9.4,
+   "cog": 49.8,
+   "heading": 42,
+   "updated": "2026-12-07 17:52:30.397173739 +0000 UTC"
+  }
+ ]
 }
