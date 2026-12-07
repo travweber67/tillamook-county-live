@@ -1,67 +1,46 @@
 {
- "fetched_at": "2026-12-07T07:21:29Z",
+ "fetched_at": "2026-12-07T07:51:29Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 303679000,
-   "name": "DEFIANT",
-   "lat": 46.16935,
-   "lon": -123.91361,
-   "sog_kn": 0,
-   "cog": 325.7,
-   "heading": 511,
-   "updated": "2026-12-07 07:22:09.804019077 +0000 UTC"
-  },
-  {
-   "mmsi": 368084380,
-   "name": "FATE HUNTER",
-   "lat": 46.21381,
-   "lon": -124.65981,
-   "sog_kn": 2.2,
-   "cog": 153.2,
-   "heading": 511,
-   "updated": "2026-12-07 07:21:57.614984212 +0000 UTC"
-  },
-  {
-   "mmsi": 636016100,
-   "name": "KONSTANTINOS II",
-   "lat": 46.2472,
-   "lon": -124.41638,
-   "type_code": 79,
-   "type": "Cargo ship",
-   "destination": "CN RZH > US VAN",
-   "updated": "2026-12-07 07:21:54.989592952 +0000 UTC"
-  },
-  {
-   "mmsi": 563253800,
-   "name": "ORIENT POINT",
-   "lat": 46.20675,
-   "lon": -123.80519,
-   "type_code": 79,
-   "type": "Cargo ship",
-   "destination": "USKAM",
-   "updated": "2026-12-07 07:21:53.260937015 +0000 UTC"
-  },
-  {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 46.18351,
-   "lon": -124.54212,
-   "sog_kn": 7.7,
-   "cog": 193.2,
-   "heading": 188,
-   "updated": "2026-12-07 07:22:16.093307949 +0000 UTC"
-  },
-  {
    "mmsi": 367070360,
-   "name": "SOJOURN",
    "lat": 46.16722,
-   "lon": -123.91739,
+   "lon": -123.91738,
    "sog_kn": 0,
    "cog": 60.3,
    "heading": 511,
-   "updated": "2026-12-07 07:22:07.577886205 +0000 UTC"
+   "updated": "2026-12-07 07:52:09.965593152 +0000 UTC"
+  },
+  {
+   "mmsi": 366999934,
+   "name": "47241",
+   "lat": 46.28139,
+   "lon": -124.04671,
+   "sog_kn": 0,
+   "cog": 300.6,
+   "heading": 511,
+   "updated": "2026-12-07 07:52:20.554925997 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25724,
+   "lon": -123.98281,
+   "sog_kn": 0.4,
+   "cog": 276.6,
+   "heading": 243,
+   "updated": "2026-12-07 07:52:15.207542216 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18814,
+   "lon": -123.86172,
+   "sog_kn": 0,
+   "cog": 246.1,
+   "heading": 308,
+   "updated": "2026-12-07 07:52:17.418624682 +0000 UTC"
   }
  ]
 }
