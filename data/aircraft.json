@@ -1,6 +1,17 @@
 {
- "fetched_at": "2026-12-07T14:51:34Z",
+ "fetched_at": "2026-12-07T15:21:36Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
- "aircraft": []
+ "aircraft": [
+  {
+   "hex": "aa41f0",
+   "callsign": "N760ED",
+   "type": "C56X",
+   "alt_ft": null,
+   "gs_kn": 0.0,
+   "track": null,
+   "lat": 45.543195,
+   "lon": -122.956204
+  }
+ ]
 }
