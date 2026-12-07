@@ -1,47 +1,27 @@
 {
- "fetched_at": "2026-12-07T20:21:38Z",
+ "fetched_at": "2026-12-07T20:51:39Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16855,
-   "lon": -123.914,
+   "mmsi": 338376911,
+   "name": "AMERICAN GIRL",
+   "lat": 46.16613,
+   "lon": -123.91808,
    "sog_kn": 0,
-   "cog": 349,
+   "cog": 180.5,
    "heading": 511,
-   "updated": "2026-12-07 20:22:27.611915728 +0000 UTC"
-  },
-  {
-   "mmsi": 366999922,
-   "name": "CG47284",
-   "lat": 46.25165,
-   "lon": -124.03144,
-   "sog_kn": 2.3,
-   "cog": 143.9,
-   "heading": 511,
-   "updated": "2026-12-07 20:22:42.006174405 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16559,
-   "lon": -123.92199,
-   "sog_kn": 0,
-   "cog": 345.8,
-   "heading": 511,
-   "updated": "2026-12-07 20:22:37.766290175 +0000 UTC"
+   "updated": "2026-12-07 20:52:34.423764215 +0000 UTC"
   },
   {
    "mmsi": 636017488,
    "name": "KM VANCOUVER",
-   "lat": 46.19075,
-   "lon": -124.58775,
-   "sog_kn": 7.8,
-   "cog": 268.6,
-   "heading": 266,
-   "updated": "2026-12-07 20:22:29.469307293 +0000 UTC"
+   "lat": 46.19098,
+   "lon": -124.67951,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "KR PTK",
+   "updated": "2026-12-07 20:52:19.15263611 +0000 UTC"
   }
  ]
 }
