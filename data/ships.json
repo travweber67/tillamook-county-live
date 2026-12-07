@@ -1,56 +1,84 @@
 {
- "fetched_at": "2026-12-07T22:21:40Z",
+ "fetched_at": "2026-12-07T22:51:40Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338376911,
-   "lat": 46.16613,
-   "lon": -123.91809,
+   "mmsi": 367070360,
+   "lat": 46.16721,
+   "lon": -123.91739,
    "sog_kn": 0,
-   "cog": 217,
+   "cog": 92.5,
    "heading": 511,
-   "updated": "2026-12-07 22:22:33.906123147 +0000 UTC"
+   "updated": "2026-12-07 22:52:09.493029329 +0000 UTC"
   },
   {
-   "mmsi": 367513140,
-   "name": "CLEARWATER",
-   "lat": 46.20113,
-   "lon": -123.75733,
+   "mmsi": 367498220,
+   "lat": 46.16722,
+   "lon": -123.91633,
    "sog_kn": 0,
-   "cog": 277,
-   "heading": 157,
-   "updated": "2026-12-07 22:22:44.395249105 +0000 UTC"
+   "cog": 353.7,
+   "heading": 511,
+   "updated": "2026-12-07 22:52:29.873849857 +0000 UTC"
   },
   {
-   "mmsi": 303284000,
-   "name": "DISCOVERY",
-   "lat": 46.1974,
-   "lon": -123.76311,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-07 22:22:39.691978121 +0000 UTC"
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16562,
+   "lon": -123.92198,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-07 22:52:24.159477194 +0000 UTC"
   },
   {
-   "mmsi": 367384460,
-   "name": "MAVERICK",
-   "lat": 46.16711,
-   "lon": -123.91809,
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.19148,
+   "lon": -123.9247,
+   "sog_kn": 0.1,
+   "cog": 159.6,
+   "heading": 291,
+   "updated": "2026-12-07 22:52:30.175537929 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "WARRENTON,OREGON",
+   "updated": "2026-12-07 22:52:13.047476604 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19995,
+   "lon": -123.76048,
    "sog_kn": 0,
-   "cog": 346.1,
+   "cog": 353.6,
    "heading": 511,
-   "updated": "2026-12-07 22:22:33.653402802 +0000 UTC"
+   "updated": "2026-12-07 22:52:20.225315109 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25736,
+   "lon": -123.98367,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "XX XXX>?? ???",
+   "updated": "2026-12-07 22:52:31.230469533 +0000 UTC"
   },
   {
    "mmsi": 563253800,
    "name": "ORIENT POINT",
-   "lat": 46.20493,
-   "lon": -123.81108,
+   "lat": 46.20527,
+   "lon": -123.81134,
    "type_code": 79,
    "type": "Cargo ship",
    "destination": "USKAM",
-   "updated": "2026-12-07 22:22:39.759281386 +0000 UTC"
+   "updated": "2026-12-07 22:52:35.52241361 +0000 UTC"
   }
  ]
 }
