@@ -1,55 +1,46 @@
 {
- "fetched_at": "2026-12-07T04:21:26Z",
+ "fetched_at": "2026-12-07T04:51:27Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367070360,
-   "lat": 46.16721,
-   "lon": -123.91743,
+   "mmsi": 368444690,
+   "lat": 46.16645,
+   "lon": -123.91728,
    "sog_kn": 0,
-   "cog": 60.3,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-07 04:22:08.865754745 +0000 UTC"
+   "updated": "2026-12-07 04:51:49.623922959 +0000 UTC"
   },
   {
-   "mmsi": 367648240,
-   "lat": 46.3039,
-   "lon": -124.04082,
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.19148,
+   "lon": -123.92472,
    "sog_kn": 0,
-   "cog": 156.8,
+   "cog": 78.2,
+   "heading": 292,
+   "updated": "2026-12-07 04:51:49.47215856 +0000 UTC"
+  },
+  {
+   "mmsi": 563253800,
+   "name": "ORIENT POINT",
+   "lat": 46.20428,
+   "lon": -123.80896,
+   "type_code": 79,
+   "type": "Cargo ship",
+   "destination": "USKAM",
+   "updated": "2026-12-07 04:51:53.283122715 +0000 UTC"
+  },
+  {
+   "mmsi": 367084780,
+   "name": "TRIUMPH V",
+   "lat": 46.18684,
+   "lon": -123.86378,
+   "sog_kn": 0,
+   "cog": 76.6,
    "heading": 511,
-   "updated": "2026-12-07 04:22:10.30683942 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25714,
-   "lon": -123.98277,
-   "sog_kn": 0.1,
-   "cog": 229.5,
-   "heading": 274,
-   "updated": "2026-12-07 04:22:09.864356378 +0000 UTC"
-  },
-  {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 46.25018,
-   "lon": -124.01079,
-   "sog_kn": 7.4,
-   "cog": 304.9,
-   "heading": 304,
-   "updated": "2026-12-07 04:22:17.300092551 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18812,
-   "lon": -123.86169,
-   "sog_kn": 0,
-   "cog": 323,
-   "heading": 308,
-   "updated": "2026-12-07 04:21:57.712152583 +0000 UTC"
+   "updated": "2026-12-07 04:51:56.71800038 +0000 UTC"
   }
  ]
 }
