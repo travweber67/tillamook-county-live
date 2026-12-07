@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T09:52:39Z",
+ "fetched_at": "2026-12-07T10:22:39Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -20,15 +20,6 @@
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/TillamookAirMuseumRestorationUpdate12.4.jpg",
    "date": "2026-12-05",
    "summary": "Hey everyone! We wanted to share a little update on the progress of the much-needed repairs to historic Hangar B.We know many of you are excited to see progress and have...",
-   "tier": "high"
-  },
-  {
-   "title": "WILDLIFE CENTER OF THE NORTH COAST PELICAN RESCUE ALERT",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/wildlife-center-of-the-north-coast-pelican-rescue-alert/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/WildlifeCenterHowtoHelp-960x1200.jpg",
-   "date": "2026-12-03",
-   "summary": "In the last seven days, our Wildlife Rescue Hotline received 59 calls specifically reporting injured or debilitated brown pelicans along our coastal region, while having TEN already admitted in our hospital....",
    "tier": "high"
   },
   {
@@ -83,6 +74,15 @@
    "tier": "useful"
   },
   {
+   "title": "Oregon’s commercial Dungeness crab season further delayed",
+   "source": "Headlight Herald",
+   "url": "https://www.tillamookheadlightherald.com/news/oregon-s-commercial-dungeness-crab-season-further-delayed/article_48b2aedb-6b63-5d42-8000-9eb46ebaf68e.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/8/93/8933d3d2-70c4-594b-8906-6b412202ecd7/6b14677b57688.image.png?resize=300%2C151",
+   "date": "2026-12-05",
+   "summary": "Oregon’s commercial Dungeness crab season is further delayed coastwide until at least Dec. 31, according to the Oregon Department of Fish and Wildlife.",
+   "tier": "useful"
+  },
+  {
    "title": "TIS THE SEASON – NEHALEM BAY UNITED METHODIST CHURCH ANNUAL CHRISTMAS BAZAAR & CLAM CHOWDER LUNCH SATURDAY DEC. 5",
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/tis-the-season-nehalem-bay-united-methodist-church-annual-christmas-bazaar-clam-chowder-lunch-saturday-dec-5/",
@@ -92,21 +92,30 @@
    "tier": "useful"
   },
   {
+   "title": "TILLAMOOK COUNTY SHERIFF’S OFFICE: MALE BODY RECOVERED ON BEACH 1.5 MILES FROM MISSING PERSONS SEARCH DEC. 5",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/tillamook-county-sheriffs-office-male-body-recovered-on-beach-1-5-miles-from-missing-persons-search-dec-5/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/TCSORoadsEndBeach12.5.jpg",
+   "date": "2026-12-07",
+   "summary": "On December 5, 2026, at approximately 1:22 p.m., Oregon State Police (OSP) was notified of an unidentified deceased male body located on a beach near God’s Thumb in Lincoln City, Oregon....",
+   "tier": "routine"
+  },
+  {
+   "title": "Happy Second Sunday of Advent – December 6, 2026",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/happy-second-sunday-of-advent-december-6-2026/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/secondSunAdvent.jpg",
+   "date": "2026-12-07",
+   "summary": "Today, December 6, 2026, we light the second candle of Advent, the candle of Peace.True peace isn’t about having a perfect life or being free from every worry. Sometimes, it is...",
+   "tier": "routine"
+  },
+  {
    "title": "HUGGS TIME – Grief Support Group – Wednesday Dec. 9th at Old Wheeler Hotel",
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/huggs-time-grief-support-group-wednesday-dec-9th-at-old-wheeler-hotel/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/09/OldWheelerHotelCommonsRoom.jpg",
    "date": "2026-12-05",
    "summary": "HUGGS – Helping Us Give, Get Support is a grassroots community group that helps provide needed spaces for community well-being – conversations, support groups, Teen Night and more. Everyone could use...",
-   "tier": "routine"
-  },
-  {
-   "title": "Employers warned of fraudulent text messaging",
-   "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/employers-warned-of-fraudulent-text-messaging/article_c0860759-e509-5c42-98a6-61c30fb51c1d.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/5/60/56051fa2-1ffb-5421-ad24-ceb4bcdb0259/6b13393051f9a.image.png?resize=300%2C201",
-   "date": "2026-12-05",
-   "summary": "The Oregon Occupational Safety and Health Division (Oregon OSHA) has received numerous reports of fraudulent text messages being sent to employers across the state and claiming to be from Oregon OSHA.",
    "tier": "routine"
   },
   {
@@ -125,15 +134,6 @@
    "img": "https://storage.ghost.io/c/65/10/65101974-f4c8-4f52-a984-a571db8c259b/content/images/2026/12/usfws_columbia-torrent-salamander-1_chris-cousins.jpg",
    "date": "2026-12-04",
    "summary": "The U.S. Fish and Wildlife Service has proposed listing the Columbia torrent salamander, found only in the Coast Range of Oregon and Washington, as a threatened species.",
-   "tier": "routine"
-  },
-  {
-   "title": "Rockaway Beach 2026 Tree Lighting – Doing the Holidays Right in Rockaway Beach – Videos & Photos",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/rockaway-beach-2026-tree-lighting-doing-the-holidays-right-in-rockaway-beach-videos-photos/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/untitled-4565-200x300.jpg",
-   "date": "2026-12-03",
-   "summary": "EDITOR’S NOTE: SHE’S BACK!! It’s a delight to have Robin Swain back on scene with live videos of Rockaway Beach events. And everyone was thrilled to have her back. Be sure...",
    "tier": "routine"
   }
  ]
