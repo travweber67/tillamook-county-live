@@ -1,56 +1,36 @@
 {
- "fetched_at": "2026-12-07T10:21:31Z",
+ "fetched_at": "2026-12-07T10:51:31Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368063210,
-   "lat": 46.18729,
-   "lon": -123.86455,
+   "mmsi": 367059190,
+   "lat": 46.19009,
+   "lon": -123.85583,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 330.4,
    "heading": 511,
-   "updated": "2026-12-07 10:22:28.815417497 +0000 UTC"
+   "updated": "2026-12-07 10:52:23.273914968 +0000 UTC"
   },
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16858,
-   "lon": -123.91401,
+   "mmsi": 366999466,
+   "name": "CG47240",
+   "lat": 46.28127,
+   "lon": -124.04681,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "destination": "YB",
+   "updated": "2026-12-07 10:52:19.217971502 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.1656,
+   "lon": -123.92202,
    "sog_kn": 0,
    "cog": 0,
    "heading": 511,
-   "updated": "2026-12-07 10:22:19.318211347 +0000 UTC"
-  },
-  {
-   "mmsi": 368410780,
-   "name": "GAMBLER",
-   "lat": 46.19148,
-   "lon": -123.92473,
-   "sog_kn": 0.1,
-   "cog": 200,
-   "heading": 293,
-   "updated": "2026-12-07 10:22:30.352675111 +0000 UTC"
-  },
-  {
-   "mmsi": 636016100,
-   "name": "KONSTANTINOS II",
-   "lat": 46.29717,
-   "lon": -124.31155,
-   "sog_kn": 8.6,
-   "cog": 173.2,
-   "heading": 181,
-   "updated": "2026-12-07 10:22:25.106906262 +0000 UTC"
-  },
-  {
-   "mmsi": 367070360,
-   "name": "SOJOURN",
-   "lat": 46.16725,
-   "lon": -123.91735,
-   "sog_kn": 0,
-   "cog": 60.3,
-   "heading": 511,
-   "updated": "2026-12-07 10:22:10.017896252 +0000 UTC"
+   "updated": "2026-12-07 10:52:22.089656913 +0000 UTC"
   }
  ]
 }
