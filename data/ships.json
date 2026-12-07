@@ -1,84 +1,47 @@
 {
- "fetched_at": "2026-12-07T19:51:38Z",
+ "fetched_at": "2026-12-07T20:21:38Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367059190,
-   "lat": 46.19009,
-   "lon": -123.85583,
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16855,
+   "lon": -123.914,
    "sog_kn": 0,
-   "cog": 100.6,
+   "cog": 349,
    "heading": 511,
-   "updated": "2026-12-07 19:52:24.664229256 +0000 UTC"
-  },
-  {
-   "mmsi": 367498220,
-   "lat": 46.16722,
-   "lon": -123.91623,
-   "sog_kn": 0,
-   "cog": 353.7,
-   "heading": 511,
-   "updated": "2026-12-07 19:52:28.018142376 +0000 UTC"
-  },
-  {
-   "mmsi": 368155260,
-   "lat": 46.27071,
-   "lon": -123.95414,
-   "sog_kn": 25.9,
-   "cog": 8.1,
-   "heading": 511,
-   "updated": "2026-12-07 19:52:12.419973942 +0000 UTC"
-  },
-  {
-   "mmsi": 260500914,
-   "name": "260500914",
-   "lat": 46.31653,
-   "lon": -124.66136,
-   "sog_kn": 2,
-   "cog": 299.9,
-   "heading": 511,
-   "updated": "2026-12-07 19:52:27.495748451 +0000 UTC"
+   "updated": "2026-12-07 20:22:27.611915728 +0000 UTC"
   },
   {
    "mmsi": 366999922,
    "name": "CG47284",
-   "lat": 46.24281,
-   "lon": -124.03911,
-   "sog_kn": 2.6,
-   "cog": 312.1,
+   "lat": 46.25165,
+   "lon": -124.03144,
+   "sog_kn": 2.3,
+   "cog": 143.9,
    "heading": 511,
-   "updated": "2026-12-07 19:52:20.286601521 +0000 UTC"
+   "updated": "2026-12-07 20:22:42.006174405 +0000 UTC"
   },
   {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16841,
-   "lon": -123.91839,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16559,
+   "lon": -123.92199,
    "sog_kn": 0,
-   "cog": 32.8,
-   "heading": 350,
-   "updated": "2026-12-07 19:52:09.5649052 +0000 UTC"
-  },
-  {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16723,
-   "lon": -123.91792,
-   "sog_kn": 0,
-   "cog": 220.5,
-   "heading": 177,
-   "updated": "2026-12-07 19:52:09.112100365 +0000 UTC"
-  },
-  {
-   "mmsi": 367648240,
-   "name": "REDEEMER",
-   "lat": 46.30389,
-   "lon": -124.04086,
-   "sog_kn": 0,
-   "cog": 156.8,
+   "cog": 345.8,
    "heading": 511,
-   "updated": "2026-12-07 19:52:10.897376126 +0000 UTC"
+   "updated": "2026-12-07 20:22:37.766290175 +0000 UTC"
+  },
+  {
+   "mmsi": 636017488,
+   "name": "KM VANCOUVER",
+   "lat": 46.19075,
+   "lon": -124.58775,
+   "sog_kn": 7.8,
+   "cog": 268.6,
+   "heading": 266,
+   "updated": "2026-12-07 20:22:29.469307293 +0000 UTC"
   }
  ]
 }
