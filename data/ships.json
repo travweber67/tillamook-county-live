@@ -1,77 +1,75 @@
 {
- "fetched_at": "2026-12-07T00:21:24Z",
+ "fetched_at": "2026-12-07T00:51:24Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999934,
-   "name": "47241",
-   "lat": 46.28139,
-   "lon": -124.04672,
-   "sog_kn": 0,
-   "cog": 300.6,
-   "heading": 511,
-   "updated": "2026-12-07 00:22:17.507734856 +0000 UTC"
-  },
-  {
    "mmsi": 367358520,
    "name": "ASHLYNE",
-   "lat": 46.16719,
-   "lon": -123.91751,
+   "lat": 46.16721,
+   "lon": -123.91752,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-07 00:22:12.084379559 +0000 UTC"
+   "updated": "2026-12-07 00:52:13.780312561 +0000 UTC"
   },
   {
-   "mmsi": 441824000,
-   "name": "CK ANGIE",
-   "lat": 46.23554,
-   "lon": -123.72941,
-   "type_code": 70,
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30465,
+   "lon": -124.04025,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-07 00:52:09.646415604 +0000 UTC"
+  },
+  {
+   "mmsi": 563253800,
+   "name": "ORIENT POINT",
+   "lat": 46.20475,
+   "lon": -123.81088,
+   "type_code": 79,
    "type": "Cargo ship",
-   "destination": "USA_KALAMA",
-   "updated": "2026-12-07 00:21:52.962336511 +0000 UTC"
+   "destination": "USKAM",
+   "updated": "2026-12-07 00:51:53.085413941 +0000 UTC"
   },
   {
-   "mmsi": 368410780,
-   "name": "GAMBLER",
-   "lat": 46.19148,
-   "lon": -123.92473,
-   "sog_kn": 0.1,
-   "cog": 58.8,
-   "heading": 293,
-   "updated": "2026-12-07 00:22:19.150447773 +0000 UTC"
-  },
-  {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 46.18855,
-   "lon": -123.86247,
-   "sog_kn": 0,
-   "cog": 256.8,
-   "heading": 310,
-   "updated": "2026-12-07 00:22:06.026071836 +0000 UTC"
+   "mmsi": 538004093,
+   "name": "PELLA",
+   "lat": 46.21322,
+   "lon": -124.79943,
+   "sog_kn": 10.4,
+   "cog": 270.9,
+   "heading": 269,
+   "updated": "2026-12-07 00:51:51.304733395 +0000 UTC"
   },
   {
    "mmsi": 367070360,
    "name": "SOJOURN",
-   "lat": 46.1672,
-   "lon": -123.91741,
+   "lat": 46.16722,
+   "lon": -123.91738,
    "sog_kn": 0,
    "cog": 60.3,
    "heading": 511,
-   "updated": "2026-12-07 00:22:10.603418329 +0000 UTC"
+   "updated": "2026-12-07 00:52:08.406069537 +0000 UTC"
+  },
+  {
+   "mmsi": 372548000,
+   "name": "WESTERN HIGHWAY",
+   "lat": 46.22745,
+   "lon": -123.73318,
+   "type_code": 90,
+   "type": "Other vessel",
+   "destination": "USPDX",
+   "updated": "2026-12-07 00:52:16.134388988 +0000 UTC"
   },
   {
    "mmsi": 367170860,
    "name": "WRANGLER",
-   "lat": 46.16845,
-   "lon": -123.91407,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-07 00:22:07.608513399 +0000 UTC"
+   "lat": 46.16846,
+   "lon": -123.91408,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-07 00:51:53.992090717 +0000 UTC"
   }
  ]
 }
