@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T23:52:43Z",
+ "fetched_at": "2026-12-07T00:22:32Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -9,7 +9,7 @@
   {
    "name": "Second-chance pictures (agent pass)",
    "status": "ok",
-   "note": "4 stories from data/news-extra.json merged: real local stories that had no source photo, given a sourced openly-licensed photo or a generated generic subject image by the agent pass (Travis, 2026-11-21). Each carries img_origin / img_credit in its record."
+   "note": "3 stories from data/news-extra.json merged: real local stories that had no source photo, given a sourced openly-licensed photo or a generated generic subject image by the agent pass (Travis, 2026-11-21). Each carries img_origin / img_credit in its record."
   }
  ],
  "stories": [
@@ -18,7 +18,7 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/tillamook-air-museum-hangar-b-restoration-update-12-4-26/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/TillamookAirMuseumRestorationUpdate12.4.jpg",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "summary": "Hey everyone! We wanted to share a little update on the progress of the much-needed repairs to historic Hangar B.We know many of you are excited to see progress and have...",
    "tier": "high"
   },
@@ -65,22 +65,11 @@
    "tier": "high"
   },
   {
-   "title": "Search Continues Near Otis for Two People Missing Since Wednesday",
-   "source": "Tillamook County Live",
-   "url": "https://www.facebook.com/katunews/posts/pfbid024YY63sWL6wGfL87zS6zZFv2rA4XT5FvkwcPLzXiazUgck7q8UPZuAxZw3NcKCzLcl",
-   "img": "img/news/salmon-river-estuary-search.jpg",
-   "date": "2026-11-26",
-   "summary": "Search and rescue teams are looking for two local people missing near Otis since Wednesday morning, and the family is asking anyone in the area to keep an eye out. Misty Rose Aalto, 49, is 5'7\", 180 lbs, with silver/blonde hair. Cyrus Buchholtz, 50, is 5'10\", 185 lbs, with light brown/grey hair. The two are friends and local to the area. If you have seen them, or have any information at all, call 971-261-3027 or the Tillamook County Sheriff's Department. Misty and Cyrus were doing landscaping work at an Airbnb property on Savage Road in Otis, near the Salmon River, up Three Rock Road between Lincoln City and Neskowin. They were last seen Wednesday morning, November 25. Misty's daughter Patricia reported them missing around 5 p.m. Wednesday, after Airbnb guests arrived and found Misty's truck, purse, and dog still at the property, and a canoe missing. The family's flyer describes them as lost canoeing Wednesday morning, but it is not confirmed that they entered the water. The Tillamook County Sheriff's Office Search and Rescue team is actively searching. The U.S. Coast Guard assisted with a helicopter search of the mouth of the Salmon River and the shoreline and found no one. The search continued through the night into Thanksgiving, and a community search party was out on Thanksgiving Day. Conditions on the river this week have been hard: king tides, wind, and rain, with high water on the Salmon River. Anyone who was near the Salmon River, Three Rock Road, or Savage Road on Wednesday, or who has cameras in that area, is asked to check them and call with anything that might help: 971-261-3027 or the Tillamook County Sheriff's Department. Update Friday: Misty Rose Aalto, 49, is 5'7\", 180 lbs, with silver/blonde hair, and may have been wearing dark green waders and muck boots. Cyrus Buchholtz, 50, is 5'10\", 185 lbs, with light brown/grey hair. Misty's last text to the property owner was at 2:42 p.m. Wednesday. About 20 family and friends searched along the Salmon River again Friday morning, and there is still no sign of them. The Sheriff's Office has not ruled out foul play, and the family is asking that the Airbnb's cameras be reviewed. Anyone who was near the Salmon River, Three Rock Road, or Savage Road on Wednesday, or who has cameras in that area, is asked to check them and call 971-261-3027 or the Tillamook County Sheriff.",
-   "img_origin": "licensed",
-   "img_credit": "Photo of the Salmon River estuary from Cascade Head, the area being searched near Otis, by Lonelystudentwithtoomuchtime via Wikimedia Commons, CC BY-SA 4.0 (licensed photo, Tillamook County Live original, 2026-11-26).",
-   "tier": "high"
-  },
-  {
    "title": "Sheriff's Tip of the Week: Driving Drowsy",
    "source": "Headlight Herald",
    "url": "https://www.tillamookheadlightherald.com/news/sheriffs-tip-of-the-week-driving-drowsy/article_15c204a0-1a96-5b00-b71f-02755c9970aa.html",
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/8/a8/8a8a0072-bf8b-5dd6-a1f3-3cf1bfb2544a/6b13392e21349.image.png?resize=300%2C249",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "summary": "It is always important to stay alert while driving, especially during this time of year when weather conditions can rapidly become hazardous.",
    "tier": "useful"
   },
@@ -89,7 +78,7 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/city-of-tillamook-tree-lighting-light-parade-saturday-dec-5/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/tillamook_holiday_tree_lighting_poster.jpg.webp",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "summary": "Join us in downtown Tillamook Saturday, December 5 from 3 to 6 pm at Tillamook City Hall at 210 Laurel for our annual Christmas Tree Lighting Ceremony and Chamber Light Parade!Bring...",
    "tier": "useful"
   },
@@ -98,7 +87,7 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/tis-the-season-nehalem-bay-united-methodist-church-annual-christmas-bazaar-clam-chowder-lunch-saturday-dec-5/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/NBUMCBazaarChowderLunch12.5.jpg",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "summary": "Tomorrow, Saturday December 5th is the Nehalem Bay United Methodist Church Women of Faith Christmas Bazaar. Along with lots of great hand made items and bake shop goodies for sale there...",
    "tier": "useful"
   },
@@ -107,7 +96,7 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/huggs-time-grief-support-group-wednesday-dec-9th-at-old-wheeler-hotel/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/09/OldWheelerHotelCommonsRoom.jpg",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "summary": "HUGGS – Helping Us Give, Get Support is a grassroots community group that helps provide needed spaces for community well-being – conversations, support groups, Teen Night and more. Everyone could use...",
    "tier": "routine"
   },
@@ -116,7 +105,7 @@
    "source": "Headlight Herald",
    "url": "https://www.tillamookheadlightherald.com/news/employers-warned-of-fraudulent-text-messaging/article_c0860759-e509-5c42-98a6-61c30fb51c1d.html",
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/5/60/56051fa2-1ffb-5421-ad24-ceb4bcdb0259/6b13393051f9a.image.png?resize=300%2C201",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "summary": "The Oregon Occupational Safety and Health Division (Oregon OSHA) has received numerous reports of fraudulent text messages being sent to employers across the state and claiming to be from Oregon OSHA.",
    "tier": "routine"
   },
@@ -125,7 +114,7 @@
    "source": "Headlight Herald",
    "url": "https://www.tillamookheadlightherald.com/community/in-the-garden-set-houseplants-up-for-success-right-plant-right-place/article_adb60f8e-5b12-540f-a5da-c1e62faf366a.html",
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/4/70/47066b23-d8b1-5de5-917c-2eba402c92bf/6aff62365d2e3.image.png?resize=300%2C192",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "summary": "Gardeners hear it often: right plant, right place.",
    "tier": "routine"
   },
