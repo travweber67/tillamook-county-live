@@ -1,59 +1,37 @@
 {
- "fetched_at": "2026-12-07T23:21:39Z",
+ "fetched_at": "2026-12-07T23:51:39Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368063210,
-   "name": "AKVAVIT",
-   "lat": 46.18728,
-   "lon": -123.86449,
+   "mmsi": 367603130,
+   "name": "CAPE WINDY",
+   "lat": 46.16723,
+   "lon": -123.9163,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 255.9,
    "heading": 511,
-   "updated": "2026-12-07 23:22:30.261166882 +0000 UTC"
+   "updated": "2026-12-07 23:52:21.280647081 +0000 UTC"
   },
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16856,
-   "lon": -123.91401,
+   "mmsi": 367513140,
+   "name": "CLEARWATER",
+   "lat": 46.20113,
+   "lon": -123.75733,
+   "sog_kn": 0.1,
+   "cog": 315.4,
+   "heading": 158,
+   "updated": "2026-12-07 23:51:46.827630379 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16561,
+   "lon": -123.92197,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 358.3,
    "heading": 511,
-   "updated": "2026-12-07 23:22:27.040938441 +0000 UTC"
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19049,
-   "lon": -123.82969,
-   "type_code": 57,
-   "type": "Vessel",
-   "updated": "2026-12-07 23:22:25.645507677 +0000 UTC",
-   "sog_kn": 0,
-   "cog": 53.9,
-   "heading": 168
-  },
-  {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.91792,
-   "sog_kn": 0,
-   "cog": 146.1,
-   "heading": 177,
-   "updated": "2026-12-07 23:22:18.749552169 +0000 UTC"
-  },
-  {
-   "mmsi": 367498220,
-   "name": "SOUTH BAY",
-   "lat": 46.16722,
-   "lon": -123.91626,
-   "sog_kn": 0,
-   "cog": 353.7,
-   "heading": 511,
-   "updated": "2026-12-07 23:22:27.191657319 +0000 UTC"
+   "updated": "2026-12-07 23:52:08.437816494 +0000 UTC"
   }
  ]
 }
