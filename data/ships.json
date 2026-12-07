@@ -1,36 +1,84 @@
 {
- "fetched_at": "2026-12-07T02:51:25Z",
+ "fetched_at": "2026-12-07T03:21:26Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367358520,
-   "lat": 46.16721,
-   "lon": -123.91751,
+   "mmsi": 366999892,
+   "lat": 46.28105,
+   "lon": -124.04638,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 269.1,
    "heading": 511,
-   "updated": "2026-12-07 02:52:12.344627135 +0000 UTC"
+   "updated": "2026-12-07 03:21:57.139060658 +0000 UTC"
   },
   {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16841,
-   "lon": -123.91833,
+   "mmsi": 367059190,
+   "lat": 46.19011,
+   "lon": -123.85582,
    "sog_kn": 0,
-   "cog": 354.1,
-   "heading": 349,
-   "updated": "2026-12-07 02:52:21.455379958 +0000 UTC"
+   "cog": 330.4,
+   "heading": 511,
+   "updated": "2026-12-07 03:22:22.988348829 +0000 UTC"
   },
   {
-   "mmsi": 368410780,
-   "name": "GAMBLER",
-   "lat": 46.19148,
-   "lon": -123.92472,
+   "mmsi": 260500911,
+   "name": "260500911",
+   "lat": 46.22187,
+   "lon": -124.64115,
+   "sog_kn": 1.4,
+   "cog": 52.4,
+   "heading": 511,
+   "updated": "2026-12-07 03:21:58.659658525 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16558,
+   "lon": -123.92199,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-07 03:22:10.593443239 +0000 UTC"
+  },
+  {
+   "mmsi": 205426000,
+   "name": "GOLDEN FRIEND",
+   "lat": 46.20874,
+   "lon": -123.80236,
+   "sog_kn": 0.1,
+   "cog": 151.6,
+   "heading": 76,
+   "updated": "2026-12-07 03:22:08.531181181 +0000 UTC"
+  },
+  {
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16869,
+   "lon": -123.91405,
    "sog_kn": 0,
-   "cog": 212.9,
-   "heading": 293,
-   "updated": "2026-12-07 02:52:20.084607205 +0000 UTC"
+   "cog": 249.8,
+   "heading": 99,
+   "updated": "2026-12-07 03:22:13.248421818 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25718,
+   "lon": -123.98281,
+   "sog_kn": 0.5,
+   "cog": 31.9,
+   "heading": 273,
+   "updated": "2026-12-07 03:22:21.582750524 +0000 UTC"
+  },
+  {
+   "mmsi": 367648240,
+   "name": "REDEEMER",
+   "lat": 46.3039,
+   "lon": -124.04084,
+   "sog_kn": 0,
+   "cog": 156.8,
+   "heading": 511,
+   "updated": "2026-12-07 03:22:11.248437247 +0000 UTC"
   }
  ]
 }
