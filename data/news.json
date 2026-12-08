@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T12:52:42Z",
+ "fetched_at": "2026-12-08T13:23:20Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -54,6 +54,15 @@
    "tier": "high"
   },
   {
+   "title": "TILLAMOOK COUNTY SHERIFF’S OFFICE: BODY RECOVERED NEAR CAMP MERIWEATHER IDENTIFIED AS MISTY ROSE AALTO DEC. 7",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/tillamook-county-sheriffs-office-body-recovered-near-camp-meriweather-identified-as-misty-rose-aalto-dec-7/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/TCSOCapeLookout12.7A.jpg",
+   "date": "2026-12-08",
+   "summary": "On December 7th, 2026, at about 9:54 am Tillamook County Sheriff’s Office and Oregon State Police responded to a report of a deceased female that had washed up on north Sandlake...",
+   "tier": "useful"
+  },
+  {
    "title": "CITY OF TILLAMOOK TREE LIGHTING & LIGHT PARADE SATURDAY DEC. 5",
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/city-of-tillamook-tree-lighting-light-parade-saturday-dec-5/",
@@ -72,22 +81,13 @@
    "tier": "useful"
   },
   {
-   "title": "TIS THE SEASON – NEHALEM BAY UNITED METHODIST CHURCH ANNUAL CHRISTMAS BAZAAR & CLAM CHOWDER LUNCH SATURDAY DEC. 5",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/tis-the-season-nehalem-bay-united-methodist-church-annual-christmas-bazaar-clam-chowder-lunch-saturday-dec-5/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/NBUMCBazaarChowderLunch12.5.jpg",
-   "date": "2026-12-05",
-   "summary": "Tomorrow, Saturday December 5th is the Nehalem Bay United Methodist Church Women of Faith Christmas Bazaar. Along with lots of great hand made items and bake shop goodies for sale there...",
-   "tier": "useful"
-  },
-  {
-   "title": "Oregon’s commercial Dungeness crab season further delayed",
+   "title": "Salmonberry Trail committee updated on segment agreements",
    "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/oregon-s-commercial-dungeness-crab-season-further-delayed/article_48b2aedb-6b63-5d42-8000-9eb46ebaf68e.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/8/93/8933d3d2-70c4-594b-8906-6b412202ecd7/6b14677b57688.image.png?resize=300%2C151",
-   "date": "2026-12-05",
-   "summary": "Oregon’s commercial Dungeness crab season is further delayed coastwide until at least Dec. 31, according to the Oregon Department of Fish and Wildlife.",
-   "tier": "useful"
+   "url": "https://www.tillamookheadlightherald.com/news/salmonberry-trail-committee-updated-on-segment-agreements/article_f6168351-e2cc-4284-9777-c52dd033cb63.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/0/b1/0b1726ea-77bd-11eb-9389-5fd2c183d683/60382bf164bd5.image.jpg?resize=300%2C400",
+   "date": "2026-12-08",
+   "summary": "Salmonberry Trail Executive Council members met on November 30, for an update on trail progress and segment operating agreements and approved an agreement with the Salmonberry Trail Foundation to serve as the trail champion for the 3.2-mile catalyst loop in…",
+   "tier": "routine"
   },
   {
    "title": "TILLAMOOK COUNTY SHERIFF’S OFFICE: MALE BODY RECOVERED ON BEACH 1.5 MILES FROM MISSING PERSONS SEARCH DEC. 5",
