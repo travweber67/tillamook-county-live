@@ -1,6 +1,110 @@
 {
- "fetched_at": "2026-12-08T20:21:55Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-08T20:51:55Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 366999934,
+   "name": "47241",
+   "lat": 46.28084,
+   "lon": -124.04116,
+   "sog_kn": 6.1,
+   "cog": 288.4,
+   "heading": 511,
+   "updated": "2026-12-08 20:52:50.442551926 +0000 UTC"
+  },
+  {
+   "mmsi": 366999466,
+   "name": "CG47240",
+   "lat": 46.30587,
+   "lon": -124.04402,
+   "sog_kn": 0,
+   "cog": 90,
+   "heading": 511,
+   "updated": "2026-12-08 20:52:45.717803806 +0000 UTC"
+  },
+  {
+   "mmsi": 366999922,
+   "name": "CG47284",
+   "lat": 46.28118,
+   "lon": -124.04283,
+   "sog_kn": 5.5,
+   "cog": 281.6,
+   "heading": 511,
+   "updated": "2026-12-08 20:52:51.465066341 +0000 UTC"
+  },
+  {
+   "mmsi": 440254000,
+   "name": "GLOVIS SPLENDOR",
+   "lat": 46.11681,
+   "lon": -124.88542,
+   "sog_kn": 16.1,
+   "cog": 58.5,
+   "heading": 60,
+   "updated": "2026-12-08 20:52:58.28993473 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30462,
+   "lon": -124.04025,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-08 20:52:43.982165524 +0000 UTC"
+  },
+  {
+   "mmsi": 538011229,
+   "name": "LYNX",
+   "lat": 46.22885,
+   "lon": -123.73111,
+   "sog_kn": 13.2,
+   "cog": 54.9,
+   "heading": 51,
+   "updated": "2026-12-08 20:52:36.43280016 +0000 UTC"
+  },
+  {
+   "mmsi": 366999936,
+   "name": "MLB 47283",
+   "lat": 46.28159,
+   "lon": -124.04678,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-08 20:53:03.264750117 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.19218,
+   "lon": -123.83822,
+   "sog_kn": 0,
+   "cog": 233.9,
+   "heading": 511,
+   "updated": "2026-12-08 20:53:03.574950504 +0000 UTC",
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "SEATTLE WA"
+  },
+  {
+   "mmsi": 563253800,
+   "name": "ORIENT POINT",
+   "lat": 46.20693,
+   "lon": -123.8029,
+   "type_code": 79,
+   "type": "Cargo ship",
+   "destination": "USKAM",
+   "updated": "2026-12-08 20:52:52.550481815 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16849,
+   "lon": -123.91406,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-08 20:52:56.513185381 +0000 UTC",
+   "type_code": 30,
+   "type": "Fishing"
+  }
+ ]
 }
