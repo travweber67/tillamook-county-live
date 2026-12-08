@@ -1,65 +1,88 @@
 {
- "fetched_at": "2026-12-08T21:21:56Z",
+ "fetched_at": "2026-12-08T21:51:57Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338160835,
-   "lat": 46.16718,
-   "lon": -123.9181,
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.19183,
+   "lon": -123.88111,
+   "sog_kn": 1.5,
+   "cog": 50.9,
+   "heading": 69,
+   "updated": "2026-12-08 21:52:39.083545468 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16838,
+   "lon": -123.91838,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-12-08 21:52:56.400489287 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16724,
+   "lon": -123.9171,
    "sog_kn": 0.1,
-   "cog": 268.2,
+   "cog": 16.8,
    "heading": 511,
-   "updated": "2026-12-08 21:22:43.547985911 +0000 UTC"
+   "updated": "2026-12-08 21:53:00.275987082 +0000 UTC"
   },
   {
-   "mmsi": 368449610,
-   "lat": 46.30387,
-   "lon": -124.04108,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-08 21:22:57.594867492 +0000 UTC"
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19048,
-   "lon": -123.82971,
-   "sog_kn": 0.4,
-   "cog": 246.9,
-   "heading": 167,
-   "updated": "2026-12-08 21:22:55.005266838 +0000 UTC"
+   "mmsi": 366999936,
+   "name": "MLB 47283",
+   "lat": 46.28158,
+   "lon": -124.04678,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-08 21:53:03.279972742 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.19217,
-   "lon": -123.83825,
+   "lat": 46.19216,
+   "lon": -123.83826,
    "type_code": 52,
    "type": "Tug",
    "destination": "SEATTLE WA",
-   "updated": "2026-12-08 21:23:08.784168652 +0000 UTC"
+   "updated": "2026-12-08 21:53:05.479534785 +0000 UTC",
+   "sog_kn": 0.1,
+   "cog": 233.9,
+   "heading": 511
   },
   {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 46.18852,
-   "lon": -123.86244,
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.2,
+   "lon": -123.76046,
    "sog_kn": 0,
-   "cog": 165.4,
-   "heading": 307,
-   "updated": "2026-12-08 21:22:57.080127495 +0000 UTC"
+   "cog": 5.9,
+   "heading": 511,
+   "updated": "2026-12-08 21:52:40.471492047 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.24945,
+   "lon": -123.96095,
+   "sog_kn": 2.2,
+   "cog": 108.4,
+   "heading": 110,
+   "updated": "2026-12-08 21:52:52.792428445 +0000 UTC"
   },
   {
    "mmsi": 367740820,
    "name": "RELIEF",
-   "lat": 46.18999,
-   "lon": -123.85417,
+   "lat": 46.18993,
+   "lon": -123.8542,
    "type_code": 50,
    "type": "Pilot vessel",
    "destination": "ASTORIA NARBOR OPS",
-   "updated": "2026-12-08 21:22:56.460013803 +0000 UTC"
+   "updated": "2026-12-08 21:52:56.577865975 +0000 UTC"
   }
  ]
 }
