@@ -1,45 +1,6 @@
 {
- "fetched_at": "2026-12-08T22:51:57Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": [
-  {
-   "mmsi": 338160835,
-   "lat": 46.16711,
-   "lon": -123.91807,
-   "sog_kn": 0.3,
-   "cog": 104.3,
-   "heading": 511,
-   "updated": "2026-12-08 22:52:44.177817937 +0000 UTC"
-  },
-  {
-   "mmsi": 338570894,
-   "lat": 46.3036,
-   "lon": -124.0414,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-08 22:53:02.274191106 +0000 UTC"
-  },
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.19218,
-   "lon": -123.83825,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-08 22:53:01.806281739 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25805,
-   "lon": -123.99285,
-   "sog_kn": 2.3,
-   "cog": 84,
-   "heading": 96,
-   "updated": "2026-12-08 22:52:42.329258572 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-08T23:21:57Z",
+ "status": "error",
+ "note": "AISStream collection failed: The read operation timed out",
+ "ships": []
 }
