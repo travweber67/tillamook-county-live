@@ -1,72 +1,54 @@
 {
- "fetched_at": "2026-12-08T03:51:42Z",
+ "fetched_at": "2026-12-08T04:21:42Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999892,
-   "lat": 46.28105,
-   "lon": -124.04639,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-08 03:52:51.662293538 +0000 UTC"
-  },
-  {
-   "mmsi": 367439830,
-   "lat": 46.16881,
-   "lon": -123.91389,
-   "sog_kn": 0,
-   "cog": 360,
+   "mmsi": 260500911,
+   "lat": 46.2124,
+   "lon": -124.61355,
+   "sog_kn": 4.6,
+   "cog": 271.9,
    "heading": 511,
-   "updated": "2026-12-08 03:53:05.263461588 +0000 UTC"
+   "updated": "2026-12-08 04:22:14.296639417 +0000 UTC"
   },
   {
-   "mmsi": 338926117,
-   "name": "CG26117",
+   "mmsi": 367059190,
    "lat": 46.19011,
-   "lon": -123.72862,
-   "sog_kn": 0.2,
-   "cog": 102.2,
-   "heading": 511,
-   "updated": "2026-12-08 03:52:52.637804765 +0000 UTC"
-  },
-  {
-   "mmsi": 368084380,
-   "name": "FATE HUNTER",
-   "lat": 46.33644,
-   "lon": -124.64447,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "",
-   "updated": "2026-12-08 03:53:05.364176395 +0000 UTC"
-  },
-  {
-   "mmsi": 367384460,
-   "name": "MAVERICK",
-   "lat": 46.16709,
-   "lon": -123.91811,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-08 03:53:00.935253635 +0000 UTC"
-  },
-  {
-   "mmsi": 367023320,
-   "name": "SWIFT",
-   "lat": 46.19033,
-   "lon": -123.82951,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-08 03:52:50.065870667 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.1881,
-   "lon": -123.86171,
+   "lon": -123.85583,
    "sog_kn": 0,
-   "cog": 300.5,
-   "heading": 308,
-   "updated": "2026-12-08 03:53:08.441427929 +0000 UTC"
+   "cog": 100.6,
+   "heading": 511,
+   "updated": "2026-12-08 04:22:25.199508925 +0000 UTC"
+  },
+  {
+   "mmsi": 367070360,
+   "lat": 46.16723,
+   "lon": -123.91739,
+   "sog_kn": 0,
+   "cog": 92.5,
+   "heading": 511,
+   "updated": "2026-12-08 04:22:11.198643109 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
+   "sog_kn": 0,
+   "cog": 336.6,
+   "heading": 177,
+   "updated": "2026-12-08 04:22:08.098821176 +0000 UTC"
+  },
+  {
+   "mmsi": 367498220,
+   "name": "SOUTH BAY",
+   "lat": 46.16725,
+   "lon": -123.91621,
+   "sog_kn": 0,
+   "cog": 353.7,
+   "heading": 511,
+   "updated": "2026-12-08 04:22:28.207207705 +0000 UTC"
   }
  ]
 }
