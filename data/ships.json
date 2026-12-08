@@ -1,37 +1,16 @@
 {
- "fetched_at": "2026-12-08T07:21:44Z",
+ "fetched_at": "2026-12-08T07:51:45Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 1 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
-  {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.2114,
-   "lon": -123.78065,
-   "type_code": 33,
-   "type": "Dredging",
-   "destination": "USAST ASTORIA",
-   "updated": "2026-12-08 07:23:15.296493993 +0000 UTC"
-  },
   {
    "mmsi": 367450580,
    "name": "GRUMPY J",
    "lat": 46.16871,
    "lon": -123.91402,
-   "sog_kn": 0,
-   "cog": 0.7,
-   "heading": 99,
-   "updated": "2026-12-08 07:23:11.673267431 +0000 UTC"
-  },
-  {
-   "mmsi": 372548000,
-   "name": "WESTERN HIGHWAY",
-   "lat": 46.09907,
-   "lon": -124.64258,
-   "sog_kn": 13.4,
-   "cog": 261,
-   "heading": 256,
-   "updated": "2026-12-08 07:23:04.019719975 +0000 UTC"
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-08 07:52:10.157711614 +0000 UTC"
   }
  ]
 }
