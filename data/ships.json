@@ -1,45 +1,6 @@
 {
- "fetched_at": "2026-12-08T00:51:41Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": [
-  {
-   "mmsi": 368063210,
-   "lat": 46.18731,
-   "lon": -123.86455,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-08 00:52:30.185859244 +0000 UTC"
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19048,
-   "lon": -123.82969,
-   "sog_kn": 0,
-   "cog": 228.2,
-   "heading": 169,
-   "updated": "2026-12-08 00:52:47.860045739 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16563,
-   "lon": -123.92196,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-08 00:52:28.771904281 +0000 UTC"
-  },
-  {
-   "mmsi": 563253800,
-   "name": "ORIENT POINT",
-   "lat": 46.20494,
-   "lon": -123.81079,
-   "type_code": 79,
-   "type": "Cargo ship",
-   "destination": "USKAM",
-   "updated": "2026-12-08 00:52:35.7958014 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-08T01:21:40Z",
+ "status": "error",
+ "note": "AISStream collection failed: The read operation timed out",
+ "ships": []
 }
