@@ -1,54 +1,27 @@
 {
- "fetched_at": "2026-12-08T04:21:42Z",
+ "fetched_at": "2026-12-08T04:51:47Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 260500911,
-   "lat": 46.2124,
-   "lon": -124.61355,
-   "sog_kn": 4.6,
-   "cog": 271.9,
-   "heading": 511,
-   "updated": "2026-12-08 04:22:14.296639417 +0000 UTC"
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25747,
+   "lon": -123.98306,
+   "sog_kn": 0.7,
+   "cog": 90.1,
+   "heading": 220,
+   "updated": "2026-12-08 04:52:53.269197029 +0000 UTC"
   },
   {
-   "mmsi": 367059190,
-   "lat": 46.19011,
-   "lon": -123.85583,
-   "sog_kn": 0,
-   "cog": 100.6,
+   "mmsi": 367161930,
+   "name": "PACIFIC CONQUEST",
+   "lat": 46.16912,
+   "lon": -123.9144,
+   "sog_kn": 0.4,
+   "cog": 296.7,
    "heading": 511,
-   "updated": "2026-12-08 04:22:25.199508925 +0000 UTC"
-  },
-  {
-   "mmsi": 367070360,
-   "lat": 46.16723,
-   "lon": -123.91739,
-   "sog_kn": 0,
-   "cog": 92.5,
-   "heading": 511,
-   "updated": "2026-12-08 04:22:11.198643109 +0000 UTC"
-  },
-  {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
-   "sog_kn": 0,
-   "cog": 336.6,
-   "heading": 177,
-   "updated": "2026-12-08 04:22:08.098821176 +0000 UTC"
-  },
-  {
-   "mmsi": 367498220,
-   "name": "SOUTH BAY",
-   "lat": 46.16725,
-   "lon": -123.91621,
-   "sog_kn": 0,
-   "cog": 353.7,
-   "heading": 511,
-   "updated": "2026-12-08 04:22:28.207207705 +0000 UTC"
+   "updated": "2026-12-08 04:53:13.514910988 +0000 UTC"
   }
  ]
 }
