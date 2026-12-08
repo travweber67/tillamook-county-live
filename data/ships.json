@@ -1,27 +1,59 @@
 {
- "fetched_at": "2026-12-08T06:21:43Z",
+ "fetched_at": "2026-12-08T06:51:45Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367037240,
-   "name": "IRON LADY",
-   "lat": 46.23446,
-   "lon": -124.26878,
-   "sog_kn": 4.8,
-   "cog": 168.1,
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16856,
+   "lon": -123.91399,
+   "sog_kn": 0,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-08 06:22:10.363087461 +0000 UTC"
+   "updated": "2026-12-08 06:52:29.724173593 +0000 UTC"
   },
   {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19996,
-   "lon": -123.76045,
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16839,
+   "lon": -123.91841,
    "sog_kn": 0,
-   "cog": 5.3,
+   "cog": 46.3,
+   "heading": 350,
+   "updated": "2026-12-08 06:52:13.516184087 +0000 UTC"
+  },
+  {
+   "mmsi": 368084380,
+   "name": "FATE HUNTER",
+   "lat": 46.29007,
+   "lon": -124.65132,
+   "sog_kn": 3.2,
+   "cog": 5.4,
    "heading": 511,
-   "updated": "2026-12-08 06:22:30.6369996 +0000 UTC"
+   "updated": "2026-12-08 06:52:31.62286409 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30465,
+   "lon": -124.04025,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-08 06:52:32.150196788 +0000 UTC",
+   "type_code": 30,
+   "type": "Fishing"
+  },
+  {
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 46.18857,
+   "lon": -123.86245,
+   "sog_kn": 0,
+   "cog": 231.6,
+   "heading": 310,
+   "updated": "2026-12-08 06:52:25.917615188 +0000 UTC"
   }
  ]
 }
