@@ -1,6 +1,75 @@
 {
- "fetched_at": "2026-12-08T16:21:52Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-08T16:51:53Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 367603130,
+   "lat": 46.16722,
+   "lon": -123.91632,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-08 16:52:38.708173941 +0000 UTC"
+  },
+  {
+   "mmsi": 368063210,
+   "name": "AKVAVIT",
+   "lat": 46.18729,
+   "lon": -123.86452,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-08 16:52:31.525662697 +0000 UTC"
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19049,
+   "lon": -123.82971,
+   "type_code": 57,
+   "type": "Vessel",
+   "updated": "2026-12-08 16:52:36.062357638 +0000 UTC"
+  },
+  {
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.18804,
+   "lon": -123.85816,
+   "sog_kn": 0.1,
+   "cog": 209.9,
+   "heading": 511,
+   "updated": "2026-12-08 16:52:24.165403247 +0000 UTC"
+  },
+  {
+   "mmsi": 538011229,
+   "name": "LYNX",
+   "lat": 46.07893,
+   "lon": -124.25757,
+   "sog_kn": 1.9,
+   "cog": 48.1,
+   "heading": 330,
+   "updated": "2026-12-08 16:52:21.807983363 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.24369,
+   "lon": -123.70373,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-08 16:52:20.463811916 +0000 UTC"
+  },
+  {
+   "mmsi": 209755000,
+   "name": "STAHLA",
+   "lat": 46.15515,
+   "lon": -124.74257,
+   "sog_kn": 8,
+   "cog": 271.3,
+   "heading": 266,
+   "updated": "2026-12-08 16:52:37.238046183 +0000 UTC"
+  }
+ ]
 }
