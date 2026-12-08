@@ -1,45 +1,17 @@
 {
- "fetched_at": "2026-12-08T01:51:41Z",
+ "fetched_at": "2026-12-08T02:21:41Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 1 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367098090,
-   "lat": 46.16722,
-   "lon": -123.91662,
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19047,
+   "lon": -123.82971,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-08 01:52:58.034139398 +0000 UTC"
-  },
-  {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.20083,
-   "lon": -123.75725,
-   "type_code": 33,
-   "type": "Dredging",
-   "destination": "USAST ASTORIA",
-   "updated": "2026-12-08 01:52:57.419802425 +0000 UTC"
-  },
-  {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.1684,
-   "lon": -123.91836,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-08 01:52:54.186429081 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25748,
-   "lon": -123.98347,
-   "sog_kn": 0.4,
-   "cog": 336.9,
-   "heading": 132,
-   "updated": "2026-12-08 01:52:42.529136584 +0000 UTC"
+   "cog": 228.2,
+   "heading": 164,
+   "updated": "2026-12-08 02:22:27.50154703 +0000 UTC"
   }
  ]
 }
