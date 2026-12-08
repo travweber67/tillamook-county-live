@@ -1,55 +1,75 @@
 {
- "fetched_at": "2026-12-08T02:51:42Z",
+ "fetched_at": "2026-12-08T03:21:42Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367161930,
-   "lat": 46.16891,
-   "lon": -123.91377,
-   "sog_kn": 0.2,
-   "cog": 82.3,
-   "heading": 511,
-   "updated": "2026-12-08 02:52:31.75425439 +0000 UTC"
-  },
-  {
-   "mmsi": 367603130,
-   "lat": 46.16724,
-   "lon": -123.91631,
+   "mmsi": 367498220,
+   "lat": 46.16725,
+   "lon": -123.91626,
    "sog_kn": 0,
-   "cog": 255.9,
+   "cog": 353.7,
    "heading": 511,
-   "updated": "2026-12-08 02:52:21.989654287 +0000 UTC"
+   "updated": "2026-12-08 03:22:27.45751551 +0000 UTC"
   },
   {
-   "mmsi": 368063210,
-   "name": "AKVAVIT",
-   "lat": 46.18731,
-   "lon": -123.86453,
+   "mmsi": 260500911,
+   "name": "260500911",
+   "lat": 46.21172,
+   "lon": -124.61399,
+   "sog_kn": 7.1,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-08 03:22:31.07605933 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16839,
+   "lon": -123.91837,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-08 02:52:30.688595739 +0000 UTC"
+   "cog": 32.8,
+   "heading": 350,
+   "updated": "2026-12-08 03:22:19.532375799 +0000 UTC"
   },
   {
-   "mmsi": 368084380,
-   "name": "FATE HUNTER",
-   "lat": 46.32318,
-   "lon": -124.64611,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16559,
+   "lon": -123.92199,
    "type_code": 30,
    "type": "Fishing",
-   "destination": "",
-   "updated": "2026-12-08 02:52:32.400632759 +0000 UTC"
+   "updated": "2026-12-08 03:22:32.149142171 +0000 UTC"
+  },
+  {
+   "mmsi": 636025760,
+   "name": "MSC GABRIELLA",
+   "lat": 46.34233,
+   "lon": -124.68301,
+   "sog_kn": 15.5,
+   "cog": 226.7,
+   "heading": 222,
+   "updated": "2026-12-08 03:22:09.894980697 +0000 UTC"
   },
   {
    "mmsi": 368486640,
    "name": "OCEAN JOY",
-   "lat": 46.25744,
-   "lon": -123.98301,
-   "sog_kn": 0.2,
-   "cog": 32.7,
-   "heading": 175,
-   "updated": "2026-12-08 02:52:32.098851142 +0000 UTC"
+   "lat": 46.25918,
+   "lon": -123.98913,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "XX XXX>?? ???",
+   "updated": "2026-12-08 03:22:35.567318266 +0000 UTC"
+  },
+  {
+   "mmsi": 367176750,
+   "name": "PACIFIC HOOKER",
+   "lat": 46.16724,
+   "lon": -123.91679,
+   "sog_kn": 0,
+   "cog": 156.3,
+   "heading": 511,
+   "updated": "2026-12-08 03:22:10.489905827 +0000 UTC"
   }
  ]
 }
