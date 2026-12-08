@@ -1,27 +1,105 @@
 {
- "fetched_at": "2026-12-08T04:51:47Z",
+ "fetched_at": "2026-12-08T05:21:44Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25747,
-   "lon": -123.98306,
-   "sog_kn": 0.7,
-   "cog": 90.1,
-   "heading": 220,
-   "updated": "2026-12-08 04:52:53.269197029 +0000 UTC"
+   "mmsi": 338376911,
+   "lat": 46.16613,
+   "lon": -123.91809,
+   "sog_kn": 0,
+   "cog": 107.3,
+   "heading": 511,
+   "updated": "2026-12-08 05:22:35.113694977 +0000 UTC"
   },
   {
-   "mmsi": 367161930,
-   "name": "PACIFIC CONQUEST",
-   "lat": 46.16912,
-   "lon": -123.9144,
-   "sog_kn": 0.4,
-   "cog": 296.7,
+   "mmsi": 368155260,
+   "lat": 46.27018,
+   "lon": -123.94627,
+   "sog_kn": 0,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-08 04:53:13.514910988 +0000 UTC"
+   "updated": "2026-12-08 05:22:25.076283094 +0000 UTC"
+  },
+  {
+   "mmsi": 367358520,
+   "name": "ASHLYNE",
+   "lat": 46.16721,
+   "lon": -123.91751,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-08 05:22:19.395231171 +0000 UTC"
+  },
+  {
+   "mmsi": 367059190,
+   "name": "BLUE DOLPHIN",
+   "lat": 46.19011,
+   "lon": -123.85583,
+   "sog_kn": 0,
+   "cog": 100.6,
+   "heading": 511,
+   "updated": "2026-12-08 05:22:23.628175202 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.2565,
+   "lon": -124.02128,
+   "sog_kn": 6.6,
+   "cog": 291.8,
+   "heading": 269,
+   "updated": "2026-12-08 05:22:15.26963247 +0000 UTC"
+  },
+  {
+   "mmsi": 303284000,
+   "name": "DISCOVERY",
+   "lat": 46.19741,
+   "lon": -123.76311,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-08 05:22:40.832811053 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "WARRENTON,OREGON",
+   "updated": "2026-12-08 05:22:37.783071697 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19993,
+   "lon": -123.76048,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-08 05:22:30.069085243 +0000 UTC"
+  },
+  {
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 46.18853,
+   "lon": -123.86246,
+   "sog_kn": 0,
+   "cog": 3.9,
+   "heading": 311,
+   "updated": "2026-12-08 05:22:26.905348041 +0000 UTC"
+  },
+  {
+   "mmsi": 372548000,
+   "name": "WESTERN HIGHWAY",
+   "lat": 46.25635,
+   "lon": -124.05937,
+   "type_code": 90,
+   "type": "Other vessel",
+   "destination": "JP THS",
+   "updated": "2026-12-08 05:22:16.447906885 +0000 UTC"
   }
  ]
 }
