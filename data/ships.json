@@ -1,17 +1,55 @@
 {
- "fetched_at": "2026-12-08T02:21:41Z",
+ "fetched_at": "2026-12-08T02:51:42Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 1 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19047,
-   "lon": -123.82971,
+   "mmsi": 367161930,
+   "lat": 46.16891,
+   "lon": -123.91377,
+   "sog_kn": 0.2,
+   "cog": 82.3,
+   "heading": 511,
+   "updated": "2026-12-08 02:52:31.75425439 +0000 UTC"
+  },
+  {
+   "mmsi": 367603130,
+   "lat": 46.16724,
+   "lon": -123.91631,
    "sog_kn": 0,
-   "cog": 228.2,
-   "heading": 164,
-   "updated": "2026-12-08 02:22:27.50154703 +0000 UTC"
+   "cog": 255.9,
+   "heading": 511,
+   "updated": "2026-12-08 02:52:21.989654287 +0000 UTC"
+  },
+  {
+   "mmsi": 368063210,
+   "name": "AKVAVIT",
+   "lat": 46.18731,
+   "lon": -123.86453,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-08 02:52:30.688595739 +0000 UTC"
+  },
+  {
+   "mmsi": 368084380,
+   "name": "FATE HUNTER",
+   "lat": 46.32318,
+   "lon": -124.64611,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "",
+   "updated": "2026-12-08 02:52:32.400632759 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25744,
+   "lon": -123.98301,
+   "sog_kn": 0.2,
+   "cog": 32.7,
+   "heading": 175,
+   "updated": "2026-12-08 02:52:32.098851142 +0000 UTC"
   }
  ]
 }
