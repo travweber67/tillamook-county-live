@@ -1,17 +1,77 @@
 {
- "fetched_at": "2026-12-08T19:21:54Z",
+ "fetched_at": "2026-12-08T19:51:54Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
  "aircraft": [
   {
-   "hex": "a8268d",
-   "callsign": "QXE2053",
-   "type": "E75L",
-   "alt_ft": 19750,
-   "gs_kn": 319.6,
-   "track": 228.68,
-   "lat": 45.23872,
-   "lon": -122.933461
+   "hex": "a17393",
+   "callsign": "193CS",
+   "type": "PRM1",
+   "alt_ft": 7450,
+   "gs_kn": 311.4,
+   "track": 78.33,
+   "lat": 46.124516,
+   "lon": -123.893646
+  },
+  {
+   "hex": "a57796",
+   "callsign": "UAL1372",
+   "type": "A320",
+   "alt_ft": 37000,
+   "gs_kn": 479.1,
+   "track": 178.8,
+   "lat": 45.429119,
+   "lon": -123.355899
+  },
+  {
+   "hex": "aa8c99",
+   "callsign": "BOE002",
+   "type": "B779",
+   "alt_ft": 33000,
+   "gs_kn": 483.1,
+   "track": 178.81,
+   "lat": 45.020142,
+   "lon": -123.343898
+  },
+  {
+   "hex": "a20385",
+   "callsign": "N229MB",
+   "type": "R22",
+   "alt_ft": 275,
+   "gs_kn": 66.7,
+   "track": 102.99,
+   "lat": 45.14502,
+   "lon": -123.267582
+  },
+  {
+   "hex": "a3df1b",
+   "callsign": "DAL1412",
+   "type": "BCS3",
+   "alt_ft": 35000,
+   "gs_kn": 463.1,
+   "track": 178.64,
+   "lat": 45.944366,
+   "lon": -123.181324
+  },
+  {
+   "hex": "a41131",
+   "callsign": "DAL2766",
+   "type": "A319",
+   "alt_ft": 3400,
+   "gs_kn": 293.9,
+   "track": 48.17,
+   "lat": 45.692459,
+   "lon": -122.935605
+  },
+  {
+   "hex": "~2b9fac",
+   "callsign": "",
+   "type": "",
+   "alt_ft": 4700,
+   "gs_kn": 207.2,
+   "track": 294.83,
+   "lat": 45.546663,
+   "lon": -122.863609
   }
  ]
 }

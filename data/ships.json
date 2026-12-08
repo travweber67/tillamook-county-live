@@ -1,65 +1,88 @@
 {
- "fetched_at": "2026-12-08T19:21:54Z",
+ "fetched_at": "2026-12-08T19:51:54Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 303679000,
-   "lat": 46.16935,
-   "lon": -123.91361,
+   "mmsi": 367603130,
+   "lat": 46.16723,
+   "lon": -123.91632,
    "sog_kn": 0,
-   "cog": 345.6,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-08 19:22:46.050765312 +0000 UTC"
+   "updated": "2026-12-08 19:52:36.472843991 +0000 UTC"
   },
   {
    "mmsi": 338376911,
-   "lat": 46.16613,
+   "name": "AMERICAN GIRL",
+   "lat": 46.16614,
    "lon": -123.91808,
    "sog_kn": 0,
-   "cog": 284.9,
+   "cog": 232.4,
    "heading": 511,
-   "updated": "2026-12-08 19:22:34.412775036 +0000 UTC"
+   "updated": "2026-12-08 19:52:33.466138705 +0000 UTC"
   },
   {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19049,
-   "lon": -123.82971,
-   "sog_kn": 0.1,
-   "cog": 11.9,
-   "heading": 167,
-   "updated": "2026-12-08 19:22:32.572217979 +0000 UTC"
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.19016,
+   "lon": -123.90136,
+   "sog_kn": 10.9,
+   "cog": 86.1,
+   "heading": 87,
+   "updated": "2026-12-08 19:52:39.72183818 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.1672,
+   "lon": -123.91713,
+   "sog_kn": 0,
+   "cog": 180.9,
+   "heading": 511,
+   "updated": "2026-12-08 19:52:49.560925318 +0000 UTC"
   },
   {
    "mmsi": 368326650,
    "name": "JACK JACK",
-   "lat": 46.20342,
-   "lon": -123.94984,
-   "sog_kn": 0.3,
-   "cog": 327.1,
+   "lat": 46.20347,
+   "lon": -123.94996,
+   "sog_kn": 0.1,
+   "cog": 201.3,
    "heading": 511,
-   "updated": "2026-12-08 19:22:40.097056764 +0000 UTC"
+   "updated": "2026-12-08 19:52:55.398170218 +0000 UTC",
+   "type_code": 52,
+   "type": "Tug"
+  },
+  {
+   "mmsi": 538011229,
+   "name": "LYNX",
+   "lat": 46.22952,
+   "lon": -123.97761,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "USKAL",
+   "updated": "2026-12-08 19:52:59.542893746 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.19217,
+   "lat": 46.19218,
    "lon": -123.83824,
    "type_code": 52,
    "type": "Tug",
    "destination": "SEATTLE WA",
-   "updated": "2026-12-08 19:22:59.878829451 +0000 UTC"
+   "updated": "2026-12-08 19:52:47.945197345 +0000 UTC"
   },
   {
-   "mmsi": 367098090,
-   "name": "SAN PABLO",
-   "lat": 46.1672,
-   "lon": -123.91663,
-   "sog_kn": 0,
-   "cog": 360,
+   "mmsi": 338230023,
+   "name": "ROSS ISLAND SANTIAM",
+   "lat": 46.18963,
+   "lon": -123.86115,
+   "sog_kn": 0.3,
+   "cog": 350.3,
    "heading": 511,
-   "updated": "2026-12-08 19:22:55.314094225 +0000 UTC"
+   "updated": "2026-12-08 19:53:01.678628246 +0000 UTC"
   }
  ]
 }
