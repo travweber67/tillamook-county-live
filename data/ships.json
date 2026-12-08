@@ -1,59 +1,37 @@
 {
- "fetched_at": "2026-12-08T06:51:45Z",
+ "fetched_at": "2026-12-08T07:21:44Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16856,
-   "lon": -123.91399,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-08 06:52:29.724173593 +0000 UTC"
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.2114,
+   "lon": -123.78065,
+   "type_code": 33,
+   "type": "Dredging",
+   "destination": "USAST ASTORIA",
+   "updated": "2026-12-08 07:23:15.296493993 +0000 UTC"
   },
   {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16839,
-   "lon": -123.91841,
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16871,
+   "lon": -123.91402,
    "sog_kn": 0,
-   "cog": 46.3,
-   "heading": 350,
-   "updated": "2026-12-08 06:52:13.516184087 +0000 UTC"
+   "cog": 0.7,
+   "heading": 99,
+   "updated": "2026-12-08 07:23:11.673267431 +0000 UTC"
   },
   {
-   "mmsi": 368084380,
-   "name": "FATE HUNTER",
-   "lat": 46.29007,
-   "lon": -124.65132,
-   "sog_kn": 3.2,
-   "cog": 5.4,
-   "heading": 511,
-   "updated": "2026-12-08 06:52:31.62286409 +0000 UTC"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30465,
-   "lon": -124.04025,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-08 06:52:32.150196788 +0000 UTC",
-   "type_code": 30,
-   "type": "Fishing"
-  },
-  {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 46.18857,
-   "lon": -123.86245,
-   "sog_kn": 0,
-   "cog": 231.6,
-   "heading": 310,
-   "updated": "2026-12-08 06:52:25.917615188 +0000 UTC"
+   "mmsi": 372548000,
+   "name": "WESTERN HIGHWAY",
+   "lat": 46.09907,
+   "lon": -124.64258,
+   "sog_kn": 13.4,
+   "cog": 261,
+   "heading": 256,
+   "updated": "2026-12-08 07:23:04.019719975 +0000 UTC"
   }
  ]
 }
