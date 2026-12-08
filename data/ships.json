@@ -1,6 +1,104 @@
 {
- "fetched_at": "2026-12-08T23:21:57Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-08T23:51:58Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 303324000,
+   "lat": 46.16832,
+   "lon": -123.91413,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-08 23:53:04.350317122 +0000 UTC"
+  },
+  {
+   "mmsi": 338230023,
+   "lat": 46.19118,
+   "lon": -123.85788,
+   "sog_kn": 3.9,
+   "cog": 75.2,
+   "heading": 511,
+   "updated": "2026-12-08 23:52:52.123574579 +0000 UTC"
+  },
+  {
+   "mmsi": 338570894,
+   "lat": 46.3036,
+   "lon": -124.04136,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-08 23:53:01.612972674 +0000 UTC"
+  },
+  {
+   "mmsi": 367098090,
+   "lat": 46.1672,
+   "lon": -123.91662,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-08 23:52:55.496049254 +0000 UTC"
+  },
+  {
+   "mmsi": 367008550,
+   "name": "COLUMBIA",
+   "lat": 46.20446,
+   "lon": -123.76283,
+   "sog_kn": 0,
+   "cog": 263.6,
+   "heading": 511,
+   "updated": "2026-12-08 23:52:48.022208549 +0000 UTC"
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19047,
+   "lon": -123.82972,
+   "type_code": 57,
+   "type": "Vessel",
+   "updated": "2026-12-08 23:53:05.314005604 +0000 UTC"
+  },
+  {
+   "mmsi": 368084380,
+   "name": "FATE HUNTER",
+   "lat": 46.18806,
+   "lon": -123.85819,
+   "sog_kn": 0,
+   "cog": 197.6,
+   "heading": 511,
+   "updated": "2026-12-08 23:52:58.755425874 +0000 UTC"
+  },
+  {
+   "mmsi": 367384460,
+   "name": "MAVERICK",
+   "lat": 46.16708,
+   "lon": -123.91807,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-08 23:53:00.993933739 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25094,
+   "lon": -123.96686,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "XX XXX>?? ???",
+   "updated": "2026-12-08 23:53:04.222294204 +0000 UTC"
+  },
+  {
+   "mmsi": 563253800,
+   "name": "ORIENT POINT",
+   "lat": 46.20534,
+   "lon": -123.8111,
+   "sog_kn": 0.1,
+   "cog": 265.3,
+   "heading": 62,
+   "updated": "2026-12-08 23:53:09.775117248 +0000 UTC",
+   "type_code": 79,
+   "type": "Cargo ship",
+   "destination": "USKAM"
+  }
+ ]
 }

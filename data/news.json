@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T23:22:50Z",
+ "fetched_at": "2026-12-08T23:53:24Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -14,21 +14,21 @@
  ],
  "stories": [
   {
+   "title": "CITY OF MANZANITA: Join Manzanita Community for Annual Manzanita Holiday Tree Lighting Fri. Dec. 11",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/city-of-manzanita-join-manzanita-community-for-annual-manzanita-holiday-tree-lighting-fri-dec-11/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/Manzanita-Xmas-Tree-2026.jpg",
+   "date": "2026-12-08",
+   "summary": "This year, on Friday December 11th from 4:30 to 6pm, the Manzanita Tree Lighting Ceremony will be held inside the new City hall to help keep everyone warm and dry. Santa...",
+   "tier": "high"
+  },
+  {
    "title": "U.S. Coast Guard, other first responders join missing persons search, body recovered",
    "source": "Headlight Herald",
    "url": "https://www.tillamookheadlightherald.com/news/u-s-coast-guard-other-first-responders-join-missing-persons-search-body-recovered/article_7df89a58-119f-41b5-aef1-e1f6f16aa0d8.html",
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/9/69/96978d79-e706-468c-a1eb-f41316a1c5ef/6b160522c0d26.image.jpg?resize=300%2C225",
    "date": "2026-12-06",
    "summary": "The Tillamook County Sheriff's Office and rescue teams continued looking to for 49-year-old Misty Aalto and 50-year-old Cyrus Buchholz, over the Thanksgiving weekend.",
-   "tier": "high"
-  },
-  {
-   "title": "TILLAMOOK AIR MUSEUM HANGAR B RESTORATION UPDATE 12/4/26",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/tillamook-air-museum-hangar-b-restoration-update-12-4-26/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/TillamookAirMuseumRestorationUpdate12.4.jpg",
-   "date": "2026-12-05",
-   "summary": "Hey everyone! We wanted to share a little update on the progress of the much-needed repairs to historic Hangar B.We know many of you are excited to see progress and have...",
    "tier": "high"
   },
   {
@@ -63,30 +63,30 @@
    "tier": "useful"
   },
   {
-   "title": "CITY OF TILLAMOOK TREE LIGHTING & LIGHT PARADE SATURDAY DEC. 5",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/city-of-tillamook-tree-lighting-light-parade-saturday-dec-5/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/tillamook_holiday_tree_lighting_poster.jpg.webp",
-   "date": "2026-12-05",
-   "summary": "Join us in downtown Tillamook Saturday, December 5 from 3 to 6 pm at Tillamook City Hall at 210 Laurel for our annual Christmas Tree Lighting Ceremony and Chamber Light Parade!Bring...",
-   "tier": "useful"
-  },
-  {
-   "title": "Sheriff's Tip of the Week: Driving Drowsy",
-   "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/sheriffs-tip-of-the-week-driving-drowsy/article_15c204a0-1a96-5b00-b71f-02755c9970aa.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/8/a8/8a8a0072-bf8b-5dd6-a1f3-3cf1bfb2544a/6b13392e21349.image.png?resize=300%2C249",
-   "date": "2026-12-05",
-   "summary": "It is always important to stay alert while driving, especially during this time of year when weather conditions can rapidly become hazardous.",
-   "tier": "useful"
-  },
-  {
    "title": "Salmonberry Trail committee updated on segment agreements",
    "source": "Headlight Herald",
    "url": "https://www.tillamookheadlightherald.com/news/salmonberry-trail-committee-updated-on-segment-agreements/article_f6168351-e2cc-4284-9777-c52dd033cb63.html",
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/0/b1/0b1726ea-77bd-11eb-9389-5fd2c183d683/60382bf164bd5.image.jpg?resize=300%2C400",
    "date": "2026-12-08",
    "summary": "Salmonberry Trail Executive Council members met on November 30, for an update on trail progress and segment operating agreements and approved an agreement with the Salmonberry Trail Foundation to serve as the trail champion for the 3.2-mile catalyst loop in…",
+   "tier": "routine"
+  },
+  {
+   "title": "NEHALEM BAY HEALTH DISTRICT: New Nehalem Bay Health Center Recognized with Top Oregon Design Award",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/nehalem-bay-health-district-new-nehalem-bay-health-center-recognized-with-top-oregon-design-award/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/NBHealthCenterPharmacyBldgAward12.26.jpg",
+   "date": "2026-12-08",
+   "summary": "(Wheeler, Oregon) – The new Nehalem Bay Health Center & Pharmacy has been recognized for its exceptional interior design by the Oregon Chapter of the International Interior Design Association (IIDA). The...",
+   "tier": "routine"
+  },
+  {
+   "title": "FREE PASTA & BOWLING – Tillamook County Community Health Centers & Tillamook Family Counseling Center “Safer Homes” Event Friday, December 11th from 4:00–7:00 PM at Pastega Activity Center",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/free-pasta-bowling-tillamook-county-community-health-centers-tillamook-family-counseling-center-safer-homes-event-friday-december-11th-from-400-700-pm-at-pastega-activity-center/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/TFCCPastaBowlingEvent12.11-960x1200.jpg",
+   "date": "2026-12-08",
+   "summary": "Tillamook County Community Health Centers and Tillamook Family Counseling Center are hosting a free “Safer Homes” bowling and pasta dinner event on Friday, December 11th from 4-7pm at the Pastega Activity...",
    "tier": "routine"
   },
   {
@@ -117,13 +117,13 @@
    "tier": "routine"
   },
   {
-   "title": "In the Garden: Set houseplants up for success: right plant, right place",
+   "title": "Body found along coast ID'ed as missing Misty Rose Aalto",
    "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/community/in-the-garden-set-houseplants-up-for-success-right-plant-right-place/article_adb60f8e-5b12-540f-a5da-c1e62faf366a.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/4/70/47066b23-d8b1-5de5-917c-2eba402c92bf/6aff62365d2e3.image.png?resize=300%2C192",
-   "date": "2026-12-05",
-   "summary": "Gardeners hear it often: right plant, right place.",
-   "tier": "routine"
+   "url": "https://www.tillamookheadlightherald.com/news/body-found-along-coast-ided-as-missing-misty-rose-aalto/article_0ef89d5c-908e-5227-a476-b3a2383d8762.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/e/a7/ea71395d-1858-59bc-b39e-97da427b0632/6b177d78d5bfe.image.png?resize=300%2C224",
+   "date": "2026-12-07",
+   "summary": "On December 7, 2026, at about 9:54 a.m. Tillamook County Sheriff’s Office and Oregon State Police responded to a report of a deceased female that had washed up on north Sandlake Beach near Camp Meriweather in south Tillamook County.",
+   "tier": "crime"
   }
  ]
 }
