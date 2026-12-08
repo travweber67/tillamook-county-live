@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-08T18:51:54Z",
+ "fetched_at": "2026-12-08T19:21:54Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "2 incidents in the county scope; 39 active statewide."
+   "note": "3 incidents in the county scope; 36 active statewide."
   }
  ],
  "incidents": [
@@ -22,18 +22,31 @@
    "source": "ODOT TripCheck"
   },
   {
-   "title": "Vehicle Incident \u2014 Crash",
-   "desc": "A crash has occurred with minimal delay to traffic. Prepare to slow or move over for worker safety. No to Minimum Delay.",
+   "title": "Obstruction \u2014 Hazardous Debris",
+   "desc": "Hazardous debris is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
    "impact": "No to Minimum Delay",
-   "place": "ORE6, 17 miles East of Tillamook",
-   "route": "OR6",
-   "milepost": 17.02,
-   "lat": 45.53502,
-   "lon": -123.60756,
-   "start": "2026-12-08T10:08:59.4-08:00",
-   "updated": "2026-12-08T10:17:11-08:00",
+   "place": "US101, 1 mile North of Gearhart",
+   "route": "US101",
+   "milepost": 18.0,
+   "lat": 46.03564,
+   "lon": -123.9132,
+   "start": "2026-12-08T11:07:58.39-08:00",
+   "updated": "2026-12-08T11:08:11-08:00",
+   "source": "ODOT TripCheck"
+  },
+  {
+   "title": "Obstruction \u2014 Hazardous Debris",
+   "desc": "Hazardous debris is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
+   "impact": "No to Minimum Delay",
+   "place": "US101, 1 mile North of Gearhart",
+   "route": "US101",
+   "milepost": 18.0,
+   "lat": 46.03564,
+   "lon": -123.9132,
+   "start": "2026-12-08T11:07:58.39-08:00",
+   "updated": "2026-12-08T11:08:11-08:00",
    "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 39
+ "odot_active_statewide": 36
 }

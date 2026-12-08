@@ -1,6 +1,65 @@
 {
- "fetched_at": "2026-12-08T18:51:54Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-08T19:21:54Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 303679000,
+   "lat": 46.16935,
+   "lon": -123.91361,
+   "sog_kn": 0,
+   "cog": 345.6,
+   "heading": 511,
+   "updated": "2026-12-08 19:22:46.050765312 +0000 UTC"
+  },
+  {
+   "mmsi": 338376911,
+   "lat": 46.16613,
+   "lon": -123.91808,
+   "sog_kn": 0,
+   "cog": 284.9,
+   "heading": 511,
+   "updated": "2026-12-08 19:22:34.412775036 +0000 UTC"
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19049,
+   "lon": -123.82971,
+   "sog_kn": 0.1,
+   "cog": 11.9,
+   "heading": 167,
+   "updated": "2026-12-08 19:22:32.572217979 +0000 UTC"
+  },
+  {
+   "mmsi": 368326650,
+   "name": "JACK JACK",
+   "lat": 46.20342,
+   "lon": -123.94984,
+   "sog_kn": 0.3,
+   "cog": 327.1,
+   "heading": 511,
+   "updated": "2026-12-08 19:22:40.097056764 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.19217,
+   "lon": -123.83824,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-08 19:22:59.878829451 +0000 UTC"
+  },
+  {
+   "mmsi": 367098090,
+   "name": "SAN PABLO",
+   "lat": 46.1672,
+   "lon": -123.91663,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-08 19:22:55.314094225 +0000 UTC"
+  }
+ ]
 }
