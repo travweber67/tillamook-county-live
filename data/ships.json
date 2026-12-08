@@ -1,6 +1,64 @@
 {
- "fetched_at": "2026-12-08T14:51:51Z",
- "status": "error",
- "note": "AISStream collection failed: The read operation timed out",
- "ships": []
+ "fetched_at": "2026-12-08T15:21:51Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 367161930,
+   "lat": 46.16888,
+   "lon": -123.91384,
+   "sog_kn": 0.7,
+   "cog": 79.9,
+   "heading": 511,
+   "updated": "2026-12-08 15:22:39.915640159 +0000 UTC"
+  },
+  {
+   "mmsi": 368288370,
+   "lat": 46.30601,
+   "lon": -124.04476,
+   "sog_kn": 0.2,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-08 15:22:05.862761574 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16559,
+   "lon": -123.92196,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-08 15:22:29.972229415 +0000 UTC"
+  },
+  {
+   "mmsi": 205426000,
+   "name": "GOLDEN FRIEND",
+   "lat": 46.21004,
+   "lon": -123.80053,
+   "sog_kn": 0.3,
+   "cog": 40,
+   "heading": 126,
+   "updated": "2026-12-08 15:22:08.492116015 +0000 UTC"
+  },
+  {
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.18801,
+   "lon": -123.85813,
+   "sog_kn": 0,
+   "cog": 188.8,
+   "heading": 511,
+   "updated": "2026-12-08 15:22:20.282558047 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16847,
+   "lon": -123.91406,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-08 15:22:27.346774435 +0000 UTC"
+  }
+ ]
 }
