@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T23:52:34Z",
+ "fetched_at": "2026-12-08T00:22:49Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -9,7 +9,7 @@
   {
    "name": "Second-chance pictures (agent pass)",
    "status": "ok",
-   "note": "3 stories from data/news-extra.json merged: real local stories that had no source photo, given a sourced openly-licensed photo or a generated generic subject image by the agent pass (Travis, 2026-11-21). Each carries img_origin / img_credit in its record."
+   "note": "2 stories from data/news-extra.json merged: real local stories that had no source photo, given a sourced openly-licensed photo or a generated generic subject image by the agent pass (Travis, 2026-11-21). Each carries img_origin / img_credit in its record."
   }
  ],
  "stories": [
@@ -42,17 +42,6 @@
    "summary": "New temporary signs from Tillamook County Parks have gone up on the Barview Jetty road, on the way to the Coast Guard tower parking lot. The signs read: “Caution — King Tide Warning, Sudden High Waves, Drowning Hazard, Keep off the Jetty.” Access to the jetty is prohibited except for Emergency Services, Commercial Fishermen, the U.S. Coast Guard, and Tillamook County Parks. King tides bring the highest water of the year to Tillamook Bay, and waves can break over the jetty without warning. Watch the surf from high ground, and stay off the jetty.",
    "img_origin": "licensed",
    "img_credit": "Photo of the Tillamook Bay jetties at Barview by M.O. Stevens via Wikimedia Commons, CC BY-SA 3.0 (licensed photo, Tillamook County Live original, 2026-12-01).",
-   "tier": "high"
-  },
-  {
-   "title": "Green Coast Market Adding a Second Store in Nehalem",
-   "source": "Tillamook County Live",
-   "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid021Q3fPDLvoHePTjnN4RxkqdoMwxVfmoi9wapZpNZVpyDGH4UtttnCH6RchpuSffo4l&id=61567082338492",
-   "img": "img/news/nehalem-downtown.jpg",
-   "date": "2026-11-27",
-   "summary": "Green Coast Market, the local-food store in downtown Rockaway Beach, is working on a second location in Nehalem, right across from Wanda's Cafe. Owners Julie and Jason shared the news in a Thanksgiving post, saying they are aiming to open the new store in the first half of 2027. The market stocks food and goods from more than 130 local farmers, fishers, foragers and producers, and runs as a year-round farmers market. The original Rockaway Beach store, at 117 S. Miller Street, will remain open.",
-   "img_origin": "licensed",
-   "img_credit": "Photo of downtown Nehalem looking east along Highway 101, by Ian Poellet (Werewombat) via Wikimedia Commons, CC BY-SA (licensed photo, Tillamook County Live original, 2026-11-27).",
    "tier": "high"
   },
   {
@@ -96,7 +85,7 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/tillamook-county-sheriffs-office-male-body-recovered-on-beach-1-5-miles-from-missing-persons-search-dec-5/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/TCSORoadsEndBeach12.5.jpg",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "summary": "On December 5, 2026, at approximately 1:22 p.m., Oregon State Police (OSP) was notified of an unidentified deceased male body located on a beach near God’s Thumb in Lincoln City, Oregon....",
    "tier": "routine"
   },
@@ -105,7 +94,7 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/happy-second-sunday-of-advent-december-6-2026/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/secondSunAdvent.jpg",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "summary": "Today, December 6, 2026, we light the second candle of Advent, the candle of Peace.True peace isn’t about having a perfect life or being free from every worry. Sometimes, it is...",
    "tier": "routine"
   },
