@@ -1,57 +1,66 @@
 {
- "fetched_at": "2026-12-09T08:52:04Z",
+ "fetched_at": "2026-12-09T09:22:05Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367161930,
-   "lat": 46.16891,
-   "lon": -123.91375,
-   "sog_kn": 0.4,
-   "cog": 126,
-   "heading": 511,
-   "updated": "2026-12-09 08:52:58.194601859 +0000 UTC"
-  },
-  {
-   "mmsi": 338926458,
-   "name": "CG JOHN WITHERSPOON",
-   "lat": 45.81566,
-   "lon": -124.52993,
-   "sog_kn": 13.1,
-   "cog": 18.7,
-   "heading": 20,
-   "updated": "2026-12-09 08:53:04.375333291 +0000 UTC"
-  },
-  {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.1684,
-   "lon": -123.91839,
+   "mmsi": 367098090,
+   "lat": 46.1672,
+   "lon": -123.91665,
    "sog_kn": 0,
-   "cog": 337.6,
-   "heading": 350,
-   "updated": "2026-12-09 08:52:58.194994641 +0000 UTC",
-   "type_code": 50,
-   "type": "Pilot vessel"
-  },
-  {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.1687,
-   "lon": -123.91401,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-09 08:52:44.457542597 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19995,
-   "lon": -123.76043,
-   "sog_kn": 0,
-   "cog": 181.3,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-09 08:52:50.616156245 +0000 UTC"
+   "updated": "2026-12-09 09:22:55.373236632 +0000 UTC"
+  },
+  {
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16853,
+   "lon": -123.91402,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-09 09:23:07.089804805 +0000 UTC"
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19049,
+   "lon": -123.82971,
+   "sog_kn": 0.1,
+   "cog": 154.3,
+   "heading": 167,
+   "updated": "2026-12-09 09:22:48.542258925 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16721,
+   "lon": -123.91709,
+   "sog_kn": 0,
+   "cog": 3.2,
+   "heading": 511,
+   "updated": "2026-12-09 09:23:09.013274696 +0000 UTC"
+  },
+  {
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.19148,
+   "lon": -123.92472,
+   "sog_kn": 0,
+   "cog": 18.3,
+   "heading": 292,
+   "updated": "2026-12-09 09:23:09.901319134 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.17016,
+   "lon": -123.9145,
+   "sog_kn": 0,
+   "cog": 253,
+   "heading": 511,
+   "updated": "2026-12-09 09:23:03.570504231 +0000 UTC"
   }
  ]
 }
