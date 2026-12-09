@@ -1,46 +1,88 @@
 {
- "fetched_at": "2026-12-09T14:52:09Z",
+ "fetched_at": "2026-12-09T15:22:10Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19048,
-   "lon": -123.82971,
-   "type_code": 57,
-   "type": "Vessel",
-   "updated": "2026-12-09 14:52:59.396288893 +0000 UTC"
-  },
-  {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16722,
-   "lon": -123.91708,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-09 14:53:19.755640909 +0000 UTC"
-  },
-  {
-   "mmsi": 367740820,
-   "name": "RELIEF",
-   "lat": 46.18997,
-   "lon": -123.85415,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "destination": "ASTORIA NARBOR OPS",
-   "updated": "2026-12-09 14:52:58.142358032 +0000 UTC"
-  },
-  {
-   "mmsi": 368343780,
-   "name": "WESTERN SURF",
-   "lat": 46.16813,
-   "lon": -123.9191,
+   "mmsi": 367603130,
+   "lat": 46.16724,
+   "lon": -123.9163,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 81,
-   "updated": "2026-12-09 14:53:09.456679476 +0000 UTC"
+   "heading": 511,
+   "updated": "2026-12-09 15:22:39.274207857 +0000 UTC"
+  },
+  {
+   "mmsi": 366979360,
+   "name": "ARTHUR FOSS",
+   "lat": 46.20061,
+   "lon": -123.7584,
+   "type_code": 31,
+   "type": "Towing",
+   "destination": "SEATTLE",
+   "updated": "2026-12-09 15:22:34.859405578 +0000 UTC"
+  },
+  {
+   "mmsi": 367605150,
+   "name": "ASTORIA",
+   "lat": 46.1684,
+   "lon": -123.9186,
+   "sog_kn": 0,
+   "cog": 354.6,
+   "heading": 350,
+   "updated": "2026-12-09 15:22:35.009752093 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16841,
+   "lon": -123.91838,
+   "sog_kn": 0,
+   "cog": 337.6,
+   "heading": 349,
+   "updated": "2026-12-09 15:22:44.134511805 +0000 UTC"
+  },
+  {
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.22992,
+   "lon": -123.73448,
+   "sog_kn": 7.8,
+   "cog": 72.4,
+   "heading": 67,
+   "updated": "2026-12-09 15:23:00.315119795 +0000 UTC"
+  },
+  {
+   "mmsi": 563108700,
+   "name": "IMOGEN",
+   "lat": 46.29183,
+   "lon": -124.85114,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "NZ TRG",
+   "updated": "2026-12-09 15:23:00.166782419 +0000 UTC",
+   "sog_kn": 10.3,
+   "cog": 207.2,
+   "heading": 210
+  },
+  {
+   "mmsi": 367384460,
+   "name": "MAVERICK",
+   "lat": 46.16707,
+   "lon": -123.91805,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-09 15:22:44.284207603 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.20047,
+   "lon": -123.76101,
+   "sog_kn": 0.2,
+   "cog": 309.4,
+   "heading": 328,
+   "updated": "2026-12-09 15:22:57.768889407 +0000 UTC"
   }
  ]
 }
