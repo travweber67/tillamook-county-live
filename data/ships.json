@@ -1,55 +1,55 @@
 {
- "fetched_at": "2026-12-09T11:52:06Z",
+ "fetched_at": "2026-12-09T12:22:07Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338570894,
-   "lat": 46.30361,
-   "lon": -124.04137,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-09 11:53:02.84534841 +0000 UTC"
+   "mmsi": 366999934,
+   "name": "47241",
+   "lat": 46.28139,
+   "lon": -124.04671,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-09 12:22:37.24579748 +0000 UTC"
   },
   {
-   "mmsi": 367176750,
-   "lat": 46.16716,
-   "lon": -123.91687,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-09 11:53:13.082645404 +0000 UTC"
+   "mmsi": 311001246,
+   "name": "AFRICAN BARI BIRD",
+   "lat": 46.2215,
+   "lon": -123.75504,
+   "sog_kn": 11.1,
+   "cog": 66,
+   "heading": 68,
+   "updated": "2026-12-09 12:22:50.698272983 +0000 UTC"
   },
   {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16838,
-   "lon": -123.91838,
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19048,
+   "lon": -123.8297,
    "sog_kn": 0,
-   "cog": 337.6,
-   "heading": 349,
-   "updated": "2026-12-09 11:52:45.624309582 +0000 UTC"
+   "cog": 31,
+   "heading": 166,
+   "updated": "2026-12-09 12:22:48.753746749 +0000 UTC"
   },
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16721,
-   "lon": -123.91711,
+   "mmsi": 369970121,
+   "name": "ELTON",
+   "lat": 46.19056,
+   "lon": -123.85695,
+   "type_code": 35,
+   "type": "Military",
+   "updated": "2026-12-09 12:22:50.181197871 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16861,
+   "lon": -123.91395,
    "sog_kn": 0.1,
-   "cog": 195.1,
+   "cog": 176.5,
    "heading": 511,
-   "updated": "2026-12-09 11:52:58.970374485 +0000 UTC"
-  },
-  {
-   "mmsi": 367161930,
-   "name": "PACIFIC CONQUEST",
-   "lat": 46.1689,
-   "lon": -123.91387,
-   "sog_kn": 0.2,
-   "cog": 242.8,
-   "heading": 511,
-   "updated": "2026-12-09 11:52:47.663184817 +0000 UTC"
+   "updated": "2026-12-09 12:22:38.577975054 +0000 UTC"
   }
  ]
 }
