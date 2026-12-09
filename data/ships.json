@@ -1,46 +1,55 @@
 {
- "fetched_at": "2026-12-09T10:22:05Z",
+ "fetched_at": "2026-12-09T10:52:05Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368449610,
-   "lat": 46.30386,
-   "lon": -124.04113,
+   "mmsi": 338570894,
+   "lat": 46.30359,
+   "lon": -124.04139,
    "sog_kn": 0,
-   "cog": 274.5,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-09 10:22:45.048171978 +0000 UTC"
+   "updated": "2026-12-09 10:53:01.781127009 +0000 UTC"
   },
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16725,
-   "lon": -123.9171,
-   "sog_kn": 0,
-   "cog": 352.2,
-   "heading": 511,
-   "updated": "2026-12-09 10:23:09.490986809 +0000 UTC"
-  },
-  {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16871,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16866,
    "lon": -123.91402,
-   "sog_kn": 0,
-   "cog": 31.6,
-   "heading": 98,
-   "updated": "2026-12-09 10:23:01.371599768 +0000 UTC"
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-09 10:53:01.719784462 +0000 UTC"
   },
   {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30464,
-   "lon": -124.04025,
+   "mmsi": 367343270,
+   "name": "QUEST",
+   "lat": 46.16729,
+   "lon": -123.91812,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 176.6,
+   "heading": 181,
+   "updated": "2026-12-09 10:53:16.374454279 +0000 UTC"
+  },
+  {
+   "mmsi": 367740820,
+   "name": "RELIEF",
+   "lat": 46.18994,
+   "lon": -123.85418,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "destination": "ASTORIA NARBOR OPS",
+   "updated": "2026-12-09 10:52:57.73116113 +0000 UTC"
+  },
+  {
+   "mmsi": 367098090,
+   "name": "SAN PABLO",
+   "lat": 46.16721,
+   "lon": -123.91662,
+   "sog_kn": 0,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-09 10:23:06.19514266 +0000 UTC"
+   "updated": "2026-12-09 10:52:57.279397142 +0000 UTC"
   }
  ]
 }
