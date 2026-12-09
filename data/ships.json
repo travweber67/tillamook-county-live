@@ -1,66 +1,57 @@
 {
- "fetched_at": "2026-12-09T08:22:04Z",
+ "fetched_at": "2026-12-09T08:52:04Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367498220,
-   "lat": 46.16722,
-   "lon": -123.91629,
-   "sog_kn": 0,
-   "cog": 59.8,
+   "mmsi": 367161930,
+   "lat": 46.16891,
+   "lon": -123.91375,
+   "sog_kn": 0.4,
+   "cog": 126,
    "heading": 511,
-   "updated": "2026-12-09 08:22:27.532485816 +0000 UTC"
+   "updated": "2026-12-09 08:52:58.194601859 +0000 UTC"
   },
   {
-   "mmsi": 367605150,
-   "name": "ASTORIA",
-   "lat": 46.16839,
-   "lon": -123.91859,
-   "sog_kn": 0,
-   "cog": 354.6,
-   "heading": 349,
-   "updated": "2026-12-09 08:22:29.938181958 +0000 UTC"
+   "mmsi": 338926458,
+   "name": "CG JOHN WITHERSPOON",
+   "lat": 45.81566,
+   "lon": -124.52993,
+   "sog_kn": 13.1,
+   "cog": 18.7,
+   "heading": 20,
+   "updated": "2026-12-09 08:53:04.375333291 +0000 UTC"
   },
   {
-   "mmsi": 369493291,
-   "name": "CG47217",
-   "lat": 46.28136,
-   "lon": -124.04696,
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.1684,
+   "lon": -123.91839,
    "sog_kn": 0,
-   "cog": 97.4,
+   "cog": 337.6,
+   "heading": 350,
+   "updated": "2026-12-09 08:52:58.194994641 +0000 UTC",
+   "type_code": 50,
+   "type": "Pilot vessel"
+  },
+  {
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.1687,
+   "lon": -123.91401,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-09 08:52:44.457542597 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19995,
+   "lon": -123.76043,
+   "sog_kn": 0,
+   "cog": 181.3,
    "heading": 511,
-   "updated": "2026-12-09 08:22:28.081633301 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25702,
-   "lon": -123.98294,
-   "sog_kn": 1.1,
-   "cog": 298.4,
-   "heading": 301,
-   "updated": "2026-12-09 08:22:43.237854944 +0000 UTC"
-  },
-  {
-   "mmsi": 563253800,
-   "name": "ORIENT POINT",
-   "lat": 46.2067,
-   "lon": -123.80565,
-   "type_code": 79,
-   "type": "Cargo ship",
-   "destination": "USKAM",
-   "updated": "2026-12-09 08:22:37.794431415 +0000 UTC"
-  },
-  {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 46.18854,
-   "lon": -123.86245,
-   "sog_kn": 0,
-   "cog": 191.2,
-   "heading": 309,
-   "updated": "2026-12-09 08:22:46.176300813 +0000 UTC"
+   "updated": "2026-12-09 08:52:50.616156245 +0000 UTC"
   }
  ]
 }
