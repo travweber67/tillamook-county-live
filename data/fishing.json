@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T13:22:08Z",
+ "fetched_at": "2026-12-09T13:52:08Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions",
  "places": [
   {
@@ -9,10 +9,10 @@
    "status": "ok",
    "wind_now": {
     "mph": 25,
-    "gust_mph": 29,
-    "dir_deg": 210,
+    "gust_mph": 31,
+    "dir_deg": 220,
     "src": "buoy",
-    "t": 1796821200000
+    "t": 1796823000000
    },
    "wind_series": [
     {
@@ -167,105 +167,105 @@
     },
     {
      "t": 1796911200000,
-     "mph": 26,
-     "gust_mph": 52,
-     "dir_deg": 196
+     "mph": 24,
+     "gust_mph": 42,
+     "dir_deg": 187
     },
     {
      "t": 1796914800000,
-     "mph": 30,
-     "gust_mph": 56,
-     "dir_deg": 198
+     "mph": 27,
+     "gust_mph": 46,
+     "dir_deg": 188
     },
     {
      "t": 1796918400000,
-     "mph": 32,
-     "gust_mph": 60,
-     "dir_deg": 193
+     "mph": 31,
+     "gust_mph": 49,
+     "dir_deg": 191
     },
     {
      "t": 1796922000000,
-     "mph": 20,
-     "gust_mph": 31,
-     "dir_deg": 293
+     "mph": 16,
+     "gust_mph": 49,
+     "dir_deg": 303
     },
     {
      "t": 1796925600000,
-     "mph": 15,
-     "gust_mph": 25,
-     "dir_deg": 288
+     "mph": 20,
+     "gust_mph": 30,
+     "dir_deg": 279
     },
     {
      "t": 1796929200000,
      "mph": 14,
-     "gust_mph": 21,
+     "gust_mph": 23,
      "dir_deg": 255
     },
     {
      "t": 1796932800000,
-     "mph": 22,
-     "gust_mph": 32,
-     "dir_deg": 260
+     "mph": 14,
+     "gust_mph": 19,
+     "dir_deg": 264
     },
     {
      "t": 1796936400000,
-     "mph": 21,
-     "gust_mph": 31,
-     "dir_deg": 260
+     "mph": 8,
+     "gust_mph": 21,
+     "dir_deg": 270
     },
     {
      "t": 1796940000000,
-     "mph": 23,
-     "gust_mph": 33,
-     "dir_deg": 269
+     "mph": 18,
+     "gust_mph": 25,
+     "dir_deg": 275
     },
     {
      "t": 1796943600000,
-     "mph": 22,
-     "gust_mph": 32,
+     "mph": 17,
+     "gust_mph": 26,
      "dir_deg": 253
     },
     {
      "t": 1796947200000,
-     "mph": 20,
-     "gust_mph": 32,
-     "dir_deg": 272
+     "mph": 18,
+     "gust_mph": 29,
+     "dir_deg": 275
     },
     {
      "t": 1796950800000,
      "mph": 19,
-     "gust_mph": 28,
+     "gust_mph": 26,
      "dir_deg": 271
     },
     {
      "t": 1796954400000,
-     "mph": 19,
-     "gust_mph": 27,
-     "dir_deg": 281
+     "mph": 21,
+     "gust_mph": 36,
+     "dir_deg": 277
     },
     {
      "t": 1796958000000,
-     "mph": 16,
-     "gust_mph": 24,
-     "dir_deg": 285
+     "mph": 17,
+     "gust_mph": 32,
+     "dir_deg": 283
     },
     {
      "t": 1796961600000,
-     "mph": 16,
-     "gust_mph": 25,
-     "dir_deg": 294
+     "mph": 15,
+     "gust_mph": 24,
+     "dir_deg": 300
     },
     {
      "t": 1796965200000,
      "mph": 13,
-     "gust_mph": 21,
+     "gust_mph": 23,
      "dir_deg": 268
     },
     {
      "t": 1796968800000,
-     "mph": 13,
+     "mph": 11,
      "gust_mph": 24,
-     "dir_deg": 267
+     "dir_deg": 269
     },
     {
      "t": 1796972400000,
@@ -276,19 +276,19 @@
     {
      "t": 1796976000000,
      "mph": 12,
-     "gust_mph": 23,
+     "gust_mph": 21,
      "dir_deg": 274
     },
     {
      "t": 1796979600000,
      "mph": 14,
-     "gust_mph": 22,
+     "gust_mph": 20,
      "dir_deg": 277
     },
     {
      "t": 1796983200000,
      "mph": 16,
-     "gust_mph": 24,
+     "gust_mph": 22,
      "dir_deg": 285
     },
     {
@@ -300,7 +300,7 @@
     {
      "t": 1796990400000,
      "mph": 14,
-     "gust_mph": 25,
+     "gust_mph": 22,
      "dir_deg": 293
     },
     {
@@ -1463,18 +1463,18 @@
     }
    ],
    "wave_now": {
-    "ft": 16.1,
-    "dir_deg": 283,
+    "ft": 14.4,
+    "dir_deg": 289,
     "period_s": 16.0,
     "src": "buoy",
-    "t": 1796820600000
+    "t": 1796822400000
    },
    "wave_series": [],
    "tides": [
     {
      "label": "Garibaldi",
      "state": "falling",
-     "cur_ft": 4.6,
+     "cur_ft": 4.3,
      "next": {
       "type": "L",
       "v": 4.229,
@@ -1484,7 +1484,7 @@
     {
      "label": "Netarts",
      "state": "falling",
-     "cur_ft": 3.6,
+     "cur_ft": 3.4,
      "next": {
       "type": "L",
       "v": 3.222,
@@ -1494,7 +1494,7 @@
     {
      "label": "Nehalem",
      "state": "falling",
-     "cur_ft": 3.5,
+     "cur_ft": 3.2,
      "next": {
       "type": "L",
       "v": 2.843,
