@@ -1,55 +1,26 @@
 {
- "fetched_at": "2026-12-09T04:52:01Z",
+ "fetched_at": "2026-12-09T05:22:02Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 303679000,
-   "lat": 46.16934,
-   "lon": -123.91363,
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16857,
+   "lon": -123.914,
    "sog_kn": 0,
-   "cog": 341.7,
+   "cog": 352.8,
    "heading": 511,
-   "updated": "2026-12-09 04:52:43.990012584 +0000 UTC"
+   "updated": "2026-12-09 05:22:46.822662395 +0000 UTC"
   },
   {
-   "mmsi": 338570894,
-   "lat": 46.3036,
-   "lon": -124.04139,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-09 04:53:02.832469877 +0000 UTC"
-  },
-  {
-   "mmsi": 303284000,
-   "name": "DISCOVERY",
-   "lat": 46.19739,
-   "lon": -123.76312,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-09 04:52:39.700443747 +0000 UTC"
-  },
-  {
-   "mmsi": 368410780,
-   "name": "GAMBLER",
-   "lat": 46.19148,
-   "lon": -123.92472,
-   "sog_kn": 0,
-   "cog": 174.3,
-   "heading": 291,
-   "updated": "2026-12-09 04:52:49.669805257 +0000 UTC"
-  },
-  {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "WARRENTON,OREGON",
-   "updated": "2026-12-09 04:52:50.279910591 +0000 UTC"
+   "mmsi": 367023320,
+   "name": "SWIFT",
+   "lat": 46.19034,
+   "lon": -123.82951,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-12-09 05:22:50.59826416 +0000 UTC"
   }
  ]
 }
