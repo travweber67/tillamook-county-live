@@ -1,49 +1,48 @@
 {
- "fetched_at": "2026-12-09T15:52:10Z",
+ "fetched_at": "2026-12-09T16:22:10Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.1686,
-   "lon": -123.91394,
+   "mmsi": 367617080,
+   "lat": 46.1695,
+   "lon": -123.91352,
    "sog_kn": 0,
-   "cog": 174.6,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-09 15:53:18.014432468 +0000 UTC"
+   "updated": "2026-12-09 16:23:24.179647937 +0000 UTC"
   },
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16719,
-   "lon": -123.91707,
-   "sog_kn": 0,
-   "cog": 175.5,
-   "heading": 511,
-   "updated": "2026-12-09 15:53:09.111754947 +0000 UTC"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30461,
-   "lon": -124.04025,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-09 15:53:04.779008486 +0000 UTC"
+   "mmsi": 369970121,
+   "name": "ELTON",
+   "lat": 46.1956,
+   "lon": -123.86141,
+   "type_code": 35,
+   "type": "Military",
+   "updated": "2026-12-09 16:23:39.102308886 +0000 UTC",
+   "sog_kn": 12.2,
+   "cog": 280,
+   "heading": 277
   },
   {
    "mmsi": 563253800,
    "name": "ORIENT POINT",
-   "lat": 46.20688,
-   "lon": -123.80975,
-   "sog_kn": 0.2,
-   "cog": 91.3,
-   "heading": 148,
-   "updated": "2026-12-09 15:53:02.511955431 +0000 UTC",
+   "lat": 46.20859,
+   "lon": -123.80687,
    "type_code": 79,
    "type": "Cargo ship",
-   "destination": "USKAM"
+   "destination": "USKAM",
+   "updated": "2026-12-09 16:23:32.113560263 +0000 UTC"
+  },
+  {
+   "mmsi": 367343270,
+   "name": "QUEST",
+   "lat": 46.16729,
+   "lon": -123.91813,
+   "sog_kn": 0,
+   "cog": 303.9,
+   "heading": 180,
+   "updated": "2026-12-09 16:23:21.186019849 +0000 UTC"
   }
  ]
 }
