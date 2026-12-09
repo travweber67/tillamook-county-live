@@ -1,17 +1,17 @@
 {
- "fetched_at": "2026-12-09T07:22:03Z",
+ "fetched_at": "2026-12-09T07:52:03Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
  "aircraft": [
   {
-   "hex": "a3338c",
-   "callsign": "SKW3855",
-   "type": "E75L",
-   "alt_ft": 21500,
-   "gs_kn": 391.1,
-   "track": 181.17,
-   "lat": 45.182392,
-   "lon": -123.274439
+   "hex": "a0bcb2",
+   "callsign": "AAL944",
+   "type": "A321",
+   "alt_ft": 2525,
+   "gs_kn": 198.3,
+   "track": 140.93,
+   "lat": 45.684178,
+   "lon": -122.83326
   }
  ]
 }

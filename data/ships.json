@@ -1,86 +1,63 @@
 {
- "fetched_at": "2026-12-09T07:22:03Z",
+ "fetched_at": "2026-12-09T07:52:03Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
+   "mmsi": 303679000,
+   "lat": 46.16936,
+   "lon": -123.91361,
+   "sog_kn": 0,
+   "cog": 343.3,
+   "heading": 511,
+   "updated": "2026-12-09 07:52:43.460513021 +0000 UTC"
+  },
+  {
    "mmsi": 338376911,
-   "name": "AMERICAN GIRL",
    "lat": 46.16614,
-   "lon": -123.91809,
+   "lon": -123.91807,
    "sog_kn": 0,
-   "cog": 329.4,
+   "cog": 314.9,
    "heading": 511,
-   "updated": "2026-12-09 07:22:36.912610477 +0000 UTC"
+   "updated": "2026-12-09 07:52:33.931929902 +0000 UTC"
   },
   {
-   "mmsi": 369493007,
-   "name": "CG47207",
-   "lat": 46.28123,
-   "lon": -124.04636,
-   "sog_kn": 0.1,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-09 07:22:49.844151726 +0000 UTC"
-  },
-  {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.1672,
-   "lon": -123.91709,
+   "mmsi": 367498220,
+   "lat": 46.16725,
+   "lon": -123.91626,
    "sog_kn": 0,
-   "cog": 169.8,
+   "cog": 59.8,
    "heading": 511,
-   "updated": "2026-12-09 07:22:51.271295699 +0000 UTC"
+   "updated": "2026-12-09 07:52:26.980033272 +0000 UTC"
   },
   {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30462,
-   "lon": -124.04022,
+   "mmsi": 311001246,
+   "name": "AFRICAN BARI BIRD",
+   "lat": 46.21067,
+   "lon": -124.88381,
+   "sog_kn": 12,
+   "cog": 90.3,
+   "heading": 95,
+   "updated": "2026-12-09 07:52:51.931073967 +0000 UTC"
+  },
+  {
+   "mmsi": 367605150,
+   "name": "ASTORIA",
+   "lat": 46.16842,
+   "lon": -123.91865,
    "sog_kn": 0,
-   "cog": 173.8,
-   "heading": 511,
-   "updated": "2026-12-09 07:22:36.292190971 +0000 UTC"
+   "cog": 354.6,
+   "heading": 350,
+   "updated": "2026-12-09 07:52:32.576315447 +0000 UTC"
   },
   {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19993,
-   "lon": -123.76045,
-   "sog_kn": 0,
-   "cog": 177.9,
-   "heading": 511,
-   "updated": "2026-12-09 07:22:50.616600965 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25732,
-   "lon": -123.98284,
-   "sog_kn": 0.2,
-   "cog": 142.8,
-   "heading": 240,
-   "updated": "2026-12-09 07:22:42.64261887 +0000 UTC"
-  },
-  {
-   "mmsi": 367023320,
-   "name": "SWIFT",
-   "lat": 46.19032,
-   "lon": -123.82951,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-09 07:22:50.958439593 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16847,
-   "lon": -123.91412,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-09 07:22:47.614698266 +0000 UTC"
+   "mmsi": 367384460,
+   "name": "MAVERICK",
+   "lat": 46.16708,
+   "lon": -123.91804,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-09 07:52:44.42510076 +0000 UTC"
   }
  ]
 }
