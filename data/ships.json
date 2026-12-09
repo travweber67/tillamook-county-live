@@ -1,37 +1,78 @@
 {
- "fetched_at": "2026-12-09T19:52:13Z",
+ "fetched_at": "2026-12-09T20:22:14Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999934,
-   "name": "47241",
-   "lat": 46.30954,
-   "lon": -124.09359,
-   "sog_kn": 20.5,
-   "cog": 194.9,
+   "mmsi": 367098090,
+   "lat": 46.16719,
+   "lon": -123.91663,
+   "sog_kn": 0,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-09 19:52:53.485345694 +0000 UTC"
+   "updated": "2026-12-09 20:22:55.197580559 +0000 UTC"
   },
   {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30462,
-   "lon": -124.04028,
+   "mmsi": 366999934,
+   "lat": 46.25297,
+   "lon": -124.05364,
+   "sog_kn": 1.3,
+   "cog": 92.9,
+   "heading": 511,
+   "updated": "2026-12-09 20:23:01.244785214 +0000 UTC",
+   "name": "47241",
+   "type_code": 51,
+   "type": "Search & rescue"
+  },
+  {
+   "mmsi": 366999922,
+   "name": "CG47284",
+   "lat": 46.25421,
+   "lon": -124.05225,
+   "sog_kn": 1.3,
+   "cog": 136.4,
+   "heading": 511,
+   "updated": "2026-12-09 20:23:12.341247795 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16836,
+   "lon": -123.91836,
+   "sog_kn": 0,
+   "cog": 337.6,
+   "heading": 350,
+   "updated": "2026-12-09 20:23:07.238987305 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16718,
+   "lon": -123.91713,
    "sog_kn": 0,
    "cog": 0,
    "heading": 511,
-   "updated": "2026-12-09 19:52:46.745390415 +0000 UTC"
+   "updated": "2026-12-09 20:22:49.730268053 +0000 UTC"
   },
   {
    "mmsi": 563253800,
    "name": "ORIENT POINT",
-   "lat": 46.20706,
-   "lon": -123.80445,
-   "sog_kn": 0.1,
-   "cog": 86.3,
-   "heading": 246,
-   "updated": "2026-12-09 19:53:02.087971801 +0000 UTC"
+   "lat": 46.20688,
+   "lon": -123.80436,
+   "type_code": 79,
+   "type": "Cargo ship",
+   "destination": "USKAM",
+   "updated": "2026-12-09 20:22:52.812905002 +0000 UTC"
+  },
+  {
+   "mmsi": 367740820,
+   "name": "RELIEF",
+   "lat": 46.18992,
+   "lon": -123.85416,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "destination": "ASTORIA NARBOR OPS",
+   "updated": "2026-12-09 20:22:58.491356982 +0000 UTC"
   }
  ]
 }
