@@ -1,37 +1,46 @@
 {
- "fetched_at": "2026-12-09T05:52:02Z",
+ "fetched_at": "2026-12-09T06:22:02Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.00627,
-   "lon": -124.24198,
-   "sog_kn": 7.4,
-   "cog": 14.5,
-   "heading": 511,
-   "updated": "2026-12-09 05:52:52.803930485 +0000 UTC"
-  },
-  {
-   "mmsi": 538005036,
-   "name": "PALANCA THUNDER",
-   "lat": 46.0814,
-   "lon": -125.24001,
-   "type_code": 89,
-   "type": "Tanker",
-   "destination": "FOR ORDERS",
-   "updated": "2026-12-09 05:52:44.418876615 +0000 UTC"
-  },
-  {
    "mmsi": 367098090,
-   "name": "SAN PABLO",
-   "lat": 46.16721,
-   "lon": -123.91662,
+   "lat": 46.1672,
+   "lon": -123.91665,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-09 05:52:55.395750385 +0000 UTC"
+   "updated": "2026-12-09 06:22:55.82632451 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16864,
+   "lon": -123.91398,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-09 06:22:50.442758368 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16721,
+   "lon": -123.91708,
+   "sog_kn": 0,
+   "cog": 169.6,
+   "heading": 511,
+   "updated": "2026-12-09 06:23:08.927628686 +0000 UTC"
+  },
+  {
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 46.18852,
+   "lon": -123.86245,
+   "sog_kn": 0,
+   "cog": 267.6,
+   "heading": 310,
+   "updated": "2026-12-09 06:22:47.268585341 +0000 UTC"
   }
  ]
 }
