@@ -1,44 +1,36 @@
 {
- "fetched_at": "2026-12-09T18:22:13Z",
+ "fetched_at": "2026-12-09T18:52:13Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
+   "mmsi": 367516350,
+   "lat": 46.19027,
+   "lon": -123.85677,
+   "sog_kn": 0.1,
+   "cog": 318.7,
+   "heading": 511,
+   "updated": "2026-12-09 18:58:55.984456117 +0000 UTC"
+  },
+  {
    "mmsi": 338570894,
+   "name": "BARBARA N",
    "lat": 46.3036,
-   "lon": -124.04138,
+   "lon": -124.0414,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-09 18:29:04.259427076 +0000 UTC"
+   "updated": "2026-12-09 18:59:03.006733104 +0000 UTC"
   },
   {
-   "mmsi": 366999892,
-   "lat": 46.28106,
-   "lon": -124.04637,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-09 18:29:04.177047527 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16863,
-   "lon": -123.91396,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-09 18:29:08.405385836 +0000 UTC"
-  },
-  {
-   "mmsi": 367740820,
-   "name": "RELIEF",
-   "lat": 46.18998,
-   "lon": -123.85419,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "destination": "ASTORIA NARBOR OPS",
-   "updated": "2026-12-09 18:28:58.441651139 +0000 UTC"
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.2003,
+   "lon": -123.76132,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "XX XXX>US^0ZFE",
+   "updated": "2026-12-09 18:59:06.012267992 +0000 UTC"
   }
  ]
 }
