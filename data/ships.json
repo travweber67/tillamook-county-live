@@ -1,43 +1,55 @@
 {
- "fetched_at": "2026-12-09T13:52:08Z",
+ "fetched_at": "2026-12-09T14:22:09Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
-  {
-   "mmsi": 366999892,
-   "lat": 46.28105,
-   "lon": -124.04635,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-09 13:52:57.443765252 +0000 UTC"
-  },
   {
    "mmsi": 367098090,
    "lat": 46.16721,
-   "lon": -123.91664,
+   "lon": -123.91662,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-09 13:52:56.294211829 +0000 UTC"
+   "updated": "2026-12-09 14:22:55.232815825 +0000 UTC"
   },
   {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30461,
-   "lon": -124.04027,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-09 13:52:55.711103349 +0000 UTC"
+   "mmsi": 367008550,
+   "name": "COLUMBIA",
+   "lat": 46.20452,
+   "lon": -123.76289,
+   "sog_kn": 0.2,
+   "cog": 341.9,
+   "heading": 511,
+   "updated": "2026-12-09 14:22:55.055172075 +0000 UTC"
   },
   {
-   "mmsi": 367740820,
-   "name": "RELIEF",
-   "lat": 46.18998,
-   "lon": -123.85419,
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.16813,
+   "lon": -123.91421,
+   "sog_kn": 0,
+   "cog": 204.5,
+   "heading": 511,
+   "updated": "2026-12-09 14:23:08.307064112 +0000 UTC"
+  },
+  {
+   "mmsi": 563253800,
+   "name": "ORIENT POINT",
+   "lat": 46.20516,
+   "lon": -123.81167,
+   "sog_kn": 0.2,
+   "cog": 114.5,
+   "heading": 81,
+   "updated": "2026-12-09 14:23:02.22431281 +0000 UTC"
+  },
+  {
+   "mmsi": 367023320,
+   "name": "SWIFT",
+   "lat": 46.19033,
+   "lon": -123.82952,
    "type_code": 50,
    "type": "Pilot vessel",
-   "destination": "ASTORIA NARBOR OPS",
-   "updated": "2026-12-09 13:52:58.307335122 +0000 UTC"
+   "updated": "2026-12-09 14:22:51.010297471 +0000 UTC"
   }
  ]
 }
