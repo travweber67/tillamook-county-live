@@ -1,46 +1,55 @@
 {
- "fetched_at": "2026-12-09T06:22:02Z",
+ "fetched_at": "2026-12-09T06:52:03Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367098090,
-   "lat": 46.1672,
-   "lon": -123.91665,
+   "mmsi": 303679000,
+   "lat": 46.16936,
+   "lon": -123.91361,
+   "sog_kn": 0,
+   "cog": 13.4,
+   "heading": 511,
+   "updated": "2026-12-09 06:52:43.623627844 +0000 UTC"
+  },
+  {
+   "mmsi": 338570894,
+   "name": "BARBARA N",
+   "lat": 46.30359,
+   "lon": -124.0414,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-09 06:22:55.82632451 +0000 UTC"
+   "updated": "2026-12-09 06:53:01.891582446 +0000 UTC"
   },
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16864,
-   "lon": -123.91398,
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.1687,
+   "lon": -123.91402,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 272.2,
+   "heading": 98,
+   "updated": "2026-12-09 06:53:01.323584985 +0000 UTC"
+  },
+  {
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.16813,
+   "lon": -123.91423,
+   "sog_kn": 0,
+   "cog": 168.1,
    "heading": 511,
-   "updated": "2026-12-09 06:22:50.442758368 +0000 UTC"
+   "updated": "2026-12-09 06:52:43.948561708 +0000 UTC"
   },
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16721,
-   "lon": -123.91708,
-   "sog_kn": 0,
-   "cog": 169.6,
-   "heading": 511,
-   "updated": "2026-12-09 06:23:08.927628686 +0000 UTC"
-  },
-  {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 46.18852,
-   "lon": -123.86245,
-   "sog_kn": 0,
-   "cog": 267.6,
-   "heading": 310,
-   "updated": "2026-12-09 06:22:47.268585341 +0000 UTC"
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16848,
+   "lon": -123.91406,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-09 06:52:59.304323319 +0000 UTC"
   }
  ]
 }
