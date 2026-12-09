@@ -1,26 +1,27 @@
 {
- "fetched_at": "2026-12-09T18:52:13Z",
+ "fetched_at": "2026-12-09T19:22:13Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367516350,
-   "lat": 46.19027,
-   "lon": -123.85677,
-   "sog_kn": 0.1,
-   "cog": 318.7,
+   "mmsi": 366999934,
+   "name": "47241",
+   "lat": 46.32521,
+   "lon": -124.08881,
+   "sog_kn": 14.5,
+   "cog": 141.7,
    "heading": 511,
-   "updated": "2026-12-09 18:58:55.984456117 +0000 UTC"
+   "updated": "2026-12-09 19:22:45.950334744 +0000 UTC"
   },
   {
-   "mmsi": 338570894,
-   "name": "BARBARA N",
-   "lat": 46.3036,
-   "lon": -124.0414,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-09 18:59:03.006733104 +0000 UTC"
+   "mmsi": 563150400,
+   "name": "MH ADAGIO",
+   "lat": 46.24077,
+   "lon": -124.98675,
+   "sog_kn": 12.3,
+   "cog": 88.6,
+   "heading": 91,
+   "updated": "2026-12-09 19:22:44.420845594 +0000 UTC"
   },
   {
    "mmsi": 368486640,
@@ -30,7 +31,7 @@
    "type_code": 52,
    "type": "Tug",
    "destination": "XX XXX>US^0ZFE",
-   "updated": "2026-12-09 18:59:06.012267992 +0000 UTC"
+   "updated": "2026-12-09 19:22:57.629773978 +0000 UTC"
   }
  ]
 }
