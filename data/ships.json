@@ -1,26 +1,37 @@
 {
- "fetched_at": "2026-12-09T05:22:02Z",
+ "fetched_at": "2026-12-09T05:52:02Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16857,
-   "lon": -123.914,
-   "sog_kn": 0,
-   "cog": 352.8,
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.00627,
+   "lon": -124.24198,
+   "sog_kn": 7.4,
+   "cog": 14.5,
    "heading": 511,
-   "updated": "2026-12-09 05:22:46.822662395 +0000 UTC"
+   "updated": "2026-12-09 05:52:52.803930485 +0000 UTC"
   },
   {
-   "mmsi": 367023320,
-   "name": "SWIFT",
-   "lat": 46.19034,
-   "lon": -123.82951,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-09 05:22:50.59826416 +0000 UTC"
+   "mmsi": 538005036,
+   "name": "PALANCA THUNDER",
+   "lat": 46.0814,
+   "lon": -125.24001,
+   "type_code": 89,
+   "type": "Tanker",
+   "destination": "FOR ORDERS",
+   "updated": "2026-12-09 05:52:44.418876615 +0000 UTC"
+  },
+  {
+   "mmsi": 367098090,
+   "name": "SAN PABLO",
+   "lat": 46.16721,
+   "lon": -123.91662,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-09 05:52:55.395750385 +0000 UTC"
   }
  ]
 }
