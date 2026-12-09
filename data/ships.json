@@ -1,83 +1,44 @@
 {
- "fetched_at": "2026-12-09T17:52:12Z",
+ "fetched_at": "2026-12-09T18:22:13Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368449610,
-   "lat": 46.30384,
-   "lon": -124.04115,
+   "mmsi": 338570894,
+   "lat": 46.3036,
+   "lon": -124.04138,
    "sog_kn": 0,
-   "cog": 358,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-09 17:52:59.708211261 +0000 UTC"
+   "updated": "2026-12-09 18:29:04.259427076 +0000 UTC"
+  },
+  {
+   "mmsi": 366999892,
+   "lat": 46.28106,
+   "lon": -124.04637,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-09 18:29:04.177047527 +0000 UTC"
   },
   {
    "mmsi": 367327250,
    "name": "ENDEAVOR",
-   "lat": 46.16864,
-   "lon": -123.91397,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-09 17:52:43.192637101 +0000 UTC"
-  },
-  {
-   "mmsi": 366999010,
-   "name": "ISLAND VOYAGER",
-   "lat": 46.23168,
-   "lon": -123.72262,
-   "sog_kn": 5.8,
-   "cog": 227.3,
+   "lat": 46.16863,
+   "lon": -123.91396,
+   "sog_kn": 0,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-09 17:52:57.374785439 +0000 UTC"
-  },
-  {
-   "mmsi": 368326650,
-   "name": "JACK JACK",
-   "lat": 46.20349,
-   "lon": -123.95005,
-   "type_code": 52,
-   "type": "Tug",
-   "updated": "2026-12-09 17:52:52.85148983 +0000 UTC"
+   "updated": "2026-12-09 18:29:08.405385836 +0000 UTC"
   },
   {
    "mmsi": 367740820,
    "name": "RELIEF",
-   "lat": 46.18995,
-   "lon": -123.85416,
+   "lat": 46.18998,
+   "lon": -123.85419,
    "type_code": 50,
    "type": "Pilot vessel",
    "destination": "ASTORIA NARBOR OPS",
-   "updated": "2026-12-09 17:52:58.356220381 +0000 UTC"
-  },
-  {
-   "mmsi": 366608000,
-   "name": "SEAWARD EXPLORER",
-   "lat": 46.18808,
-   "lon": -123.85905,
-   "type_code": 0,
-   "type": "Vessel",
-   "destination": "ASTORIA,0R",
-   "updated": "2026-12-09 17:52:59.858726657 +0000 UTC"
-  },
-  {
-   "mmsi": 367023320,
-   "name": "SWIFT",
-   "lat": 46.1903,
-   "lon": -123.82953,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-09 17:52:50.728846588 +0000 UTC"
-  },
-  {
-   "mmsi": 366970430,
-   "name": "TRIUMPH II",
-   "lat": 46.19023,
-   "lon": -123.85453,
-   "sog_kn": 5.2,
-   "cog": 327.4,
-   "heading": 511,
-   "updated": "2026-12-09 17:53:09.282196338 +0000 UTC"
+   "updated": "2026-12-09 18:28:58.441651139 +0000 UTC"
   }
  ]
 }
