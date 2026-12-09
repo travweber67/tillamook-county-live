@@ -1,55 +1,46 @@
 {
- "fetched_at": "2026-12-09T09:52:05Z",
+ "fetched_at": "2026-12-09T10:22:05Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338570894,
-   "lat": 46.30357,
-   "lon": -124.04145,
+   "mmsi": 368449610,
+   "lat": 46.30386,
+   "lon": -124.04113,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 274.5,
    "heading": 511,
-   "updated": "2026-12-09 09:53:02.771878177 +0000 UTC"
+   "updated": "2026-12-09 10:22:45.048171978 +0000 UTC"
   },
   {
-   "mmsi": 367516350,
-   "lat": 46.19029,
-   "lon": -123.85676,
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16725,
+   "lon": -123.9171,
    "sog_kn": 0,
-   "cog": 12.7,
+   "cog": 352.2,
    "heading": 511,
-   "updated": "2026-12-09 09:53:01.401657329 +0000 UTC"
+   "updated": "2026-12-09 10:23:09.490986809 +0000 UTC"
   },
   {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.1918,
-   "lon": -123.88283,
-   "sog_kn": 0.5,
-   "cog": 258.9,
-   "heading": 268,
-   "updated": "2026-12-09 09:52:58.522388352 +0000 UTC"
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16871,
+   "lon": -123.91402,
+   "sog_kn": 0,
+   "cog": 31.6,
+   "heading": 98,
+   "updated": "2026-12-09 10:23:01.371599768 +0000 UTC"
   },
   {
-   "mmsi": 303284000,
-   "name": "DISCOVERY",
-   "lat": 46.19739,
-   "lon": -123.76311,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "USAST",
-   "updated": "2026-12-09 09:53:02.147227821 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16863,
-   "lon": -123.91394,
-   "sog_kn": 0.1,
-   "cog": 358.6,
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30464,
+   "lon": -124.04025,
+   "sog_kn": 0,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-09 09:52:48.14674468 +0000 UTC"
+   "updated": "2026-12-09 10:23:06.19514266 +0000 UTC"
   }
  ]
 }
