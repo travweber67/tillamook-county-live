@@ -1,37 +1,37 @@
 {
- "fetched_at": "2026-12-09T19:22:13Z",
+ "fetched_at": "2026-12-09T19:52:13Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
    "mmsi": 366999934,
    "name": "47241",
-   "lat": 46.32521,
-   "lon": -124.08881,
-   "sog_kn": 14.5,
-   "cog": 141.7,
+   "lat": 46.30954,
+   "lon": -124.09359,
+   "sog_kn": 20.5,
+   "cog": 194.9,
    "heading": 511,
-   "updated": "2026-12-09 19:22:45.950334744 +0000 UTC"
+   "updated": "2026-12-09 19:52:53.485345694 +0000 UTC"
   },
   {
-   "mmsi": 563150400,
-   "name": "MH ADAGIO",
-   "lat": 46.24077,
-   "lon": -124.98675,
-   "sog_kn": 12.3,
-   "cog": 88.6,
-   "heading": 91,
-   "updated": "2026-12-09 19:22:44.420845594 +0000 UTC"
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30462,
+   "lon": -124.04028,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-09 19:52:46.745390415 +0000 UTC"
   },
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.2003,
-   "lon": -123.76132,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "XX XXX>US^0ZFE",
-   "updated": "2026-12-09 19:22:57.629773978 +0000 UTC"
+   "mmsi": 563253800,
+   "name": "ORIENT POINT",
+   "lat": 46.20706,
+   "lon": -123.80445,
+   "sog_kn": 0.1,
+   "cog": 86.3,
+   "heading": 246,
+   "updated": "2026-12-09 19:53:02.087971801 +0000 UTC"
   }
  ]
 }
