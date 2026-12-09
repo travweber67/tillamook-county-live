@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-09T10:52:05Z",
+ "fetched_at": "2026-12-09T11:22:06Z",
  "status": "ok",
- "note": "14 cameras verified live from the TripCheck inventory. Dropped (listed in the inventory but the still image does not resolve): OR6 at Gales Creek Rd.",
+ "note": "15 cameras verified live from the TripCheck inventory.",
  "cameras": [
   {
    "name": "Cape Kiwanda Dr @ Webb Park Rd.",
@@ -9,6 +9,13 @@
    "lon": -123.96946,
    "route": "LOCAL",
    "image_url": "https://www.tripcheck.com/roadcams/cams/Pelican%20Brewing_pid4640.jpg"
+  },
+  {
+   "name": "OR6 at Gales Creek Rd",
+   "lat": 45.61255,
+   "lon": -123.24407,
+   "route": "OR6",
+   "image_url": "https://www.tripcheck.com/roadcams/cams/ORE6%20at%20Gales%20Creek%20Rd_pid4554.jpg"
   },
   {
    "name": "OR6 at Lees Camp",
