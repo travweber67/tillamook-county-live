@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-09T16:22:10Z",
+ "fetched_at": "2026-12-09T16:52:11Z",
  "sources": [
   {
    "name": "Tillamook County calendar (CivicPlus)",
-   "status": "error",
-   "note": "Calendar read failed on every day page."
+   "status": "ok",
+   "note": "8 events in the next 14 days."
   },
   {
    "name": "City of Tillamook calendar (CivicPlus)",
@@ -12,5 +12,62 @@
    "note": "The city calendar sits behind Cloudflare bot protection and cannot be read by this fetcher yet; county calendar only for now."
   }
  ],
- "events": []
+ "events": [
+  {
+   "date": "2026-12-09",
+   "time": "9:00 AM",
+   "title": "Board of Commissioners' Meeting",
+   "source": "Tillamook County",
+   "url": "https://tillamookcounty.gov/Calendar.aspx?EID=1448"
+  },
+  {
+   "date": "2026-12-09",
+   "time": "2:00 PM",
+   "title": "Board Briefing",
+   "source": "Tillamook County",
+   "url": "https://tillamookcounty.gov/Calendar.aspx?EID=718"
+  },
+  {
+   "date": "2026-12-15",
+   "time": "8:00 AM",
+   "title": "Community Update",
+   "source": "Tillamook County",
+   "url": "https://tillamookcounty.gov/Calendar.aspx?EID=1084"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "9:00 AM",
+   "title": "Board of Commissioners' Meeting",
+   "source": "Tillamook County",
+   "url": "https://tillamookcounty.gov/Calendar.aspx?EID=1449"
+  },
+  {
+   "date": "2026-12-16",
+   "time": "2:00 PM",
+   "title": "Board Briefing",
+   "source": "Tillamook County",
+   "url": "https://tillamookcounty.gov/Calendar.aspx?EID=719"
+  },
+  {
+   "date": "2026-12-22",
+   "time": "8:00 AM",
+   "title": "Community Update",
+   "source": "Tillamook County",
+   "url": "https://tillamookcounty.gov/Calendar.aspx?EID=1085"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "9:00 AM",
+   "title": "Board of Commissioners' Meeting",
+   "source": "Tillamook County",
+   "url": "https://tillamookcounty.gov/Calendar.aspx?EID=1450"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "2:00 PM",
+   "title": "Board Briefing",
+   "source": "Tillamook County",
+   "url": "https://tillamookcounty.gov/Calendar.aspx?EID=720"
+  }
+ ]
 }

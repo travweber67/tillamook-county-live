@@ -1,48 +1,98 @@
 {
- "fetched_at": "2026-12-09T16:22:10Z",
+ "fetched_at": "2026-12-09T16:52:11Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367617080,
-   "lat": 46.1695,
-   "lon": -123.91352,
+   "mmsi": 366999892,
+   "lat": 46.28108,
+   "lon": -124.04638,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-09 16:53:07.9171995 +0000 UTC"
+  },
+  {
+   "mmsi": 367516350,
+   "lat": 46.19028,
+   "lon": -123.85676,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-09 16:23:24.179647937 +0000 UTC"
+   "updated": "2026-12-09 16:53:00.156089217 +0000 UTC"
+  },
+  {
+   "mmsi": 368449610,
+   "lat": 46.30387,
+   "lon": -124.04114,
+   "sog_kn": 0,
+   "cog": 327.7,
+   "heading": 511,
+   "updated": "2026-12-09 16:52:58.144759602 +0000 UTC"
+  },
+  {
+   "mmsi": 366999934,
+   "name": "47241",
+   "lat": 46.28138,
+   "lon": -124.04671,
+   "sog_kn": 0,
+   "cog": 242.2,
+   "heading": 511,
+   "updated": "2026-12-09 16:53:19.524401227 +0000 UTC"
+  },
+  {
+   "mmsi": 366999922,
+   "name": "CG47284",
+   "lat": 46.28133,
+   "lon": -124.04677,
+   "sog_kn": 0,
+   "cog": 306.4,
+   "heading": 511,
+   "updated": "2026-12-09 16:53:17.352888263 +0000 UTC"
   },
   {
    "mmsi": 369970121,
    "name": "ELTON",
-   "lat": 46.1956,
-   "lon": -123.86141,
-   "type_code": 35,
-   "type": "Military",
-   "updated": "2026-12-09 16:23:39.102308886 +0000 UTC",
-   "sog_kn": 12.2,
-   "cog": 280,
-   "heading": 277
+   "lat": 46.20374,
+   "lon": -123.934,
+   "sog_kn": 13.4,
+   "cog": 121.1,
+   "heading": 121,
+   "updated": "2026-12-09 16:53:08.371602994 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16863,
+   "lon": -123.91395,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-09 16:53:17.781729784 +0000 UTC",
+   "type_code": 30,
+   "type": "Fishing"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30464,
+   "lon": -124.04028,
+   "sog_kn": 0,
+   "cog": 189.7,
+   "heading": 511,
+   "updated": "2026-12-09 16:52:55.630968821 +0000 UTC"
   },
   {
    "mmsi": 563253800,
    "name": "ORIENT POINT",
-   "lat": 46.20859,
-   "lon": -123.80687,
+   "lat": 46.20802,
+   "lon": -123.80549,
+   "sog_kn": 0.1,
+   "cog": 174.2,
+   "heading": 227,
+   "updated": "2026-12-09 16:53:02.378620569 +0000 UTC",
    "type_code": 79,
    "type": "Cargo ship",
-   "destination": "USKAM",
-   "updated": "2026-12-09 16:23:32.113560263 +0000 UTC"
-  },
-  {
-   "mmsi": 367343270,
-   "name": "QUEST",
-   "lat": 46.16729,
-   "lon": -123.91813,
-   "sog_kn": 0,
-   "cog": 303.9,
-   "heading": 180,
-   "updated": "2026-12-09 16:23:21.186019849 +0000 UTC"
+   "destination": "USKAM"
   }
  ]
 }
