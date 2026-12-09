@@ -1,45 +1,56 @@
 {
- "fetched_at": "2026-12-09T22:52:16Z",
+ "fetched_at": "2026-12-09T23:22:16Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367089450,
-   "lat": 46.19126,
-   "lon": -123.8928,
-   "sog_kn": 8.9,
-   "cog": 89.4,
-   "heading": 511,
-   "updated": "2026-12-09 22:52:48.078571991 +0000 UTC"
-  },
-  {
    "mmsi": 367176750,
-   "lat": 46.16725,
+   "lat": 46.16724,
    "lon": -123.91682,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-09 22:53:16.364099423 +0000 UTC"
+   "updated": "2026-12-09 23:23:13.375748591 +0000 UTC"
   },
   {
    "mmsi": 338926458,
    "name": "CG JOHN WITHERSPOON",
-   "lat": 46.1906,
+   "lat": 46.19059,
    "lon": -123.82403,
    "sog_kn": 0,
    "cog": 231.7,
    "heading": 265,
-   "updated": "2026-12-09 22:53:04.444099164 +0000 UTC"
+   "updated": "2026-12-09 23:23:11.082972104 +0000 UTC"
   },
   {
    "mmsi": 368410780,
    "name": "GAMBLER",
-   "lat": 46.1897,
-   "lon": -123.90337,
-   "sog_kn": 10,
-   "cog": 272.8,
-   "heading": 267,
-   "updated": "2026-12-09 22:53:00.320379171 +0000 UTC"
+   "lat": 46.19148,
+   "lon": -123.92473,
+   "sog_kn": 0.1,
+   "cog": 142.3,
+   "heading": 295,
+   "updated": "2026-12-09 23:23:00.599166175 +0000 UTC"
+  },
+  {
+   "mmsi": 563253800,
+   "name": "ORIENT POINT",
+   "lat": 46.20469,
+   "lon": -123.8113,
+   "sog_kn": 0.2,
+   "cog": 187.9,
+   "heading": 75,
+   "updated": "2026-12-09 23:23:03.575294275 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16776,
+   "lon": -123.91445,
+   "sog_kn": 0,
+   "cog": 204.3,
+   "heading": 511,
+   "updated": "2026-12-09 23:22:54.029771178 +0000 UTC"
   }
  ]
 }
