@@ -1,97 +1,47 @@
 {
- "fetched_at": "2026-12-10T01:52:17Z",
+ "fetched_at": "2026-12-10T02:22:18Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
  "aircraft": [
   {
-   "hex": "a8b5ad",
-   "callsign": "QXE2316",
-   "type": "E75L",
-   "alt_ft": 13925,
-   "gs_kn": 337.7,
-   "track": 183.74,
-   "lat": 45.019226,
-   "lon": -123.2455
-  },
-  {
-   "hex": "ab5951",
-   "callsign": "N830KX",
-   "type": "C172",
-   "alt_ft": 3650,
-   "gs_kn": 112.9,
-   "track": 339.8,
-   "lat": 45.595729,
-   "lon": -123.146027
-  },
-  {
-   "hex": "a808df",
-   "callsign": "N617BG",
-   "type": "PC12",
-   "alt_ft": 2350,
-   "gs_kn": 138.1,
-   "track": 149.53,
-   "lat": 45.025557,
-   "lon": -123.09551
-  },
-  {
-   "hex": "ab7b67",
-   "callsign": "N839SP",
-   "type": "C172",
-   "alt_ft": 2500,
-   "gs_kn": 75.7,
-   "track": 135.54,
-   "lat": 45.661652,
-   "lon": -123.077891
-  },
-  {
-   "hex": "a4c3eb",
-   "callsign": "N406LF",
-   "type": "B407",
-   "alt_ft": null,
-   "gs_kn": 0.0,
-   "track": null,
-   "lat": 45.542313,
-   "lon": -122.95511
+   "hex": "a194ce",
+   "callsign": "N2003K",
+   "type": "TF19",
+   "alt_ft": 400,
+   "gs_kn": 54.6,
+   "track": 228.72,
+   "lat": 45.558472,
+   "lon": -122.956975
   },
   {
    "hex": "~bec7e7",
    "callsign": "",
    "type": "",
-   "alt_ft": 600,
-   "gs_kn": 54.4,
-   "track": 233.97,
-   "lat": 45.56282,
-   "lon": -122.951482
+   "alt_ft": 500,
+   "gs_kn": 52.4,
+   "track": 235.1,
+   "lat": 45.561951,
+   "lon": -122.950343
   },
   {
    "hex": "a1334b",
    "callsign": "N177BD",
    "type": "C152",
-   "alt_ft": 50,
-   "gs_kn": 60.2,
-   "track": 144.46,
-   "lat": 45.544098,
-   "lon": -122.950287
+   "alt_ft": 400,
+   "gs_kn": 58.1,
+   "track": 139.18,
+   "lat": 45.538879,
+   "lon": -122.944532
   },
   {
-   "hex": "a5520f",
-   "callsign": "N442AD",
-   "type": "DA42",
-   "alt_ft": -50,
-   "gs_kn": 84.0,
-   "track": 171.1,
-   "lat": 45.787262,
-   "lon": -122.866471
-  },
-  {
-   "hex": "a418bf",
-   "callsign": "PJI363",
-   "type": "LJ35",
-   "alt_ft": 3575,
-   "gs_kn": 275.1,
-   "track": 134.85,
-   "lat": 45.466827,
-   "lon": -122.857884
+   "hex": "a5c31b",
+   "callsign": "SWA2327",
+   "type": "B737",
+   "alt_ft": 16975,
+   "gs_kn": 355.4,
+   "track": 234.97,
+   "lat": 45.277777,
+   "lon": -122.85649
   }
  ]
 }
