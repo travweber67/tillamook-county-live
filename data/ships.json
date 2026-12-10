@@ -1,101 +1,44 @@
 {
- "fetched_at": "2026-12-10T11:52:25Z",
+ "fetched_at": "2026-12-10T12:22:26Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 303324000,
-   "lat": 46.1683,
-   "lon": -123.91414,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-10 11:53:20.707052209 +0000 UTC"
+   "mmsi": 366999892,
+   "lat": 46.28105,
+   "lon": -124.04638,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-10 12:23:03.419172498 +0000 UTC"
   },
   {
-   "mmsi": 367161930,
-   "lat": 46.16899,
-   "lon": -123.91385,
-   "sog_kn": 0.9,
-   "cog": 16,
-   "heading": 511,
-   "updated": "2026-12-10 11:53:22.642500792 +0000 UTC"
-  },
-  {
-   "mmsi": 367176750,
-   "lat": 46.16722,
-   "lon": -123.91679,
-   "sog_kn": 0.1,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-10 11:53:15.731683588 +0000 UTC"
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.19176,
+   "lon": -123.8915,
+   "sog_kn": 3.2,
+   "cog": 279.2,
+   "heading": 240,
+   "updated": "2026-12-10 12:23:08.943664224 +0000 UTC"
   },
   {
    "mmsi": 367331730,
    "name": "COLUMBIA",
-   "lat": 46.1684,
+   "lat": 46.16841,
    "lon": -123.91837,
    "type_code": 50,
    "type": "Pilot vessel",
-   "updated": "2026-12-10 11:53:01.378371517 +0000 UTC"
+   "updated": "2026-12-10 12:22:59.111325944 +0000 UTC"
   },
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.1672,
-   "lon": -123.91711,
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.19148,
+   "lon": -123.92473,
    "sog_kn": 0,
-   "cog": 12,
-   "heading": 511,
-   "updated": "2026-12-10 11:53:19.144810704 +0000 UTC"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30461,
-   "lon": -124.04027,
-   "sog_kn": 0,
-   "cog": 146.5,
-   "heading": 511,
-   "updated": "2026-12-10 11:52:58.064242297 +0000 UTC"
-  },
-  {
-   "mmsi": 366999936,
-   "name": "MLB 47283",
-   "lat": 46.28159,
-   "lon": -124.04678,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-10 11:53:21.850512076 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.20031,
-   "lon": -123.76133,
-   "sog_kn": 0,
-   "cog": 331.8,
-   "heading": 341,
-   "updated": "2026-12-10 11:53:14.517325759 +0000 UTC"
-  },
-  {
-   "mmsi": 367740820,
-   "name": "RELIEF",
-   "lat": 46.18993,
-   "lon": -123.85419,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "destination": "ASTORIA NARBOR OPS",
-   "updated": "2026-12-10 11:53:00.016594851 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16846,
-   "lon": -123.91408,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-10 11:53:20.209626788 +0000 UTC"
+   "cog": 334.8,
+   "heading": 292,
+   "updated": "2026-12-10 12:23:00.847420414 +0000 UTC"
   }
  ]
 }
