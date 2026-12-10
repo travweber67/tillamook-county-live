@@ -1,96 +1,96 @@
 {
- "fetched_at": "2026-12-10T19:52:31Z",
+ "fetched_at": "2026-12-10T20:22:31Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999892,
-   "lat": 46.25645,
-   "lon": -124.06881,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-10 19:53:17.797123064 +0000 UTC"
-  },
-  {
-   "mmsi": 367098090,
-   "lat": 46.16721,
-   "lon": -123.91661,
-   "sog_kn": 0,
-   "cog": 360,
+   "mmsi": 368127260,
+   "lat": 46.17765,
+   "lon": -123.74629,
+   "sog_kn": 7.6,
+   "cog": 218.9,
    "heading": 511,
-   "updated": "2026-12-10 19:53:24.763857371 +0000 UTC"
-  },
-  {
-   "mmsi": 367176750,
-   "lat": 46.16723,
-   "lon": -123.91684,
-   "sog_kn": 0,
-   "cog": 16.2,
-   "heading": 511,
-   "updated": "2026-12-10 19:53:13.678904798 +0000 UTC"
-  },
-  {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16853,
-   "lon": -123.91401,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-10 19:53:25.917936117 +0000 UTC"
+   "updated": "2026-12-10 20:23:31.04519938 +0000 UTC"
   },
   {
    "mmsi": 338570000,
    "name": "BAYPORT",
-   "lat": 46.19289,
-   "lon": -123.87394,
-   "sog_kn": 1.7,
-   "cog": 92.4,
-   "heading": 95,
-   "updated": "2026-12-10 19:53:21.692002839 +0000 UTC",
+   "lat": 46.19071,
+   "lon": -123.89399,
    "type_code": 33,
    "type": "Dredging",
-   "destination": "USAST ASTORIA"
+   "destination": "USAST ASTORIA",
+   "updated": "2026-12-10 20:23:20.897098328 +0000 UTC"
+  },
+  {
+   "mmsi": 369493291,
+   "name": "CG47217",
+   "lat": 46.26343,
+   "lon": -124.06392,
+   "sog_kn": 2.9,
+   "cog": 83.1,
+   "heading": 355,
+   "updated": "2026-12-10 20:23:21.998633108 +0000 UTC"
+  },
+  {
+   "mmsi": 366999466,
+   "name": "CG47240",
+   "lat": 46.25245,
+   "lon": -124.02959,
+   "sog_kn": 23.3,
+   "cog": 85.5,
+   "heading": 511,
+   "updated": "2026-12-10 20:23:25.412006747 +0000 UTC"
+  },
+  {
+   "mmsi": 367008550,
+   "name": "COLUMBIA",
+   "lat": 46.20445,
+   "lon": -123.76284,
+   "sog_kn": 0.5,
+   "cog": 179.8,
+   "heading": 511,
+   "updated": "2026-12-10 20:23:27.533410357 +0000 UTC"
   },
   {
    "mmsi": 367529030,
    "name": "CONNOR FOSS",
    "lat": 46.19049,
-   "lon": -123.8297,
-   "sog_kn": 0.2,
-   "cog": 270.3,
-   "heading": 166,
-   "updated": "2026-12-10 19:53:23.269300288 +0000 UTC"
+   "lon": -123.82971,
+   "sog_kn": 0.1,
+   "cog": 65.4,
+   "heading": 167,
+   "updated": "2026-12-10 20:23:33.82038971 +0000 UTC"
   },
   {
-   "mmsi": 367089450,
-   "name": "JOHN M",
-   "lat": 46.19012,
-   "lon": -123.85662,
-   "sog_kn": 0.1,
-   "cog": 283.4,
-   "heading": 511,
-   "updated": "2026-12-10 19:53:16.763316558 +0000 UTC"
+   "mmsi": 563305100,
+   "name": "KANGTING",
+   "lat": 46.25153,
+   "lon": -124.01116,
+   "sog_kn": 12.6,
+   "cog": 124.7,
+   "heading": 136,
+   "updated": "2026-12-10 20:23:14.746244901 +0000 UTC"
   },
   {
    "mmsi": 367638480,
    "name": "OCEAN HUNTER",
-   "lat": 46.19995,
-   "lon": -123.7605,
+   "lat": 46.19991,
+   "lon": -123.76047,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 337.5,
    "heading": 511,
-   "updated": "2026-12-10 19:53:20.560291169 +0000 UTC"
+   "updated": "2026-12-10 20:23:21.457173617 +0000 UTC"
   },
   {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16848,
-   "lon": -123.91409,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-10 19:53:27.608839864 +0000 UTC"
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.1999,
+   "lon": -123.93229,
+   "sog_kn": 9.2,
+   "cog": 324.5,
+   "heading": 322,
+   "updated": "2026-12-10 20:23:33.51929927 +0000 UTC"
   }
  ]
 }
