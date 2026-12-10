@@ -1,25 +1,65 @@
 {
- "fetched_at": "2026-12-10T15:22:29Z",
+ "fetched_at": "2026-12-10T15:52:29Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367089450,
-   "lat": 46.19013,
-   "lon": -123.85663,
-   "sog_kn": 0,
-   "cog": 262.4,
+   "mmsi": 367375750,
+   "lat": 46.18967,
+   "lon": -123.86067,
+   "sog_kn": 0.1,
+   "cog": 7.8,
    "heading": 511,
-   "updated": "2026-12-10 15:23:16.361158759 +0000 UTC"
+   "updated": "2026-12-10 15:53:22.330631801 +0000 UTC"
   },
   {
-   "mmsi": 369970121,
-   "name": "ELTON",
-   "lat": 46.19055,
-   "lon": -123.85694,
-   "type_code": 35,
-   "type": "Military",
-   "updated": "2026-12-10 15:23:32.129364855 +0000 UTC"
+   "mmsi": 368288370,
+   "lat": 46.30592,
+   "lon": -124.04444,
+   "sog_kn": 0.9,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-10 15:53:20.409576861 +0000 UTC"
+  },
+  {
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.19086,
+   "lon": -123.89396,
+   "type_code": 33,
+   "type": "Dredging",
+   "destination": "USAST ASTORIA",
+   "updated": "2026-12-10 15:53:20.840220821 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16862,
+   "lon": -123.91396,
+   "sog_kn": 0,
+   "cog": 179.3,
+   "heading": 511,
+   "updated": "2026-12-10 15:53:17.245118907 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16721,
+   "lon": -123.9171,
+   "sog_kn": 0,
+   "cog": 175,
+   "heading": 511,
+   "updated": "2026-12-10 15:53:16.804952439 +0000 UTC"
+  },
+  {
+   "mmsi": 367740820,
+   "name": "RELIEF",
+   "lat": 46.18994,
+   "lon": -123.8542,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "destination": "ASTORIA NARBOR OPS",
+   "updated": "2026-12-10 15:53:00.351418992 +0000 UTC"
   }
  ]
 }

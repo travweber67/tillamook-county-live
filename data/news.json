@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T15:23:44Z",
+ "fetched_at": "2026-12-10T15:53:35Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -43,6 +43,15 @@
    "img_origin": "licensed",
    "img_credit": "Photo of the Tillamook Bay jetties at Barview by M.O. Stevens via Wikimedia Commons, CC BY-SA 3.0 (licensed photo, Tillamook County Live original, 2026-12-01).",
    "tier": "high"
+  },
+  {
+   "title": "Winter Storm Warning issued for the Cascades",
+   "source": "Headlight Herald",
+   "url": "https://www.tillamookheadlightherald.com/news/winter-storm-warning-issued-for-the-cascades/article_59178662-5f8a-5b23-8100-3198f27c40ef.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/3/f6/3f605dd1-4b24-513d-afbe-62a03bd42fb4/6b1a7001dbd26.image.png?resize=300%2C170",
+   "date": "2026-12-09",
+   "summary": "The National Weather Service has issued a Winter Storm Warning for the Cascades.",
+   "tier": "useful"
   },
   {
    "title": "TILLAMOOK COUNTY SHERIFF’S OFFICE: BODY RECOVERED NEAR CAMP MERIWEATHER IDENTIFIED AS MISTY ROSE AALTO DEC. 7",
@@ -115,15 +124,6 @@
    "date": "2026-12-08",
    "summary": "Tillamook County Community Health Centers and Tillamook Family Counseling Center are hosting a free “Safer Homes” bowling and pasta dinner event on Friday, December 11th from 4-7pm at the Pastega Activity...",
    "tier": "routine"
-  },
-  {
-   "title": "Body found along coast ID'ed as missing Misty Rose Aalto",
-   "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/body-found-along-coast-ided-as-missing-misty-rose-aalto/article_0ef89d5c-908e-5227-a476-b3a2383d8762.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/e/a7/ea71395d-1858-59bc-b39e-97da427b0632/6b177d78d5bfe.image.png?resize=300%2C224",
-   "date": "2026-12-07",
-   "summary": "On December 7, 2026, at about 9:54 a.m. Tillamook County Sheriff’s Office and Oregon State Police responded to a report of a deceased female that had washed up on north Sandlake Beach near Camp Meriweather in south Tillamook County.",
-   "tier": "crime"
   }
  ]
 }
