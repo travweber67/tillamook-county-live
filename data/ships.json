@@ -1,75 +1,56 @@
 {
- "fetched_at": "2026-12-10T00:52:17Z",
+ "fetched_at": "2026-12-10T01:22:17Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367176750,
-   "lat": 46.16724,
-   "lon": -123.9168,
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16851,
+   "lon": -123.914,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 191.1,
    "heading": 511,
-   "updated": "2026-12-10 00:53:15.783594876 +0000 UTC"
-  },
-  {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.19105,
-   "lon": -123.89475,
-   "sog_kn": 6.3,
-   "cog": 264,
-   "heading": 156,
-   "updated": "2026-12-10 00:52:53.25629916 +0000 UTC"
+   "updated": "2026-12-10 01:22:55.233056595 +0000 UTC"
   },
   {
    "mmsi": 367529030,
    "name": "CONNOR FOSS",
-   "lat": 46.19049,
-   "lon": -123.82969,
-   "type_code": 57,
-   "type": "Vessel",
-   "updated": "2026-12-10 00:53:01.239267945 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16864,
-   "lon": -123.91395,
+   "lat": 46.19048,
+   "lon": -123.8297,
    "sog_kn": 0,
-   "cog": 191.1,
-   "heading": 511,
-   "updated": "2026-12-10 00:52:58.677742604 +0000 UTC"
+   "cog": 132.2,
+   "heading": 168,
+   "updated": "2026-12-10 01:22:21.03899542 +0000 UTC"
   },
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.1672,
-   "lon": -123.91709,
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16869,
+   "lon": -123.91405,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-10 01:22:15.547628009 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19993,
+   "lon": -123.76046,
    "sog_kn": 0,
-   "cog": 195.3,
+   "cog": 172.9,
    "heading": 511,
-   "updated": "2026-12-10 00:53:19.533028652 +0000 UTC"
+   "updated": "2026-12-10 01:23:00.330472737 +0000 UTC"
   },
   {
-   "mmsi": 311003100,
-   "name": "M/V RCC EUROPE",
-   "lat": 46.06709,
-   "lon": -124.27436,
-   "sog_kn": 16.3,
-   "cog": 19.5,
-   "heading": 20,
-   "updated": "2026-12-10 00:53:13.226275163 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.20029,
-   "lon": -123.76132,
-   "sog_kn": 0.1,
-   "cog": 149.1,
-   "heading": 345,
-   "updated": "2026-12-10 00:52:55.225959428 +0000 UTC"
+   "mmsi": 367740820,
+   "name": "RELIEF",
+   "lat": 46.18994,
+   "lon": -123.85419,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "destination": "ASTORIA NARBOR OPS",
+   "updated": "2026-12-10 01:22:59.211384353 +0000 UTC"
   }
  ]
 }
