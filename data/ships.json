@@ -1,35 +1,74 @@
 {
- "fetched_at": "2026-12-10T09:22:24Z",
+ "fetched_at": "2026-12-10T09:52:24Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367176750,
-   "lat": 46.16723,
-   "lon": -123.91682,
+   "mmsi": 303324000,
+   "lat": 46.1683,
+   "lon": -123.91414,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-10 09:23:14.403711748 +0000 UTC"
+   "updated": "2026-12-10 09:53:18.50041554 +0000 UTC"
   },
   {
-   "mmsi": 368327020,
-   "lat": 46.27064,
-   "lon": -123.94628,
-   "sog_kn": 0.4,
-   "cog": 290,
+   "mmsi": 338160835,
+   "lat": 46.1672,
+   "lon": -123.91803,
+   "sog_kn": 0.1,
+   "cog": 88.5,
    "heading": 511,
-   "updated": "2026-12-10 09:23:19.297386369 +0000 UTC"
+   "updated": "2026-12-10 09:53:03.985772182 +0000 UTC"
   },
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16865,
-   "lon": -123.91394,
+   "mmsi": 367617080,
+   "lat": 46.16949,
+   "lon": -123.91359,
    "sog_kn": 0,
-   "cog": 8.5,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-10 09:22:56.731544402 +0000 UTC"
+   "updated": "2026-12-10 09:53:23.868460167 +0000 UTC"
+  },
+  {
+   "mmsi": 366979360,
+   "name": "ARTHUR FOSS",
+   "lat": 46.2006,
+   "lon": -123.7584,
+   "type_code": 31,
+   "type": "Towing",
+   "destination": "SEATTLE",
+   "updated": "2026-12-10 09:53:15.988295532 +0000 UTC"
+  },
+  {
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.2029,
+   "lon": -123.93458,
+   "type_code": 33,
+   "type": "Dredging",
+   "destination": "USAST ASTORIA",
+   "updated": "2026-12-10 09:53:20.007254634 +0000 UTC"
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19048,
+   "lon": -123.8297,
+   "sog_kn": 0.1,
+   "cog": 340.1,
+   "heading": 168,
+   "updated": "2026-12-10 09:53:14.408651589 +0000 UTC"
+  },
+  {
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.19148,
+   "lon": -123.92473,
+   "sog_kn": 0,
+   "cog": 229.4,
+   "heading": 293,
+   "updated": "2026-12-10 09:53:20.307490757 +0000 UTC"
   }
  ]
 }
