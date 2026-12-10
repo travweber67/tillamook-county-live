@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T02:52:18Z",
+ "fetched_at": "2026-12-10T03:22:19Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions",
  "places": [
   {
@@ -8,19 +8,13 @@
    "sub": "Garibaldi and the open water \u2014 all three bays work off this coast",
    "status": "ok",
    "wind_now": {
-    "mph": 29,
-    "gust_mph": 38,
+    "mph": 27,
+    "gust_mph": 34,
     "dir_deg": 210,
     "src": "buoy",
-    "t": 1796869200000
+    "t": 1796871600000
    },
    "wind_series": [
-    {
-     "t": 1796868000000,
-     "mph": 17,
-     "gust_mph": 25,
-     "dir_deg": 200
-    },
     {
      "t": 1796871600000,
      "mph": 16,
@@ -167,9 +161,9 @@
     },
     {
      "t": 1796958000000,
-     "mph": 18,
-     "gust_mph": 28,
-     "dir_deg": 296
+     "mph": 17,
+     "gust_mph": 26,
+     "dir_deg": 270
     },
     {
      "t": 1796961600000,
@@ -1460,31 +1454,37 @@
      "mph": 3,
      "gust_mph": 2,
      "dir_deg": 336
+    },
+    {
+     "t": 1797735600000,
+     "mph": 1,
+     "gust_mph": 2,
+     "dir_deg": 22
     }
    ],
    "wave_now": {
-    "ft": 14.4,
-    "dir_deg": 270,
+    "ft": 15.1,
+    "dir_deg": 258,
     "period_s": 17.0,
     "src": "buoy",
-    "t": 1796869200000
+    "t": 1796871000000
    },
    "wave_series": [],
    "tides": [
     {
      "label": "Garibaldi",
-     "state": "falling",
-     "cur_ft": -0.5,
+     "state": "rising",
+     "cur_ft": -0.3,
      "next": {
-      "type": "L",
-      "v": -0.531,
-      "t": 1796871600000
+      "type": "H",
+      "v": 7.295,
+      "t": 1796896860000
      }
     },
     {
      "label": "Netarts",
      "state": "falling",
-     "cur_ft": -0.3,
+     "cur_ft": -0.4,
      "next": {
       "type": "L",
       "v": -0.536,
@@ -1494,7 +1494,7 @@
     {
      "label": "Nehalem",
      "state": "falling",
-     "cur_ft": -0.0,
+     "cur_ft": -0.3,
      "next": {
       "type": "L",
       "v": -0.473,

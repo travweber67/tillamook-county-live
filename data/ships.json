@@ -1,17 +1,84 @@
 {
- "fetched_at": "2026-12-10T02:52:18Z",
+ "fetched_at": "2026-12-10T03:22:19Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 1 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.24669,
-   "lon": -123.99816,
-   "type_code": 33,
-   "type": "Dredging",
-   "destination": "USAST ASTORIA",
-   "updated": "2026-12-10 02:53:19.448798366 +0000 UTC"
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16853,
+   "lon": -123.91403,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-10 03:23:54.731986636 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.1672,
+   "lon": -123.9171,
+   "sog_kn": 0,
+   "cog": 184.4,
+   "heading": 511,
+   "updated": "2026-12-10 03:23:48.899507398 +0000 UTC"
+  },
+  {
+   "mmsi": 368017810,
+   "name": "FV CHARLEY",
+   "lat": 46.16722,
+   "lon": -123.91837,
+   "sog_kn": 0,
+   "cog": 45.7,
+   "heading": 511,
+   "updated": "2026-12-10 03:23:35.646621731 +0000 UTC"
+  },
+  {
+   "mmsi": 367128220,
+   "name": "KATHY H",
+   "lat": 46.16724,
+   "lon": -123.91695,
+   "sog_kn": 0.1,
+   "cog": 269.6,
+   "heading": 511,
+   "updated": "2026-12-10 03:23:49.437931585 +0000 UTC"
+  },
+  {
+   "mmsi": 368505520,
+   "name": "NIP N TUCK",
+   "lat": 46.18841,
+   "lon": -123.86224,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "ASTORIA,OR",
+   "updated": "2026-12-10 03:23:35.948186517 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.2003,
+   "lon": -123.76132,
+   "sog_kn": 0,
+   "cog": 277.7,
+   "heading": 346,
+   "updated": "2026-12-10 03:23:55.160644795 +0000 UTC"
+  },
+  {
+   "mmsi": 367343270,
+   "name": "QUEST",
+   "lat": 46.16729,
+   "lon": -123.91813,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-10 03:23:55.768415253 +0000 UTC"
+  },
+  {
+   "mmsi": 367023320,
+   "name": "SWIFT",
+   "lat": 46.19034,
+   "lon": -123.82951,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-12-10 03:23:39.351778099 +0000 UTC"
   }
  ]
 }
