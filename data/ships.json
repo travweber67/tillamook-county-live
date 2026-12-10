@@ -1,63 +1,36 @@
 {
- "fetched_at": "2026-12-10T21:52:32Z",
+ "fetched_at": "2026-12-10T22:22:32Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338123766,
-   "lat": 46.2746,
-   "lon": -123.94947,
-   "sog_kn": 0.6,
-   "cog": 355.7,
+   "mmsi": 369970121,
+   "name": "ELTON",
+   "lat": 46.19052,
+   "lon": -123.85697,
+   "type_code": 35,
+   "type": "Military",
+   "updated": "2026-12-10 22:23:00.340416655 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16863,
+   "lon": -123.91401,
+   "sog_kn": 0,
+   "cog": 358.3,
    "heading": 511,
-   "updated": "2026-12-10 21:53:27.458010078 +0000 UTC"
+   "updated": "2026-12-10 22:22:58.696824044 +0000 UTC"
   },
   {
-   "mmsi": 338424194,
-   "lat": 46.30558,
-   "lon": -124.03862,
-   "sog_kn": 0,
-   "cog": 96,
-   "heading": 511,
-   "updated": "2026-12-10 21:53:31.096698571 +0000 UTC"
-  },
-  {
-   "mmsi": 338458681,
-   "lat": 46.3047,
-   "lon": -124.03694,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 74,
-   "updated": "2026-12-10 21:53:25.380339412 +0000 UTC"
-  },
-  {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.1687,
-   "lon": -123.91404,
-   "sog_kn": 0,
-   "cog": 327.2,
-   "heading": 99,
-   "updated": "2026-12-10 21:53:31.685650665 +0000 UTC"
-  },
-  {
-   "mmsi": 366999936,
-   "name": "MLB 47283",
-   "lat": 46.28158,
-   "lon": -124.04677,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-10 21:53:22.876184048 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.24855,
-   "lon": -123.96157,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "US^0ZFE>?? ???",
-   "updated": "2026-12-10 21:53:16.51720369 +0000 UTC"
+   "mmsi": 367047250,
+   "name": "VOYAGER",
+   "lat": 46.20216,
+   "lon": -123.76323,
+   "type_code": 31,
+   "type": "Towing",
+   "destination": "PORTLAND",
+   "updated": "2026-12-10 22:23:20.556486421 +0000 UTC"
   }
  ]
 }
