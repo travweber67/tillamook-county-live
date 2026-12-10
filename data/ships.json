@@ -1,65 +1,66 @@
 {
- "fetched_at": "2026-12-10T15:52:29Z",
+ "fetched_at": "2026-12-10T16:22:29Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367375750,
-   "lat": 46.18967,
-   "lon": -123.86067,
+   "mmsi": 367098090,
+   "lat": 46.16722,
+   "lon": -123.91661,
    "sog_kn": 0.1,
-   "cog": 7.8,
-   "heading": 511,
-   "updated": "2026-12-10 15:53:22.330631801 +0000 UTC"
-  },
-  {
-   "mmsi": 368288370,
-   "lat": 46.30592,
-   "lon": -124.04444,
-   "sog_kn": 0.9,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-10 15:53:20.409576861 +0000 UTC"
+   "updated": "2026-12-10 16:23:24.826600326 +0000 UTC"
   },
   {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.19086,
-   "lon": -123.89396,
-   "type_code": 33,
-   "type": "Dredging",
-   "destination": "USAST ASTORIA",
-   "updated": "2026-12-10 15:53:20.840220821 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16862,
-   "lon": -123.91396,
+   "mmsi": 338926458,
+   "name": "CG JOHN WITHERSPOON",
+   "lat": 46.19059,
+   "lon": -123.82404,
    "sog_kn": 0,
-   "cog": 179.3,
-   "heading": 511,
-   "updated": "2026-12-10 15:53:17.245118907 +0000 UTC"
+   "cog": 231.7,
+   "heading": 263,
+   "updated": "2026-12-10 16:23:22.445020439 +0000 UTC"
   },
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16721,
-   "lon": -123.9171,
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.1687,
+   "lon": -123.91404,
+   "sog_kn": 0.1,
+   "cog": 171.8,
+   "heading": 101,
+   "updated": "2026-12-10 16:23:11.050610058 +0000 UTC"
+  },
+  {
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.16812,
+   "lon": -123.91424,
    "sog_kn": 0,
-   "cog": 175,
+   "cog": 179.8,
    "heading": 511,
-   "updated": "2026-12-10 15:53:16.804952439 +0000 UTC"
+   "updated": "2026-12-10 16:23:01.566060164 +0000 UTC"
   },
   {
-   "mmsi": 367740820,
-   "name": "RELIEF",
-   "lat": 46.18994,
-   "lon": -123.8542,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "destination": "ASTORIA NARBOR OPS",
-   "updated": "2026-12-10 15:53:00.351418992 +0000 UTC"
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.2003,
+   "lon": -123.76133,
+   "sog_kn": 0,
+   "cog": 297.3,
+   "heading": 342,
+   "updated": "2026-12-10 16:23:23.857028788 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18812,
+   "lon": -123.86172,
+   "sog_kn": 0,
+   "cog": 293.6,
+   "heading": 308,
+   "updated": "2026-12-10 16:23:19.079741792 +0000 UTC"
   }
  ]
 }
