@@ -1,84 +1,66 @@
 {
- "fetched_at": "2026-12-10T03:22:19Z",
+ "fetched_at": "2026-12-10T03:52:19Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
+  {
+   "mmsi": 367516350,
+   "lat": 46.19028,
+   "lon": -123.85675,
+   "sog_kn": 0,
+   "cog": 316.1,
+   "heading": 511,
+   "updated": "2026-12-10 03:52:52.78408343 +0000 UTC"
+  },
   {
    "mmsi": 368188830,
    "name": "ANITA D",
-   "lat": 46.16853,
+   "lat": 46.16856,
+   "lon": -123.91401,
+   "sog_kn": 0,
+   "cog": 195.2,
+   "heading": 511,
+   "updated": "2026-12-10 03:53:14.729599525 +0000 UTC"
+  },
+  {
+   "mmsi": 338926458,
+   "name": "CG JOHN WITHERSPOON",
+   "lat": 46.1906,
+   "lon": -123.824,
+   "sog_kn": 0,
+   "cog": 231.7,
+   "heading": 264,
+   "updated": "2026-12-10 03:53:01.137303172 +0000 UTC"
+  },
+  {
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16871,
    "lon": -123.91403,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-10 03:23:54.731986636 +0000 UTC"
-  },
-  {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.1672,
-   "lon": -123.9171,
    "sog_kn": 0,
-   "cog": 184.4,
-   "heading": 511,
-   "updated": "2026-12-10 03:23:48.899507398 +0000 UTC"
+   "cog": 325.6,
+   "heading": 99,
+   "updated": "2026-12-10 03:52:51.831957569 +0000 UTC"
   },
   {
-   "mmsi": 368017810,
-   "name": "FV CHARLEY",
-   "lat": 46.16722,
-   "lon": -123.91837,
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19994,
+   "lon": -123.76046,
    "sog_kn": 0,
-   "cog": 45.7,
+   "cog": 199.1,
    "heading": 511,
-   "updated": "2026-12-10 03:23:35.646621731 +0000 UTC"
+   "updated": "2026-12-10 03:53:00.63713143 +0000 UTC"
   },
   {
-   "mmsi": 367128220,
-   "name": "KATHY H",
-   "lat": 46.16724,
-   "lon": -123.91695,
-   "sog_kn": 0.1,
-   "cog": 269.6,
+   "mmsi": 367161930,
+   "name": "PACIFIC CONQUEST",
+   "lat": 46.16888,
+   "lon": -123.91378,
+   "sog_kn": 0.4,
+   "cog": 92.5,
    "heading": 511,
-   "updated": "2026-12-10 03:23:49.437931585 +0000 UTC"
-  },
-  {
-   "mmsi": 368505520,
-   "name": "NIP N TUCK",
-   "lat": 46.18841,
-   "lon": -123.86224,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "ASTORIA,OR",
-   "updated": "2026-12-10 03:23:35.948186517 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.2003,
-   "lon": -123.76132,
-   "sog_kn": 0,
-   "cog": 277.7,
-   "heading": 346,
-   "updated": "2026-12-10 03:23:55.160644795 +0000 UTC"
-  },
-  {
-   "mmsi": 367343270,
-   "name": "QUEST",
-   "lat": 46.16729,
-   "lon": -123.91813,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-10 03:23:55.768415253 +0000 UTC"
-  },
-  {
-   "mmsi": 367023320,
-   "name": "SWIFT",
-   "lat": 46.19034,
-   "lon": -123.82951,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-10 03:23:39.351778099 +0000 UTC"
+   "updated": "2026-12-10 03:53:11.841502564 +0000 UTC"
   }
  ]
 }

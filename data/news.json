@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T03:24:10Z",
+ "fetched_at": "2026-12-10T03:53:37Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -20,15 +20,6 @@
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/Manzanita-Xmas-Tree-2026.jpg",
    "date": "2026-12-09",
    "summary": "This year, on Friday December 11th from 4:30 to 6pm, the Manzanita Tree Lighting Ceremony will be held inside the new City hall to help keep everyone warm and dry. Santa...",
-   "tier": "high"
-  },
-  {
-   "title": "U.S. Coast Guard, other first responders join missing persons search, body recovered",
-   "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/u-s-coast-guard-other-first-responders-join-missing-persons-search-body-recovered/article_7df89a58-119f-41b5-aef1-e1f6f16aa0d8.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/9/69/96978d79-e706-468c-a1eb-f41316a1c5ef/6b160522c0d26.image.jpg?resize=300%2C225",
-   "date": "2026-12-06",
-   "summary": "The Tillamook County Sheriff's Office and rescue teams continued looking to for 49-year-old Misty Aalto and 50-year-old Cyrus Buchholz, over the Thanksgiving weekend.",
    "tier": "high"
   },
   {
@@ -63,6 +54,51 @@
    "tier": "useful"
   },
   {
+   "title": "Update: Court action filed to maintain Coast Guard helicopter operation at Newport",
+   "source": "Headlight Herald",
+   "url": "https://www.tillamookheadlightherald.com/news/update-court-action-filed-to-maintain-coast-guard-helicopter-operation-at-newport/article_7a751534-9477-5eae-ac01-602b4e3928da.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/a/5d/a5dac6d3-e8de-5be3-9407-9d91c6c14ad9/6b1999a3c85f2.image.png?resize=300%2C227",
+   "date": "2026-12-10",
+   "summary": "Update posted at 3:30 p.m. Dec. 9",
+   "tier": "routine"
+  },
+  {
+   "title": "OREGON HEALTH AUTHORITY: Family Connects Oregon expands newborn, family support to four counties, includes Tillamook County",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/oregon-health-authority-family-connects-oregon-expands-newborn-family-support-to-four-counties-includes-tillamook-county/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/OHAFamilyConnects.png",
+   "date": "2026-12-10",
+   "summary": "Federally funded expansion will bring newborn nurse home visits, provide connections to community resources (PORTLAND, OR)—More rural families will soon have access to support during their babies’ first weeks of...",
+   "tier": "routine"
+  },
+  {
+   "title": "Friends of Netarts Bay WEBS winter wreath-making workshop scheduled December 13",
+   "source": "Headlight Herald",
+   "url": "https://www.tillamookheadlightherald.com/community/friends-of-netarts-bay-webs-winter-wreath-making-workshop-scheduled-december-13/article_d02a3a9b-389b-4ad1-a1b9-c692048f9259.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/d/e2/de213eb2-6fb2-11eb-b0de-73dcfe2e4574/602aaecdb58db.image.jpg?resize=300%2C225",
+   "date": "2026-12-10",
+   "summary": "Join Friends of Netarts Bay Watershed, Estuary, Beach and Sea (WEBS) on Sunday, December 13th, from 1-4 p.m. for our annual Winter Wreath-Making Workshop.",
+   "tier": "routine"
+  },
+  {
+   "title": "NEWS UPDATE FROM STATE REPRESENTATIVE DAVID GOMBERG: Healthcare and Fires",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/news-update-from-state-representative-david-gomberg-healthcare-and-fires/",
+   "img": "https://files.constantcontact.com/0ab9d269901/2c5a4669-b496-4bf3-82a8-3ae5a1e248b0.png?rdr=true",
+   "date": "2026-12-10",
+   "summary": "By Representative David Gomberg, House District 10 12/7/2026 Dear Friends and Neighbors, Over the past few weeks, I’ve written lengthy columns about the challenges of housing and education in Oregon. This...",
+   "tier": "routine"
+  },
+  {
+   "title": "Pump prices dropping below $3 a gallon",
+   "source": "Headlight Herald",
+   "url": "https://www.tillamookheadlightherald.com/news/pump-prices-dropping-below-3-a-gallon/article_895a580b-5f10-5a82-95d3-cb2181f28780.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/d/d3/dd36fd42-eafa-5441-83b2-fee67e6305a6/6b18d130c73db.image.png?resize=300%2C340",
+   "date": "2026-12-10",
+   "summary": "The average price for regular gas in Oregon has dipped below $4 a gallon for the first time since March 4, according to the latest American Automobile Association (AAA) survey.",
+   "tier": "routine"
+  },
+  {
    "title": "Salmonberry Trail committee updated on segment agreements",
    "source": "Headlight Herald",
    "url": "https://www.tillamookheadlightherald.com/news/salmonberry-trail-committee-updated-on-segment-agreements/article_f6168351-e2cc-4284-9777-c52dd033cb63.html",
@@ -88,42 +124,6 @@
    "date": "2026-12-09",
    "summary": "Tillamook County Community Health Centers and Tillamook Family Counseling Center are hosting a free “Safer Homes” bowling and pasta dinner event on Friday, December 11th from 4-7pm at the Pastega Activity...",
    "tier": "routine"
-  },
-  {
-   "title": "TILLAMOOK COUNTY SHERIFF’S OFFICE: MALE BODY RECOVERED ON BEACH 1.5 MILES FROM MISSING PERSONS SEARCH DEC. 5",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/tillamook-county-sheriffs-office-male-body-recovered-on-beach-1-5-miles-from-missing-persons-search-dec-5/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/TCSORoadsEndBeach12.5.jpg",
-   "date": "2026-12-07",
-   "summary": "On December 5, 2026, at approximately 1:22 p.m., Oregon State Police (OSP) was notified of an unidentified deceased male body located on a beach near God’s Thumb in Lincoln City, Oregon....",
-   "tier": "routine"
-  },
-  {
-   "title": "Happy Second Sunday of Advent – December 6, 2026",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/happy-second-sunday-of-advent-december-6-2026/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/secondSunAdvent.jpg",
-   "date": "2026-12-07",
-   "summary": "Today, December 6, 2026, we light the second candle of Advent, the candle of Peace.True peace isn’t about having a perfect life or being free from every worry. Sometimes, it is...",
-   "tier": "routine"
-  },
-  {
-   "title": "HUGGS TIME – Grief Support Group – Wednesday Dec. 9th at Old Wheeler Hotel",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/huggs-time-grief-support-group-wednesday-dec-9th-at-old-wheeler-hotel/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/09/OldWheelerHotelCommonsRoom.jpg",
-   "date": "2026-12-05",
-   "summary": "HUGGS – Helping Us Give, Get Support is a grassroots community group that helps provide needed spaces for community well-being – conversations, support groups, Teen Night and more. Everyone could use...",
-   "tier": "routine"
-  },
-  {
-   "title": "Body found along coast ID'ed as missing Misty Rose Aalto",
-   "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/body-found-along-coast-ided-as-missing-misty-rose-aalto/article_0ef89d5c-908e-5227-a476-b3a2383d8762.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/e/a7/ea71395d-1858-59bc-b39e-97da427b0632/6b177d78d5bfe.image.png?resize=300%2C224",
-   "date": "2026-12-07",
-   "summary": "On December 7, 2026, at about 9:54 a.m. Tillamook County Sheriff’s Office and Oregon State Police responded to a report of a deceased female that had washed up on north Sandlake Beach near Camp Meriweather in south Tillamook County.",
-   "tier": "crime"
   }
  ]
 }
