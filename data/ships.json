@@ -1,65 +1,64 @@
 {
- "fetched_at": "2026-12-10T17:22:30Z",
+ "fetched_at": "2026-12-10T17:52:30Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367098090,
-   "lat": 46.1672,
-   "lon": -123.91659,
+   "mmsi": 366999892,
+   "lat": 46.28104,
+   "lon": -124.04637,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-10 17:23:24.434689183 +0000 UTC"
+   "cog": 119.5,
+   "heading": 303,
+   "updated": "2026-12-10 17:53:09.525145925 +0000 UTC"
   },
   {
    "mmsi": 367176750,
-   "lat": 46.16724,
-   "lon": -123.91678,
+   "lat": 46.1672,
+   "lon": -123.91681,
    "sog_kn": 0,
    "cog": 16.2,
    "heading": 511,
-   "updated": "2026-12-10 17:23:15.980508669 +0000 UTC"
+   "updated": "2026-12-10 17:53:18.639623216 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "WARRENTON,OREGON",
-   "updated": "2026-12-10 17:23:12.915150312 +0000 UTC"
-  },
-  {
-   "mmsi": 563305100,
-   "name": "KANGTING",
-   "lat": 46.13311,
-   "lon": -124.42788,
-   "sog_kn": 2,
-   "cog": 235.7,
-   "heading": 250,
-   "updated": "2026-12-10 17:23:06.311364766 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19997,
-   "lon": -123.76047,
+   "mmsi": 366999466,
+   "name": "CG47240",
+   "lat": 46.28139,
+   "lon": -124.04672,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 262.7,
    "heading": 511,
-   "updated": "2026-12-10 17:23:00.697009764 +0000 UTC"
+   "updated": "2026-12-10 17:52:56.894721597 +0000 UTC"
   },
   {
-   "mmsi": 367740820,
-   "name": "RELIEF",
-   "lat": 46.18992,
-   "lon": -123.85417,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "destination": "ASTORIA NARBOR OPS",
-   "updated": "2026-12-10 17:23:01.122282307 +0000 UTC"
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19049,
+   "lon": -123.82971,
+   "type_code": 57,
+   "type": "Vessel",
+   "updated": "2026-12-10 17:52:53.293282834 +0000 UTC"
+  },
+  {
+   "mmsi": 368084380,
+   "name": "FATE HUNTER",
+   "lat": 46.16743,
+   "lon": -123.91535,
+   "sog_kn": 0,
+   "cog": 201.2,
+   "heading": 511,
+   "updated": "2026-12-10 17:53:08.861231839 +0000 UTC"
+  },
+  {
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 46.18854,
+   "lon": -123.86245,
+   "sog_kn": 0,
+   "cog": 268.3,
+   "heading": 308,
+   "updated": "2026-12-10 17:52:55.86399257 +0000 UTC"
   }
  ]
 }
