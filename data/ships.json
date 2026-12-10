@@ -1,60 +1,73 @@
 {
- "fetched_at": "2026-12-10T18:52:31Z",
+ "fetched_at": "2026-12-10T19:22:31Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.19254,
-   "lon": -123.87807,
-   "sog_kn": 0.9,
-   "cog": 260.9,
-   "heading": 260,
-   "updated": "2026-12-10 18:53:21.049357009 +0000 UTC",
-   "type_code": 33,
-   "type": "Dredging",
-   "destination": "USAST ASTORIA"
+   "mmsi": 338424194,
+   "lat": 46.3056,
+   "lon": -124.0386,
+   "sog_kn": 0,
+   "cog": 97.7,
+   "heading": 511,
+   "updated": "2026-12-10 19:23:32.433446684 +0000 UTC"
   },
   {
-   "mmsi": 368127260,
-   "name": "GREAT NORTHERN",
-   "lat": 46.16646,
-   "lon": -123.92202,
+   "mmsi": 367089450,
+   "lat": 46.19015,
+   "lon": -123.85663,
+   "sog_kn": 0.1,
+   "cog": 266.1,
+   "heading": 511,
+   "updated": "2026-12-10 19:23:13.951224922 +0000 UTC"
+  },
+  {
+   "mmsi": 367617080,
+   "lat": 46.16949,
+   "lon": -123.91357,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-10 18:53:04.397047137 +0000 UTC"
+   "updated": "2026-12-10 19:23:26.346394756 +0000 UTC"
   },
   {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16872,
-   "lon": -123.91404,
-   "sog_kn": 0,
-   "cog": 282.1,
-   "heading": 99,
-   "updated": "2026-12-10 18:53:01.351136435 +0000 UTC"
+   "mmsi": 368327020,
+   "lat": 46.27053,
+   "lon": -123.9463,
+   "sog_kn": 0.3,
+   "cog": 164.4,
+   "heading": 511,
+   "updated": "2026-12-10 19:23:31.829998491 +0000 UTC"
   },
   {
-   "mmsi": 338458681,
-   "name": "OMEGA 3",
-   "lat": 46.30468,
-   "lon": -124.03691,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 74,
-   "updated": "2026-12-10 18:53:25.747444931 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16849,
-   "lon": -123.91404,
+   "mmsi": 338570894,
+   "name": "BARBARA N",
+   "lat": 46.30357,
+   "lon": -124.0414,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-10 18:53:07.333432143 +0000 UTC"
+   "updated": "2026-12-10 19:23:07.058187736 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30463,
+   "lon": -124.04027,
+   "sog_kn": 0,
+   "cog": 79.3,
+   "heading": 511,
+   "updated": "2026-12-10 19:23:15.730836284 +0000 UTC"
+  },
+  {
+   "mmsi": 368505520,
+   "name": "NIP N TUCK",
+   "lat": 46.18842,
+   "lon": -123.86225,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "ASTORIA,OR",
+   "updated": "2026-12-10 19:23:36.017586667 +0000 UTC"
   }
  ]
 }
