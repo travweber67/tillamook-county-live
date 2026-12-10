@@ -1,64 +1,35 @@
 {
- "fetched_at": "2026-12-10T08:52:23Z",
+ "fetched_at": "2026-12-10T09:22:24Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367008550,
-   "lat": 46.20448,
-   "lon": -123.76283,
-   "sog_kn": 0.4,
-   "cog": 307.2,
-   "heading": 511,
-   "updated": "2026-12-10 08:52:55.230605209 +0000 UTC"
-  },
-  {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16841,
-   "lon": -123.91838,
-   "sog_kn": 0,
-   "cog": 48.1,
-   "heading": 350,
-   "updated": "2026-12-10 08:52:56.254679523 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.2003,
-   "lon": -123.76132,
-   "sog_kn": 0.1,
-   "cog": 271.5,
-   "heading": 341,
-   "updated": "2026-12-10 08:52:54.031198899 +0000 UTC"
-  },
-  {
    "mmsi": 367176750,
-   "name": "PACIFIC HOOKER",
-   "lat": 46.16726,
+   "lat": 46.16723,
    "lon": -123.91682,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-10 08:53:14.295093291 +0000 UTC"
+   "updated": "2026-12-10 09:23:14.403711748 +0000 UTC"
   },
   {
-   "mmsi": 367023320,
-   "name": "SWIFT",
-   "lat": 46.19034,
-   "lon": -123.82951,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-10 08:52:50.965801169 +0000 UTC"
+   "mmsi": 368327020,
+   "lat": 46.27064,
+   "lon": -123.94628,
+   "sog_kn": 0.4,
+   "cog": 290,
+   "heading": 511,
+   "updated": "2026-12-10 09:23:19.297386369 +0000 UTC"
   },
   {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16846,
-   "lon": -123.91403,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-10 08:53:19.862552932 +0000 UTC"
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16865,
+   "lon": -123.91394,
+   "sog_kn": 0,
+   "cog": 8.5,
+   "heading": 511,
+   "updated": "2026-12-10 09:22:56.731544402 +0000 UTC"
   }
  ]
 }
