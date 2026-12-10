@@ -1,46 +1,44 @@
 {
- "fetched_at": "2026-12-10T14:22:28Z",
+ "fetched_at": "2026-12-10T14:52:28Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16854,
-   "lon": -123.91398,
+   "mmsi": 303679000,
+   "lat": 46.16936,
+   "lon": -123.91359,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 21,
    "heading": 511,
-   "updated": "2026-12-10 14:23:15.759418191 +0000 UTC"
+   "updated": "2026-12-10 14:52:43.829974221 +0000 UTC"
   },
   {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16839,
-   "lon": -123.91838,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-10 14:22:59.583792173 +0000 UTC"
+   "mmsi": 367161930,
+   "lat": 46.16893,
+   "lon": -123.9139,
+   "sog_kn": 0.6,
+   "cog": 280.9,
+   "heading": 511,
+   "updated": "2026-12-10 14:52:56.257880696 +0000 UTC"
   },
   {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30464,
-   "lon": -124.04025,
+   "mmsi": 367516350,
+   "lat": 46.19027,
+   "lon": -123.85673,
    "sog_kn": 0,
-   "cog": 158.6,
+   "cog": 329.1,
    "heading": 511,
-   "updated": "2026-12-10 14:22:55.549804729 +0000 UTC"
+   "updated": "2026-12-10 14:52:45.404643936 +0000 UTC"
   },
   {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16847,
-   "lon": -123.91405,
-   "sog_kn": 0.1,
-   "cog": 107.7,
-   "heading": 511,
-   "updated": "2026-12-10 14:22:57.498884696 +0000 UTC"
+   "mmsi": 338926458,
+   "name": "CG JOHN WITHERSPOON",
+   "lat": 46.19059,
+   "lon": -123.82402,
+   "sog_kn": 0,
+   "cog": 231.7,
+   "heading": 263,
+   "updated": "2026-12-10 14:52:41.509549346 +0000 UTC"
   }
  ]
 }
