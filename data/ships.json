@@ -1,57 +1,63 @@
 {
- "fetched_at": "2026-12-10T21:22:31Z",
+ "fetched_at": "2026-12-10T21:52:32Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367037240,
-   "name": "IRON LADY",
-   "lat": 46.16813,
-   "lon": -123.91423,
-   "sog_kn": 0,
-   "cog": 7.3,
+   "mmsi": 338123766,
+   "lat": 46.2746,
+   "lon": -123.94947,
+   "sog_kn": 0.6,
+   "cog": 355.7,
    "heading": 511,
-   "updated": "2026-12-10 21:23:18.371159605 +0000 UTC"
+   "updated": "2026-12-10 21:53:27.458010078 +0000 UTC"
+  },
+  {
+   "mmsi": 338424194,
+   "lat": 46.30558,
+   "lon": -124.03862,
+   "sog_kn": 0,
+   "cog": 96,
+   "heading": 511,
+   "updated": "2026-12-10 21:53:31.096698571 +0000 UTC"
+  },
+  {
+   "mmsi": 338458681,
+   "lat": 46.3047,
+   "lon": -124.03694,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 74,
+   "updated": "2026-12-10 21:53:25.380339412 +0000 UTC"
+  },
+  {
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.1687,
+   "lon": -123.91404,
+   "sog_kn": 0,
+   "cog": 327.2,
+   "heading": 99,
+   "updated": "2026-12-10 21:53:31.685650665 +0000 UTC"
   },
   {
    "mmsi": 366999936,
    "name": "MLB 47283",
    "lat": 46.28158,
-   "lon": -124.04678,
-   "sog_kn": 0,
-   "cog": 28.2,
-   "heading": 511,
-   "updated": "2026-12-10 21:23:38.76347156 +0000 UTC"
+   "lon": -124.04677,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-10 21:53:22.876184048 +0000 UTC"
   },
   {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19995,
-   "lon": -123.76049,
-   "sog_kn": 0,
-   "cog": 24,
-   "heading": 511,
-   "updated": "2026-12-10 21:23:21.456653322 +0000 UTC"
-  },
-  {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 46.18853,
-   "lon": -123.86245,
-   "sog_kn": 0,
-   "cog": 281.4,
-   "heading": 309,
-   "updated": "2026-12-10 21:23:36.026835561 +0000 UTC"
-  },
-  {
-   "mmsi": 367047250,
-   "name": "VOYAGER",
-   "lat": 46.2009,
-   "lon": -123.76211,
-   "type_code": 31,
-   "type": "Towing",
-   "destination": "PORTLAND",
-   "updated": "2026-12-10 21:23:32.182482163 +0000 UTC"
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.24855,
+   "lon": -123.96157,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "US^0ZFE>?? ???",
+   "updated": "2026-12-10 21:53:16.51720369 +0000 UTC"
   }
  ]
 }
