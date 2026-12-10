@@ -1,64 +1,65 @@
 {
- "fetched_at": "2026-12-10T17:52:30Z",
+ "fetched_at": "2026-12-10T18:22:30Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
    "mmsi": 366999892,
-   "lat": 46.28104,
-   "lon": -124.04637,
-   "sog_kn": 0,
-   "cog": 119.5,
-   "heading": 303,
-   "updated": "2026-12-10 17:53:09.525145925 +0000 UTC"
+   "lat": 46.25102,
+   "lon": -124.02968,
+   "sog_kn": 9.2,
+   "cog": 168.8,
+   "heading": 183,
+   "updated": "2026-12-10 18:23:18.306536237 +0000 UTC"
   },
   {
-   "mmsi": 367176750,
-   "lat": 46.1672,
-   "lon": -123.91681,
-   "sog_kn": 0,
-   "cog": 16.2,
+   "mmsi": 367089450,
+   "lat": 46.19013,
+   "lon": -123.85662,
+   "sog_kn": 0.2,
+   "cog": 253.4,
    "heading": 511,
-   "updated": "2026-12-10 17:53:18.639623216 +0000 UTC"
+   "updated": "2026-12-10 18:23:14.579663927 +0000 UTC"
   },
   {
-   "mmsi": 366999466,
-   "name": "CG47240",
-   "lat": 46.28139,
-   "lon": -124.04672,
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16856,
+   "lon": -123.91402,
    "sog_kn": 0,
-   "cog": 262.7,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-10 17:52:56.894721597 +0000 UTC"
+   "updated": "2026-12-10 18:22:55.399090532 +0000 UTC"
   },
   {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19049,
-   "lon": -123.82971,
-   "type_code": 57,
-   "type": "Vessel",
-   "updated": "2026-12-10 17:52:53.293282834 +0000 UTC"
+   "mmsi": 369493007,
+   "name": "CG47207",
+   "lat": 46.2421,
+   "lon": -124.04714,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "destination": "COLUMBIA RIVER",
+   "updated": "2026-12-10 18:22:57.62645495 +0000 UTC"
   },
   {
-   "mmsi": 368084380,
-   "name": "FATE HUNTER",
-   "lat": 46.16743,
-   "lon": -123.91535,
-   "sog_kn": 0,
-   "cog": 201.2,
+   "mmsi": 366999922,
+   "name": "CG47284",
+   "lat": 46.2447,
+   "lon": -124.04612,
+   "sog_kn": 24.5,
+   "cog": 44.3,
    "heading": 511,
-   "updated": "2026-12-10 17:53:08.861231839 +0000 UTC"
+   "updated": "2026-12-10 18:22:52.257218949 +0000 UTC"
   },
   {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 46.18854,
-   "lon": -123.86245,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16864,
+   "lon": -123.91397,
    "sog_kn": 0,
-   "cog": 268.3,
-   "heading": 308,
-   "updated": "2026-12-10 17:52:55.86399257 +0000 UTC"
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-10 18:22:57.646341382 +0000 UTC"
   }
  ]
 }
