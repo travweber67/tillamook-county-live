@@ -1,74 +1,27 @@
 {
- "fetched_at": "2026-12-10T09:52:24Z",
+ "fetched_at": "2026-12-10T10:22:25Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
-  {
-   "mmsi": 303324000,
-   "lat": 46.1683,
-   "lon": -123.91414,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-10 09:53:18.50041554 +0000 UTC"
-  },
-  {
-   "mmsi": 338160835,
-   "lat": 46.1672,
-   "lon": -123.91803,
-   "sog_kn": 0.1,
-   "cog": 88.5,
-   "heading": 511,
-   "updated": "2026-12-10 09:53:03.985772182 +0000 UTC"
-  },
-  {
-   "mmsi": 367617080,
-   "lat": 46.16949,
-   "lon": -123.91359,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-10 09:53:23.868460167 +0000 UTC"
-  },
-  {
-   "mmsi": 366979360,
-   "name": "ARTHUR FOSS",
-   "lat": 46.2006,
-   "lon": -123.7584,
-   "type_code": 31,
-   "type": "Towing",
-   "destination": "SEATTLE",
-   "updated": "2026-12-10 09:53:15.988295532 +0000 UTC"
-  },
-  {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.2029,
-   "lon": -123.93458,
-   "type_code": 33,
-   "type": "Dredging",
-   "destination": "USAST ASTORIA",
-   "updated": "2026-12-10 09:53:20.007254634 +0000 UTC"
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19048,
-   "lon": -123.8297,
-   "sog_kn": 0.1,
-   "cog": 340.1,
-   "heading": 168,
-   "updated": "2026-12-10 09:53:14.408651589 +0000 UTC"
-  },
   {
    "mmsi": 368410780,
    "name": "GAMBLER",
    "lat": 46.19148,
    "lon": -123.92473,
    "sog_kn": 0,
-   "cog": 229.4,
+   "cog": 243,
    "heading": 293,
-   "updated": "2026-12-10 09:53:20.307490757 +0000 UTC"
+   "updated": "2026-12-10 10:23:01.701771547 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30464,
+   "lon": -124.04025,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-10 10:23:08.147744096 +0000 UTC"
   }
  ]
 }
