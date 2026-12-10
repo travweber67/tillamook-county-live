@@ -1,55 +1,82 @@
 {
- "fetched_at": "2026-12-10T07:22:22Z",
+ "fetched_at": "2026-12-10T07:52:23Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367161930,
-   "lat": 46.16893,
-   "lon": -123.91389,
+   "mmsi": 367516350,
+   "lat": 46.19028,
+   "lon": -123.85673,
    "sog_kn": 0,
-   "cog": 152.6,
+   "cog": 301.9,
    "heading": 511,
-   "updated": "2026-12-10 07:23:05.230046583 +0000 UTC"
+   "updated": "2026-12-10 07:52:49.057133145 +0000 UTC"
   },
   {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.1684,
-   "lon": -123.91838,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-10 07:22:58.450712762 +0000 UTC"
+   "mmsi": 369493007,
+   "name": "CG47207",
+   "lat": 46.2815,
+   "lon": -124.04682,
+   "sog_kn": 0.1,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-10 07:52:52.771736133 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16862,
+   "lon": -123.91394,
    "type_code": 30,
    "type": "Fishing",
-   "destination": "WARRENTON,OREGON",
-   "updated": "2026-12-10 07:23:02.335834058 +0000 UTC"
+   "updated": "2026-12-10 07:52:51.572234043 +0000 UTC"
   },
   {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.1687,
-   "lon": -123.91404,
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30462,
+   "lon": -124.04024,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-10 07:52:50.208861066 +0000 UTC"
+  },
+  {
+   "mmsi": 367384460,
+   "name": "MAVERICK",
+   "lat": 46.1671,
+   "lon": -123.91805,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-10 07:52:54.561636312 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16778,
+   "lon": -123.91444,
    "sog_kn": 0,
-   "cog": 292.8,
-   "heading": 98,
-   "updated": "2026-12-10 07:23:01.109775546 +0000 UTC"
+   "cog": 251.5,
+   "heading": 511,
+   "updated": "2026-12-10 07:53:12.620570211 +0000 UTC"
   },
   {
    "mmsi": 368343780,
    "name": "WESTERN SURF",
    "lat": 46.1681,
-   "lon": -123.91912,
+   "lon": -123.91913,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 82,
-   "updated": "2026-12-10 07:23:12.922569831 +0000 UTC"
+   "heading": 78,
+   "updated": "2026-12-10 07:53:09.542479806 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16846,
+   "lon": -123.91406,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-10 07:53:05.816175781 +0000 UTC"
   }
  ]
 }
