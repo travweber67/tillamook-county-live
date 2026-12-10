@@ -1,74 +1,57 @@
 {
- "fetched_at": "2026-12-10T20:52:32Z",
+ "fetched_at": "2026-12-10T21:22:31Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367375750,
-   "lat": 46.18965,
-   "lon": -123.86066,
-   "sog_kn": 0,
-   "cog": 162,
-   "heading": 511,
-   "updated": "2026-12-10 20:53:22.362458526 +0000 UTC"
-  },
-  {
-   "mmsi": 368343780,
+   "mmsi": 367037240,
+   "name": "IRON LADY",
    "lat": 46.16813,
-   "lon": -123.91911,
+   "lon": -123.91423,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 80,
-   "updated": "2026-12-10 20:53:10.391707166 +0000 UTC"
+   "cog": 7.3,
+   "heading": 511,
+   "updated": "2026-12-10 21:23:18.371159605 +0000 UTC"
   },
   {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.21499,
-   "lon": -123.95417,
-   "type_code": 33,
-   "type": "Dredging",
-   "destination": "USAST ASTORIA",
-   "updated": "2026-12-10 20:53:23.554266353 +0000 UTC"
-  },
-  {
-   "mmsi": 369493007,
-   "name": "CG47207",
-   "lat": 46.28139,
-   "lon": -124.04695,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "destination": "COLUMBIA RIVER",
-   "updated": "2026-12-10 20:53:14.147334893 +0000 UTC"
-  },
-  {
-   "mmsi": 369970121,
-   "name": "ELTON",
-   "lat": 46.19051,
-   "lon": -123.85693,
-   "type_code": 35,
-   "type": "Military",
-   "updated": "2026-12-10 20:53:25.799693271 +0000 UTC"
-  },
-  {
-   "mmsi": 338458681,
-   "name": "OMEGA 3",
-   "lat": 46.30468,
-   "lon": -124.03696,
-   "sog_kn": 0.1,
-   "cog": 360,
-   "heading": 70,
-   "updated": "2026-12-10 20:53:26.728328854 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18812,
-   "lon": -123.86171,
+   "mmsi": 366999936,
+   "name": "MLB 47283",
+   "lat": 46.28158,
+   "lon": -124.04678,
    "sog_kn": 0,
-   "cog": 206.7,
-   "heading": 307,
-   "updated": "2026-12-10 20:53:08.459150813 +0000 UTC"
+   "cog": 28.2,
+   "heading": 511,
+   "updated": "2026-12-10 21:23:38.76347156 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19995,
+   "lon": -123.76049,
+   "sog_kn": 0,
+   "cog": 24,
+   "heading": 511,
+   "updated": "2026-12-10 21:23:21.456653322 +0000 UTC"
+  },
+  {
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 46.18853,
+   "lon": -123.86245,
+   "sog_kn": 0,
+   "cog": 281.4,
+   "heading": 309,
+   "updated": "2026-12-10 21:23:36.026835561 +0000 UTC"
+  },
+  {
+   "mmsi": 367047250,
+   "name": "VOYAGER",
+   "lat": 46.2009,
+   "lon": -123.76211,
+   "type_code": 31,
+   "type": "Towing",
+   "destination": "PORTLAND",
+   "updated": "2026-12-10 21:23:32.182482163 +0000 UTC"
   }
  ]
 }
