@@ -1,56 +1,26 @@
 {
- "fetched_at": "2026-12-10T01:22:17Z",
+ "fetched_at": "2026-12-10T01:52:17Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16851,
-   "lon": -123.914,
+   "mmsi": 367516350,
+   "lat": 46.19026,
+   "lon": -123.85674,
    "sog_kn": 0,
-   "cog": 191.1,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-10 01:22:55.233056595 +0000 UTC"
+   "updated": "2026-12-10 01:52:54.558645949 +0000 UTC"
   },
   {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19048,
-   "lon": -123.8297,
+   "mmsi": 367176750,
+   "name": "PACIFIC HOOKER",
+   "lat": 46.16725,
+   "lon": -123.91684,
    "sog_kn": 0,
-   "cog": 132.2,
-   "heading": 168,
-   "updated": "2026-12-10 01:22:21.03899542 +0000 UTC"
-  },
-  {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16869,
-   "lon": -123.91405,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-10 01:22:15.547628009 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19993,
-   "lon": -123.76046,
-   "sog_kn": 0,
-   "cog": 172.9,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-10 01:23:00.330472737 +0000 UTC"
-  },
-  {
-   "mmsi": 367740820,
-   "name": "RELIEF",
-   "lat": 46.18994,
-   "lon": -123.85419,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "destination": "ASTORIA NARBOR OPS",
-   "updated": "2026-12-10 01:22:59.211384353 +0000 UTC"
+   "updated": "2026-12-10 01:53:15.98770466 +0000 UTC"
   }
  ]
 }
