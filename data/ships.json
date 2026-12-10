@@ -1,66 +1,46 @@
 {
- "fetched_at": "2026-12-10T13:52:27Z",
+ "fetched_at": "2026-12-10T14:22:28Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16721,
-   "lon": -123.91713,
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16854,
+   "lon": -123.91398,
    "sog_kn": 0,
    "cog": 0,
    "heading": 511,
-   "updated": "2026-12-10 13:53:09.009685489 +0000 UTC"
+   "updated": "2026-12-10 14:23:15.759418191 +0000 UTC"
   },
   {
-   "mmsi": 368410780,
-   "name": "GAMBLER",
-   "lat": 46.19148,
-   "lon": -123.92473,
-   "sog_kn": 0.1,
-   "cog": 350.3,
-   "heading": 293,
-   "updated": "2026-12-10 13:53:10.200074087 +0000 UTC"
-  },
-  {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16872,
-   "lon": -123.91402,
-   "sog_kn": 0,
-   "cog": 354.9,
-   "heading": 99,
-   "updated": "2026-12-10 13:52:51.792564661 +0000 UTC"
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16839,
+   "lon": -123.91838,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-12-10 14:22:59.583792173 +0000 UTC"
   },
   {
    "mmsi": 367544180,
    "name": "JEANNE ARAIN",
-   "lat": 46.30463,
-   "lon": -124.04027,
+   "lat": 46.30464,
+   "lon": -124.04025,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 158.6,
    "heading": 511,
-   "updated": "2026-12-10 13:53:15.455883775 +0000 UTC"
-  },
-  {
-   "mmsi": 367023320,
-   "name": "SWIFT",
-   "lat": 46.19031,
-   "lon": -123.82951,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-10 13:52:51.341250276 +0000 UTC"
+   "updated": "2026-12-10 14:22:55.549804729 +0000 UTC"
   },
   {
    "mmsi": 367170860,
    "name": "WRANGLER",
-   "lat": 46.16846,
+   "lat": 46.16847,
    "lon": -123.91405,
-   "sog_kn": 0,
-   "cog": 360,
+   "sog_kn": 0.1,
+   "cog": 107.7,
    "heading": 511,
-   "updated": "2026-12-10 13:53:17.230990632 +0000 UTC"
+   "updated": "2026-12-10 14:22:57.498884696 +0000 UTC"
   }
  ]
 }
