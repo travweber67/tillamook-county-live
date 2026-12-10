@@ -1,98 +1,67 @@
 {
- "fetched_at": "2026-12-09T23:52:17Z",
+ "fetched_at": "2026-12-10T00:22:17Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16857,
-   "lon": -123.91401,
+   "mmsi": 338570894,
+   "name": "BARBARA N",
+   "lat": 46.30359,
+   "lon": -124.04141,
    "sog_kn": 0,
-   "cog": 23,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-09 23:53:06.185014217 +0000 UTC"
+   "updated": "2026-12-10 00:23:01.992917186 +0000 UTC"
   },
   {
-   "mmsi": 338926458,
-   "name": "CG JOHN WITHERSPOON",
-   "lat": 46.1906,
-   "lon": -123.82401,
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.16813,
+   "lon": -123.91422,
    "sog_kn": 0,
-   "cog": 231.7,
-   "heading": 265,
-   "updated": "2026-12-09 23:52:43.233976519 +0000 UTC"
-  },
-  {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16839,
-   "lon": -123.91838,
-   "sog_kn": 0,
-   "cog": 337.6,
-   "heading": 350,
-   "updated": "2026-12-09 23:53:05.883685482 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16865,
-   "lon": -123.91394,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-09 23:52:57.278620871 +0000 UTC",
-   "sog_kn": 0,
-   "cog": 23.4,
-   "heading": 511
-  },
-  {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16724,
-   "lon": -123.91707,
-   "sog_kn": 0,
-   "cog": 14.5,
+   "cog": 191.4,
    "heading": 511,
-   "updated": "2026-12-09 23:52:40.242295802 +0000 UTC"
+   "updated": "2026-12-10 00:22:55.738822484 +0000 UTC"
   },
   {
-   "mmsi": 563253800,
-   "name": "ORIENT POINT",
-   "lat": 46.20478,
-   "lon": -123.81153,
-   "sog_kn": 0.1,
-   "cog": 159.1,
-   "heading": 75,
-   "updated": "2026-12-09 23:53:02.069222778 +0000 UTC"
+   "mmsi": 311003100,
+   "name": "M/V RCC EUROPE",
+   "lat": 45.94876,
+   "lon": -124.3449,
+   "sog_kn": 16.4,
+   "cog": 13.7,
+   "heading": 12,
+   "updated": "2026-12-10 00:23:19.499171478 +0000 UTC"
   },
   {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 46.18853,
-   "lon": -123.86246,
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.2003,
+   "lon": -123.76133,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "XX XXX>US^0ZFE",
+   "updated": "2026-12-10 00:22:52.814799065 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16779,
+   "lon": -123.91447,
    "sog_kn": 0,
-   "cog": 233.8,
-   "heading": 309,
-   "updated": "2026-12-09 23:52:56.404924547 +0000 UTC"
+   "cog": 236.6,
+   "heading": 511,
+   "updated": "2026-12-10 00:23:03.30649951 +0000 UTC"
   },
   {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18812,
-   "lon": -123.86173,
+   "mmsi": 367098090,
+   "name": "SAN PABLO",
+   "lat": 46.16721,
+   "lon": -123.91663,
    "sog_kn": 0,
-   "cog": 234.7,
-   "heading": 307,
-   "updated": "2026-12-09 23:52:38.432332116 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16846,
-   "lon": -123.91406,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-09 23:53:00.031179599 +0000 UTC"
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-10 00:22:55.889611114 +0000 UTC"
   }
  ]
 }
