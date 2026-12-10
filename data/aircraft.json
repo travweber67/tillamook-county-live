@@ -1,17 +1,6 @@
 {
- "fetched_at": "2026-12-10T12:52:26Z",
+ "fetched_at": "2026-12-10T13:22:27Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
- "aircraft": [
-  {
-   "hex": "a4a16d",
-   "callsign": "N398KL",
-   "type": "SW4",
-   "alt_ft": 3500,
-   "gs_kn": 233.7,
-   "track": 18.2,
-   "lat": 45.556686,
-   "lon": -122.938352
-  }
- ]
+ "aircraft": []
 }
