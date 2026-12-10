@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-10T18:22:30Z",
+ "fetched_at": "2026-12-10T18:52:31Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "3 incidents in the county scope; 47 active statewide."
+   "note": "3 incidents in the county scope; 46 active statewide."
   }
  ],
  "incidents": [
@@ -22,19 +22,6 @@
    "source": "ODOT TripCheck"
   },
   {
-   "title": "Obstruction \u2014 Hazardous Tree Or Vegetation",
-   "desc": "Hazardous tree or vegetation is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
-   "impact": "No to Minimum Delay",
-   "place": "ORE6, 17 miles East of Tillamook",
-   "route": "OR6",
-   "milepost": 17.02,
-   "lat": 45.53502,
-   "lon": -123.60756,
-   "start": "2026-12-10T09:14:49.713-08:00",
-   "updated": "2026-12-10T09:18:16-08:00",
-   "source": "ODOT TripCheck"
-  },
-  {
    "title": "Obstruction \u2014 High-Water",
    "desc": "High water is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
    "impact": "No to Minimum Delay",
@@ -46,7 +33,20 @@
    "start": "2026-12-09T10:51:41.387-08:00",
    "updated": "2026-12-09T10:57:16-08:00",
    "source": "ODOT TripCheck"
+  },
+  {
+   "title": "Obstruction \u2014 High-Water",
+   "desc": "High water is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
+   "impact": "No to Minimum Delay",
+   "place": "US101, Intersection with Wilson River Highway ORE6",
+   "route": "US101",
+   "milepost": 66.0,
+   "lat": 45.45261,
+   "lon": -123.84392,
+   "start": "2026-12-10T10:33:39.223-08:00",
+   "updated": "2026-12-10T10:36:31-08:00",
+   "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 47
+ "odot_active_statewide": 46
 }

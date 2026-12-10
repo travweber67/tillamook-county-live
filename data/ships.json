@@ -1,65 +1,60 @@
 {
- "fetched_at": "2026-12-10T18:22:30Z",
+ "fetched_at": "2026-12-10T18:52:31Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999892,
-   "lat": 46.25102,
-   "lon": -124.02968,
-   "sog_kn": 9.2,
-   "cog": 168.8,
-   "heading": 183,
-   "updated": "2026-12-10 18:23:18.306536237 +0000 UTC"
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.19254,
+   "lon": -123.87807,
+   "sog_kn": 0.9,
+   "cog": 260.9,
+   "heading": 260,
+   "updated": "2026-12-10 18:53:21.049357009 +0000 UTC",
+   "type_code": 33,
+   "type": "Dredging",
+   "destination": "USAST ASTORIA"
   },
   {
-   "mmsi": 367089450,
-   "lat": 46.19013,
-   "lon": -123.85662,
-   "sog_kn": 0.2,
-   "cog": 253.4,
-   "heading": 511,
-   "updated": "2026-12-10 18:23:14.579663927 +0000 UTC"
-  },
-  {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16856,
-   "lon": -123.91402,
+   "mmsi": 368127260,
+   "name": "GREAT NORTHERN",
+   "lat": 46.16646,
+   "lon": -123.92202,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-10 18:22:55.399090532 +0000 UTC"
+   "updated": "2026-12-10 18:53:04.397047137 +0000 UTC"
   },
   {
-   "mmsi": 369493007,
-   "name": "CG47207",
-   "lat": 46.2421,
-   "lon": -124.04714,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "destination": "COLUMBIA RIVER",
-   "updated": "2026-12-10 18:22:57.62645495 +0000 UTC"
-  },
-  {
-   "mmsi": 366999922,
-   "name": "CG47284",
-   "lat": 46.2447,
-   "lon": -124.04612,
-   "sog_kn": 24.5,
-   "cog": 44.3,
-   "heading": 511,
-   "updated": "2026-12-10 18:22:52.257218949 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16864,
-   "lon": -123.91397,
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16872,
+   "lon": -123.91404,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 282.1,
+   "heading": 99,
+   "updated": "2026-12-10 18:53:01.351136435 +0000 UTC"
+  },
+  {
+   "mmsi": 338458681,
+   "name": "OMEGA 3",
+   "lat": 46.30468,
+   "lon": -124.03691,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 74,
+   "updated": "2026-12-10 18:53:25.747444931 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16849,
+   "lon": -123.91404,
+   "sog_kn": 0,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-10 18:22:57.646341382 +0000 UTC"
+   "updated": "2026-12-10 18:53:07.333432143 +0000 UTC"
   }
  ]
 }
