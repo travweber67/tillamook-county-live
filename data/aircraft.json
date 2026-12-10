@@ -1,67 +1,57 @@
 {
- "fetched_at": "2026-12-10T20:22:31Z",
+ "fetched_at": "2026-12-10T20:52:32Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
  "aircraft": [
   {
-   "hex": "a2e9a3",
-   "callsign": "SKW3739",
-   "type": "E75L",
-   "alt_ft": 27000,
-   "gs_kn": 324.1,
-   "track": 181.24,
-   "lat": 45.959106,
-   "lon": -123.252266
-  },
-  {
-   "hex": "ab0013",
-   "callsign": "N808FA",
-   "type": "FA7X",
-   "alt_ft": 39000,
-   "gs_kn": 446.4,
-   "track": 182.31,
-   "lat": 45.044678,
-   "lon": -123.104488
-  },
-  {
-   "hex": "ac6f30",
-   "callsign": "N900AD",
-   "type": "C56X",
-   "alt_ft": 5025,
-   "gs_kn": 248.3,
-   "track": 321.38,
-   "lat": 45.41492,
-   "lon": -123.05967
-  },
-  {
-   "hex": "a33afa",
-   "callsign": "SKW168F",
-   "type": "E75L",
-   "alt_ft": 35000,
-   "gs_kn": 351.1,
-   "track": 178.69,
-   "lat": 45.681106,
-   "lon": -122.984734
+   "hex": "a96da5",
+   "callsign": "N7063M",
+   "type": "R66",
+   "alt_ft": 375,
+   "gs_kn": 38.0,
+   "track": 268.49,
+   "lat": 45.074387,
+   "lon": -123.41786
   },
   {
    "hex": "a23ab6",
    "callsign": "N24266",
    "type": "C152",
-   "alt_ft": 250,
-   "gs_kn": 64.4,
-   "track": 143.84,
-   "lat": 45.54359,
-   "lon": -122.949807
+   "alt_ft": 3225,
+   "gs_kn": 83.7,
+   "track": 294.73,
+   "lat": 45.586838,
+   "lon": -123.103592
   },
   {
-   "hex": "abda54",
-   "callsign": "DAL879",
+   "hex": "a580b8",
+   "callsign": "N4538G",
+   "type": "R44",
+   "alt_ft": 900,
+   "gs_kn": 54.1,
+   "track": 236.31,
+   "lat": 45.218262,
+   "lon": -123.089905
+  },
+  {
+   "hex": "a5a888",
+   "callsign": "ASA521",
    "type": "B739",
-   "alt_ft": 7500,
-   "gs_kn": 253.4,
-   "track": 252.78,
-   "lat": 45.668839,
-   "lon": -122.840881
+   "alt_ft": 35000,
+   "gs_kn": 403.0,
+   "track": 175.87,
+   "lat": 45.666209,
+   "lon": -123.06514
+  },
+  {
+   "hex": "a7df36",
+   "callsign": "N606TD",
+   "type": "GLEX",
+   "alt_ft": null,
+   "gs_kn": 0.0,
+   "track": null,
+   "lat": 45.540745,
+   "lon": -122.953867
   }
  ]
 }

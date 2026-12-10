@@ -1,96 +1,74 @@
 {
- "fetched_at": "2026-12-10T20:22:31Z",
+ "fetched_at": "2026-12-10T20:52:32Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368127260,
-   "lat": 46.17765,
-   "lon": -123.74629,
-   "sog_kn": 7.6,
-   "cog": 218.9,
+   "mmsi": 367375750,
+   "lat": 46.18965,
+   "lon": -123.86066,
+   "sog_kn": 0,
+   "cog": 162,
    "heading": 511,
-   "updated": "2026-12-10 20:23:31.04519938 +0000 UTC"
+   "updated": "2026-12-10 20:53:22.362458526 +0000 UTC"
+  },
+  {
+   "mmsi": 368343780,
+   "lat": 46.16813,
+   "lon": -123.91911,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 80,
+   "updated": "2026-12-10 20:53:10.391707166 +0000 UTC"
   },
   {
    "mmsi": 338570000,
    "name": "BAYPORT",
-   "lat": 46.19071,
-   "lon": -123.89399,
+   "lat": 46.21499,
+   "lon": -123.95417,
    "type_code": 33,
    "type": "Dredging",
    "destination": "USAST ASTORIA",
-   "updated": "2026-12-10 20:23:20.897098328 +0000 UTC"
+   "updated": "2026-12-10 20:53:23.554266353 +0000 UTC"
   },
   {
-   "mmsi": 369493291,
-   "name": "CG47217",
-   "lat": 46.26343,
-   "lon": -124.06392,
-   "sog_kn": 2.9,
-   "cog": 83.1,
-   "heading": 355,
-   "updated": "2026-12-10 20:23:21.998633108 +0000 UTC"
+   "mmsi": 369493007,
+   "name": "CG47207",
+   "lat": 46.28139,
+   "lon": -124.04695,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "destination": "COLUMBIA RIVER",
+   "updated": "2026-12-10 20:53:14.147334893 +0000 UTC"
   },
   {
-   "mmsi": 366999466,
-   "name": "CG47240",
-   "lat": 46.25245,
-   "lon": -124.02959,
-   "sog_kn": 23.3,
-   "cog": 85.5,
-   "heading": 511,
-   "updated": "2026-12-10 20:23:25.412006747 +0000 UTC"
+   "mmsi": 369970121,
+   "name": "ELTON",
+   "lat": 46.19051,
+   "lon": -123.85693,
+   "type_code": 35,
+   "type": "Military",
+   "updated": "2026-12-10 20:53:25.799693271 +0000 UTC"
   },
   {
-   "mmsi": 367008550,
-   "name": "COLUMBIA",
-   "lat": 46.20445,
-   "lon": -123.76284,
-   "sog_kn": 0.5,
-   "cog": 179.8,
-   "heading": 511,
-   "updated": "2026-12-10 20:23:27.533410357 +0000 UTC"
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19049,
-   "lon": -123.82971,
+   "mmsi": 338458681,
+   "name": "OMEGA 3",
+   "lat": 46.30468,
+   "lon": -124.03696,
    "sog_kn": 0.1,
-   "cog": 65.4,
-   "heading": 167,
-   "updated": "2026-12-10 20:23:33.82038971 +0000 UTC"
+   "cog": 360,
+   "heading": 70,
+   "updated": "2026-12-10 20:53:26.728328854 +0000 UTC"
   },
   {
-   "mmsi": 563305100,
-   "name": "KANGTING",
-   "lat": 46.25153,
-   "lon": -124.01116,
-   "sog_kn": 12.6,
-   "cog": 124.7,
-   "heading": 136,
-   "updated": "2026-12-10 20:23:14.746244901 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19991,
-   "lon": -123.76047,
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18812,
+   "lon": -123.86171,
    "sog_kn": 0,
-   "cog": 337.5,
-   "heading": 511,
-   "updated": "2026-12-10 20:23:21.457173617 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.1999,
-   "lon": -123.93229,
-   "sog_kn": 9.2,
-   "cog": 324.5,
-   "heading": 322,
-   "updated": "2026-12-10 20:23:33.51929927 +0000 UTC"
+   "cog": 206.7,
+   "heading": 307,
+   "updated": "2026-12-10 20:53:08.459150813 +0000 UTC"
   }
  ]
 }
