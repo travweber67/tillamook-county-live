@@ -1,76 +1,38 @@
 {
- "fetched_at": "2026-12-10T04:22:20Z",
+ "fetched_at": "2026-12-10T04:52:21Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999934,
-   "name": "47241",
-   "lat": 46.28138,
-   "lon": -124.04671,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-10 04:23:04.969660639 +0000 UTC"
-  },
-  {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.19099,
-   "lon": -123.89267,
-   "sog_kn": 3.2,
-   "cog": 263.6,
-   "heading": 83,
-   "updated": "2026-12-10 04:22:49.80765381 +0000 UTC"
+   "mmsi": 367098090,
+   "lat": 46.16722,
+   "lon": -123.91664,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-10 04:53:08.681875141 +0000 UTC"
   },
   {
    "mmsi": 367331730,
    "name": "COLUMBIA",
-   "lat": 46.16839,
-   "lon": -123.91839,
+   "lat": 46.16838,
+   "lon": -123.91835,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-12-10 04:53:05.405442758 +0000 UTC",
    "sog_kn": 0,
    "cog": 48.1,
-   "heading": 350,
-   "updated": "2026-12-10 04:22:55.531658487 +0000 UTC"
+   "heading": 350
   },
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16723,
-   "lon": -123.9171,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-10 04:22:50.104999327 +0000 UTC"
-  },
-  {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16779,
-   "lon": -123.9144,
-   "sog_kn": 0,
-   "cog": 312,
-   "heading": 511,
-   "updated": "2026-12-10 04:23:13.206906572 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18811,
-   "lon": -123.86171,
-   "sog_kn": 0,
-   "cog": 311.5,
-   "heading": 307,
-   "updated": "2026-12-10 04:22:48.46251412 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16848,
-   "lon": -123.91403,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-10 04:22:57.468114064 +0000 UTC"
+   "mmsi": 414148000,
+   "name": "GUO YUAN 32",
+   "lat": 46.19157,
+   "lon": -124.23033,
+   "sog_kn": 12.6,
+   "cog": 57.7,
+   "heading": 60,
+   "updated": "2026-12-10 04:53:00.635212687 +0000 UTC"
   }
  ]
 }
