@@ -1,45 +1,87 @@
 {
- "fetched_at": "2026-12-10T05:52:21Z",
+ "fetched_at": "2026-12-10T06:22:21Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367516350,
-   "lat": 46.19027,
-   "lon": -123.85674,
-   "sog_kn": 0,
-   "cog": 0,
+   "mmsi": 367008550,
+   "lat": 46.20442,
+   "lon": -123.76283,
+   "sog_kn": 0.7,
+   "cog": 59.7,
    "heading": 511,
-   "updated": "2026-12-10 05:52:52.602112887 +0000 UTC"
+   "updated": "2026-12-10 06:23:08.476848437 +0000 UTC"
   },
   {
-   "mmsi": 366979360,
-   "name": "ARTHUR FOSS",
-   "lat": 46.20058,
-   "lon": -123.75839,
-   "type_code": 31,
-   "type": "Towing",
-   "destination": "SEATTLE",
-   "updated": "2026-12-10 05:53:03.543163088 +0000 UTC"
+   "mmsi": 369493007,
+   "name": "CG47207",
+   "lat": 46.28152,
+   "lon": -124.04684,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "destination": "COLUMBIA RIVER",
+   "updated": "2026-12-10 06:23:01.736784073 +0000 UTC"
   },
   {
-   "mmsi": 338926458,
-   "name": "CG JOHN WITHERSPOON",
-   "lat": 46.19059,
-   "lon": -123.82403,
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16839,
+   "lon": -123.91837,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-12-10 06:23:01.397937327 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "WARRENTON,OREGON",
+   "updated": "2026-12-10 06:23:09.057219447 +0000 UTC",
    "sog_kn": 0,
-   "cog": 231.7,
-   "heading": 263,
-   "updated": "2026-12-10 05:53:12.159034294 +0000 UTC"
+   "cog": 286.6,
+   "heading": 177
+  },
+  {
+   "mmsi": 414148000,
+   "name": "GUO YUAN 32",
+   "lat": 46.19412,
+   "lon": -123.84575,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US VAN",
+   "updated": "2026-12-10 06:23:08.140071382 +0000 UTC"
+  },
+  {
+   "mmsi": 367161930,
+   "name": "PACIFIC CONQUEST",
+   "lat": 46.16891,
+   "lon": -123.91392,
+   "sog_kn": 0.1,
+   "cog": 108.5,
+   "heading": 511,
+   "updated": "2026-12-10 06:23:17.982258077 +0000 UTC"
   },
   {
    "mmsi": 367023320,
    "name": "SWIFT",
-   "lat": 46.19033,
+   "lat": 46.19032,
    "lon": -123.82952,
    "type_code": 50,
    "type": "Pilot vessel",
-   "updated": "2026-12-10 05:52:51.104574098 +0000 UTC"
+   "updated": "2026-12-10 06:22:51.422462296 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16846,
+   "lon": -123.91405,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-10 06:23:16.359394142 +0000 UTC"
   }
  ]
 }
