@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T08:22:23Z",
+ "fetched_at": "2026-12-10T08:52:23Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
  "aircraft": [
@@ -8,10 +8,10 @@
    "callsign": "KFS115",
    "type": "LJ35",
    "alt_ft": null,
-   "gs_kn": 0.0,
+   "gs_kn": 0.1,
    "track": null,
-   "lat": 45.548424,
-   "lon": -122.950326
+   "lat": 45.534634,
+   "lon": -122.945202
   }
  ]
 }

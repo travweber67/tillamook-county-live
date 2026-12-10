@@ -1,86 +1,64 @@
 {
- "fetched_at": "2026-12-10T08:22:23Z",
+ "fetched_at": "2026-12-10T08:52:23Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367662190,
-   "lat": 46.16718,
+   "mmsi": 367008550,
+   "lat": 46.20448,
+   "lon": -123.76283,
+   "sog_kn": 0.4,
+   "cog": 307.2,
+   "heading": 511,
+   "updated": "2026-12-10 08:52:55.230605209 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16841,
    "lon": -123.91838,
+   "sog_kn": 0,
+   "cog": 48.1,
+   "heading": 350,
+   "updated": "2026-12-10 08:52:56.254679523 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.2003,
+   "lon": -123.76132,
+   "sog_kn": 0.1,
+   "cog": 271.5,
+   "heading": 341,
+   "updated": "2026-12-10 08:52:54.031198899 +0000 UTC"
+  },
+  {
+   "mmsi": 367176750,
+   "name": "PACIFIC HOOKER",
+   "lat": 46.16726,
+   "lon": -123.91682,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-10 08:23:46.88763593 +0000 UTC"
+   "updated": "2026-12-10 08:53:14.295093291 +0000 UTC"
   },
   {
-   "mmsi": 366979360,
-   "name": "ARTHUR FOSS",
-   "lat": 46.20058,
-   "lon": -123.75838,
-   "type_code": 31,
-   "type": "Towing",
-   "destination": "SEATTLE",
-   "updated": "2026-12-10 08:23:43.660105375 +0000 UTC"
+   "mmsi": 367023320,
+   "name": "SWIFT",
+   "lat": 46.19034,
+   "lon": -123.82951,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-12-10 08:52:50.965801169 +0000 UTC"
   },
   {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.19132,
-   "lon": -123.89257,
-   "type_code": 33,
-   "type": "Dredging",
-   "destination": "USAST ASTORIA",
-   "updated": "2026-12-10 08:23:58.779567435 +0000 UTC"
-  },
-  {
-   "mmsi": 338926458,
-   "name": "CG JOHN WITHERSPOON",
-   "lat": 46.1906,
-   "lon": -123.82402,
-   "sog_kn": 0,
-   "cog": 231.7,
-   "heading": 263,
-   "updated": "2026-12-10 08:23:50.731641994 +0000 UTC"
-  },
-  {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
-   "sog_kn": 0,
-   "cog": 117,
-   "heading": 177,
-   "updated": "2026-12-10 08:23:48.79022636 +0000 UTC"
-  },
-  {
-   "mmsi": 366999936,
-   "name": "MLB 47283",
-   "lat": 46.28158,
-   "lon": -124.04678,
-   "sog_kn": 0,
-   "cog": 46.2,
-   "heading": 511,
-   "updated": "2026-12-10 08:23:37.923353857 +0000 UTC"
-  },
-  {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 46.18853,
-   "lon": -123.86245,
-   "sog_kn": 0,
-   "cog": 168.3,
-   "heading": 310,
-   "updated": "2026-12-10 08:23:47.713372195 +0000 UTC"
-  },
-  {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16778,
-   "lon": -123.91445,
-   "sog_kn": 0,
-   "cog": 174.3,
-   "heading": 511,
-   "updated": "2026-12-10 08:23:52.929113729 +0000 UTC"
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16846,
+   "lon": -123.91403,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-10 08:53:19.862552932 +0000 UTC"
   }
  ]
 }
