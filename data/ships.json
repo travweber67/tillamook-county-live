@@ -1,44 +1,37 @@
 {
- "fetched_at": "2026-12-10T12:22:26Z",
+ "fetched_at": "2026-12-10T12:52:26Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999892,
-   "lat": 46.28105,
-   "lon": -124.04638,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-10 12:23:03.419172498 +0000 UTC"
-  },
-  {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.19176,
-   "lon": -123.8915,
-   "sog_kn": 3.2,
-   "cog": 279.2,
-   "heading": 240,
-   "updated": "2026-12-10 12:23:08.943664224 +0000 UTC"
-  },
-  {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16841,
-   "lon": -123.91837,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-10 12:22:59.111325944 +0000 UTC"
-  },
-  {
-   "mmsi": 368410780,
-   "name": "GAMBLER",
-   "lat": 46.19148,
-   "lon": -123.92473,
+   "mmsi": 338926458,
+   "name": "CG JOHN WITHERSPOON",
+   "lat": 46.19061,
+   "lon": -123.82402,
    "sog_kn": 0,
-   "cog": 334.8,
-   "heading": 292,
-   "updated": "2026-12-10 12:23:00.847420414 +0000 UTC"
+   "cog": 231.7,
+   "heading": 263,
+   "updated": "2026-12-10 12:53:12.423128836 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "WARRENTON,OREGON",
+   "updated": "2026-12-10 12:53:21.346472455 +0000 UTC"
+  },
+  {
+   "mmsi": 367375750,
+   "name": "ROSS ISLAND DREDGE 7",
+   "lat": 46.18966,
+   "lon": -123.86068,
+   "sog_kn": 0,
+   "cog": 7.8,
+   "heading": 511,
+   "updated": "2026-12-10 12:53:21.948476424 +0000 UTC"
   }
  ]
 }
