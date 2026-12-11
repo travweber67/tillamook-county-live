@@ -1,82 +1,25 @@
 {
- "fetched_at": "2026-12-11T22:22:48Z",
+ "fetched_at": "2026-12-11T22:52:48Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 303679000,
-   "lat": 46.16936,
-   "lon": -123.91363,
+   "mmsi": 367439830,
+   "lat": 46.16884,
+   "lon": -123.91388,
    "sog_kn": 0,
-   "cog": 331.2,
-   "heading": 511,
-   "updated": "2026-12-11 22:23:34.869982785 +0000 UTC"
-  },
-  {
-   "mmsi": 366999892,
-   "lat": 46.24537,
-   "lon": -124.05769,
-   "sog_kn": 0.8,
-   "cog": 136,
-   "heading": 257,
-   "updated": "2026-12-11 22:23:47.120511047 +0000 UTC"
-  },
-  {
-   "mmsi": 368155260,
-   "lat": 46.27253,
-   "lon": -123.95273,
-   "sog_kn": 19.5,
-   "cog": 104.8,
-   "heading": 511,
-   "updated": "2026-12-11 22:23:45.239831894 +0000 UTC"
-  },
-  {
-   "mmsi": 369493007,
-   "name": "CG47207",
-   "lat": 46.28147,
-   "lon": -124.04687,
-   "sog_kn": 0.1,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-11 22:23:50.740269923 +0000 UTC"
+   "updated": "2026-12-11 22:53:31.645862114 +0000 UTC"
   },
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16865,
-   "lon": -123.91401,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-11 22:23:33.363838998 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25704,
-   "lon": -123.98377,
-   "sog_kn": 1.6,
-   "cog": 147.5,
-   "heading": 49,
-   "updated": "2026-12-11 22:23:53.115304223 +0000 UTC"
-  },
-  {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16781,
-   "lon": -123.91436,
-   "sog_kn": 0,
-   "cog": 244.8,
-   "heading": 511,
-   "updated": "2026-12-11 22:23:54.047401529 +0000 UTC"
-  },
-  {
-   "mmsi": 367023320,
-   "name": "SWIFT",
-   "lat": 46.19033,
-   "lon": -123.8295,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-11 22:23:48.945391229 +0000 UTC"
+   "mmsi": 366999936,
+   "name": "MLB 47283",
+   "lat": 46.28158,
+   "lon": -124.04679,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-11 22:53:22.808278878 +0000 UTC"
   }
  ]
 }
