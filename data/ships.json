@@ -1,66 +1,84 @@
 {
- "fetched_at": "2026-12-11T12:52:40Z",
+ "fetched_at": "2026-12-11T13:22:40Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 355322000,
-   "name": "AMIS ACE",
-   "lat": 46.16716,
-   "lon": -124.29458,
-   "sog_kn": 6.2,
-   "cog": 228,
-   "heading": 233,
-   "updated": "2026-12-11 12:53:20.860375047 +0000 UTC"
+   "mmsi": 338570894,
+   "lat": 46.30359,
+   "lon": -124.04139,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-11 13:23:01.889412694 +0000 UTC"
   },
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16855,
-   "lon": -123.91402,
+   "mmsi": 366999892,
+   "lat": 46.2813,
+   "lon": -124.04703,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 96.7,
    "heading": 511,
-   "updated": "2026-12-11 12:53:04.893837385 +0000 UTC"
+   "updated": "2026-12-11 13:23:22.877236778 +0000 UTC"
   },
   {
    "mmsi": 366954430,
    "name": "CAPT RYAN",
+   "lat": 46.16723,
+   "lon": -123.91596,
+   "sog_kn": 0,
+   "cog": 346.1,
+   "heading": 511,
+   "updated": "2026-12-11 13:23:25.463023701 +0000 UTC"
+  },
+  {
+   "mmsi": 369970121,
+   "name": "ELTON",
+   "lat": 46.19057,
+   "lon": -123.85693,
+   "type_code": 35,
+   "type": "Military",
+   "updated": "2026-12-11 13:23:06.38432843 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
    "lat": 46.16722,
-   "lon": -123.91594,
+   "lon": -123.91709,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 347.4,
    "heading": 511,
-   "updated": "2026-12-11 12:53:23.060846897 +0000 UTC"
+   "updated": "2026-12-11 13:23:08.468317055 +0000 UTC"
   },
   {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16838,
-   "lon": -123.91836,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-11 12:53:03.888754363 +0000 UTC"
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.19148,
+   "lon": -123.92481,
+   "sog_kn": 0,
+   "cog": 0.8,
+   "heading": 511,
+   "updated": "2026-12-11 13:23:20.620436308 +0000 UTC"
   },
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16864,
-   "lon": -123.91398,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-11 12:53:07.58623789 +0000 UTC"
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "WARRENTON,OREGON",
+   "updated": "2026-12-11 13:23:04.867503522 +0000 UTC"
   },
   {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16782,
-   "lon": -123.91448,
+   "mmsi": 367176750,
+   "name": "PACIFIC HOOKER",
+   "lat": 46.16728,
+   "lon": -123.91686,
    "sog_kn": 0,
-   "cog": 182.9,
+   "cog": 16.2,
    "heading": 511,
-   "updated": "2026-12-11 12:53:11.356096846 +0000 UTC"
+   "updated": "2026-12-11 13:23:14.999641375 +0000 UTC"
   }
  ]
 }
