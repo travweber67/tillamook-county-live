@@ -1,102 +1,81 @@
 {
- "fetched_at": "2026-12-11T16:52:43Z",
+ "fetched_at": "2026-12-11T17:22:43Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338230023,
-   "lat": 46.19672,
-   "lon": -123.82321,
-   "sog_kn": 4.2,
-   "cog": 70.3,
+   "mmsi": 303679000,
+   "lat": 46.16936,
+   "lon": -123.91361,
+   "sog_kn": 0,
+   "cog": 359.7,
    "heading": 511,
-   "updated": "2026-12-11 16:53:29.085011401 +0000 UTC"
+   "updated": "2026-12-11 17:23:33.938186417 +0000 UTC"
   },
   {
-   "mmsi": 368017810,
-   "lat": 46.16724,
-   "lon": -123.91833,
+   "mmsi": 338424194,
+   "lat": 46.30559,
+   "lon": -124.03861,
    "sog_kn": 0,
-   "cog": 45.7,
+   "cog": 138.1,
    "heading": 511,
-   "updated": "2026-12-11 16:53:35.310703508 +0000 UTC"
+   "updated": "2026-12-11 17:23:30.317834008 +0000 UTC"
+  },
+  {
+   "mmsi": 366999892,
+   "lat": 46.28134,
+   "lon": -124.04694,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-11 17:23:34.746342161 +0000 UTC"
   },
   {
    "mmsi": 367397450,
-   "name": "CAROL M",
    "lat": 46.1672,
-   "lon": -123.91719,
+   "lon": -123.91718,
    "sog_kn": 0,
    "cog": 263.1,
    "heading": 511,
-   "updated": "2026-12-11 16:53:27.208436558 +0000 UTC"
+   "updated": "2026-12-11 17:23:27.139818525 +0000 UTC"
   },
   {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16871,
-   "lon": -123.91404,
-   "sog_kn": 0,
-   "cog": 353.1,
-   "heading": 97,
-   "updated": "2026-12-11 16:53:31.472246776 +0000 UTC"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30465,
-   "lon": -124.04028,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-11 16:53:14.747350768 +0000 UTC"
-  },
-  {
-   "mmsi": 367384460,
-   "name": "MAVERICK",
-   "lat": 46.16709,
-   "lon": -123.9181,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-11 16:53:23.980736545 +0000 UTC"
-  },
-  {
-   "mmsi": 366999936,
-   "name": "MLB 47283",
-   "lat": 46.28158,
-   "lon": -124.04678,
+   "mmsi": 369493291,
+   "name": "CG47217",
+   "lat": 46.28121,
+   "lon": -124.04686,
    "type_code": 51,
    "type": "Search & rescue",
-   "updated": "2026-12-11 16:53:22.399973342 +0000 UTC"
+   "updated": "2026-12-11 17:23:33.34342933 +0000 UTC"
   },
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25744,
-   "lon": -123.98356,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "US^0ZFE>?? ???",
-   "updated": "2026-12-11 16:53:25.805234904 +0000 UTC"
-  },
-  {
-   "mmsi": 367047250,
-   "name": "VOYAGER",
-   "lat": 46.19665,
-   "lon": -123.82322,
-   "sog_kn": 4.2,
-   "cog": 70.1,
+   "mmsi": 368017810,
+   "name": "FV CHARLEY",
+   "lat": 46.16722,
+   "lon": -123.91832,
+   "sog_kn": 0,
+   "cog": 45.7,
    "heading": 511,
-   "updated": "2026-12-11 16:53:33.122255165 +0000 UTC"
+   "updated": "2026-12-11 17:23:34.898833254 +0000 UTC"
   },
   {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16848,
-   "lon": -123.91405,
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
    "type_code": 30,
    "type": "Fishing",
-   "updated": "2026-12-11 16:53:31.821956051 +0000 UTC"
+   "destination": "WARRENTON,OREGON",
+   "updated": "2026-12-11 17:23:25.550266828 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18812,
+   "lon": -123.8617,
+   "sog_kn": 0,
+   "cog": 293,
+   "heading": 307,
+   "updated": "2026-12-11 17:23:28.96522706 +0000 UTC"
   }
  ]
 }
