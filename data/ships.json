@@ -1,56 +1,66 @@
 {
- "fetched_at": "2026-12-11T18:52:44Z",
+ "fetched_at": "2026-12-11T19:22:45Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368017810,
-   "lat": 46.16724,
-   "lon": -123.91833,
-   "sog_kn": 0,
-   "cog": 45.7,
+   "mmsi": 367161930,
+   "lat": 46.1689,
+   "lon": -123.9138,
+   "sog_kn": 0.1,
+   "cog": 224.7,
    "heading": 511,
-   "updated": "2026-12-11 18:53:35.487437451 +0000 UTC"
+   "updated": "2026-12-11 19:23:27.927915753 +0000 UTC"
   },
   {
-   "mmsi": 369493021,
-   "name": "CG47235",
-   "lat": 45.56084,
-   "lon": -123.9393,
-   "sog_kn": 0.3,
-   "cog": 281.1,
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16855,
+   "lon": -123.91403,
+   "sog_kn": 0,
+   "cog": 340.9,
    "heading": 511,
-   "updated": "2026-12-11 18:53:26.22074194 +0000 UTC"
+   "updated": "2026-12-11 19:23:34.326897621 +0000 UTC"
+  },
+  {
+   "mmsi": 338424194,
+   "name": "BLUEFIN",
+   "lat": 46.30559,
+   "lon": -124.0386,
+   "sog_kn": 0,
+   "cog": 138.1,
+   "heading": 511,
+   "updated": "2026-12-11 19:23:31.544235082 +0000 UTC"
   },
   {
    "mmsi": 367175590,
    "name": "FV  CHANDALAR",
-   "lat": 46.1672,
-   "lon": -123.91712,
+   "lat": 46.16721,
+   "lon": -123.91713,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 340.5,
    "heading": 511,
-   "updated": "2026-12-11 18:53:16.986307273 +0000 UTC"
+   "updated": "2026-12-11 19:23:25.882706147 +0000 UTC"
   },
   {
-   "mmsi": 366999936,
-   "name": "MLB 47283",
-   "lat": 46.28158,
-   "lon": -124.04678,
-   "sog_kn": 0,
-   "cog": 28.2,
-   "heading": 511,
-   "updated": "2026-12-11 18:53:36.241335187 +0000 UTC"
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25045,
+   "lon": -123.98077,
+   "sog_kn": 6,
+   "cog": 116.3,
+   "heading": 114,
+   "updated": "2026-12-11 19:23:23.213852341 +0000 UTC"
   },
   {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 46.18854,
-   "lon": -123.86246,
+   "mmsi": 636023793,
+   "name": "W-LUNA",
+   "lat": 46.21784,
+   "lon": -123.77544,
    "sog_kn": 0,
-   "cog": 307.7,
-   "heading": 311,
-   "updated": "2026-12-11 18:53:21.95718195 +0000 UTC"
+   "cog": 78.8,
+   "heading": 254,
+   "updated": "2026-12-11 19:23:49.644013832 +0000 UTC"
   }
  ]
 }
