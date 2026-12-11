@@ -1,66 +1,82 @@
 {
- "fetched_at": "2026-12-11T05:22:36Z",
+ "fetched_at": "2026-12-11T05:52:35Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367516350,
-   "lat": 46.19028,
-   "lon": -123.85674,
+   "mmsi": 366999892,
+   "lat": 46.28129,
+   "lon": -124.04707,
    "sog_kn": 0,
-   "cog": 344.5,
+   "cog": 96.7,
    "heading": 511,
-   "updated": "2026-12-11 05:23:34.871211141 +0000 UTC"
+   "updated": "2026-12-11 05:53:20.943891936 +0000 UTC"
   },
   {
-   "mmsi": 338424194,
-   "name": "BLUEFIN",
-   "lat": 46.30559,
-   "lon": -124.03861,
+   "mmsi": 367375750,
+   "lat": 46.18967,
+   "lon": -123.86067,
    "sog_kn": 0,
-   "cog": 77.8,
+   "cog": 294.2,
    "heading": 511,
-   "updated": "2026-12-11 05:23:30.25356261 +0000 UTC"
+   "updated": "2026-12-11 05:53:23.448353885 +0000 UTC"
   },
   {
-   "mmsi": 367439830,
-   "name": "KELTIE",
-   "lat": 46.16883,
-   "lon": -123.91389,
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.25739,
+   "lon": -123.98842,
+   "sog_kn": 0.1,
+   "cog": 174.2,
+   "heading": 72,
+   "updated": "2026-12-11 05:53:09.280975897 +0000 UTC"
+  },
+  {
+   "mmsi": 369970121,
+   "name": "ELTON",
+   "lat": 46.19058,
+   "lon": -123.85698,
+   "type_code": 35,
+   "type": "Military",
+   "updated": "2026-12-11 05:53:17.732464875 +0000 UTC"
+  },
+  {
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16871,
+   "lon": -123.91402,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-11 05:23:31.548599473 +0000 UTC"
+   "cog": 174.1,
+   "heading": 99,
+   "updated": "2026-12-11 05:53:22.326026472 +0000 UTC"
   },
   {
-   "mmsi": 311003100,
-   "name": "M/V RCC EUROPE",
-   "lat": 46.19309,
-   "lon": -123.85927,
-   "sog_kn": 9.6,
-   "cog": 264.8,
-   "heading": 265,
-   "updated": "2026-12-11 05:23:19.483424197 +0000 UTC"
-  },
-  {
-   "mmsi": 368505520,
-   "name": "NIP N TUCK",
-   "lat": 46.18842,
-   "lon": -123.86224,
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30464,
+   "lon": -124.04026,
    "type_code": 30,
    "type": "Fishing",
-   "destination": "ASTORIA,OR",
-   "updated": "2026-12-11 05:23:36.908445989 +0000 UTC"
+   "updated": "2026-12-11 05:53:24.156503888 +0000 UTC"
   },
   {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19996,
-   "lon": -123.76047,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-11 05:23:09.493722296 +0000 UTC"
+   "mmsi": 366999936,
+   "name": "MLB 47283",
+   "lat": 46.28159,
+   "lon": -124.04678,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-11 05:53:22.627190417 +0000 UTC"
+  },
+  {
+   "mmsi": 367740820,
+   "name": "RELIEF",
+   "lat": 46.18997,
+   "lon": -123.85418,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "destination": "ASTORIA NARBOR OPS",
+   "updated": "2026-12-11 05:53:01.799453126 +0000 UTC"
   }
  ]
 }
