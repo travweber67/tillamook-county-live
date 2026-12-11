@@ -1,65 +1,46 @@
 {
- "fetched_at": "2026-12-11T15:52:42Z",
+ "fetched_at": "2026-12-11T16:22:42Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368343780,
-   "lat": 46.16812,
-   "lon": -123.91909,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 81,
-   "updated": "2026-12-11 15:53:09.496016775 +0000 UTC"
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.1684,
+   "lon": -123.91839,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-12-11 16:23:04.73963844 +0000 UTC"
   },
   {
-   "mmsi": 367397450,
-   "name": "CAROL M",
-   "lat": 46.1672,
-   "lon": -123.9172,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16863,
+   "lon": -123.91398,
    "sog_kn": 0,
-   "cog": 263.1,
+   "cog": 178.1,
    "heading": 511,
-   "updated": "2026-12-11 15:53:27.227681674 +0000 UTC"
+   "updated": "2026-12-11 16:23:07.211300996 +0000 UTC"
   },
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16718,
-   "lon": -123.91708,
-   "sog_kn": 0,
-   "cog": 175,
+   "mmsi": 372213000,
+   "name": "GEMINI OCEAN",
+   "lat": 46.22874,
+   "lon": -123.7397,
+   "sog_kn": 5.4,
+   "cog": 47.7,
+   "heading": 50,
+   "updated": "2026-12-11 16:23:06.60415933 +0000 UTC"
+  },
+  {
+   "mmsi": 367047250,
+   "name": "VOYAGER",
+   "lat": 46.19124,
+   "lon": -123.85732,
+   "sog_kn": 0.8,
+   "cog": 69.5,
    "heading": 511,
-   "updated": "2026-12-11 15:53:25.525916977 +0000 UTC"
-  },
-  {
-   "mmsi": 368410780,
-   "name": "GAMBLER",
-   "lat": 46.22177,
-   "lon": -123.75135,
-   "sog_kn": 7.8,
-   "cog": 64.3,
-   "heading": 63,
-   "updated": "2026-12-11 15:53:30.602678282 +0000 UTC"
-  },
-  {
-   "mmsi": 366999936,
-   "name": "MLB 47283",
-   "lat": 46.28158,
-   "lon": -124.04679,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-11 15:53:22.481054601 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25738,
-   "lon": -123.98364,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "US^0ZFE>?? ???",
-   "updated": "2026-12-11 15:53:06.136908485 +0000 UTC"
+   "updated": "2026-12-11 16:23:12.928780131 +0000 UTC"
   }
  ]
 }
