@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-11T13:52:40Z",
+ "fetched_at": "2026-12-11T14:22:41Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "3 incidents in the county scope; 45 active statewide."
+   "note": "4 incidents in the county scope; 49 active statewide."
   }
  ],
  "incidents": [
@@ -19,6 +19,19 @@
    "lon": -123.8331,
    "start": "2026-12-08T08:29:15.907-08:00",
    "updated": "2026-12-09T07:33:03-08:00",
+   "source": "ODOT TripCheck"
+  },
+  {
+   "title": "Vehicle Incident \u2014 Crash",
+   "desc": "A crash has occurred. Prepare to slow or move over for worker safety. Estimated delay under 20 minutes.",
+   "impact": "Estimated delay under 20 minutes",
+   "place": "ORE6, 14 miles East of Tillamook",
+   "route": "OR6",
+   "milepost": 14.1,
+   "lat": 45.5006,
+   "lon": -123.6058,
+   "start": "2026-12-11T05:06:38.11-08:00",
+   "updated": "2026-12-11T05:58:18-08:00",
    "source": "ODOT TripCheck"
   },
   {
@@ -44,9 +57,9 @@
    "lat": 45.45261,
    "lon": -123.84392,
    "start": "2026-12-10T10:33:39.223-08:00",
-   "updated": "2026-12-10T10:36:31-08:00",
+   "updated": "2026-12-11T06:06:33-08:00",
    "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 45
+ "odot_active_statewide": 49
 }
