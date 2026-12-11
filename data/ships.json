@@ -1,59 +1,46 @@
 {
- "fetched_at": "2026-12-11T17:52:43Z",
+ "fetched_at": "2026-12-11T18:22:43Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
-  {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16856,
-   "lon": -123.91402,
-   "sog_kn": 0,
-   "cog": 196.4,
-   "heading": 511,
-   "updated": "2026-12-11 17:53:28.221567971 +0000 UTC"
-  },
   {
    "mmsi": 338570000,
    "name": "BAYPORT",
-   "lat": 46.19288,
-   "lon": -123.86077,
-   "sog_kn": 7.7,
-   "cog": 83.8,
-   "heading": 85,
-   "updated": "2026-12-11 17:53:23.39470547 +0000 UTC",
+   "lat": 46.19815,
+   "lon": -123.81563,
    "type_code": 33,
    "type": "Dredging",
-   "destination": "USAST ASTORIA"
+   "destination": "USAST ASTORIA",
+   "updated": "2026-12-11 18:23:23.239604758 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16861,
+   "lon": -123.91396,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-11 18:23:21.344125876 +0000 UTC"
   },
   {
    "mmsi": 367175590,
    "name": "FV  CHANDALAR",
-   "lat": 46.16721,
-   "lon": -123.91711,
+   "lat": 46.16722,
+   "lon": -123.91712,
    "sog_kn": 0,
-   "cog": 192.1,
+   "cog": 183.1,
    "heading": 511,
-   "updated": "2026-12-11 17:53:15.058568981 +0000 UTC"
+   "updated": "2026-12-11 18:23:26.255770644 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18813,
+   "lon": -123.86171,
    "sog_kn": 0,
-   "cog": 126,
-   "heading": 178,
-   "updated": "2026-12-11 17:53:28.63723205 +0000 UTC"
-  },
-  {
-   "mmsi": 366999936,
-   "name": "MLB 47283",
-   "lat": 46.28158,
-   "lon": -124.04678,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-11 17:53:22.689123533 +0000 UTC"
+   "cog": 213,
+   "heading": 307,
+   "updated": "2026-12-11 18:23:29.083120452 +0000 UTC"
   }
  ]
 }
