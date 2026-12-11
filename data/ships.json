@@ -1,65 +1,72 @@
 {
- "fetched_at": "2026-12-11T14:52:41Z",
+ "fetched_at": "2026-12-11T15:22:41Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
    "mmsi": 338458681,
-   "lat": 46.30473,
+   "lat": 46.3047,
    "lon": -124.03694,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 72,
-   "updated": "2026-12-11 14:53:26.518322374 +0000 UTC"
+   "heading": 73,
+   "updated": "2026-12-11 15:23:27.620000553 +0000 UTC"
   },
   {
-   "mmsi": 367516350,
-   "lat": 46.1903,
-   "lon": -123.85672,
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16839,
+   "lon": -123.91837,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-12-11 15:23:02.890112896 +0000 UTC"
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.20515,
+   "lon": -123.80169,
+   "type_code": 57,
+   "type": "Vessel",
+   "updated": "2026-12-11 15:23:09.753755802 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.1672,
+   "lon": -123.91709,
    "sog_kn": 0,
    "cog": 0,
    "heading": 511,
-   "updated": "2026-12-11 14:53:29.643749406 +0000 UTC"
+   "updated": "2026-12-11 15:23:25.747849519 +0000 UTC"
   },
   {
-   "mmsi": 366999466,
-   "name": "CG47240",
-   "lat": 46.28139,
-   "lon": -124.04668,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "destination": "YB",
-   "updated": "2026-12-11 14:53:25.142631455 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19997,
-   "lon": -123.76047,
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.16813,
+   "lon": -123.91423,
    "sog_kn": 0,
-   "cog": 328.2,
+   "cog": 176.3,
    "heading": 511,
-   "updated": "2026-12-11 14:53:10.66908947 +0000 UTC"
+   "updated": "2026-12-11 15:23:17.780367672 +0000 UTC"
   },
   {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16781,
-   "lon": -123.91441,
-   "sog_kn": 0,
-   "cog": 313.8,
-   "heading": 511,
-   "updated": "2026-12-11 14:53:31.501371016 +0000 UTC"
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30462,
+   "lon": -124.04025,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-11 15:23:05.946112214 +0000 UTC"
   },
   {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18811,
-   "lon": -123.8617,
-   "sog_kn": 0,
-   "cog": 305.5,
-   "heading": 308,
-   "updated": "2026-12-11 14:53:30.598181817 +0000 UTC"
+   "mmsi": 367023320,
+   "name": "SWIFT",
+   "lat": 46.19033,
+   "lon": -123.82952,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-12-11 15:23:15.342500271 +0000 UTC"
   }
  ]
 }
