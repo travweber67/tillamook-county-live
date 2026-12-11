@@ -1,40 +1,17 @@
 {
- "fetched_at": "2026-12-11T09:22:37Z",
+ "fetched_at": "2026-12-11T09:52:38Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 1 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.20562,
-   "lon": -123.93877,
-   "sog_kn": 6,
-   "cog": 311.4,
-   "heading": 313,
-   "updated": "2026-12-11 09:23:22.168731711 +0000 UTC",
-   "type_code": 33,
-   "type": "Dredging",
-   "destination": "USAST ASTORIA"
-  },
-  {
-   "mmsi": 367515670,
-   "name": "BLACK HAWK",
-   "lat": 45.79448,
-   "lon": -124.0949,
-   "sog_kn": 11,
-   "cog": 178.1,
-   "heading": 175,
-   "updated": "2026-12-11 09:23:22.65381814 +0000 UTC"
-  },
-  {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16727,
-   "lon": -123.9179,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16866,
+   "lon": -123.91403,
    "sog_kn": 0,
-   "cog": 181.7,
-   "heading": 177,
-   "updated": "2026-12-11 09:23:19.073837307 +0000 UTC"
+   "cog": 354.7,
+   "heading": 511,
+   "updated": "2026-12-11 09:53:17.646728246 +0000 UTC"
   }
  ]
 }
