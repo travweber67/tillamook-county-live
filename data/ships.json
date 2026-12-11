@@ -1,25 +1,63 @@
 {
- "fetched_at": "2026-12-11T22:52:48Z",
+ "fetched_at": "2026-12-11T23:22:48Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367439830,
-   "lat": 46.16884,
-   "lon": -123.91388,
+   "mmsi": 367662190,
+   "lat": 46.16716,
+   "lon": -123.9184,
+   "sog_kn": 0,
+   "cog": 285,
+   "heading": 511,
+   "updated": "2026-12-11 23:23:48.294287191 +0000 UTC"
+  },
+  {
+   "mmsi": 367680750,
+   "lat": 46.16897,
+   "lon": -123.91381,
+   "sog_kn": 0,
+   "cog": 103.4,
+   "heading": 511,
+   "updated": "2026-12-11 23:23:58.986837717 +0000 UTC"
+  },
+  {
+   "mmsi": 368017810,
+   "lat": 46.16724,
+   "lon": -123.91831,
+   "sog_kn": 0,
+   "cog": 45.7,
+   "heading": 511,
+   "updated": "2026-12-11 23:23:36.362764143 +0000 UTC"
+  },
+  {
+   "mmsi": 368155260,
+   "lat": 46.27018,
+   "lon": -123.94623,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-11 22:53:31.645862114 +0000 UTC"
+   "updated": "2026-12-11 23:23:45.288611967 +0000 UTC"
   },
   {
-   "mmsi": 366999936,
-   "name": "MLB 47283",
-   "lat": 46.28158,
-   "lon": -124.04679,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-11 22:53:22.808278878 +0000 UTC"
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.19162,
+   "lon": -123.88365,
+   "sog_kn": 9.2,
+   "cog": 85.7,
+   "heading": 88,
+   "updated": "2026-12-11 23:23:29.887125924 +0000 UTC"
+  },
+  {
+   "mmsi": 367531260,
+   "name": "SOUTHEAST",
+   "lat": 46.16872,
+   "lon": -123.91391,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-11 23:23:57.464019823 +0000 UTC"
   }
  ]
 }
