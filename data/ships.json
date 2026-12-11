@@ -1,36 +1,66 @@
 {
- "fetched_at": "2026-12-11T04:52:35Z",
+ "fetched_at": "2026-12-11T05:22:36Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367176750,
-   "lat": 46.16724,
-   "lon": -123.91684,
+   "mmsi": 367516350,
+   "lat": 46.19028,
+   "lon": -123.85674,
    "sog_kn": 0,
-   "cog": 16.2,
+   "cog": 344.5,
    "heading": 511,
-   "updated": "2026-12-11 04:53:13.778859963 +0000 UTC"
+   "updated": "2026-12-11 05:23:34.871211141 +0000 UTC"
   },
   {
-   "mmsi": 338570894,
-   "name": "BARBARA N",
-   "lat": 46.30359,
-   "lon": -124.04144,
+   "mmsi": 338424194,
+   "name": "BLUEFIN",
+   "lat": 46.30559,
+   "lon": -124.03861,
+   "sog_kn": 0,
+   "cog": 77.8,
+   "heading": 511,
+   "updated": "2026-12-11 05:23:30.25356261 +0000 UTC"
+  },
+  {
+   "mmsi": 367439830,
+   "name": "KELTIE",
+   "lat": 46.16883,
+   "lon": -123.91389,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-11 04:53:02.768053351 +0000 UTC"
+   "updated": "2026-12-11 05:23:31.548599473 +0000 UTC"
   },
   {
-   "mmsi": 338458681,
-   "name": "OMEGA 3",
-   "lat": 46.30468,
-   "lon": -124.03694,
+   "mmsi": 311003100,
+   "name": "M/V RCC EUROPE",
+   "lat": 46.19309,
+   "lon": -123.85927,
+   "sog_kn": 9.6,
+   "cog": 264.8,
+   "heading": 265,
+   "updated": "2026-12-11 05:23:19.483424197 +0000 UTC"
+  },
+  {
+   "mmsi": 368505520,
+   "name": "NIP N TUCK",
+   "lat": 46.18842,
+   "lon": -123.86224,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "ASTORIA,OR",
+   "updated": "2026-12-11 05:23:36.908445989 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19996,
+   "lon": -123.76047,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 71,
-   "updated": "2026-12-11 04:53:25.935898617 +0000 UTC"
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-11 05:23:09.493722296 +0000 UTC"
   }
  ]
 }
