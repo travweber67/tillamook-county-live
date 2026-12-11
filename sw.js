@@ -119,7 +119,8 @@
 
 // v80 = READER SUPPORT LIVE (Travis approved, 2026-12-02): homepage support card in Today directly below the events scroller (Powered by readers like you; Campbell-approved wording + for-profit disclosure; EN+ES strings in LANG_ES) linking to the new support.html page, which carries the live Stripe supporter links (Monthly Supporter $1 + $5, pay-what-you-want one-time). Cache-bust style ?v=60, app ?v=64, SHELL stamps match
 // v81 = PREMIUM SUPPORTER TIER (Travis approved, 2026-12-02): support.html monthly row gains the $20 Premium Supporter chip, wired to the new $20/mo Stripe subscription link (full voluntary-contribution description); monthly amount grid 2 -> 3 columns, $5 stays pre-selected as Most popular. support.html + sw.js only; cache-bust stamps unchanged (style ?v=60, app ?v=64)
-var VERSION = 'tcl-v94'; // v94 = SHARE BUTTON POLISH (phase 1 follow-up): the scroller-card Share pill hugs its content (align-self:flex-start) instead of stretching across the card. Cache-bust style ?v=66 // v93 = PER-STORY PAGES (Travis approved, Dec 5, 2026): every story gets a pre-rendered page at /stories/<slug>/ (Patch-style article page, NewsArticle JSON-LD, full OG/Twitter head), generated from the news data by tools/generate_story_pages.py inside the fetcher cycle; share buttons now point at the story page and a ?s=<slug> link forwards to it; sitemap.xml covers the story pages, sitemap-news.xml + feed.xml (RSS) join it; index gains the RSS alternate link. Cache-bust tab-news ?v=4
+// v95 = EXPIRY FIXES (Travis approved, 2026-12-11): featured-event slot skips past/undated events (todayStrPT filter in pick(), so a stalled fetcher hides the slot instead of featuring a past event); 87 past community events pruned by hand (119 -> 32); fail-soft recurring prune wired into the fetcher publish script (tools/prune_community_events.py, 50%-per-run cap). Cache-bust style/app ?v=95; SHELL stamps aligned to index (style 60 -> 95, app 65 -> 95, tab-news 3 -> 4)
+var VERSION = 'tcl-v95'; // v94 = SHARE BUTTON POLISH (phase 1 follow-up): the scroller-card Share pill hugs its content (align-self:flex-start) instead of stretching across the card. Cache-bust style ?v=66 // v93 = PER-STORY PAGES (Travis approved, Dec 5, 2026): every story gets a pre-rendered page at /stories/<slug>/ (Patch-style article page, NewsArticle JSON-LD, full OG/Twitter head), generated from the news data by tools/generate_story_pages.py inside the fetcher cycle; share buttons now point at the story page and a ?s=<slug> link forwards to it; sitemap.xml covers the story pages, sitemap-news.xml + feed.xml (RSS) join it; index gains the RSS alternate link. Cache-bust tab-news ?v=4
 var STATIC_CACHE = VERSION + '-static';
 var DATA_CACHE = VERSION + '-data';
 var LIB_CACHE = VERSION + '-lib';
@@ -127,9 +128,9 @@ var LIB_CACHE = VERSION + '-lib';
 var SHELL = [
   './',
   'index.html',
-  'style.css?v=60',
-  'app.js?v=65',
-  'tab-news.js?v=3',
+  'style.css?v=95',
+  'app.js?v=95',
+  'tab-news.js?v=4',
   'offline-map/offline-map.css',
   'offline-map/offline-map.js',
   'offline-map/vendor/maplibre-gl.css',
