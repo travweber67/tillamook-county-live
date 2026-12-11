@@ -1,81 +1,59 @@
 {
- "fetched_at": "2026-12-11T17:22:43Z",
+ "fetched_at": "2026-12-11T17:52:43Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 303679000,
-   "lat": 46.16936,
-   "lon": -123.91361,
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16856,
+   "lon": -123.91402,
    "sog_kn": 0,
-   "cog": 359.7,
+   "cog": 196.4,
    "heading": 511,
-   "updated": "2026-12-11 17:23:33.938186417 +0000 UTC"
+   "updated": "2026-12-11 17:53:28.221567971 +0000 UTC"
   },
   {
-   "mmsi": 338424194,
-   "lat": 46.30559,
-   "lon": -124.03861,
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.19288,
+   "lon": -123.86077,
+   "sog_kn": 7.7,
+   "cog": 83.8,
+   "heading": 85,
+   "updated": "2026-12-11 17:53:23.39470547 +0000 UTC",
+   "type_code": 33,
+   "type": "Dredging",
+   "destination": "USAST ASTORIA"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16721,
+   "lon": -123.91711,
    "sog_kn": 0,
-   "cog": 138.1,
+   "cog": 192.1,
    "heading": 511,
-   "updated": "2026-12-11 17:23:30.317834008 +0000 UTC"
-  },
-  {
-   "mmsi": 366999892,
-   "lat": 46.28134,
-   "lon": -124.04694,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-11 17:23:34.746342161 +0000 UTC"
-  },
-  {
-   "mmsi": 367397450,
-   "lat": 46.1672,
-   "lon": -123.91718,
-   "sog_kn": 0,
-   "cog": 263.1,
-   "heading": 511,
-   "updated": "2026-12-11 17:23:27.139818525 +0000 UTC"
-  },
-  {
-   "mmsi": 369493291,
-   "name": "CG47217",
-   "lat": 46.28121,
-   "lon": -124.04686,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-11 17:23:33.34342933 +0000 UTC"
-  },
-  {
-   "mmsi": 368017810,
-   "name": "FV CHARLEY",
-   "lat": 46.16722,
-   "lon": -123.91832,
-   "sog_kn": 0,
-   "cog": 45.7,
-   "heading": 511,
-   "updated": "2026-12-11 17:23:34.898833254 +0000 UTC"
+   "updated": "2026-12-11 17:53:15.058568981 +0000 UTC"
   },
   {
    "mmsi": 367156340,
    "name": "GRANADA",
    "lat": 46.16725,
    "lon": -123.9179,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "WARRENTON,OREGON",
-   "updated": "2026-12-11 17:23:25.550266828 +0000 UTC"
+   "sog_kn": 0,
+   "cog": 126,
+   "heading": 178,
+   "updated": "2026-12-11 17:53:28.63723205 +0000 UTC"
   },
   {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18812,
-   "lon": -123.8617,
-   "sog_kn": 0,
-   "cog": 293,
-   "heading": 307,
-   "updated": "2026-12-11 17:23:28.96522706 +0000 UTC"
+   "mmsi": 366999936,
+   "name": "MLB 47283",
+   "lat": 46.28158,
+   "lon": -124.04678,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-11 17:53:22.689123533 +0000 UTC"
   }
  ]
 }
