@@ -1,74 +1,17 @@
 {
- "fetched_at": "2026-12-11T19:52:45Z",
+ "fetched_at": "2026-12-11T20:22:46Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 1 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367397450,
-   "lat": 46.1672,
-   "lon": -123.9172,
-   "sog_kn": 0,
-   "cog": 263.1,
-   "heading": 511,
-   "updated": "2026-12-11 19:53:27.282899497 +0000 UTC"
-  },
-  {
-   "mmsi": 368449610,
-   "lat": 46.30391,
-   "lon": -124.04107,
-   "sog_kn": 0,
-   "cog": 288.4,
-   "heading": 511,
-   "updated": "2026-12-11 19:53:39.154954372 +0000 UTC"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30461,
-   "lon": -124.04026,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-11 19:53:45.064612498 +0000 UTC"
-  },
-  {
-   "mmsi": 366999936,
-   "name": "MLB 47283",
-   "lat": 46.28159,
-   "lon": -124.04679,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-11 19:53:22.690125362 +0000 UTC"
-  },
-  {
-   "mmsi": 368505520,
-   "name": "NIP N TUCK",
-   "lat": 46.18841,
-   "lon": -123.86225,
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
    "type_code": 30,
    "type": "Fishing",
-   "destination": "ASTORIA,OR",
-   "updated": "2026-12-11 19:53:36.67689898 +0000 UTC"
-  },
-  {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 46.18854,
-   "lon": -123.86246,
-   "sog_kn": 0,
-   "cog": 167.8,
-   "heading": 308,
-   "updated": "2026-12-11 19:53:34.978988939 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16849,
-   "lon": -123.91406,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-11 19:53:37.547713432 +0000 UTC"
+   "destination": "WARRENTON,OREGON",
+   "updated": "2026-12-11 20:23:19.855892765 +0000 UTC"
   }
  ]
 }
