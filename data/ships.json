@@ -1,44 +1,16 @@
 {
- "fetched_at": "2026-12-11T01:22:33Z",
+ "fetched_at": "2026-12-11T01:52:33Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367008550,
-   "lat": 46.20442,
-   "lon": -123.76288,
-   "sog_kn": 1.1,
-   "cog": 173,
-   "heading": 511,
-   "updated": "2026-12-11 01:23:20.398983269 +0000 UTC"
-  },
-  {
-   "mmsi": 367176750,
-   "lat": 46.16724,
-   "lon": -123.91682,
+   "mmsi": 366999892,
+   "lat": 46.28129,
+   "lon": -124.04705,
    "sog_kn": 0,
-   "cog": 16.2,
+   "cog": 96.7,
    "heading": 511,
-   "updated": "2026-12-11 01:23:13.853927008 +0000 UTC"
-  },
-  {
-   "mmsi": 368343780,
-   "lat": 46.16811,
-   "lon": -123.9191,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 80,
-   "updated": "2026-12-11 01:23:12.81874092 +0000 UTC"
-  },
-  {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16853,
-   "lon": -123.91401,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-11 01:23:24.468159303 +0000 UTC"
+   "updated": "2026-12-11 01:53:02.559155382 +0000 UTC"
   },
   {
    "mmsi": 368410780,
@@ -46,28 +18,19 @@
    "lat": 46.19148,
    "lon": -123.9247,
    "sog_kn": 0,
-   "cog": 50.8,
+   "cog": 324.6,
    "heading": 293,
-   "updated": "2026-12-11 01:22:59.287450098 +0000 UTC"
+   "updated": "2026-12-11 01:53:00.971355708 +0000 UTC"
   },
   {
-   "mmsi": 366999936,
-   "name": "MLB 47283",
-   "lat": 46.28158,
-   "lon": -124.04678,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-11 01:23:22.773409667 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16844,
-   "lon": -123.91404,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-11 01:23:26.558428314 +0000 UTC"
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25727,
+   "lon": -123.98365,
+   "sog_kn": 0.8,
+   "cog": 21,
+   "heading": 165,
+   "updated": "2026-12-11 01:53:22.865747972 +0000 UTC"
   }
  ]
 }

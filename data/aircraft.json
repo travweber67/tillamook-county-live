@@ -1,37 +1,6 @@
 {
- "fetched_at": "2026-12-11T01:22:33Z",
- "status": "ok",
- "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
- "aircraft": [
-  {
-   "hex": "a96da5",
-   "callsign": "N7063M",
-   "type": "R66",
-   "alt_ft": 525,
-   "gs_kn": 82.9,
-   "track": 318.42,
-   "lat": 45.128345,
-   "lon": -123.041516
-  },
-  {
-   "hex": "ad9a71",
-   "callsign": "CFS7662",
-   "type": "C208",
-   "alt_ft": 4025,
-   "gs_kn": 164.1,
-   "track": 30.78,
-   "lat": 45.150192,
-   "lon": -122.96742
-  },
-  {
-   "hex": "a418bf",
-   "callsign": "PJI363",
-   "type": "LJ35",
-   "alt_ft": null,
-   "gs_kn": 0.0,
-   "track": null,
-   "lat": 45.540797,
-   "lon": -122.956204
-  }
- ]
+ "fetched_at": "2026-12-11T01:52:33Z",
+ "status": "error",
+ "note": "adsb.fi returned HTTP 521.",
+ "aircraft": []
 }
