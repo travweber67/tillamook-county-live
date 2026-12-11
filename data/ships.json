@@ -1,63 +1,47 @@
 {
- "fetched_at": "2026-12-11T23:22:48Z",
+ "fetched_at": "2026-12-11T23:52:48Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367662190,
-   "lat": 46.16716,
-   "lon": -123.9184,
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16853,
+   "lon": -123.91404,
    "sog_kn": 0,
-   "cog": 285,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-11 23:23:48.294287191 +0000 UTC"
+   "updated": "2026-12-11 23:53:27.608860651 +0000 UTC"
   },
   {
-   "mmsi": 367680750,
-   "lat": 46.16897,
-   "lon": -123.91381,
+   "mmsi": 303679000,
+   "name": "DEFIANT",
+   "lat": 46.16937,
+   "lon": -123.91362,
    "sog_kn": 0,
-   "cog": 103.4,
+   "cog": 32.2,
    "heading": 511,
-   "updated": "2026-12-11 23:23:58.986837717 +0000 UTC"
+   "updated": "2026-12-11 23:53:33.996491963 +0000 UTC"
   },
   {
-   "mmsi": 368017810,
-   "lat": 46.16724,
-   "lon": -123.91831,
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.16811,
+   "lon": -123.9142,
    "sog_kn": 0,
-   "cog": 45.7,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-11 23:23:36.362764143 +0000 UTC"
+   "updated": "2026-12-11 23:53:19.599969851 +0000 UTC"
   },
   {
-   "mmsi": 368155260,
-   "lat": 46.27018,
-   "lon": -123.94623,
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 46.18853,
+   "lon": -123.86247,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-11 23:23:45.288611967 +0000 UTC"
-  },
-  {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.19162,
-   "lon": -123.88365,
-   "sog_kn": 9.2,
-   "cog": 85.7,
-   "heading": 88,
-   "updated": "2026-12-11 23:23:29.887125924 +0000 UTC"
-  },
-  {
-   "mmsi": 367531260,
-   "name": "SOUTHEAST",
-   "lat": 46.16872,
-   "lon": -123.91391,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-11 23:23:57.464019823 +0000 UTC"
+   "cog": 225.3,
+   "heading": 310,
+   "updated": "2026-12-11 23:53:45.845809416 +0000 UTC"
   }
  ]
 }
