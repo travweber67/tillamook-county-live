@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T06:23:44Z",
+ "fetched_at": "2026-12-11T06:53:19Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -90,6 +90,15 @@
    "tier": "routine"
   },
   {
+   "title": "Pump prices dropping below $3 a gallon",
+   "source": "Headlight Herald",
+   "url": "https://www.tillamookheadlightherald.com/news/pump-prices-dropping-below-3-a-gallon/article_895a580b-5f10-5a82-95d3-cb2181f28780.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/d/d3/dd36fd42-eafa-5441-83b2-fee67e6305a6/6b18d130c73db.image.png?resize=300%2C340",
+   "date": "2026-12-10",
+   "summary": "The average price for regular gas in Oregon has dipped below $4 a gallon for the first time since March 4, according to the latest American Automobile Association (AAA) survey.",
+   "tier": "routine"
+  },
+  {
    "title": "Friends of Netarts Bay WEBS winter wreath-making workshop scheduled December 13",
    "source": "Headlight Herald",
    "url": "https://www.tillamookheadlightherald.com/community/friends-of-netarts-bay-webs-winter-wreath-making-workshop-scheduled-december-13/article_d02a3a9b-389b-4ad1-a1b9-c692048f9259.html",
@@ -105,15 +114,6 @@
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/a/5d/a5dac6d3-e8de-5be3-9407-9d91c6c14ad9/6b1999a3c85f2.image.png?resize=300%2C227",
    "date": "2026-12-10",
    "summary": "Update posted at 3:30 p.m. Dec. 9",
-   "tier": "routine"
-  },
-  {
-   "title": "Pump prices dropping below $3 a gallon",
-   "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/pump-prices-dropping-below-3-a-gallon/article_895a580b-5f10-5a82-95d3-cb2181f28780.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/d/d3/dd36fd42-eafa-5441-83b2-fee67e6305a6/6b18d130c73db.image.png?resize=300%2C340",
-   "date": "2026-12-10",
-   "summary": "The average price for regular gas in Oregon has dipped below $4 a gallon for the first time since March 4, according to the latest American Automobile Association (AAA) survey.",
    "tier": "routine"
   },
   {

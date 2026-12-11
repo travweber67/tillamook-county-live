@@ -1,57 +1,6 @@
 {
- "fetched_at": "2026-12-11T06:22:37Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": [
-  {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.91792,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "WARRENTON,OREGON",
-   "updated": "2026-12-11 06:23:12.016950236 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19995,
-   "lon": -123.76044,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-11 06:23:09.497785312 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.24899,
-   "lon": -123.95847,
-   "sog_kn": 3,
-   "cog": 288.5,
-   "heading": 281,
-   "updated": "2026-12-11 06:23:18.179969219 +0000 UTC"
-  },
-  {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16779,
-   "lon": -123.91441,
-   "sog_kn": 0,
-   "cog": 226.8,
-   "heading": 511,
-   "updated": "2026-12-11 06:23:21.535841009 +0000 UTC"
-  },
-  {
-   "mmsi": 367375750,
-   "name": "ROSS ISLAND DREDGE 7",
-   "lat": 46.18966,
-   "lon": -123.86065,
-   "sog_kn": 0,
-   "cog": 294.2,
-   "heading": 511,
-   "updated": "2026-12-11 06:23:24.818431163 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-11T06:52:36Z",
+ "status": "error",
+ "note": "AISStream collection failed: timed out",
+ "ships": []
 }
