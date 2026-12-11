@@ -1,68 +1,66 @@
 {
- "fetched_at": "2026-12-11T10:22:38Z",
+ "fetched_at": "2026-12-11T10:52:38Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368155260,
-   "lat": 46.27076,
-   "lon": -123.94775,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-11 10:23:11.004020705 +0000 UTC"
-  },
-  {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.25827,
-   "lon": -123.989,
-   "type_code": 33,
-   "type": "Dredging",
-   "destination": "USAST ASTORIA",
-   "updated": "2026-12-11 10:23:29.235426666 +0000 UTC",
-   "sog_kn": 0.3,
-   "cog": 279.7,
-   "heading": 116
+   "mmsi": 366999892,
+   "lat": 46.2813,
+   "lon": -124.04704,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-11 10:53:12.00950149 +0000 UTC"
   },
   {
    "mmsi": 367331730,
    "name": "COLUMBIA",
-   "lat": 46.1684,
-   "lon": -123.9184,
+   "lat": 46.16843,
+   "lon": -123.91837,
    "type_code": 50,
    "type": "Pilot vessel",
-   "updated": "2026-12-11 10:23:02.865921921 +0000 UTC"
+   "updated": "2026-12-11 10:53:16.113239944 +0000 UTC",
+   "sog_kn": 0,
+   "cog": 21.2,
+   "heading": 349
   },
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16722,
-   "lon": -123.91708,
-   "sog_kn": 0,
-   "cog": 358,
-   "heading": 511,
-   "updated": "2026-12-11 10:23:16.807662135 +0000 UTC"
+   "mmsi": 369970121,
+   "name": "ELTON",
+   "lat": 46.19056,
+   "lon": -123.85693,
+   "type_code": 35,
+   "type": "Military",
+   "updated": "2026-12-11 10:53:01.75507789 +0000 UTC"
   },
   {
-   "mmsi": 338458681,
-   "name": "OMEGA 3",
-   "lat": 46.30467,
-   "lon": -124.0369,
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.19148,
+   "lon": -123.92472,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 73,
-   "updated": "2026-12-11 10:23:26.3111899 +0000 UTC"
+   "cog": 277.1,
+   "heading": 292,
+   "updated": "2026-12-11 10:53:20.577485621 +0000 UTC"
   },
   {
-   "mmsi": 367176750,
-   "name": "PACIFIC HOOKER",
-   "lat": 46.16725,
-   "lon": -123.91681,
-   "sog_kn": 0,
-   "cog": 16.2,
-   "heading": 511,
-   "updated": "2026-12-11 10:23:14.448121163 +0000 UTC"
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.24321,
+   "lon": -123.95684,
+   "sog_kn": 3.1,
+   "cog": 310.4,
+   "heading": 300,
+   "updated": "2026-12-11 10:53:27.582347545 +0000 UTC"
+  },
+  {
+   "mmsi": 440220000,
+   "name": "SM SHANGHAI",
+   "lat": 45.77637,
+   "lon": -124.48449,
+   "sog_kn": 13.5,
+   "cog": 8.9,
+   "heading": 4,
+   "updated": "2026-12-11 10:53:06.445235822 +0000 UTC"
   }
  ]
 }
