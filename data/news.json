@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T15:23:41Z",
+ "fetched_at": "2026-12-11T15:53:43Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -18,7 +18,7 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/wildlife-center-of-north-coast-emergency-order-expands-rescue-area-for-pelicans-emergency-pelican-stranding-response-operation-how-you-can-help-care-for-influx-of-pelicans/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/WCNCWhatdodoPelicans-960x1200.jpg",
-   "date": "2026-12-11",
+   "date": "2026-12-10",
    "summary": "Volunteers, Supplies, Fish, Donations – Wish List for Wildlife Center of North Coast (WCNC) Wildlife Center of the North Coast is expanding our reach to help more Brown Pelicans in need! WCNC...",
    "tier": "high"
   },
@@ -67,7 +67,7 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/oregon-food-bank-tillamook-services-free-holiday-food-pantry-pop-up-at-red-barn-at-tillamook-creamery-dec-21/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/OFBHolidayFoodPantry12.21spanish-928x1200.jpg",
-   "date": "2026-12-11",
+   "date": "2026-12-10",
    "summary": "Oregon Food Bank Tillamook County Services wants to help spread the holiday cheer with a Free Holiday Food Pantry happening in Tillamook! Everyone is welcome, and no ID or qualifications are...",
    "tier": "useful"
   },
@@ -76,8 +76,17 @@
    "source": "Headlight Herald",
    "url": "https://www.tillamookheadlightherald.com/news/winter-storm-warning-issued-for-the-cascades/article_59178662-5f8a-5b23-8100-3198f27c40ef.html",
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/3/f6/3f605dd1-4b24-513d-afbe-62a03bd42fb4/6b1a7001dbd26.image.png?resize=300%2C170",
-   "date": "2026-12-10",
+   "date": "2026-12-09",
    "summary": "The National Weather Service has issued a Winter Storm Warning for the Cascades.",
+   "tier": "useful"
+  },
+  {
+   "title": "TILLAMOOK COUNTY SHERIFF’S OFFICE: BODY RECOVERED NEAR CAMP MERIWEATHER IDENTIFIED AS MISTY ROSE AALTO DEC. 7",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/tillamook-county-sheriffs-office-body-recovered-near-camp-meriweather-identified-as-misty-rose-aalto-dec-7/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/TCSOCapeLookout12.7A.jpg",
+   "date": "2026-12-08",
+   "summary": "On December 7th, 2026, at about 9:54 am Tillamook County Sheriff’s Office and Oregon State Police responded to a report of a deceased female that had washed up on north Sandlake...",
    "tier": "useful"
   },
   {
@@ -85,7 +94,7 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/oregon-health-authority-family-connects-oregon-expands-newborn-family-support-to-four-counties-includes-tillamook-county/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/OHAFamilyConnects.png",
-   "date": "2026-12-10",
+   "date": "2026-12-09",
    "summary": "Federally funded expansion will bring newborn nurse home visits, provide connections to community resources (PORTLAND, OR)—More rural families will soon have access to support during their babies’ first weeks of...",
    "tier": "routine"
   },
@@ -94,17 +103,8 @@
    "source": "Headlight Herald",
    "url": "https://www.tillamookheadlightherald.com/news/pump-prices-dropping-below-3-a-gallon/article_895a580b-5f10-5a82-95d3-cb2181f28780.html",
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/d/d3/dd36fd42-eafa-5441-83b2-fee67e6305a6/6b18d130c73db.image.png?resize=300%2C340",
-   "date": "2026-12-10",
+   "date": "2026-12-09",
    "summary": "The average price for regular gas in Oregon has dipped below $4 a gallon for the first time since March 4, according to the latest American Automobile Association (AAA) survey.",
-   "tier": "routine"
-  },
-  {
-   "title": "Friends of Netarts Bay WEBS winter wreath-making workshop scheduled December 13",
-   "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/community/friends-of-netarts-bay-webs-winter-wreath-making-workshop-scheduled-december-13/article_d02a3a9b-389b-4ad1-a1b9-c692048f9259.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/d/e2/de213eb2-6fb2-11eb-b0de-73dcfe2e4574/602aaecdb58db.image.jpg?resize=300%2C225",
-   "date": "2026-12-10",
-   "summary": "Join Friends of Netarts Bay Watershed, Estuary, Beach and Sea (WEBS) on Sunday, December 13th, from 1-4 p.m. for our annual Winter Wreath-Making Workshop.",
    "tier": "routine"
   },
   {
@@ -112,7 +112,7 @@
    "source": "Headlight Herald",
    "url": "https://www.tillamookheadlightherald.com/news/update-court-action-filed-to-maintain-coast-guard-helicopter-operation-at-newport/article_7a751534-9477-5eae-ac01-602b4e3928da.html",
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/a/5d/a5dac6d3-e8de-5be3-9407-9d91c6c14ad9/6b1999a3c85f2.image.png?resize=300%2C227",
-   "date": "2026-12-10",
+   "date": "2026-12-09",
    "summary": "Update posted at 3:30 p.m. Dec. 9",
    "tier": "routine"
   },
