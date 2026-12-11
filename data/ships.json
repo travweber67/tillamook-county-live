@@ -1,27 +1,36 @@
 {
- "fetched_at": "2026-12-11T08:22:36Z",
+ "fetched_at": "2026-12-11T08:52:36Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 355322000,
-   "name": "AMIS ACE",
-   "lat": 46.23433,
-   "lon": -123.71969,
-   "sog_kn": 8,
-   "cog": 239.2,
-   "heading": 238,
-   "updated": "2026-12-11 08:23:00.010024579 +0000 UTC"
-  },
-  {
-   "mmsi": 338458681,
-   "name": "OMEGA 3",
-   "lat": 46.30468,
-   "lon": -124.03695,
+   "mmsi": 367617080,
+   "lat": 46.16951,
+   "lon": -123.91354,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 70,
-   "updated": "2026-12-11 08:23:25.710970716 +0000 UTC"
+   "heading": 511,
+   "updated": "2026-12-11 08:53:23.537481165 +0000 UTC"
+  },
+  {
+   "mmsi": 311003100,
+   "name": "M/V RCC EUROPE",
+   "lat": 46.13596,
+   "lon": -124.87243,
+   "sog_kn": 14.4,
+   "cog": 256.4,
+   "heading": 257,
+   "updated": "2026-12-11 08:53:20.286996941 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18812,
+   "lon": -123.86172,
+   "sog_kn": 0,
+   "cog": 209.5,
+   "heading": 308,
+   "updated": "2026-12-11 08:53:28.827504307 +0000 UTC"
   }
  ]
 }
