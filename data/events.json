@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-11T07:52:36Z",
+ "fetched_at": "2026-12-11T08:22:36Z",
  "sources": [
   {
    "name": "Tillamook County calendar (CivicPlus)",
    "status": "ok",
-   "note": "7 events in the next 14 days."
+   "note": "8 events in the next 14 days."
   },
   {
    "name": "City of Tillamook calendar (CivicPlus)",
@@ -57,6 +57,13 @@
   },
   {
    "date": "2026-12-24",
+   "time": "All Day Event",
+   "title": "Christmas Eve/Christmas Day",
+   "source": "Tillamook County",
+   "url": "https://tillamookcounty.gov/Calendar.aspx?EID=643"
+  },
+  {
+   "date": "2026-12-25",
    "time": "All Day Event",
    "title": "Christmas Eve/Christmas Day",
    "source": "Tillamook County",

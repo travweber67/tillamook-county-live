@@ -1,94 +1,27 @@
 {
- "fetched_at": "2026-12-11T07:52:36Z",
+ "fetched_at": "2026-12-11T08:22:36Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368155260,
-   "lat": 46.27076,
-   "lon": -123.94777,
+   "mmsi": 355322000,
+   "name": "AMIS ACE",
+   "lat": 46.23433,
+   "lon": -123.71969,
+   "sog_kn": 8,
+   "cog": 239.2,
+   "heading": 238,
+   "updated": "2026-12-11 08:23:00.010024579 +0000 UTC"
+  },
+  {
+   "mmsi": 338458681,
+   "name": "OMEGA 3",
+   "lat": 46.30468,
+   "lon": -124.03695,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-11 07:53:11.852694285 +0000 UTC"
-  },
-  {
-   "mmsi": 367515670,
-   "name": "BLACK HAWK",
-   "lat": 46.06733,
-   "lon": -124.12547,
-   "sog_kn": 11.1,
-   "cog": 172.1,
-   "heading": 174,
-   "updated": "2026-12-11 07:53:20.584043412 +0000 UTC"
-  },
-  {
-   "mmsi": 367397450,
-   "name": "CAROL M",
-   "lat": 46.16721,
-   "lon": -123.91721,
-   "sog_kn": 0,
-   "cog": 263.1,
-   "heading": 511,
-   "updated": "2026-12-11 07:53:27.192664682 +0000 UTC"
-  },
-  {
-   "mmsi": 369970121,
-   "name": "ELTON",
-   "lat": 46.19054,
-   "lon": -123.857,
-   "type_code": 35,
-   "type": "Military",
-   "updated": "2026-12-11 07:53:03.173739488 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16861,
-   "lon": -123.91392,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-11 07:53:07.762906584 +0000 UTC"
-  },
-  {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.1687,
-   "lon": -123.91404,
-   "sog_kn": 0,
-   "cog": 220.8,
-   "heading": 98,
-   "updated": "2026-12-11 07:53:01.409623887 +0000 UTC"
-  },
-  {
-   "mmsi": 366999936,
-   "name": "MLB 47283",
-   "lat": 46.28158,
-   "lon": -124.04678,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-11 07:53:22.395606704 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19993,
-   "lon": -123.76042,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-11 07:53:20.434244826 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16847,
-   "lon": -123.91406,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-11 07:53:26.846679693 +0000 UTC"
+   "heading": 70,
+   "updated": "2026-12-11 08:23:25.710970716 +0000 UTC"
   }
  ]
 }
