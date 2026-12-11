@@ -1,6 +1,35 @@
 {
- "fetched_at": "2026-12-11T06:52:36Z",
- "status": "error",
- "note": "AISStream collection failed: timed out",
- "ships": []
+ "fetched_at": "2026-12-11T07:22:36Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 338570894,
+   "lat": 46.30358,
+   "lon": -124.04142,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-11 07:23:02.584969951 +0000 UTC"
+  },
+  {
+   "mmsi": 367375750,
+   "lat": 46.18966,
+   "lon": -123.86066,
+   "sog_kn": 0,
+   "cog": 294.2,
+   "heading": 511,
+   "updated": "2026-12-11 07:23:21.963371497 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16778,
+   "lon": -123.91444,
+   "sog_kn": 0,
+   "cog": 303.5,
+   "heading": 511,
+   "updated": "2026-12-11 07:23:23.703729517 +0000 UTC"
+  }
+ ]
 }
