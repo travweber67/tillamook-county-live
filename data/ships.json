@@ -1,72 +1,83 @@
 {
- "fetched_at": "2026-12-11T02:22:33Z",
+ "fetched_at": "2026-12-11T02:52:34Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999892,
-   "lat": 46.28129,
-   "lon": -124.04704,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-11 02:23:21.46710156 +0000 UTC"
+   "mmsi": 367375750,
+   "lat": 46.18966,
+   "lon": -123.86067,
+   "sog_kn": 0,
+   "cog": 294.2,
+   "heading": 511,
+   "updated": "2026-12-11 02:53:21.94690074 +0000 UTC"
   },
   {
    "mmsi": 368155260,
-   "lat": 46.27074,
-   "lon": -123.94778,
-   "sog_kn": 0.1,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-11 02:23:06.03486253 +0000 UTC"
-  },
-  {
-   "mmsi": 368343780,
-   "lat": 46.16812,
-   "lon": -123.91912,
+   "lat": 46.27076,
+   "lon": -123.94777,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 81,
-   "updated": "2026-12-11 02:23:10.025252269 +0000 UTC"
-  },
-  {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16855,
-   "lon": -123.91399,
-   "sog_kn": 0,
-   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-11 02:23:05.451053035 +0000 UTC"
+   "updated": "2026-12-11 02:53:07.079296514 +0000 UTC"
   },
   {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.1905,
-   "lon": -123.82971,
-   "sog_kn": 0.1,
-   "cog": 71.4,
-   "heading": 168,
-   "updated": "2026-12-11 02:23:20.406009162 +0000 UTC"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30461,
-   "lon": -124.04026,
+   "mmsi": 338570894,
+   "name": "BARBARA N",
+   "lat": 46.3036,
+   "lon": -124.04137,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-11 02:23:16.091514618 +0000 UTC"
+   "updated": "2026-12-11 02:53:01.505366085 +0000 UTC"
+  },
+  {
+   "mmsi": 369970121,
+   "name": "ELTON",
+   "lat": 46.19055,
+   "lon": -123.85701,
+   "type_code": 35,
+   "type": "Military",
+   "updated": "2026-12-11 02:53:02.924619926 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16719,
+   "lon": -123.91709,
+   "sog_kn": 0,
+   "cog": 11.9,
+   "heading": 511,
+   "updated": "2026-12-11 02:53:06.716947435 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
+   "sog_kn": 0,
+   "cog": 76.6,
+   "heading": 178,
+   "updated": "2026-12-11 02:53:07.983453699 +0000 UTC"
   },
   {
    "mmsi": 366999936,
    "name": "MLB 47283",
    "lat": 46.28157,
-   "lon": -124.04678,
+   "lon": -124.04679,
    "type_code": 51,
    "type": "Search & rescue",
-   "updated": "2026-12-11 02:23:22.499311397 +0000 UTC"
+   "updated": "2026-12-11 02:53:22.097777674 +0000 UTC"
+  },
+  {
+   "mmsi": 367740820,
+   "name": "RELIEF",
+   "lat": 46.18993,
+   "lon": -123.85419,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "destination": "ASTORIA NARBOR OPS",
+   "updated": "2026-12-11 02:53:01.786612122 +0000 UTC"
   }
  ]
 }
