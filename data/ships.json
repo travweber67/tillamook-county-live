@@ -1,69 +1,65 @@
 {
- "fetched_at": "2026-12-11T14:22:41Z",
+ "fetched_at": "2026-12-11T14:52:41Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999892,
-   "lat": 46.2813,
-   "lon": -124.04705,
+   "mmsi": 338458681,
+   "lat": 46.30473,
+   "lon": -124.03694,
    "sog_kn": 0,
-   "cog": 96.7,
-   "heading": 511,
-   "updated": "2026-12-11 14:23:12.139927424 +0000 UTC"
+   "cog": 360,
+   "heading": 72,
+   "updated": "2026-12-11 14:53:26.518322374 +0000 UTC"
   },
   {
-   "mmsi": 367605150,
-   "name": "ASTORIA",
-   "lat": 46.21059,
-   "lon": -123.95037,
-   "sog_kn": 23.1,
-   "cog": 137.3,
-   "heading": 135,
-   "updated": "2026-12-11 14:23:12.443221147 +0000 UTC"
-  },
-  {
-   "mmsi": 366954430,
-   "name": "CAPT RYAN",
-   "lat": 46.16727,
-   "lon": -123.91591,
+   "mmsi": 367516350,
+   "lat": 46.1903,
+   "lon": -123.85672,
    "sog_kn": 0,
    "cog": 0,
    "heading": 511,
-   "updated": "2026-12-11 14:23:24.924201677 +0000 UTC"
+   "updated": "2026-12-11 14:53:29.643749406 +0000 UTC"
   },
   {
-   "mmsi": 368410780,
-   "name": "GAMBLER",
-   "lat": 46.19431,
-   "lon": -123.92821,
-   "sog_kn": 1,
-   "cog": 66.8,
+   "mmsi": 366999466,
+   "name": "CG47240",
+   "lat": 46.28139,
+   "lon": -124.04668,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "destination": "YB",
+   "updated": "2026-12-11 14:53:25.142631455 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19997,
+   "lon": -123.76047,
+   "sog_kn": 0,
+   "cog": 328.2,
    "heading": 511,
-   "updated": "2026-12-11 14:23:11.051481248 +0000 UTC"
+   "updated": "2026-12-11 14:53:10.66908947 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "WARRENTON,OREGON",
-   "updated": "2026-12-11 14:23:24.154861852 +0000 UTC"
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16781,
+   "lon": -123.91441,
+   "sog_kn": 0,
+   "cog": 313.8,
+   "heading": 511,
+   "updated": "2026-12-11 14:53:31.501371016 +0000 UTC"
   },
   {
-   "mmsi": 440220000,
-   "name": "SM SHANGHAI",
-   "lat": 46.24736,
-   "lon": -124.00457,
-   "type_code": 71,
-   "type": "Cargo ship",
-   "destination": "USPDX",
-   "updated": "2026-12-11 14:23:11.051875441 +0000 UTC",
-   "sog_kn": 14.4,
-   "cog": 130.9,
-   "heading": 131
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18811,
+   "lon": -123.8617,
+   "sog_kn": 0,
+   "cog": 305.5,
+   "heading": 308,
+   "updated": "2026-12-11 14:53:30.598181817 +0000 UTC"
   }
  ]
 }
