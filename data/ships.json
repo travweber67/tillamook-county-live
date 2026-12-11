@@ -1,17 +1,68 @@
 {
- "fetched_at": "2026-12-11T20:22:46Z",
+ "fetched_at": "2026-12-11T20:52:46Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 1 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
+   "mmsi": 303679000,
+   "lat": 46.16935,
+   "lon": -123.91364,
+   "sog_kn": 0,
+   "cog": 69.2,
+   "heading": 511,
+   "updated": "2026-12-11 20:53:34.285171603 +0000 UTC"
+  },
+  {
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.25638,
+   "lon": -123.99324,
+   "type_code": 33,
+   "type": "Dredging",
+   "destination": "USAST ASTORIA",
+   "updated": "2026-12-11 20:53:23.69072278 +0000 UTC"
+  },
+  {
+   "mmsi": 366954430,
+   "name": "CAPT RYAN",
+   "lat": 46.20868,
+   "lon": -123.93703,
    "type_code": 30,
    "type": "Fishing",
-   "destination": "WARRENTON,OREGON",
-   "updated": "2026-12-11 20:23:19.855892765 +0000 UTC"
+   "destination": "",
+   "updated": "2026-12-11 20:53:33.757199298 +0000 UTC",
+   "sog_kn": 7,
+   "cog": 311.7,
+   "heading": 308
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.1684,
+   "lon": -123.91839,
+   "sog_kn": 0,
+   "cog": 21.2,
+   "heading": 349,
+   "updated": "2026-12-11 20:53:35.05562498 +0000 UTC"
+  },
+  {
+   "mmsi": 366999936,
+   "name": "MLB 47283",
+   "lat": 46.28158,
+   "lon": -124.04678,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-11 20:53:22.467118308 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16781,
+   "lon": -123.91438,
+   "sog_kn": 0,
+   "cog": 223.7,
+   "heading": 511,
+   "updated": "2026-12-11 20:53:12.396381568 +0000 UTC"
   }
  ]
 }
