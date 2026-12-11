@@ -1,27 +1,56 @@
 {
- "fetched_at": "2026-12-11T21:22:46Z",
+ "fetched_at": "2026-12-11T21:52:50Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367384460,
-   "name": "MAVERICK",
-   "lat": 46.16763,
-   "lon": -123.91483,
-   "sog_kn": 0,
-   "cog": 5.2,
-   "heading": 511,
-   "updated": "2026-12-11 21:23:35.545994506 +0000 UTC"
+   "mmsi": 369496363,
+   "lat": 46.24135,
+   "lon": -124.07476,
+   "sog_kn": 14.2,
+   "cog": 315.8,
+   "heading": 301,
+   "updated": "2026-12-11 21:53:23.720378966 +0000 UTC"
+  },
+  {
+   "mmsi": 538011885,
+   "name": "FORTUNE RISE",
+   "lat": 46.20291,
+   "lon": -123.81445,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US KAM",
+   "updated": "2026-12-11 21:53:31.165741458 +0000 UTC"
   },
   {
    "mmsi": 368486640,
    "name": "OCEAN JOY",
-   "lat": 46.25706,
-   "lon": -123.98273,
-   "sog_kn": 0.9,
-   "cog": 135.7,
-   "heading": 285,
-   "updated": "2026-12-11 21:23:31.984253625 +0000 UTC"
+   "lat": 46.25695,
+   "lon": -123.98281,
+   "sog_kn": 0.6,
+   "cog": 158.1,
+   "heading": 286,
+   "updated": "2026-12-11 21:53:48.727438697 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16778,
+   "lon": -123.9144,
+   "sog_kn": 0,
+   "cog": 302.1,
+   "heading": 511,
+   "updated": "2026-12-11 21:53:52.153639348 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16848,
+   "lon": -123.91405,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-11 21:53:46.660290519 +0000 UTC"
   }
  ]
 }
