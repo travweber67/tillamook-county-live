@@ -1,102 +1,35 @@
 {
- "fetched_at": "2026-12-11T03:22:35Z",
+ "fetched_at": "2026-12-11T03:52:34Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367439830,
-   "lat": 46.16883,
-   "lon": -123.91387,
+   "mmsi": 367375750,
+   "lat": 46.18968,
+   "lon": -123.86064,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 294.2,
    "heading": 511,
-   "updated": "2026-12-11 03:23:31.823319335 +0000 UTC"
+   "updated": "2026-12-11 03:53:23.989913994 +0000 UTC"
   },
   {
-   "mmsi": 367617080,
-   "lat": 46.16948,
-   "lon": -123.91357,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-11 03:23:25.079946423 +0000 UTC"
+   "mmsi": 369970121,
+   "name": "ELTON",
+   "lat": 46.19054,
+   "lon": -123.85701,
+   "type_code": 35,
+   "type": "Military",
+   "updated": "2026-12-11 03:53:16.788659418 +0000 UTC"
   },
   {
-   "mmsi": 368017810,
-   "lat": 46.16722,
-   "lon": -123.91834,
-   "sog_kn": 0,
-   "cog": 45.7,
-   "heading": 511,
-   "updated": "2026-12-11 03:23:36.396727523 +0000 UTC"
-  },
-  {
-   "mmsi": 368396890,
-   "lat": 46.19436,
-   "lon": -123.81493,
-   "sog_kn": 0.6,
-   "cog": 240.9,
-   "heading": 332,
-   "updated": "2026-12-11 03:23:36.061215332 +0000 UTC"
-  },
-  {
-   "mmsi": 366979360,
-   "name": "ARTHUR FOSS",
-   "lat": 46.20059,
-   "lon": -123.7584,
-   "type_code": 31,
-   "type": "Towing",
-   "destination": "SEATTLE",
-   "updated": "2026-12-11 03:23:20.331816564 +0000 UTC"
-  },
-  {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16723,
-   "lon": -123.91706,
-   "sog_kn": 0,
-   "cog": 188.1,
-   "heading": 511,
-   "updated": "2026-12-11 03:23:26.873594962 +0000 UTC"
-  },
-  {
-   "mmsi": 367037240,
-   "name": "IRON LADY",
-   "lat": 46.16811,
-   "lon": -123.91425,
-   "sog_kn": 0,
-   "cog": 182,
-   "heading": 511,
-   "updated": "2026-12-11 03:23:41.131702672 +0000 UTC"
-  },
-  {
-   "mmsi": 366999936,
-   "name": "MLB 47283",
-   "lat": 46.28158,
-   "lon": -124.04678,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-11 03:23:22.772631049 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25698,
-   "lon": -123.9834,
-   "sog_kn": 0.1,
-   "cog": 178.8,
-   "heading": 148,
-   "updated": "2026-12-11 03:23:42.080624093 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18811,
-   "lon": -123.86171,
-   "sog_kn": 0,
-   "cog": 241,
-   "heading": 307,
-   "updated": "2026-12-11 03:23:28.938318859 +0000 UTC"
+   "mmsi": 352978234,
+   "name": "TAC IMOLA",
+   "lat": 46.10597,
+   "lon": -124.56615,
+   "sog_kn": 6.4,
+   "cog": 63.7,
+   "heading": 68,
+   "updated": "2026-12-11 03:53:09.545931195 +0000 UTC"
   }
  ]
 }
