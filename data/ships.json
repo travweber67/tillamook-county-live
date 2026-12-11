@@ -1,44 +1,75 @@
 {
- "fetched_at": "2026-12-10T23:52:33Z",
+ "fetched_at": "2026-12-11T00:22:33Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368155260,
-   "lat": 46.27019,
-   "lon": -123.94621,
+   "mmsi": 367397450,
+   "lat": 46.1672,
+   "lon": -123.91721,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 263.1,
    "heading": 511,
-   "updated": "2026-12-10 23:53:41.222878547 +0000 UTC"
+   "updated": "2026-12-11 00:23:29.698583605 +0000 UTC"
   },
   {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16838,
-   "lon": -123.91838,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-10 23:53:57.64564383 +0000 UTC"
+   "mmsi": 367516350,
+   "lat": 46.19028,
+   "lon": -123.85673,
+   "sog_kn": 0,
+   "cog": 171.1,
+   "heading": 511,
+   "updated": "2026-12-11 00:23:37.458949115 +0000 UTC"
   },
   {
-   "mmsi": 563305100,
-   "name": "KANGTING",
-   "lat": 46.22833,
-   "lon": -123.73064,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "USPDX",
-   "updated": "2026-12-10 23:53:46.556443169 +0000 UTC"
+   "mmsi": 367788590,
+   "lat": 46.18862,
+   "lon": -123.85524,
+   "sog_kn": 0.1,
+   "cog": 232.4,
+   "heading": 511,
+   "updated": "2026-12-11 00:23:55.990879308 +0000 UTC"
+  },
+  {
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16856,
+   "lon": -123.914,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-11 00:23:54.303347185 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16723,
+   "lon": -123.91792,
+   "sog_kn": 0,
+   "cog": 343.4,
+   "heading": 176,
+   "updated": "2026-12-11 00:23:39.076211225 +0000 UTC"
   },
   {
    "mmsi": 367343270,
    "name": "QUEST",
-   "lat": 46.16728,
-   "lon": -123.91812,
+   "lat": 46.16729,
+   "lon": -123.91813,
    "type_code": 30,
    "type": "Fishing",
-   "updated": "2026-12-10 23:53:56.524973828 +0000 UTC"
+   "updated": "2026-12-11 00:23:56.6801621 +0000 UTC"
+  },
+  {
+   "mmsi": 636023793,
+   "name": "W-LUNA",
+   "lat": 46.21598,
+   "lon": -123.78275,
+   "sog_kn": 0,
+   "cog": 210.3,
+   "heading": 66,
+   "updated": "2026-12-11 00:23:58.60946292 +0000 UTC",
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US KAM"
   }
  ]
 }
