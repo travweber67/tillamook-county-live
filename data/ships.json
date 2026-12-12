@@ -1,47 +1,46 @@
 {
- "fetched_at": "2026-12-11T23:52:48Z",
+ "fetched_at": "2026-12-12T00:22:49Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16853,
-   "lon": -123.91404,
+   "mmsi": 338458681,
+   "lat": 46.30468,
+   "lon": -124.03694,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 74,
+   "updated": "2026-12-12 00:23:25.607934794 +0000 UTC"
+  },
+  {
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.20057,
+   "lon": -123.80948,
+   "type_code": 33,
+   "type": "Dredging",
+   "destination": "USAST ASTORIA",
+   "updated": "2026-12-12 00:23:24.814908296 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16722,
+   "lon": -123.91707,
    "sog_kn": 0,
    "cog": 0,
    "heading": 511,
-   "updated": "2026-12-11 23:53:27.608860651 +0000 UTC"
-  },
-  {
-   "mmsi": 303679000,
-   "name": "DEFIANT",
-   "lat": 46.16937,
-   "lon": -123.91362,
-   "sog_kn": 0,
-   "cog": 32.2,
-   "heading": 511,
-   "updated": "2026-12-11 23:53:33.996491963 +0000 UTC"
+   "updated": "2026-12-12 00:23:26.595564419 +0000 UTC"
   },
   {
    "mmsi": 367037240,
    "name": "IRON LADY",
-   "lat": 46.16811,
-   "lon": -123.9142,
+   "lat": 46.16812,
+   "lon": -123.91426,
    "sog_kn": 0,
    "cog": 0,
    "heading": 511,
-   "updated": "2026-12-11 23:53:19.599969851 +0000 UTC"
-  },
-  {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 46.18853,
-   "lon": -123.86247,
-   "sog_kn": 0,
-   "cog": 225.3,
-   "heading": 310,
-   "updated": "2026-12-11 23:53:45.845809416 +0000 UTC"
+   "updated": "2026-12-12 00:23:41.192848343 +0000 UTC"
   }
  ]
 }

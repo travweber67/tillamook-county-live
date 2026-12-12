@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T23:54:00Z",
+ "fetched_at": "2026-12-12T00:23:59Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -9,7 +9,7 @@
   {
    "name": "Second-chance pictures (agent pass)",
    "status": "ok",
-   "note": "2 stories from data/news-extra.json merged: real local stories that had no source photo, given a sourced openly-licensed photo or a generated generic subject image by the agent pass (Travis, 2026-11-21). Each carries img_origin / img_credit in its record."
+   "note": "1 stories from data/news-extra.json merged: real local stories that had no source photo, given a sourced openly-licensed photo or a generated generic subject image by the agent pass (Travis, 2026-11-21). Each carries img_origin / img_credit in its record."
   }
  ],
  "stories": [
@@ -18,7 +18,7 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/wildlife-center-of-north-coast-emergency-order-expands-rescue-area-for-pelicans-emergency-pelican-stranding-response-operation-how-you-can-help-care-for-influx-of-pelicans/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/WCNCWhatdodoPelicans-960x1200.jpg",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "summary": "Volunteers, Supplies, Fish, Donations – Wish List for Wildlife Center of North Coast (WCNC) Wildlife Center of the North Coast is expanding our reach to help more Brown Pelicans in need! WCNC...",
    "tier": "high"
   },
@@ -34,22 +34,11 @@
    "tier": "high"
   },
   {
-   "title": "New King Tide Warning Signs at Barview Jetty",
-   "source": "Tillamook County Live",
-   "url": "https://facebook.com/groups/685665618118328/permalink/29954145254176976/",
-   "img": "img/news/barview-jetty.jpg",
-   "date": "2026-12-01",
-   "summary": "New temporary signs from Tillamook County Parks have gone up on the Barview Jetty road, on the way to the Coast Guard tower parking lot. The signs read: “Caution — King Tide Warning, Sudden High Waves, Drowning Hazard, Keep off the Jetty.” Access to the jetty is prohibited except for Emergency Services, Commercial Fishermen, the U.S. Coast Guard, and Tillamook County Parks. King tides bring the highest water of the year to Tillamook Bay, and waves can break over the jetty without warning. Watch the surf from high ground, and stay off the jetty.",
-   "img_origin": "licensed",
-   "img_credit": "Photo of the Tillamook Bay jetties at Barview by M.O. Stevens via Wikimedia Commons, CC BY-SA 3.0 (licensed photo, Tillamook County Live original, 2026-12-01).",
-   "tier": "high"
-  },
-  {
    "title": "NORTH TILLAMOOK COUNTY FOOD BANK: Community Creativity and Generosity Help Build New Home for North County Food Bank",
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/north-tillamook-county-food-bank-community-creativity-and-generosity-help-build-new-home-for-north-county-food-bank/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/NCFBRiverbendPlayersHolidayRaffle-232x300.jpg",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "summary": "Surprising sparks of generosity are popping up across North Tillamook County this holiday season as grassroots fundraising efforts help North County Food Bank (NCFB) build its permanent home. From community theater...",
    "tier": "useful"
   },
@@ -58,7 +47,7 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/communitea-winter-concert-series-kathryn-claires-winter-songs-live-music-friday-dec-11-at-white-clover-grange/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/CommuniteaKatherineClaire12.11.jpeg",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "summary": "Join Communitea at the White Clover Grange for an evening with local favorite, Kathryn Claire! Her touring show, Winter Songs, is inspired by the season with music to honor the shortest...",
    "tier": "useful"
   },
@@ -67,7 +56,7 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/oregon-food-bank-tillamook-services-free-holiday-food-pantry-pop-up-at-red-barn-at-tillamook-creamery-dec-21/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/OFBHolidayFoodPantry12.21spanish-928x1200.jpg",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "summary": "Oregon Food Bank Tillamook County Services wants to help spread the holiday cheer with a Free Holiday Food Pantry happening in Tillamook! Everyone is welcome, and no ID or qualifications are...",
    "tier": "useful"
   },
@@ -85,7 +74,7 @@
    "source": "Headlight Herald",
    "url": "https://www.tillamookheadlightherald.com/community/how-the-national-diabetes-prevention-program-and-personalized-coaching-helped-marcia-and-robin-make-lasting/article_f7db0b38-0e91-4e98-acc4-6a845e0e1cbc.html",
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/8/30/830f3220-a098-11ef-8b6c-cf8e01f10e31/6732b46c94373.image.jpg?resize=300%2C202",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "summary": "When Robin learned that his A1c was in the prediabetes range and his doctor wanted to put him on medication, he and his wife, Marcia, began looking for ways to improve his health. Marcia initially wanted to participate in the…",
    "tier": "routine"
   },
