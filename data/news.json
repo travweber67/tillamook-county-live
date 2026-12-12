@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T05:32:22Z",
+ "fetched_at": "2026-12-12T06:02:27Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -52,6 +52,15 @@
    "tier": "useful"
   },
   {
+   "title": "Plans move ahead for Salmonberry Trail from Manning to Stub Stewart State Park",
+   "source": "Salmonberry Magazine",
+   "url": "https://www.salmonberrytrail.com/salmonberry-trail-council-supports-foundation-license-for-catalyst-loop-county-takes-comments-through-dec-22/",
+   "img": "https://storage.ghost.io/c/65/10/65101974-f4c8-4f52-a984-a571db8c259b/content/images/2026/11/PXL_20230626_175438028.jpg",
+   "date": "2026-12-12",
+   "summary": "The Salmonberry Trail Executive Council voted Nov. 30 to support a license agreement that would make the Salmonberry Trail Foundation the lead party for building, running and maintaining the Catalyst Loop, a planned stretch of trail from Manning to L.L. Stub Stewart State Park.",
+   "tier": "useful"
+  },
+  {
    "title": "OREGON FOOD BANK TILLAMOOK SERVICES FREE HOLIDAY FOOD PANTRY POP-UP AT RED BARN AT TILLAMOOK CREAMERY DEC. 21",
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/oregon-food-bank-tillamook-services-free-holiday-food-pantry-pop-up-at-red-barn-at-tillamook-creamery-dec-21/",
@@ -61,13 +70,13 @@
    "tier": "useful"
   },
   {
-   "title": "Winter Storm Warning issued for the Cascades",
-   "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/winter-storm-warning-issued-for-the-cascades/article_59178662-5f8a-5b23-8100-3198f27c40ef.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/3/f6/3f605dd1-4b24-513d-afbe-62a03bd42fb4/6b1a7001dbd26.image.png?resize=300%2C170",
-   "date": "2026-12-09",
-   "summary": "The National Weather Service has issued a Winter Storm Warning for the Cascades.",
-   "tier": "useful"
+   "title": "THE PEOPLE OF TILLAMOOk COUNTY: LETTER TO TILLAMOOK COUNTY BOARD OF COMMISSIONERS CALLING FOR COLLABORATION, SUPPORT FOR CRIMINAL INVESTIGATION INTO DISTRICT ATTORNEY",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/the-people-of-tillamook-county-letter-to-tillamook-county-board-of-commissioners-calling-for-collaboration-support-for-criminal-investigation-into-district-attorney/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/PeopleofTClogo.png",
+   "date": "2026-12-12",
+   "summary": "EDITOR’S NOTE: Late this afternoon, when the Tillamook County Board of Commissioners meeting agenda for Wednesday December 16th was posted, a letter from the BOC to the Governor as requested by...",
+   "tier": "routine"
   },
   {
    "title": "How the National Diabetes Prevention Program and personalized coaching helped Marcia and Robin make lasting lifestyle changes",
@@ -76,6 +85,15 @@
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/8/30/830f3220-a098-11ef-8b6c-cf8e01f10e31/6732b46c94373.image.jpg?resize=300%2C202",
    "date": "2026-12-12",
    "summary": "When Robin learned that his A1c was in the prediabetes range and his doctor wanted to put him on medication, he and his wife, Marcia, began looking for ways to improve his health. Marcia initially wanted to participate in the…",
+   "tier": "routine"
+  },
+  {
+   "title": "OREGON STATE POLICE: REMAINS RECOVERED NEAR LINCOLN COUNTY DEC. 5 IDENTIFIED AS CYRUS BUCHHOLZ",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/oregon-state-police-remains-recovered-near-lincoln-county-dec-5-identified-as-cyrus-buchholz/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2025/06/thumb_2023.Final_Black_OSP_Logo-1.png",
+   "date": "2026-12-12",
+   "summary": "(Lincoln County, OR) – On Saturday, December 5, 2026, the Oregon State Police responded to the area of God’s Thumb in north Lincoln County following a report that a body had washed...",
    "tier": "routine"
   },
   {
@@ -94,24 +112,6 @@
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/d/d3/dd36fd42-eafa-5441-83b2-fee67e6305a6/6b18d130c73db.image.png?resize=300%2C340",
    "date": "2026-12-09",
    "summary": "The average price for regular gas in Oregon has dipped below $4 a gallon for the first time since March 4, according to the latest American Automobile Association (AAA) survey.",
-   "tier": "routine"
-  },
-  {
-   "title": "Update: Court action filed to maintain Coast Guard helicopter operation at Newport",
-   "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/update-court-action-filed-to-maintain-coast-guard-helicopter-operation-at-newport/article_7a751534-9477-5eae-ac01-602b4e3928da.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/a/5d/a5dac6d3-e8de-5be3-9407-9d91c6c14ad9/6b1999a3c85f2.image.png?resize=300%2C227",
-   "date": "2026-12-09",
-   "summary": "Update posted at 3:30 p.m. Dec. 9",
-   "tier": "routine"
-  },
-  {
-   "title": "Salmonberry Trail committee updated on segment agreements",
-   "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/salmonberry-trail-committee-updated-on-segment-agreements/article_f6168351-e2cc-4284-9777-c52dd033cb63.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/0/b1/0b1726ea-77bd-11eb-9389-5fd2c183d683/60382bf164bd5.image.jpg?resize=300%2C400",
-   "date": "2026-12-08",
-   "summary": "Salmonberry Trail Executive Council members met on November 30, for an update on trail progress and segment operating agreements and approved an agreement with the Salmonberry Trail Foundation to serve as the trail champion for the 3.2-mile catalyst loop in…",
    "tier": "routine"
   }
  ]

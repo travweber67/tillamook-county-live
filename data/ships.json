@@ -1,75 +1,55 @@
 {
- "fetched_at": "2026-12-12T05:31:20Z",
+ "fetched_at": "2026-12-12T06:01:20Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338570894,
-   "lat": 46.30359,
-   "lon": -124.04138,
+   "mmsi": 366999892,
+   "lat": 46.28121,
+   "lon": -124.0462,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 125.5,
    "heading": 511,
-   "updated": "2026-12-12 05:32:02.024918873 +0000 UTC"
+   "updated": "2026-12-12 06:02:08.634268952 +0000 UTC"
   },
   {
    "mmsi": 367605150,
    "name": "ASTORIA",
-   "lat": 46.1684,
-   "lon": -123.91857,
+   "lat": 46.16839,
+   "lon": -123.9186,
    "type_code": 50,
    "type": "Pilot vessel",
-   "updated": "2026-12-12 05:32:02.350312332 +0000 UTC"
-  },
-  {
-   "mmsi": 366999922,
-   "name": "CG47284",
-   "lat": 46.2813,
-   "lon": -124.04679,
-   "sog_kn": 0,
-   "cog": 307.4,
-   "heading": 511,
-   "updated": "2026-12-12 05:31:45.064503453 +0000 UTC"
-  },
-  {
-   "mmsi": 414148000,
-   "name": "GUO YUAN 32",
-   "lat": 46.24038,
-   "lon": -123.7207,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US VAN",
-   "updated": "2026-12-12 05:31:48.007311877 +0000 UTC"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30463,
-   "lon": -124.04025,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-12 05:32:04.444651137 +0000 UTC"
+   "updated": "2026-12-12 06:01:57.636995775 +0000 UTC"
   },
   {
    "mmsi": 367638480,
    "name": "OCEAN HUNTER",
    "lat": 46.19994,
-   "lon": -123.76048,
+   "lon": -123.76045,
    "sog_kn": 0,
    "cog": 0,
    "heading": 511,
-   "updated": "2026-12-12 05:31:42.029415114 +0000 UTC"
+   "updated": "2026-12-12 06:02:01.321817651 +0000 UTC"
   },
   {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16848,
-   "lon": -123.91405,
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 46.18858,
+   "lon": -123.86246,
+   "sog_kn": 0,
+   "cog": 239.9,
+   "heading": 311,
+   "updated": "2026-12-12 06:02:16.80719552 +0000 UTC"
+  },
+  {
+   "mmsi": 367098090,
+   "name": "SAN PABLO",
+   "lat": 46.1672,
+   "lon": -123.91663,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-12 05:32:07.210811918 +0000 UTC"
+   "updated": "2026-12-12 06:01:49.096953022 +0000 UTC"
   }
  ]
 }
