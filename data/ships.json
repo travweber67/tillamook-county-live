@@ -1,17 +1,57 @@
 {
- "fetched_at": "2026-12-12T10:01:24Z",
+ "fetched_at": "2026-12-12T10:31:24Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 1 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
+  {
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.20831,
+   "lon": -123.78842,
+   "sog_kn": 1.4,
+   "cog": 220.1,
+   "heading": 249,
+   "updated": "2026-12-12 10:31:50.443665229 +0000 UTC"
+  },
+  {
+   "mmsi": 414148000,
+   "name": "GUO YUAN 32",
+   "lat": 46.24188,
+   "lon": -123.71532,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US VAN",
+   "updated": "2026-12-12 10:31:49.928204493 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25721,
+   "lon": -123.9827,
+   "sog_kn": 0.5,
+   "cog": 330.8,
+   "heading": 266,
+   "updated": "2026-12-12 10:32:13.416097172 +0000 UTC"
+  },
+  {
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 46.18853,
+   "lon": -123.86247,
+   "sog_kn": 0,
+   "cog": 208.6,
+   "heading": 310,
+   "updated": "2026-12-12 10:32:06.1342423 +0000 UTC"
+  },
   {
    "mmsi": 366264360,
    "name": "WESTERN   DAWN",
-   "lat": 46.18811,
-   "lon": -123.86168,
+   "lat": 46.18813,
+   "lon": -123.86171,
    "sog_kn": 0,
-   "cog": 87.4,
+   "cog": 4.3,
    "heading": 307,
-   "updated": "2026-12-12 10:02:07.587887892 +0000 UTC"
+   "updated": "2026-12-12 10:31:58.915612074 +0000 UTC"
   }
  ]
 }

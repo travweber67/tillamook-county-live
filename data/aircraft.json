@@ -1,6 +1,17 @@
 {
- "fetched_at": "2026-12-12T10:01:24Z",
+ "fetched_at": "2026-12-12T10:31:24Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
- "aircraft": []
+ "aircraft": [
+  {
+   "hex": "a5fff9",
+   "callsign": "GTI8275",
+   "type": "B744",
+   "alt_ft": 37000,
+   "gs_kn": 543.5,
+   "track": 158.3,
+   "lat": 44.877365,
+   "lon": -124.228821
+  }
+ ]
 }
