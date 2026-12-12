@@ -6,7 +6,15 @@
 <atom:link href="https://tillamookcountylive.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Local news stories from Tillamook County Live — Tillamook County, Oregon.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 11 Dec 2026 09:00:00 -0800</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 09:00:00 -0800</lastBuildDate>
+<item>
+<title>Search Resumes on Highway 6 for Man Who Fell From Cliff Near Milepost 20</title>
+<link>https://tillamookcountylive.com/stories/search-resumes-highway-6-man-fell-cliff-milepost-20/</link>
+<guid isPermaLink="true">https://tillamookcountylive.com/stories/search-resumes-highway-6-man-fell-cliff-milepost-20/</guid>
+<pubDate>Sat, 12 Dec 2026 09:00:00 -0800</pubDate>
+<description>Crews searched the riverbank and water through the night Friday and returned Saturday morning. Officials have not yet released the man's name or condition. This story will be updated as official information is released.</description>
+<category>Tillamook County Live</category>
+</item>
 <item>
 <title>Plans move ahead for Salmonberry Trail from Manning to Stub Stewart State Park</title>
 <link>https://tillamookcountylive.com/stories/plans-move-ahead-for-salmonberry-trail-from-manning-to-stub-stew/</link>
@@ -238,14 +246,6 @@
 <pubDate>Mon, 23 Nov 2026 09:00:00 -0800</pubDate>
 <description>United Paws' Cat of the Week is Jumpin' Jack Flash — a white-and-gray tabby with soft green eyes who was abandoned about two years ago and rescued anemic, malnourished and bone tired. With his fosters' help he is now…</description>
 <category>Tillamook County Pioneer</category>
-</item>
-<item>
-<title>Tillamook County Library celebrates 20 years in its main branch</title>
-<link>https://tillamookcountylive.com/stories/tillamook-county-library-celebrates-20-years-in-its-main/</link>
-<guid isPermaLink="true">https://tillamookcountylive.com/stories/tillamook-county-library-celebrates-20-years-in-its-main/</guid>
-<pubDate>Mon, 23 Nov 2026 09:00:00 -0800</pubDate>
-<description>Patrons gathered at the Tillamook County Library's main branch in Tillamook on Nov. 14 to celebrate the building's 20th anniversary — a day of music, dancing, craft activities and gratitude for the home the county's…</description>
-<category>Tillamook Headlight Herald</category>
 </item>
 </channel>
 </rss>
