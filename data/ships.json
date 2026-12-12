@@ -1,27 +1,46 @@
 {
- "fetched_at": "2026-12-12T00:52:49Z",
+ "fetched_at": "2026-12-12T01:22:50Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25729,
-   "lon": -123.98378,
+   "mmsi": 367161930,
+   "lat": 46.17017,
+   "lon": -123.91482,
+   "sog_kn": 1,
+   "cog": 148.6,
+   "heading": 511,
+   "updated": "2026-12-12 01:23:30.067508111 +0000 UTC"
+  },
+  {
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16871,
+   "lon": -123.91405,
    "sog_kn": 0,
-   "cog": 171.9,
-   "heading": 104,
-   "updated": "2026-12-12 00:53:52.05873467 +0000 UTC"
+   "cog": 279.2,
+   "heading": 98,
+   "updated": "2026-12-12 01:23:42.037229387 +0000 UTC"
+  },
+  {
+   "mmsi": 367128220,
+   "name": "KATHY H",
+   "lat": 46.16724,
+   "lon": -123.91695,
+   "sog_kn": 0,
+   "cog": 324.5,
+   "heading": 511,
+   "updated": "2026-12-12 01:23:48.6292433 +0000 UTC"
   },
   {
    "mmsi": 366264360,
    "name": "WESTERN   DAWN",
-   "lat": 46.18812,
-   "lon": -123.86171,
+   "lat": 46.18814,
+   "lon": -123.86172,
    "sog_kn": 0,
-   "cog": 243.9,
-   "heading": 307,
-   "updated": "2026-12-12 00:53:37.886966224 +0000 UTC"
+   "cog": 255,
+   "heading": 306,
+   "updated": "2026-12-12 01:23:27.657915696 +0000 UTC"
   }
  ]
 }
