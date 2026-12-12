@@ -1,55 +1,75 @@
 {
- "fetched_at": "2026-12-12T22:31:34Z",
+ "fetched_at": "2026-12-12T23:01:35Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367397450,
-   "lat": 46.16725,
-   "lon": -123.9172,
+   "mmsi": 338570894,
+   "lat": 46.30356,
+   "lon": -124.0414,
    "sog_kn": 0,
-   "cog": 263.1,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-12 22:32:29.323575382 +0000 UTC"
+   "updated": "2026-12-12 23:02:02.630431872 +0000 UTC"
+  },
+  {
+   "mmsi": 368396890,
+   "lat": 46.16798,
+   "lon": -123.92023,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 257,
+   "updated": "2026-12-12 23:02:15.030984486 +0000 UTC"
+  },
+  {
+   "mmsi": 366999884,
+   "name": "CG47305",
+   "lat": 46.28121,
+   "lon": -124.04686,
+   "sog_kn": 0,
+   "cog": 77.3,
+   "heading": 511,
+   "updated": "2026-12-12 23:02:16.362707802 +0000 UTC"
   },
   {
    "mmsi": 367175590,
    "name": "FV  CHANDALAR",
-   "lat": 46.16723,
-   "lon": -123.9171,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-12 22:32:15.142759092 +0000 UTC"
-  },
-  {
-   "mmsi": 372213000,
-   "name": "GEMINI OCEAN",
-   "lat": 46.23742,
-   "lon": -123.72941,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US KAM",
-   "updated": "2026-12-12 22:32:02.169959216 +0000 UTC"
-  },
-  {
-   "mmsi": 205426000,
-   "name": "GOLDEN FRIEND",
-   "lat": 46.21031,
-   "lon": -123.79889,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "USKAL",
-   "updated": "2026-12-12 22:32:07.015323431 +0000 UTC"
-  },
-  {
-   "mmsi": 338458681,
-   "name": "OMEGA 3",
-   "lat": 46.30466,
-   "lon": -124.03695,
+   "lat": 46.16722,
+   "lon": -123.91709,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 71,
-   "updated": "2026-12-12 22:32:24.606408156 +0000 UTC"
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-12 23:02:25.383919615 +0000 UTC"
+  },
+  {
+   "mmsi": 372059000,
+   "name": "INDIGO ACE",
+   "lat": 46.23249,
+   "lon": -123.73819,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US VAN",
+   "updated": "2026-12-12 23:02:25.783636579 +0000 UTC"
+  },
+  {
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.16815,
+   "lon": -123.91422,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-12 23:02:23.260464433 +0000 UTC"
+  },
+  {
+   "mmsi": 375098000,
+   "name": "ISLAND 10",
+   "lat": 46.08342,
+   "lon": -125.07189,
+   "sog_kn": 11.2,
+   "cog": 359.6,
+   "heading": 354,
+   "updated": "2026-12-12 23:02:26.54891203 +0000 UTC"
   }
  ]
 }
