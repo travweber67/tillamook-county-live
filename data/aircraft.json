@@ -1,67 +1,67 @@
 {
- "fetched_at": "2026-12-12T21:01:33Z",
+ "fetched_at": "2026-12-12T21:31:33Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
  "aircraft": [
   {
-   "hex": "a4b5b6",
-   "callsign": "SKW3411",
-   "type": "E75L",
-   "alt_ft": 31000,
-   "gs_kn": 497.1,
-   "track": 178.73,
-   "lat": 45.868339,
-   "lon": -123.36953
-  },
-  {
-   "hex": "a59efd",
-   "callsign": "N461TB",
-   "type": "PA46",
-   "alt_ft": 10425,
-   "gs_kn": 158.0,
-   "track": 178.91,
-   "lat": 45.161769,
-   "lon": -123.01137
-  },
-  {
-   "hex": "a034d4",
-   "callsign": "GFY1124",
-   "type": "DA42",
-   "alt_ft": 5100,
-   "gs_kn": 117.4,
-   "track": 128.43,
-   "lat": 45.924108,
-   "lon": -122.988098
+   "hex": "a288ff",
+   "callsign": "UAL2764",
+   "type": "B738",
+   "alt_ft": 35000,
+   "gs_kn": 487.1,
+   "track": 178.82,
+   "lat": 45.43545,
+   "lon": -123.356502
   },
   {
    "hex": "a5622d",
    "callsign": "N446PA",
    "type": "PA44",
-   "alt_ft": null,
-   "gs_kn": 4.8,
-   "track": 56.25,
-   "lat": 45.534024,
-   "lon": -122.946407
+   "alt_ft": 4650,
+   "gs_kn": 126.7,
+   "track": 222.76,
+   "lat": 45.249194,
+   "lon": -123.1696
   },
   {
-   "hex": "adfe91",
-   "callsign": "PAT730",
-   "type": "BE20",
-   "alt_ft": 20000,
-   "gs_kn": 215.0,
-   "track": 359.47,
-   "lat": 45.640419,
-   "lon": -122.891075
+   "hex": "a0920c",
+   "callsign": "FFL1552",
+   "type": "",
+   "alt_ft": 11100,
+   "gs_kn": 164.7,
+   "track": 185.23,
+   "lat": 45.038177,
+   "lon": -123.138951
   },
   {
-   "hex": "aca1da",
-   "callsign": "ASA1467",
-   "type": "B39M",
-   "alt_ft": 3525,
-   "gs_kn": 218.3,
-   "track": 329.44,
-   "lat": 45.546337,
-   "lon": -122.815407
+   "hex": "a88e2e",
+   "callsign": "QXE2065",
+   "type": "E75L",
+   "alt_ft": 38700,
+   "gs_kn": 468.5,
+   "track": 175.35,
+   "lat": 45.39737,
+   "lon": -123.031199
+  },
+  {
+   "hex": "a1801c",
+   "callsign": "SKW3430",
+   "type": "E75L",
+   "alt_ft": 2525,
+   "gs_kn": 174.9,
+   "track": 116.13,
+   "lat": 45.679523,
+   "lon": -122.841225
+  },
+  {
+   "hex": "a8d365",
+   "callsign": "QXE2060",
+   "type": "E75L",
+   "alt_ft": 4375,
+   "gs_kn": 234.0,
+   "track": 323.86,
+   "lat": 45.525284,
+   "lon": -122.830353
   }
  ]
 }

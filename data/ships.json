@@ -1,64 +1,75 @@
 {
- "fetched_at": "2026-12-12T21:01:33Z",
+ "fetched_at": "2026-12-12T21:31:33Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
-  {
-   "mmsi": 338517105,
-   "lat": 46.26708,
-   "lon": -124.02534,
-   "sog_kn": 20.9,
-   "cog": 294.2,
-   "heading": 291,
-   "updated": "2026-12-12 21:02:16.365867245 +0000 UTC"
-  },
-  {
-   "mmsi": 338570894,
-   "lat": 46.30358,
-   "lon": -124.0414,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-12 21:02:01.538388071 +0000 UTC"
-  },
   {
    "mmsi": 367161930,
    "lat": 46.1689,
-   "lon": -123.91374,
-   "sog_kn": 0.2,
-   "cog": 330.3,
+   "lon": -123.91386,
+   "sog_kn": 0.9,
+   "cog": 111.7,
    "heading": 511,
-   "updated": "2026-12-12 21:02:08.885002013 +0000 UTC"
+   "updated": "2026-12-12 21:32:07.390846574 +0000 UTC"
   },
   {
-   "mmsi": 367167180,
-   "name": "PERSEVERANCE",
-   "lat": 46.16812,
-   "lon": -123.75338,
-   "sog_kn": 0,
-   "cog": 255.6,
-   "heading": 200,
-   "updated": "2026-12-12 21:01:58.954021445 +0000 UTC"
-  },
-  {
-   "mmsi": 368010320,
-   "name": "RICHARD O",
-   "lat": 46.23693,
-   "lon": -123.71344,
-   "sog_kn": 7.2,
-   "cog": 53.8,
-   "heading": 56,
-   "updated": "2026-12-12 21:02:06.889085022 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16847,
-   "lon": -123.91406,
+   "mmsi": 338570894,
+   "name": "BARBARA N",
+   "lat": 46.30359,
+   "lon": -124.04139,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-12 21:02:06.283760357 +0000 UTC"
+   "updated": "2026-12-12 21:32:02.860949352 +0000 UTC"
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19048,
+   "lon": -123.82971,
+   "sog_kn": 0.1,
+   "cog": 256,
+   "heading": 168,
+   "updated": "2026-12-12 21:32:27.24156393 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16721,
+   "lon": -123.91708,
+   "sog_kn": 0,
+   "cog": 7.9,
+   "heading": 511,
+   "updated": "2026-12-12 21:32:07.240646638 +0000 UTC"
+  },
+  {
+   "mmsi": 367388280,
+   "name": "NEW LIFE",
+   "lat": 45.463,
+   "lon": -124.16883,
+   "sog_kn": 6.4,
+   "cog": 5.5,
+   "heading": 359,
+   "updated": "2026-12-12 21:32:10.59366619 +0000 UTC"
+  },
+  {
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 46.18854,
+   "lon": -123.86246,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-12 21:32:20.428140857 +0000 UTC"
+  },
+  {
+   "mmsi": 368343780,
+   "name": "WESTERN SURF",
+   "lat": 46.16811,
+   "lon": -123.91913,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 81,
+   "updated": "2026-12-12 21:32:08.555090196 +0000 UTC"
   }
  ]
 }
