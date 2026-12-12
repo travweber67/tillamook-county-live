@@ -1,56 +1,26 @@
 {
- "fetched_at": "2026-12-12T11:01:25Z",
+ "fetched_at": "2026-12-12T11:31:25Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
-  {
-   "mmsi": 338570894,
-   "name": "BARBARA N",
-   "lat": 46.30362,
-   "lon": -124.04138,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-12 11:02:02.595571257 +0000 UTC"
-  },
   {
    "mmsi": 367175590,
    "name": "FV  CHANDALAR",
-   "lat": 46.1672,
+   "lat": 46.16719,
    "lon": -123.91711,
-   "sog_kn": 0,
-   "cog": 1.5,
-   "heading": 511,
-   "updated": "2026-12-12 11:02:06.523871033 +0000 UTC"
-  },
-  {
-   "mmsi": 368410780,
-   "name": "GAMBLER",
-   "lat": 46.19153,
-   "lon": -123.92472,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "US^0UDW>0ZET",
-   "updated": "2026-12-12 11:01:53.376034066 +0000 UTC"
-  },
-  {
-   "mmsi": 205426000,
-   "name": "GOLDEN FRIEND",
-   "lat": 46.20959,
-   "lon": -123.79731,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "USKAL",
-   "updated": "2026-12-12 11:01:57.376943908 +0000 UTC"
-  },
-  {
-   "mmsi": 367343270,
-   "name": "QUEST",
-   "lat": 46.16728,
-   "lon": -123.91814,
    "type_code": 30,
    "type": "Fishing",
-   "updated": "2026-12-12 11:01:50.253566106 +0000 UTC"
+   "updated": "2026-12-12 11:32:11.566236425 +0000 UTC"
+  },
+  {
+   "mmsi": 368343780,
+   "name": "WESTERN SURF",
+   "lat": 46.16813,
+   "lon": -123.91912,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 81,
+   "updated": "2026-12-12 11:32:11.196053066 +0000 UTC"
   }
  ]
 }
