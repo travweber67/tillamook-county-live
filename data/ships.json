@@ -1,55 +1,37 @@
 {
- "fetched_at": "2026-12-12T06:01:20Z",
+ "fetched_at": "2026-12-12T06:31:20Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999892,
-   "lat": 46.28121,
-   "lon": -124.0462,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16862,
+   "lon": -123.91396,
    "sog_kn": 0,
-   "cog": 125.5,
+   "cog": 173.7,
    "heading": 511,
-   "updated": "2026-12-12 06:02:08.634268952 +0000 UTC"
+   "updated": "2026-12-12 06:31:48.013139813 +0000 UTC"
   },
   {
-   "mmsi": 367605150,
-   "name": "ASTORIA",
-   "lat": 46.16839,
-   "lon": -123.9186,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-12 06:01:57.636995775 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19994,
-   "lon": -123.76045,
-   "sog_kn": 0,
-   "cog": 0,
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.23664,
+   "lon": -123.98725,
+   "sog_kn": 9.3,
+   "cog": 311,
    "heading": 511,
-   "updated": "2026-12-12 06:02:01.321817651 +0000 UTC"
+   "updated": "2026-12-12 06:32:02.405972488 +0000 UTC"
   },
   {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 46.18858,
-   "lon": -123.86246,
-   "sog_kn": 0,
-   "cog": 239.9,
-   "heading": 311,
-   "updated": "2026-12-12 06:02:16.80719552 +0000 UTC"
-  },
-  {
-   "mmsi": 367098090,
-   "name": "SAN PABLO",
-   "lat": 46.1672,
-   "lon": -123.91663,
+   "mmsi": 368343780,
+   "name": "WESTERN SURF",
+   "lat": 46.16812,
+   "lon": -123.91913,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-12 06:01:49.096953022 +0000 UTC"
+   "heading": 79,
+   "updated": "2026-12-12 06:32:09.270706283 +0000 UTC"
   }
  ]
 }
