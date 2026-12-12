@@ -1,78 +1,27 @@
 {
- "fetched_at": "2026-12-12T12:31:26Z",
+ "fetched_at": "2026-12-12T13:01:26Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367605150,
-   "name": "ASTORIA",
-   "lat": 46.16843,
-   "lon": -123.91861,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-12 12:32:03.343096833 +0000 UTC"
-  },
-  {
-   "mmsi": 366999922,
-   "name": "CG47284",
-   "lat": 46.28132,
-   "lon": -124.04674,
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
    "sog_kn": 0,
-   "cog": 307.4,
-   "heading": 511,
-   "updated": "2026-12-12 12:31:52.575665337 +0000 UTC",
-   "type_code": 51,
-   "type": "Search & rescue"
+   "cog": 209.2,
+   "heading": 177,
+   "updated": "2026-12-12 13:02:18.30623652 +0000 UTC"
   },
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.1686,
-   "lon": -123.91399,
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 46.18855,
+   "lon": -123.86244,
    "sog_kn": 0,
-   "cog": 185.2,
-   "heading": 511,
-   "updated": "2026-12-12 12:31:48.006174098 +0000 UTC"
-  },
-  {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.1672,
-   "lon": -123.91711,
-   "sog_kn": 0,
-   "cog": 178.1,
-   "heading": 511,
-   "updated": "2026-12-12 12:32:09.666292233 +0000 UTC"
-  },
-  {
-   "mmsi": 205426000,
-   "name": "GOLDEN FRIEND",
-   "lat": 46.20781,
-   "lon": -123.80226,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "USKAL",
-   "updated": "2026-12-12 12:32:03.493687318 +0000 UTC"
-  },
-  {
-   "mmsi": 368343780,
-   "name": "WESTERN SURF",
-   "lat": 46.16812,
-   "lon": -123.91914,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 80,
-   "updated": "2026-12-12 12:32:09.817076943 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16845,
-   "lon": -123.91405,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-12 12:31:56.554774384 +0000 UTC"
+   "cog": 165.2,
+   "heading": 309,
+   "updated": "2026-12-12 13:02:06.029047371 +0000 UTC"
   }
  ]
 }
