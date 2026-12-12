@@ -1,75 +1,56 @@
 {
- "fetched_at": "2026-12-12T23:01:35Z",
+ "fetched_at": "2026-12-12T23:31:35Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338570894,
-   "lat": 46.30356,
-   "lon": -124.0414,
-   "sog_kn": 0,
-   "cog": 360,
+   "mmsi": 366970430,
+   "lat": 46.22309,
+   "lon": -123.74858,
+   "sog_kn": 7.7,
+   "cog": 245.8,
    "heading": 511,
-   "updated": "2026-12-12 23:02:02.630431872 +0000 UTC"
+   "updated": "2026-12-12 23:31:55.28829472 +0000 UTC"
   },
   {
-   "mmsi": 368396890,
-   "lat": 46.16798,
-   "lon": -123.92023,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 257,
-   "updated": "2026-12-12 23:02:15.030984486 +0000 UTC"
-  },
-  {
-   "mmsi": 366999884,
-   "name": "CG47305",
-   "lat": 46.28121,
-   "lon": -124.04686,
-   "sog_kn": 0,
-   "cog": 77.3,
-   "heading": 511,
-   "updated": "2026-12-12 23:02:16.362707802 +0000 UTC"
-  },
-  {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16722,
-   "lon": -123.91709,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-12 23:02:25.383919615 +0000 UTC"
-  },
-  {
-   "mmsi": 372059000,
-   "name": "INDIGO ACE",
-   "lat": 46.23249,
-   "lon": -123.73819,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US VAN",
-   "updated": "2026-12-12 23:02:25.783636579 +0000 UTC"
-  },
-  {
-   "mmsi": 367037240,
-   "name": "IRON LADY",
-   "lat": 46.16815,
-   "lon": -123.91422,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-12 23:02:23.260464433 +0000 UTC"
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.20497,
+   "lon": -123.78497,
+   "sog_kn": 15.1,
+   "cog": 58.6,
+   "heading": 58,
+   "updated": "2026-12-12 23:32:19.203151204 +0000 UTC"
   },
   {
    "mmsi": 375098000,
    "name": "ISLAND 10",
-   "lat": 46.08342,
-   "lon": -125.07189,
-   "sog_kn": 11.2,
-   "cog": 359.6,
-   "heading": 354,
-   "updated": "2026-12-12 23:02:26.54891203 +0000 UTC"
+   "lat": 46.174,
+   "lon": -125.08299,
+   "sog_kn": 10.6,
+   "cog": 349.3,
+   "heading": 355,
+   "updated": "2026-12-12 23:32:15.464374298 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19999,
+   "lon": -123.76047,
+   "sog_kn": 0,
+   "cog": 1.7,
+   "heading": 511,
+   "updated": "2026-12-12 23:32:21.007710855 +0000 UTC"
+  },
+  {
+   "mmsi": 368343780,
+   "name": "WESTERN SURF",
+   "lat": 46.16811,
+   "lon": -123.9191,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 82,
+   "updated": "2026-12-12 23:32:08.729126239 +0000 UTC"
   }
  ]
 }
