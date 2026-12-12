@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T21:31:33Z",
+ "fetched_at": "2026-12-12T22:01:34Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions",
  "places": [
   {
@@ -8,19 +8,13 @@
    "sub": "Garibaldi and the open water \u2014 all three bays work off this coast",
    "status": "ok",
    "wind_now": {
-    "mph": 9,
+    "mph": 7,
     "gust_mph": 11,
-    "dir_deg": 240,
+    "dir_deg": 220,
     "src": "buoy",
-    "t": 1797108600000
+    "t": 1797111000000
    },
    "wind_series": [
-    {
-     "t": 1797109200000,
-     "mph": 3,
-     "gust_mph": 7,
-     "dir_deg": 190
-    },
     {
      "t": 1797112800000,
      "mph": 3,
@@ -168,8 +162,8 @@
     {
      "t": 1797199200000,
      "mph": 13,
-     "gust_mph": 23,
-     "dir_deg": 254
+     "gust_mph": 21,
+     "dir_deg": 250
     },
     {
      "t": 1797202800000,
@@ -1460,45 +1454,51 @@
      "mph": 1,
      "gust_mph": 1,
      "dir_deg": 141
+    },
+    {
+     "t": 1797976800000,
+     "mph": 1,
+     "gust_mph": 0,
+     "dir_deg": 124
     }
    ],
    "wave_now": {
-    "ft": 9.5,
-    "dir_deg": 292,
+    "ft": 8.2,
+    "dir_deg": 297,
     "period_s": 13.0,
     "src": "buoy",
-    "t": 1797108600000
+    "t": 1797110400000
    },
    "wave_series": [],
    "tides": [
     {
      "label": "Garibaldi",
-     "state": "rising",
-     "cur_ft": 8.2,
+     "state": "falling",
+     "cur_ft": 8.3,
      "next": {
-      "type": "H",
-      "v": 8.315,
-      "t": 1797112680000
+      "type": "L",
+      "v": 0.02,
+      "t": 1797137280000
      }
     },
     {
      "label": "Netarts",
-     "state": "rising",
-     "cur_ft": 6.6,
+     "state": "falling",
+     "cur_ft": 6.7,
      "next": {
-      "type": "H",
-      "v": 6.668,
-      "t": 1797112380000
+      "type": "L",
+      "v": -0.162,
+      "t": 1797139920000
      }
     },
     {
      "label": "Nehalem",
-     "state": "rising",
-     "cur_ft": 6.9,
+     "state": "falling",
+     "cur_ft": 7.0,
      "next": {
-      "type": "H",
-      "v": 7.008,
-      "t": 1797112380000
+      "type": "L",
+      "v": -0.143,
+      "t": 1797141000000
      }
     }
    ],
