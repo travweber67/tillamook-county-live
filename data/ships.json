@@ -1,56 +1,17 @@
 {
- "fetched_at": "2026-12-12T13:31:27Z",
+ "fetched_at": "2026-12-12T14:01:27Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 1 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
-  {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.25774,
-   "lon": -123.98681,
-   "sog_kn": 0,
-   "cog": 45.2,
-   "heading": 281,
-   "updated": "2026-12-12 13:31:59.890902015 +0000 UTC"
-  },
   {
    "mmsi": 205426000,
    "name": "GOLDEN FRIEND",
-   "lat": 46.20847,
-   "lon": -123.80302,
+   "lat": 46.20878,
+   "lon": -123.80319,
    "type_code": 70,
    "type": "Cargo ship",
    "destination": "USKAL",
-   "updated": "2026-12-12 13:32:08.292047685 +0000 UTC"
-  },
-  {
-   "mmsi": 414148000,
-   "name": "GUO YUAN 32",
-   "lat": 46.24086,
-   "lon": -123.72063,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US VAN",
-   "updated": "2026-12-12 13:31:49.63584278 +0000 UTC"
-  },
-  {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 46.18851,
-   "lon": -123.86242,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-12 13:31:55.744886128 +0000 UTC"
-  },
-  {
-   "mmsi": 368343780,
-   "name": "WESTERN SURF",
-   "lat": 46.16811,
-   "lon": -123.91912,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 82,
-   "updated": "2026-12-12 13:32:10.123084986 +0000 UTC"
+   "updated": "2026-12-12 14:01:53.332903172 +0000 UTC"
   }
  ]
 }
