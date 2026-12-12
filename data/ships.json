@@ -1,54 +1,17 @@
 {
- "fetched_at": "2026-12-12T09:31:23Z",
+ "fetched_at": "2026-12-12T10:01:24Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 1 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338160835,
-   "lat": 46.16721,
-   "lon": -123.91806,
-   "sog_kn": 0.1,
-   "cog": 7.6,
-   "heading": 511,
-   "updated": "2026-12-12 09:31:54.696729888 +0000 UTC"
-  },
-  {
-   "mmsi": 367098090,
-   "lat": 46.1672,
-   "lon": -123.91665,
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18811,
+   "lon": -123.86168,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-12 09:31:47.537273331 +0000 UTC"
-  },
-  {
-   "mmsi": 368343780,
-   "lat": 46.16811,
-   "lon": -123.91914,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 80,
-   "updated": "2026-12-12 09:32:11.057586243 +0000 UTC"
-  },
-  {
-   "mmsi": 205426000,
-   "name": "GOLDEN FRIEND",
-   "lat": 46.20969,
-   "lon": -123.79716,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "USKAL",
-   "updated": "2026-12-12 09:32:03.347622285 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19997,
-   "lon": -123.76047,
-   "sog_kn": 0,
-   "cog": 352.9,
-   "heading": 511,
-   "updated": "2026-12-12 09:31:59.189310666 +0000 UTC"
+   "cog": 87.4,
+   "heading": 307,
+   "updated": "2026-12-12 10:02:07.587887892 +0000 UTC"
   }
  ]
 }

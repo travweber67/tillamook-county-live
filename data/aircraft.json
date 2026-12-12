@@ -1,17 +1,6 @@
 {
- "fetched_at": "2026-12-12T09:31:23Z",
+ "fetched_at": "2026-12-12T10:01:24Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
- "aircraft": [
-  {
-   "hex": "a12bc1",
-   "callsign": "N175AA",
-   "type": "C25B",
-   "alt_ft": 40775,
-   "gs_kn": 388.0,
-   "track": 184.14,
-   "lat": 45.920338,
-   "lon": -123.04097
-  }
- ]
+ "aircraft": []
 }
