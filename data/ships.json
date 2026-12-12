@@ -1,37 +1,67 @@
 {
- "fetched_at": "2026-12-12T06:31:20Z",
+ "fetched_at": "2026-12-12T07:01:21Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16862,
-   "lon": -123.91396,
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.19148,
+   "lon": -123.92469,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "US^0UDW>0ZET",
+   "updated": "2026-12-12 07:01:51.685421213 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16727,
+   "lon": -123.9179,
    "sog_kn": 0,
-   "cog": 173.7,
-   "heading": 511,
-   "updated": "2026-12-12 06:31:48.013139813 +0000 UTC"
+   "cog": 248.4,
+   "heading": 177,
+   "updated": "2026-12-12 07:01:49.083878241 +0000 UTC"
   },
   {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.23664,
-   "lon": -123.98725,
-   "sog_kn": 9.3,
-   "cog": 311,
-   "heading": 511,
-   "updated": "2026-12-12 06:32:02.405972488 +0000 UTC"
+   "mmsi": 414148000,
+   "name": "GUO YUAN 32",
+   "lat": 46.24042,
+   "lon": -123.72059,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US VAN",
+   "updated": "2026-12-12 07:01:49.756884228 +0000 UTC"
   },
   {
-   "mmsi": 368343780,
-   "name": "WESTERN SURF",
-   "lat": 46.16812,
-   "lon": -123.91913,
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19988,
+   "lon": -123.76044,
+   "sog_kn": 0,
+   "cog": 155.8,
+   "heading": 511,
+   "updated": "2026-12-12 07:01:52.632554723 +0000 UTC"
+  },
+  {
+   "mmsi": 367161930,
+   "name": "PACIFIC CONQUEST",
+   "lat": 46.1689,
+   "lon": -123.91376,
+   "sog_kn": 0.1,
+   "cog": 60.3,
+   "heading": 511,
+   "updated": "2026-12-12 07:02:07.397842067 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16848,
+   "lon": -123.91405,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 79,
-   "updated": "2026-12-12 06:32:09.270706283 +0000 UTC"
+   "heading": 511,
+   "updated": "2026-12-12 07:02:06.201385131 +0000 UTC"
   }
  ]
 }
