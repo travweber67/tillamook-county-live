@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-12T03:52:51Z",
+ "fetched_at": "2026-12-12T05:01:20Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "4 incidents in the county scope; 45 active statewide."
+   "note": "4 incidents in the county scope; 43 active statewide."
   }
  ],
  "incidents": [
@@ -22,16 +22,16 @@
    "source": "ODOT TripCheck"
   },
   {
-   "title": "Vehicle Incident \u2014 Crash",
-   "desc": "A crash has occurred. Prepare to slow or move over for worker safety. Estimated delay under 20 minutes.",
+   "title": "Vehicle Incident \u2014 Disabled Vehicle - Hazard",
+   "desc": "A disabled vehicle is creating a hazard. Prepare to slow or move over for worker safety. Estimated delay under 20 minutes.",
    "impact": "Estimated delay under 20 minutes",
-   "place": "ORE6, 1 mile East of Glenwood",
+   "place": "ORE6, 7 miles West of Glenwood",
    "route": "OR6",
-   "milepost": 40.0,
-   "lat": 45.63711,
-   "lon": -123.26682,
-   "start": "2026-12-11T18:10:11.98-08:00",
-   "updated": "2026-12-11T18:12:39-08:00",
+   "milepost": 32.0,
+   "lat": 45.61673,
+   "lon": -123.39127,
+   "start": "2026-12-11T20:35:03.44-08:00",
+   "updated": "2026-12-11T20:41:38-08:00",
    "source": "ODOT TripCheck"
   },
   {
@@ -61,5 +61,5 @@
    "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 45
+ "odot_active_statewide": 43
 }
