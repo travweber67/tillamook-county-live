@@ -1,65 +1,75 @@
 {
- "fetched_at": "2026-12-12T05:01:20Z",
+ "fetched_at": "2026-12-12T05:31:20Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368155260,
-   "lat": 46.27074,
-   "lon": -123.94779,
+   "mmsi": 338570894,
+   "lat": 46.30359,
+   "lon": -124.04138,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-12 05:02:02.720077382 +0000 UTC"
+   "updated": "2026-12-12 05:32:02.024918873 +0000 UTC"
   },
   {
    "mmsi": 367605150,
    "name": "ASTORIA",
-   "lat": 46.16838,
-   "lon": -123.91863,
+   "lat": 46.1684,
+   "lon": -123.91857,
    "type_code": 50,
    "type": "Pilot vessel",
-   "updated": "2026-12-12 05:01:55.811705 +0000 UTC"
+   "updated": "2026-12-12 05:32:02.350312332 +0000 UTC"
   },
   {
    "mmsi": 366999922,
    "name": "CG47284",
-   "lat": 46.28135,
-   "lon": -124.04678,
+   "lat": 46.2813,
+   "lon": -124.04679,
    "sog_kn": 0,
    "cog": 307.4,
    "heading": 511,
-   "updated": "2026-12-12 05:01:47.677802187 +0000 UTC"
+   "updated": "2026-12-12 05:31:45.064503453 +0000 UTC"
   },
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16861,
-   "lon": -123.91398,
+   "mmsi": 414148000,
+   "name": "GUO YUAN 32",
+   "lat": 46.24038,
+   "lon": -123.7207,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US VAN",
+   "updated": "2026-12-12 05:31:48.007311877 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30463,
+   "lon": -124.04025,
    "sog_kn": 0,
-   "cog": 184.8,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-12 05:01:57.601698418 +0000 UTC"
+   "updated": "2026-12-12 05:32:04.444651137 +0000 UTC"
   },
   {
-   "mmsi": 368410780,
-   "name": "GAMBLER",
-   "lat": 46.19145,
-   "lon": -123.9247,
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19994,
+   "lon": -123.76048,
    "sog_kn": 0,
-   "cog": 176.1,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-12 05:02:00.869306474 +0000 UTC"
+   "updated": "2026-12-12 05:31:42.029415114 +0000 UTC"
   },
   {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16916,
-   "lon": -123.91491,
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16848,
+   "lon": -123.91405,
    "sog_kn": 0,
-   "cog": 296.7,
-   "heading": 187,
-   "updated": "2026-12-12 05:02:13.170126417 +0000 UTC"
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-12 05:32:07.210811918 +0000 UTC"
   }
  ]
 }

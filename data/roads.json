@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-12T05:01:20Z",
+ "fetched_at": "2026-12-12T05:31:20Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "4 incidents in the county scope; 43 active statewide."
+   "note": "5 incidents in the county scope; 44 active statewide."
   }
  ],
  "incidents": [
@@ -59,7 +59,20 @@
    "start": "2026-12-10T10:33:39.223-08:00",
    "updated": "2026-12-11T06:06:33-08:00",
    "source": "ODOT TripCheck"
+  },
+  {
+   "title": "Obstruction \u2014 Hazardous Debris",
+   "desc": "Hazardous debris on the road. Prepare to slow. Estimated delay under 20 minutes.",
+   "impact": "Estimated delay under 20 minutes",
+   "place": "US101, 4 miles South of Lincoln City",
+   "route": "US101",
+   "milepost": 119.12,
+   "lat": 44.91467,
+   "lon": -124.0053,
+   "start": "2026-12-11T21:11:08.227-08:00",
+   "updated": "2026-12-11T21:15:10-08:00",
+   "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 43
+ "odot_active_statewide": 44
 }
