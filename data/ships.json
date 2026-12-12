@@ -1,57 +1,56 @@
 {
- "fetched_at": "2026-12-12T10:31:24Z",
+ "fetched_at": "2026-12-12T11:01:25Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.20831,
-   "lon": -123.78842,
-   "sog_kn": 1.4,
-   "cog": 220.1,
-   "heading": 249,
-   "updated": "2026-12-12 10:31:50.443665229 +0000 UTC"
+   "mmsi": 338570894,
+   "name": "BARBARA N",
+   "lat": 46.30362,
+   "lon": -124.04138,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-12 11:02:02.595571257 +0000 UTC"
   },
   {
-   "mmsi": 414148000,
-   "name": "GUO YUAN 32",
-   "lat": 46.24188,
-   "lon": -123.71532,
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.1672,
+   "lon": -123.91711,
+   "sog_kn": 0,
+   "cog": 1.5,
+   "heading": 511,
+   "updated": "2026-12-12 11:02:06.523871033 +0000 UTC"
+  },
+  {
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.19153,
+   "lon": -123.92472,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "US^0UDW>0ZET",
+   "updated": "2026-12-12 11:01:53.376034066 +0000 UTC"
+  },
+  {
+   "mmsi": 205426000,
+   "name": "GOLDEN FRIEND",
+   "lat": 46.20959,
+   "lon": -123.79731,
    "type_code": 70,
    "type": "Cargo ship",
-   "destination": "US VAN",
-   "updated": "2026-12-12 10:31:49.928204493 +0000 UTC"
+   "destination": "USKAL",
+   "updated": "2026-12-12 11:01:57.376943908 +0000 UTC"
   },
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25721,
-   "lon": -123.9827,
-   "sog_kn": 0.5,
-   "cog": 330.8,
-   "heading": 266,
-   "updated": "2026-12-12 10:32:13.416097172 +0000 UTC"
-  },
-  {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 46.18853,
-   "lon": -123.86247,
-   "sog_kn": 0,
-   "cog": 208.6,
-   "heading": 310,
-   "updated": "2026-12-12 10:32:06.1342423 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18813,
-   "lon": -123.86171,
-   "sog_kn": 0,
-   "cog": 4.3,
-   "heading": 307,
-   "updated": "2026-12-12 10:31:58.915612074 +0000 UTC"
+   "mmsi": 367343270,
+   "name": "QUEST",
+   "lat": 46.16728,
+   "lon": -123.91814,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-12 11:01:50.253566106 +0000 UTC"
   }
  ]
 }

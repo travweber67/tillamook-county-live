@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T10:31:24Z",
+ "fetched_at": "2026-12-12T11:01:25Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions",
  "places": [
   {
@@ -9,18 +9,12 @@
    "status": "ok",
    "wind_now": {
     "mph": 9,
-    "gust_mph": 11,
-    "dir_deg": 340,
+    "gust_mph": 16,
+    "dir_deg": 320,
     "src": "buoy",
-    "t": 1797069600000
+    "t": 1797071400000
    },
    "wind_series": [
-    {
-     "t": 1797069600000,
-     "mph": 2,
-     "gust_mph": 6,
-     "dir_deg": 60
-    },
     {
      "t": 1797073200000,
      "mph": 2,
@@ -167,9 +161,9 @@
     },
     {
      "t": 1797159600000,
-     "mph": 18,
-     "gust_mph": 32,
-     "dir_deg": 193
+     "mph": 14,
+     "gust_mph": 24,
+     "dir_deg": 190
     },
     {
      "t": 1797163200000,
@@ -1460,21 +1454,27 @@
      "mph": 16,
      "gust_mph": 25,
      "dir_deg": 298
+    },
+    {
+     "t": 1797937200000,
+     "mph": 16,
+     "gust_mph": 26,
+     "dir_deg": 300
     }
    ],
    "wave_now": {
-    "ft": 11.5,
-    "dir_deg": 294,
+    "ft": 9.8,
+    "dir_deg": 289,
     "period_s": 11.0,
     "src": "buoy",
-    "t": 1797069000000
+    "t": 1797070800000
    },
    "wave_series": [],
    "tides": [
     {
      "label": "Garibaldi",
      "state": "rising",
-     "cur_ft": 7.0,
+     "cur_ft": 7.2,
      "next": {
       "type": "H",
       "v": 7.229,
@@ -1484,7 +1484,7 @@
     {
      "label": "Netarts",
      "state": "rising",
-     "cur_ft": 5.1,
+     "cur_ft": 5.5,
      "next": {
       "type": "H",
       "v": 5.563,
@@ -1494,7 +1494,7 @@
     {
      "label": "Nehalem",
      "state": "rising",
-     "cur_ft": 5.4,
+     "cur_ft": 5.7,
      "next": {
       "type": "H",
       "v": 5.847,
