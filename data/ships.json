@@ -1,44 +1,44 @@
 {
- "fetched_at": "2026-12-12T02:52:51Z",
+ "fetched_at": "2026-12-12T03:22:51Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367397450,
-   "lat": 46.16721,
-   "lon": -123.91721,
-   "sog_kn": 0,
-   "cog": 263.1,
+   "mmsi": 368327020,
+   "lat": 46.27078,
+   "lon": -123.94657,
+   "sog_kn": 0.4,
+   "cog": 287.1,
    "heading": 511,
-   "updated": "2026-12-12 02:53:27.807413171 +0000 UTC"
+   "updated": "2026-12-12 03:23:42.31236577 +0000 UTC"
   },
   {
-   "mmsi": 367439830,
-   "lat": 46.1688,
-   "lon": -123.91388,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-12 02:53:31.791303121 +0000 UTC"
+   "mmsi": 369493291,
+   "name": "CG47217",
+   "lat": 46.28133,
+   "lon": -124.04694,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-12 03:23:15.142627903 +0000 UTC"
   },
   {
-   "mmsi": 368017810,
-   "lat": 46.1672,
-   "lon": -123.91835,
+   "mmsi": 303679000,
+   "name": "DEFIANT",
+   "lat": 46.16936,
+   "lon": -123.91364,
    "sog_kn": 0,
-   "cog": 45.7,
+   "cog": 62.5,
    "heading": 511,
-   "updated": "2026-12-12 02:53:35.490136398 +0000 UTC"
+   "updated": "2026-12-12 03:23:34.194479019 +0000 UTC"
   },
   {
-   "mmsi": 338424194,
-   "name": "BLUEFIN",
-   "lat": 46.3056,
-   "lon": -124.0386,
-   "sog_kn": 0,
-   "cog": 44.8,
-   "heading": 511,
-   "updated": "2026-12-12 02:53:31.585216251 +0000 UTC"
+   "mmsi": 367023320,
+   "name": "SWIFT",
+   "lat": 46.19031,
+   "lon": -123.82955,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-12-12 03:23:23.858797105 +0000 UTC"
   }
  ]
 }
