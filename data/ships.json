@@ -1,67 +1,27 @@
 {
- "fetched_at": "2026-12-12T14:31:28Z",
+ "fetched_at": "2026-12-12T15:01:28Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338570894,
-   "lat": 46.30359,
-   "lon": -124.0414,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-12 14:32:02.568902014 +0000 UTC"
-  },
-  {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16856,
-   "lon": -123.91397,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-12 14:32:15.493675781 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16862,
-   "lon": -123.91396,
-   "sog_kn": 0,
-   "cog": 3.8,
-   "heading": 511,
-   "updated": "2026-12-12 14:32:18.013658022 +0000 UTC"
-  },
-  {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16722,
-   "lon": -123.91707,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-12 14:32:15.342094692 +0000 UTC"
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.19854,
+   "lon": -123.93004,
+   "sog_kn": 7,
+   "cog": 127.2,
+   "heading": 126,
+   "updated": "2026-12-12 15:02:09.811382189 +0000 UTC"
   },
   {
    "mmsi": 368410780,
    "name": "GAMBLER",
-   "lat": 46.19146,
-   "lon": -123.92473,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "US^0UDW>0ZET",
-   "updated": "2026-12-12 14:32:00.155985673 +0000 UTC",
+   "lat": 46.1915,
+   "lon": -123.9247,
    "sog_kn": 0,
-   "cog": 13.3,
-   "heading": 511
-  },
-  {
-   "mmsi": 366207650,
-   "name": "PACIFIC",
-   "lat": 46.18851,
-   "lon": -123.86246,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-12 14:32:10.911724237 +0000 UTC"
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-12 15:02:10.311761027 +0000 UTC"
   }
  ]
 }
