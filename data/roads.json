@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-12T16:01:29Z",
+ "fetched_at": "2026-12-12T16:31:29Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "4 incidents in the county scope; 57 active statewide."
+   "note": "3 incidents in the county scope; 52 active statewide."
   }
  ],
  "incidents": [
@@ -19,19 +19,6 @@
    "lon": -123.8331,
    "start": "2026-12-08T08:29:15.907-08:00",
    "updated": "2026-12-09T07:33:03-08:00",
-   "source": "ODOT TripCheck"
-  },
-  {
-   "title": "Obstruction \u2014 Hazardous Tree Or Vegetation",
-   "desc": "Hazardous tree or vegetation is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
-   "impact": "No to Minimum Delay",
-   "place": "US101, 3 miles North of Cannon Beach",
-   "route": "US101",
-   "milepost": 27.0,
-   "lat": 45.91709,
-   "lon": -123.93823,
-   "start": "2026-12-12T06:02:30.623-08:00",
-   "updated": "2026-12-12T06:02:42-08:00",
    "source": "ODOT TripCheck"
   },
   {
@@ -61,5 +48,5 @@
    "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 57
+ "odot_active_statewide": 52
 }

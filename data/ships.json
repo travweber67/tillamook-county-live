@@ -1,6 +1,36 @@
 {
- "fetched_at": "2026-12-12T16:01:29Z",
+ "fetched_at": "2026-12-12T16:31:29Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 0 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": []
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 366999892,
+   "lat": 46.28122,
+   "lon": -124.04624,
+   "sog_kn": 0,
+   "cog": 178,
+   "heading": 511,
+   "updated": "2026-12-12 16:31:59.978002319 +0000 UTC"
+  },
+  {
+   "mmsi": 303284000,
+   "name": "DISCOVERY",
+   "lat": 46.1974,
+   "lon": -123.76311,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "USAST",
+   "updated": "2026-12-12 16:32:15.437618689 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25735,
+   "lon": -123.98376,
+   "sog_kn": 102.3,
+   "cog": 360,
+   "heading": 102,
+   "updated": "2026-12-12 16:32:03.101986677 +0000 UTC"
+  }
+ ]
 }
