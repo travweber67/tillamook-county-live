@@ -1,27 +1,47 @@
 {
- "fetched_at": "2026-12-12T17:01:30Z",
+ "fetched_at": "2026-12-12T17:31:30Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338725000,
-   "name": "CAPE HATTERAS",
-   "lat": 46.2522,
-   "lon": -124.0118,
-   "sog_kn": 10.3,
-   "cog": 318.7,
-   "heading": 315,
-   "updated": "2026-12-12 17:02:00.156224556 +0000 UTC"
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25729,
+   "lon": -123.98377,
+   "sog_kn": 0.4,
+   "cog": 83.3,
+   "heading": 126,
+   "updated": "2026-12-12 17:32:06.772211459 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.91788,
+   "mmsi": 367167180,
+   "name": "PERSEVERANCE",
+   "lat": 46.16812,
+   "lon": -123.75339,
    "sog_kn": 0,
-   "cog": 218.5,
-   "heading": 177,
-   "updated": "2026-12-12 17:02:18.456330775 +0000 UTC"
+   "cog": 223.1,
+   "heading": 200,
+   "updated": "2026-12-12 17:31:52.937608133 +0000 UTC"
+  },
+  {
+   "mmsi": 368343780,
+   "name": "WESTERN SURF",
+   "lat": 46.1681,
+   "lon": -123.91913,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 79,
+   "updated": "2026-12-12 17:32:08.635183094 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16846,
+   "lon": -123.9141,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-12 17:32:17.399936934 +0000 UTC"
   }
  ]
 }
