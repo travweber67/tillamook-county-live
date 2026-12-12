@@ -1,46 +1,83 @@
 {
- "fetched_at": "2026-12-12T01:22:50Z",
+ "fetched_at": "2026-12-12T01:52:50Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367161930,
-   "lat": 46.17017,
-   "lon": -123.91482,
-   "sog_kn": 1,
-   "cog": 148.6,
+   "mmsi": 338160835,
+   "lat": 46.16718,
+   "lon": -123.91809,
+   "sog_kn": 0.1,
+   "cog": 23.8,
    "heading": 511,
-   "updated": "2026-12-12 01:23:30.067508111 +0000 UTC"
+   "updated": "2026-12-12 01:53:29.384370597 +0000 UTC"
   },
   {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16871,
-   "lon": -123.91405,
+   "mmsi": 366999892,
+   "lat": 46.2813,
+   "lon": -124.04615,
    "sog_kn": 0,
-   "cog": 279.2,
-   "heading": 98,
-   "updated": "2026-12-12 01:23:42.037229387 +0000 UTC"
-  },
-  {
-   "mmsi": 367128220,
-   "name": "KATHY H",
-   "lat": 46.16724,
-   "lon": -123.91695,
-   "sog_kn": 0,
-   "cog": 324.5,
+   "cog": 125.5,
    "heading": 511,
-   "updated": "2026-12-12 01:23:48.6292433 +0000 UTC"
+   "updated": "2026-12-12 01:53:29.948995837 +0000 UTC"
   },
   {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18814,
-   "lon": -123.86172,
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16841,
+   "lon": -123.91835,
    "sog_kn": 0,
-   "cog": 255,
-   "heading": 306,
-   "updated": "2026-12-12 01:23:27.657915696 +0000 UTC"
+   "cog": 21.2,
+   "heading": 350,
+   "updated": "2026-12-12 01:53:44.576766238 +0000 UTC"
+  },
+  {
+   "mmsi": 369970121,
+   "name": "ELTON",
+   "lat": 46.19051,
+   "lon": -123.85701,
+   "type_code": 35,
+   "type": "Military",
+   "updated": "2026-12-12 01:53:27.080648477 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.91792,
+   "sog_kn": 0,
+   "cog": 109.5,
+   "heading": 177,
+   "updated": "2026-12-12 01:53:28.205812845 +0000 UTC"
+  },
+  {
+   "mmsi": 366999936,
+   "name": "MLB 47283",
+   "lat": 46.28158,
+   "lon": -124.04677,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-12 01:53:23.452424898 +0000 UTC"
+  },
+  {
+   "mmsi": 368505520,
+   "name": "NIP N TUCK",
+   "lat": 46.18844,
+   "lon": -123.86226,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "ASTORIA,OR",
+   "updated": "2026-12-12 01:53:36.631560491 +0000 UTC"
+  },
+  {
+   "mmsi": 636023793,
+   "name": "W-LUNA",
+   "lat": 46.21618,
+   "lon": -123.78147,
+   "sog_kn": 0.1,
+   "cog": 347.7,
+   "heading": 68,
+   "updated": "2026-12-12 01:53:49.647483371 +0000 UTC"
   }
  ]
 }
