@@ -1,26 +1,36 @@
 {
- "fetched_at": "2026-12-12T11:31:25Z",
+ "fetched_at": "2026-12-12T12:01:26Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16719,
-   "lon": -123.91711,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-12 11:32:11.566236425 +0000 UTC"
-  },
-  {
    "mmsi": 368343780,
-   "name": "WESTERN SURF",
-   "lat": 46.16813,
-   "lon": -123.91912,
+   "lat": 46.1681,
+   "lon": -123.91914,
    "sog_kn": 0,
    "cog": 360,
    "heading": 81,
-   "updated": "2026-12-12 11:32:11.196053066 +0000 UTC"
+   "updated": "2026-12-12 12:02:10.30915616 +0000 UTC"
+  },
+  {
+   "mmsi": 372059000,
+   "name": "INDIGO ACE",
+   "lat": 46.2339,
+   "lon": -123.73634,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US VAN",
+   "updated": "2026-12-12 12:01:53.329763384 +0000 UTC"
+  },
+  {
+   "mmsi": 368449610,
+   "name": "LISA GAYLE",
+   "lat": 46.30384,
+   "lon": -124.04112,
+   "sog_kn": 0,
+   "cog": 43.1,
+   "heading": 511,
+   "updated": "2026-12-12 12:02:08.09244053 +0000 UTC"
   }
  ]
 }
