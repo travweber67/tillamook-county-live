@@ -34,7 +34,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 <link rel="alternate" type="application/rss+xml" title="Tillamook County Live — Stories" href="/feed.xml">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=2">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="style.css?v=96">
+<link rel="stylesheet" href="style.css?v=97">
 <link rel="stylesheet" href="merch.css?v=1">
 <link rel="icon" type="image/png" sizes="48x48" href="img/favicon-48.png?v=2">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png?v=2">
@@ -216,6 +216,8 @@ document.documentElement.setAttribute("data-theme",t);})();
     </div>
   </div>
 </section>
+
+<div id="home-news-feature"></div>
 
 <!-- tcl-v9 (2026-11-16): the founding spots were first inserted here
      as one clustered panel of three (Travis had flagged that he could
@@ -930,8 +932,8 @@ document.documentElement.setAttribute("data-theme",t);})();
 
 <!-- LIVE (Dec 5, 2026): Local News section for the Events & News tab.
      Travis approved the template from the CCL ccl-previews build the
-     same day, with one change: the featured-story card is NOT mounted
-     here — it stays banked for the gated-woods launch. Structure per
+     same day, with one change: the featured-story card mounted Dec 12, 2026
+     (Travis): exclusive leads front of Today + top of Local News. Structure per
      his spec: (1) a top-stories scroller riding this site's own
      .sc-wrap/.sc-edge arrow machinery, (2) below it the rest of the
      news as picture cards in a grid, each with a See more expansion
@@ -944,6 +946,8 @@ document.documentElement.setAttribute("data-theme",t);})();
     <span class="updated" id="tab-news-updated"></span>
   </div>
   <p class="card-note">The county&rsquo;s stories, from our own newsroom and the county&rsquo;s papers &mdash; newest first. Tap a top story to read it right here.</p>
+
+  <div id="tab-news-feature"></div>
 
   <div class="sc-wrap nwsx-rail">
     <div class="news-scroll-viewport" id="tab-news-viewport">
@@ -1587,8 +1591,8 @@ document.documentElement.setAttribute("data-theme",t);})();
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/satellite.js/5.0.0/satellite.min.js"></script>
-<script src="app.js?v=96"></script>
-<script src="tab-news.js?v=4" defer></script>
+<script src="app.js?v=97"></script>
+<script src="tab-news.js?v=5" defer></script>
 <script src="merch.js?v=1" defer></script>
 <script data-goatcounter="https://tillamookcountylive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <link rel="stylesheet" href="offline-map/offline-map.css">
