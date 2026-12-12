@@ -1,43 +1,6 @@
 {
  "events": [
   {
-   "date": "2026-12-11",
-   "img": "img/events/ev-bowling.jpg",
-   "img_credit": "Photo: RCraig09 via Wikimedia Commons, CC BY-SA 4.0",
-   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
-   "location": "Pastega Activity Center, 3705 3rd St, Tillamook",
-   "note": "Free bowling and a pasta dinner at the Pastega Activity Center in Tillamook, 4 to 7 PM, from Tillamook Family Counseling Center and Tillamook County Public Health. Dinner for the first 100 attendees, plus free safer-home supplies to pick up — overdose reversal kits, medication locks and lock boxes, and first aid kits. Free.",
-   "source": "Facebook",
-   "time": "4:00 PM",
-   "title": "Free Bowling and Pasta Dinner",
-   "url": "https://facebook.com/groups/143847239569000/permalink/2134572833829754/"
-  },
-  {
-   "date": "2026-12-11",
-   "img": "img/events/ev-sip-shop.jpg",
-   "img_credit": "Photo: DimiTalen via Wikimedia Commons, CC0",
-   "img_origin": "Wikimedia Commons, CC0 1.0 public domain dedication (sourced Dec 4, 2026)",
-   "location": "Pioneer Museum, 2106 2nd St, Tillamook",
-   "note": "The Pioneer Museum's December Sip+Shop in Tillamook, part of its Festival of Trees season, running 5 to 7 PM. Free admission and free sips, per the museum.",
-   "source": "Pioneer Museum",
-   "time": "5:00 PM",
-   "title": "December Sip+Shop",
-   "url": "https://www.tcpm.org/festival-of-trees.html"
-  },
-  {
-   "date": "2026-12-11",
-   "img": "img/events/ev-nutcracker.jpg",
-   "img_credit": "Photo: Raul654 via Wikimedia Commons, CC BY-SA 3.0",
-   "img_origin": "Wikimedia Commons, CC BY-SA 3.0 (sourced Dec 4, 2026)",
-   "location": "Tillamook High School – Don Whitney Auditorium, Tillamook",
-   "note": "Oregon Coast Dance Center presents its 18th annual Nutcracker at the Don Whitney Auditorium, Tillamook High School. Two performances: Friday, December 11 at 7:00 PM and Saturday, December 12 at 2:00 PM. Proceeds benefit the Oregon Food Bank. Tickets are available at the link.",
-   "paid": true,
-   "source": "Facebook",
-   "time": "7:00 PM",
-   "title": "The Nutcracker — Oregon Coast Dance Center",
-   "url": "https://30185.danceticketing.com/r/events/"
-  },
-  {
    "date": "2026-12-12",
    "img": "img/events/ev-nutcracker.jpg",
    "img_credit": "Photo: Raul654 via Wikimedia Commons, CC BY-SA 3.0",
