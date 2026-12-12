@@ -1,37 +1,35 @@
 {
- "fetched_at": "2026-12-12T08:31:22Z",
+ "fetched_at": "2026-12-12T09:01:23Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
+  {
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16854,
+   "lon": -123.91402,
+   "sog_kn": 0,
+   "cog": 184.7,
+   "heading": 511,
+   "updated": "2026-12-12 09:02:15.845404234 +0000 UTC"
+  },
   {
    "mmsi": 366999922,
    "name": "CG47284",
    "lat": 46.28132,
    "lon": -124.04677,
-   "sog_kn": 0,
-   "cog": 307.4,
-   "heading": 511,
-   "updated": "2026-12-12 08:31:45.795177478 +0000 UTC"
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-12 09:02:35.899116102 +0000 UTC"
   },
   {
-   "mmsi": 205426000,
-   "name": "GOLDEN FRIEND",
-   "lat": 46.20977,
-   "lon": -123.79726,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "USKAL",
-   "updated": "2026-12-12 08:32:07.586129649 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19996,
-   "lon": -123.76044,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-12 08:32:01.279844753 +0000 UTC"
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.1672,
+   "lon": -123.91705,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-12 09:02:33.624503366 +0000 UTC"
   }
  ]
 }
