@@ -1,36 +1,56 @@
 {
- "fetched_at": "2026-12-12T18:01:31Z",
+ "fetched_at": "2026-12-12T18:31:31Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999892,
-   "lat": 46.28117,
-   "lon": -124.04626,
+   "mmsi": 338570894,
+   "lat": 46.3036,
+   "lon": -124.04139,
    "sog_kn": 0,
-   "cog": 178,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-12 18:02:18.769554636 +0000 UTC"
+   "updated": "2026-12-12 18:32:02.595021291 +0000 UTC"
   },
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16861,
-   "lon": -123.91398,
-   "sog_kn": 0,
-   "cog": 189,
+   "mmsi": 338383157,
+   "name": "FV EMILY XL",
+   "lat": 46.26523,
+   "lon": -124.00215,
+   "sog_kn": 4.3,
+   "cog": 44.5,
    "heading": 511,
-   "updated": "2026-12-12 18:01:57.27797764 +0000 UTC"
+   "updated": "2026-12-12 18:32:15.537199705 +0000 UTC"
   },
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25738,
-   "lon": -123.98367,
-   "sog_kn": 1.1,
-   "cog": 204.9,
-   "heading": 168,
-   "updated": "2026-12-12 18:02:15.711135384 +0000 UTC"
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30461,
+   "lon": -124.04031,
+   "sog_kn": 0,
+   "cog": 195.1,
+   "heading": 511,
+   "updated": "2026-12-12 18:31:56.253436185 +0000 UTC"
+  },
+  {
+   "mmsi": 366207650,
+   "name": "PACIFIC",
+   "lat": 46.18855,
+   "lon": -123.86246,
+   "sog_kn": 0,
+   "cog": 294.2,
+   "heading": 309,
+   "updated": "2026-12-12 18:31:56.554918036 +0000 UTC"
+  },
+  {
+   "mmsi": 368010320,
+   "name": "RICHARD O",
+   "lat": 46.25811,
+   "lon": -124.06575,
+   "sog_kn": 5,
+   "cog": 86.9,
+   "heading": 91,
+   "updated": "2026-12-12 18:32:07.507395564 +0000 UTC"
   }
  ]
 }
