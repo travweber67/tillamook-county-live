@@ -1,65 +1,36 @@
 {
- "fetched_at": "2026-12-13T05:31:38Z",
+ "fetched_at": "2026-12-13T06:01:38Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366970430,
-   "lat": 46.18972,
-   "lon": -123.85401,
-   "sog_kn": 0,
-   "cog": 343.6,
-   "heading": 511,
-   "updated": "2026-12-13 05:32:17.005904286 +0000 UTC"
-  },
-  {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16722,
-   "lon": -123.91707,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-13 05:32:15.344462684 +0000 UTC"
-  },
-  {
-   "mmsi": 440254000,
-   "name": "GLOVIS SPLENDOR",
-   "lat": 46.19613,
-   "lon": -123.82705,
-   "sog_kn": 10.1,
-   "cog": 249.4,
-   "heading": 248,
-   "updated": "2026-12-13 05:31:57.758846556 +0000 UTC"
-  },
-  {
-   "mmsi": 205426000,
-   "name": "GOLDEN FRIEND",
-   "lat": 46.20802,
-   "lon": -123.80285,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "USKAL",
-   "updated": "2026-12-13 05:31:59.741447962 +0000 UTC"
-  },
-  {
-   "mmsi": 367161930,
-   "name": "PACIFIC CONQUEST",
-   "lat": 46.16892,
-   "lon": -123.91383,
-   "sog_kn": 0.1,
-   "cog": 295.6,
-   "heading": 511,
-   "updated": "2026-12-13 05:32:01.246620517 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16847,
-   "lon": -123.9141,
+   "mmsi": 338458681,
+   "lat": 46.30472,
+   "lon": -124.03692,
    "sog_kn": 0,
    "cog": 360,
+   "heading": 70,
+   "updated": "2026-12-13 06:02:24.205385835 +0000 UTC"
+  },
+  {
+   "mmsi": 366999884,
+   "name": "CG47305",
+   "lat": 46.28122,
+   "lon": -124.04686,
+   "sog_kn": 0,
+   "cog": 77.3,
    "heading": 511,
-   "updated": "2026-12-13 05:32:06.281780563 +0000 UTC"
+   "updated": "2026-12-13 06:02:14.554759427 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18814,
+   "lon": -123.86172,
+   "sog_kn": 0,
+   "cog": 221.6,
+   "heading": 308,
+   "updated": "2026-12-13 06:02:20.255155641 +0000 UTC"
   }
  ]
 }
