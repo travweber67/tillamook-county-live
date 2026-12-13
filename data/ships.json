@@ -1,66 +1,66 @@
 {
- "fetched_at": "2026-12-13T02:31:37Z",
+ "fetched_at": "2026-12-13T03:01:37Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368343780,
-   "lat": 46.16812,
-   "lon": -123.91911,
+   "mmsi": 367397450,
+   "lat": 46.16719,
+   "lon": -123.91721,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 79,
-   "updated": "2026-12-13 02:32:08.292540835 +0000 UTC"
+   "cog": 263.1,
+   "heading": 511,
+   "updated": "2026-12-13 03:02:27.847494861 +0000 UTC"
   },
   {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.19386,
-   "lon": -123.83948,
-   "sog_kn": 6.6,
-   "cog": 84,
-   "heading": 87,
-   "updated": "2026-12-13 02:32:18.689658341 +0000 UTC"
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30461,
+   "lon": -124.0403,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-13 03:02:17.842896233 +0000 UTC"
   },
   {
-   "mmsi": 414148000,
-   "name": "GUO YUAN 32",
-   "lat": 46.24035,
-   "lon": -123.72231,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US VAN",
-   "updated": "2026-12-13 02:32:24.419668607 +0000 UTC"
-  },
-  {
-   "mmsi": 367388280,
-   "name": "NEW LIFE",
-   "lat": 45.91082,
-   "lon": -124.15352,
-   "sog_kn": 5.4,
-   "cog": 4.2,
-   "heading": 358,
-   "updated": "2026-12-13 02:32:10.748085108 +0000 UTC"
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19994,
+   "lon": -123.76049,
+   "sog_kn": 0,
+   "cog": 108.4,
+   "heading": 511,
+   "updated": "2026-12-13 03:02:20.442030951 +0000 UTC"
   },
   {
    "mmsi": 368486640,
    "name": "OCEAN JOY",
-   "lat": 46.2573,
-   "lon": -123.98379,
-   "sog_kn": 0.1,
-   "cog": 16.2,
-   "heading": 108,
-   "updated": "2026-12-13 02:32:24.272680012 +0000 UTC"
+   "lat": 46.25741,
+   "lon": -123.9837,
+   "sog_kn": 0.2,
+   "cog": 318.9,
+   "heading": 110,
+   "updated": "2026-12-13 03:02:22.338720558 +0000 UTC"
   },
   {
-   "mmsi": 367816000,
-   "name": "USNS MERCY",
-   "lat": 46.19889,
-   "lon": -124.494,
-   "sog_kn": 10.8,
-   "cog": 270.4,
-   "heading": 267,
-   "updated": "2026-12-13 02:32:06.084055844 +0000 UTC"
+   "mmsi": 367648240,
+   "name": "REDEEMER",
+   "lat": 46.3039,
+   "lon": -124.04085,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-13 03:02:06.726511401 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.1685,
+   "lon": -123.91406,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-13 03:02:06.30624665 +0000 UTC"
   }
  ]
 }
