@@ -1,96 +1,95 @@
 {
- "fetched_at": "2026-12-13T12:31:43Z",
+ "fetched_at": "2026-12-13T13:01:43Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367605150,
-   "name": "ASTORIA",
-   "lat": 46.16838,
-   "lon": -123.91861,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-13 12:32:21.364416147 +0000 UTC"
-  },
-  {
-   "mmsi": 353446000,
-   "name": "BALTIC ACE",
-   "lat": 46.21946,
-   "lon": -124.42075,
-   "sog_kn": 1.8,
-   "cog": 30,
-   "heading": 309,
-   "updated": "2026-12-13 12:32:16.653814029 +0000 UTC"
-  },
-  {
-   "mmsi": 366954430,
-   "name": "CAPT RYAN",
-   "lat": 46.38969,
-   "lon": -124.40992,
-   "sog_kn": 5.1,
-   "cog": 133.1,
-   "heading": 146,
-   "updated": "2026-12-13 12:32:11.46208353 +0000 UTC"
-  },
-  {
-   "mmsi": 367397450,
-   "name": "CAROL M",
-   "lat": 46.16719,
-   "lon": -123.9172,
-   "sog_kn": 0,
-   "cog": 263.1,
-   "heading": 511,
-   "updated": "2026-12-13 12:32:26.952050925 +0000 UTC"
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.21373,
-   "lon": -123.78448,
-   "sog_kn": 16.6,
-   "cog": 59.9,
-   "heading": 60,
-   "updated": "2026-12-13 12:32:16.166109047 +0000 UTC"
-  },
-  {
-   "mmsi": 367388280,
-   "name": "NEW LIFE",
-   "lat": 46.18857,
-   "lon": -123.86255,
-   "sog_kn": 0,
-   "cog": 188.5,
-   "heading": 306,
-   "updated": "2026-12-13 12:32:11.839168018 +0000 UTC"
-  },
-  {
-   "mmsi": 563253800,
-   "name": "ORIENT POINT",
-   "lat": 46.19834,
-   "lon": -123.81803,
-   "sog_kn": 8.7,
-   "cog": 239.5,
-   "heading": 242,
-   "updated": "2026-12-13 12:32:11.670402187 +0000 UTC"
-  },
-  {
-   "mmsi": 367176750,
-   "name": "PACIFIC HOOKER",
-   "lat": 46.16724,
-   "lon": -123.9168,
+   "mmsi": 338570894,
+   "lat": 46.3036,
+   "lon": -124.04139,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-13 12:32:17.349993956 +0000 UTC"
+   "updated": "2026-12-13 13:02:04.362551661 +0000 UTC"
   },
   {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18809,
-   "lon": -123.86164,
+   "mmsi": 367605150,
+   "name": "ASTORIA",
+   "lat": 46.16841,
+   "lon": -123.91862,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-12-13 13:02:20.418374002 +0000 UTC"
+  },
+  {
+   "mmsi": 367355270,
+   "name": "CALAMARI",
+   "lat": 46.16794,
+   "lon": -123.91432,
    "sog_kn": 0,
-   "cog": 180.7,
-   "heading": 307,
-   "updated": "2026-12-13 12:32:07.909671813 +0000 UTC"
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-13 13:02:06.155171509 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16841,
+   "lon": -123.91836,
+   "sog_kn": 0,
+   "cog": 21.2,
+   "heading": 350,
+   "updated": "2026-12-13 13:02:25.942906718 +0000 UTC"
+  },
+  {
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.19149,
+   "lon": -123.92475,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-13 13:02:20.268037617 +0000 UTC"
+  },
+  {
+   "mmsi": 205426000,
+   "name": "GOLDEN FRIEND",
+   "lat": 46.21135,
+   "lon": -123.80163,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "USKAL",
+   "updated": "2026-12-13 13:02:27.605550499 +0000 UTC"
+  },
+  {
+   "mmsi": 372059000,
+   "name": "INDIGO ACE",
+   "lat": 46.2318,
+   "lon": -123.73795,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US VAN",
+   "updated": "2026-12-13 13:02:31.205935311 +0000 UTC"
+  },
+  {
+   "mmsi": 338458681,
+   "name": "OMEGA 3",
+   "lat": 46.3047,
+   "lon": -124.03693,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 73,
+   "updated": "2026-12-13 13:02:24.047911677 +0000 UTC"
+  },
+  {
+   "mmsi": 368343780,
+   "name": "WESTERN SURF",
+   "lat": 46.16812,
+   "lon": -123.91911,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 80,
+   "updated": "2026-12-13 13:02:08.716925022 +0000 UTC"
   }
  ]
 }
