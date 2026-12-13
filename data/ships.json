@@ -1,6 +1,36 @@
 {
- "fetched_at": "2026-12-13T08:01:40Z",
- "status": "error",
- "note": "AISStream collection failed: AISStream handshake failed: HTTP/1.1 503 Service Unavailable",
- "ships": []
+ "fetched_at": "2026-12-13T08:31:40Z",
+ "status": "ok",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 368343780,
+   "lat": 46.16813,
+   "lon": -123.91913,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 79,
+   "updated": "2026-12-13 08:32:15.696997692 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16862,
+   "lon": -123.91395,
+   "sog_kn": 0,
+   "cog": 174,
+   "heading": 511,
+   "updated": "2026-12-13 08:32:08.448934154 +0000 UTC"
+  },
+  {
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.1915,
+   "lon": -123.9247,
+   "sog_kn": 0,
+   "cog": 182.4,
+   "heading": 511,
+   "updated": "2026-12-13 08:32:10.601051805 +0000 UTC"
+  }
+ ]
 }
