@@ -1,74 +1,37 @@
 {
- "fetched_at": "2026-12-13T13:31:44Z",
+ "fetched_at": "2026-12-13T14:01:44Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368449610,
-   "lat": 46.30385,
-   "lon": -124.04112,
+   "mmsi": 303679000,
+   "name": "DEFIANT",
+   "lat": 46.16935,
+   "lon": -123.91362,
    "sog_kn": 0,
-   "cog": 335.3,
+   "cog": 76.5,
    "heading": 511,
-   "updated": "2026-12-13 13:32:46.130158345 +0000 UTC"
+   "updated": "2026-12-13 14:02:33.755949242 +0000 UTC"
   },
   {
-   "mmsi": 367605150,
-   "name": "ASTORIA",
-   "lat": 46.25431,
-   "lon": -124.00814,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-13 13:32:23.854234515 +0000 UTC"
-  },
-  {
-   "mmsi": 372059000,
-   "name": "INDIGO ACE",
-   "lat": 46.23195,
-   "lon": -123.73799,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US VAN",
-   "updated": "2026-12-13 13:32:27.41930921 +0000 UTC"
-  },
-  {
-   "mmsi": 367388280,
-   "name": "NEW LIFE",
-   "lat": 46.18855,
-   "lon": -123.86255,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16861,
+   "lon": -123.91396,
    "sog_kn": 0,
-   "cog": 190,
-   "heading": 307,
-   "updated": "2026-12-13 13:32:40.31573597 +0000 UTC"
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-13 14:02:28.682487705 +0000 UTC"
   },
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25725,
-   "lon": -123.98383,
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16846,
+   "lon": -123.91406,
    "sog_kn": 0,
-   "cog": 50.1,
-   "heading": 93,
-   "updated": "2026-12-13 13:32:44.598943962 +0000 UTC"
-  },
-  {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 45.72138,
-   "lon": -124.29311,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-13 13:32:24.942189534 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18812,
-   "lon": -123.86174,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "SEATTLE",
-   "updated": "2026-12-13 13:32:48.758749964 +0000 UTC"
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-13 14:02:27.267517185 +0000 UTC"
   }
  ]
 }

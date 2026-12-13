@@ -1,52 +1,12 @@
 {
- "fetched_at": "2026-12-13T13:31:44Z",
+ "fetched_at": "2026-12-13T14:01:44Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "3 incidents in the county scope; 37 active statewide."
+   "note": "0 incidents in the county scope; 35 active statewide."
   }
  ],
- "incidents": [
-  {
-   "title": "Obstruction \u2014 High-Water",
-   "desc": "High water. Prepare to slow. Estimated delay under 20 minutes.",
-   "impact": "Estimated delay under 20 minutes",
-   "place": "ORE6, 1 mile East of Tillamook",
-   "route": "OR6",
-   "milepost": 0.53,
-   "lat": 45.45694,
-   "lon": -123.8331,
-   "start": "2026-12-08T08:29:15.907-08:00",
-   "updated": "2026-12-09T07:33:03-08:00",
-   "source": "ODOT TripCheck"
-  },
-  {
-   "title": "Obstruction \u2014 High-Water",
-   "desc": "High water is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
-   "impact": "No to Minimum Delay",
-   "place": "US101, Rockaway Beach",
-   "route": "US101",
-   "milepost": 50.38,
-   "lat": 45.61883,
-   "lon": -123.94322,
-   "start": "2026-12-09T10:51:41.387-08:00",
-   "updated": "2026-12-09T10:57:16-08:00",
-   "source": "ODOT TripCheck"
-  },
-  {
-   "title": "Obstruction \u2014 High-Water",
-   "desc": "High water is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
-   "impact": "No to Minimum Delay",
-   "place": "US101, Intersection with Wilson River Highway ORE6",
-   "route": "US101",
-   "milepost": 66.0,
-   "lat": 45.45261,
-   "lon": -123.84392,
-   "start": "2026-12-10T10:33:39.223-08:00",
-   "updated": "2026-12-11T06:06:33-08:00",
-   "source": "ODOT TripCheck"
-  }
- ],
- "odot_active_statewide": 37
+ "incidents": [],
+ "odot_active_statewide": 35
 }
