@@ -1,85 +1,56 @@
 {
- "fetched_at": "2026-12-13T10:01:42Z",
+ "fetched_at": "2026-12-13T10:31:42Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367176750,
-   "lat": 46.16723,
-   "lon": -123.91681,
+   "mmsi": 366999892,
+   "lat": 46.28113,
+   "lon": -124.04626,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 136.5,
    "heading": 511,
-   "updated": "2026-12-13 10:02:16.24820749 +0000 UTC"
-  },
-  {
-   "mmsi": 368396890,
-   "lat": 46.16798,
-   "lon": -123.92024,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-13 10:02:16.247548492 +0000 UTC"
-  },
-  {
-   "mmsi": 366999884,
-   "name": "CG47305",
-   "lat": 46.28121,
-   "lon": -124.04686,
-   "sog_kn": 0,
-   "cog": 77.3,
-   "heading": 511,
-   "updated": "2026-12-13 10:02:16.442331101 +0000 UTC"
-  },
-  {
-   "mmsi": 368393130,
-   "name": "DOLCEZZA",
-   "lat": 46.35405,
-   "lon": -124.2879,
-   "sog_kn": 8.3,
-   "cog": 358.6,
-   "heading": 352,
-   "updated": "2026-12-13 10:02:01.964438681 +0000 UTC"
+   "updated": "2026-12-13 10:32:22.825705531 +0000 UTC"
   },
   {
    "mmsi": 205426000,
    "name": "GOLDEN FRIEND",
-   "lat": 46.21039,
-   "lon": -123.79701,
+   "lat": 46.21016,
+   "lon": -123.79681,
    "type_code": 70,
    "type": "Cargo ship",
    "destination": "USKAL",
-   "updated": "2026-12-13 10:02:19.234411837 +0000 UTC"
+   "updated": "2026-12-13 10:32:16.462084137 +0000 UTC"
   },
   {
-   "mmsi": 338458681,
-   "name": "OMEGA 3",
-   "lat": 46.30468,
-   "lon": -124.03692,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 71,
-   "updated": "2026-12-13 10:02:24.007003316 +0000 UTC"
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25724,
+   "lon": -123.98271,
+   "sog_kn": 0.4,
+   "cog": 99.2,
+   "heading": 272,
+   "updated": "2026-12-13 10:32:07.562335762 +0000 UTC"
   },
   {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18814,
-   "lon": -123.86172,
+   "mmsi": 367167180,
+   "name": "PERSEVERANCE",
+   "lat": 46.16813,
+   "lon": -123.75339,
    "sog_kn": 0,
-   "cog": 348.4,
-   "heading": 307,
-   "updated": "2026-12-13 10:02:07.813765369 +0000 UTC"
+   "cog": 239.7,
+   "heading": 200,
+   "updated": "2026-12-13 10:32:00.006283782 +0000 UTC"
   },
   {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16847,
-   "lon": -123.91403,
+   "mmsi": 367648240,
+   "name": "REDEEMER",
+   "lat": 46.30393,
+   "lon": -124.04084,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-13 10:02:26.89811674 +0000 UTC"
+   "updated": "2026-12-13 10:32:07.094008116 +0000 UTC"
   }
  ]
 }
