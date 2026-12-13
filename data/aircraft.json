@@ -1,6 +1,17 @@
 {
- "fetched_at": "2026-12-13T19:31:48Z",
+ "fetched_at": "2026-12-13T20:01:49Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
- "aircraft": []
+ "aircraft": [
+  {
+   "hex": "ab6471",
+   "callsign": "N833KX",
+   "type": "C172",
+   "alt_ft": null,
+   "gs_kn": 0.1,
+   "track": null,
+   "lat": 45.534606,
+   "lon": -122.946424
+  }
+ ]
 }
