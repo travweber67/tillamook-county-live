@@ -1,86 +1,57 @@
 {
- "fetched_at": "2026-12-13T06:31:39Z",
+ "fetched_at": "2026-12-13T07:01:39Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
-  {
-   "mmsi": 366999892,
-   "lat": 46.28126,
-   "lon": -124.04633,
-   "sog_kn": 0,
-   "cog": 159.5,
-   "heading": 511,
-   "updated": "2026-12-13 06:32:09.938136164 +0000 UTC"
-  },
-  {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16855,
-   "lon": -123.91404,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-13 06:32:15.24368895 +0000 UTC"
-  },
-  {
-   "mmsi": 368396890,
-   "name": "ARROW NO. 2",
-   "lat": 46.16799,
-   "lon": -123.92024,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-13 06:32:14.557145483 +0000 UTC"
-  },
   {
    "mmsi": 367529030,
    "name": "CONNOR FOSS",
-   "lat": 46.19049,
+   "lat": 46.1905,
    "lon": -123.82971,
    "sog_kn": 0,
    "cog": 92.5,
    "heading": 168,
-   "updated": "2026-12-13 06:32:05.998025151 +0000 UTC"
+   "updated": "2026-12-13 07:02:26.370318887 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.1672,
+   "lon": -123.91707,
+   "sog_kn": 0,
+   "cog": 172.7,
+   "heading": 511,
+   "updated": "2026-12-13 07:02:06.551811645 +0000 UTC"
+  },
+  {
+   "mmsi": 440254000,
+   "name": "GLOVIS SPLENDOR",
+   "lat": 46.2234,
+   "lon": -124.26042,
+   "sog_kn": 12.8,
+   "cog": 295.3,
+   "heading": 289,
+   "updated": "2026-12-13 07:01:58.246294739 +0000 UTC"
   },
   {
    "mmsi": 205426000,
    "name": "GOLDEN FRIEND",
-   "lat": 46.20823,
-   "lon": -123.80278,
+   "lat": 46.20857,
+   "lon": -123.80307,
    "type_code": 70,
    "type": "Cargo ship",
    "destination": "USKAL",
-   "updated": "2026-12-13 06:32:07.005551999 +0000 UTC"
+   "updated": "2026-12-13 07:02:20.450868723 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.91792,
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19988,
+   "lon": -123.76047,
    "sog_kn": 0,
-   "cog": 191.4,
-   "heading": 177,
-   "updated": "2026-12-13 06:32:18.808727016 +0000 UTC"
-  },
-  {
-   "mmsi": 367037240,
-   "name": "IRON LADY",
-   "lat": 46.16811,
-   "lon": -123.91423,
-   "sog_kn": 0,
-   "cog": 175.3,
+   "cog": 174.9,
    "heading": 511,
-   "updated": "2026-12-13 06:32:24.455761292 +0000 UTC"
-  },
-  {
-   "mmsi": 367648240,
-   "name": "REDEEMER",
-   "lat": 46.30392,
-   "lon": -124.04082,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-13 06:32:06.893600177 +0000 UTC"
+   "updated": "2026-12-13 07:02:02.469738133 +0000 UTC"
   }
  ]
 }
