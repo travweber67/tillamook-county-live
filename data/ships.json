@@ -1,56 +1,76 @@
 {
- "fetched_at": "2026-12-13T10:31:42Z",
+ "fetched_at": "2026-12-13T11:01:42Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
    "mmsi": 366999892,
-   "lat": 46.28113,
-   "lon": -124.04626,
+   "lat": 46.28123,
+   "lon": -124.04631,
    "sog_kn": 0,
    "cog": 136.5,
    "heading": 511,
-   "updated": "2026-12-13 10:32:22.825705531 +0000 UTC"
+   "updated": "2026-12-13 11:02:09.96303688 +0000 UTC"
   },
   {
-   "mmsi": 205426000,
-   "name": "GOLDEN FRIEND",
-   "lat": 46.21016,
-   "lon": -123.79681,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "USKAL",
-   "updated": "2026-12-13 10:32:16.462084137 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25724,
-   "lon": -123.98271,
-   "sog_kn": 0.4,
-   "cog": 99.2,
-   "heading": 272,
-   "updated": "2026-12-13 10:32:07.562335762 +0000 UTC"
-  },
-  {
-   "mmsi": 367167180,
-   "name": "PERSEVERANCE",
-   "lat": 46.16813,
-   "lon": -123.75339,
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16852,
+   "lon": -123.91401,
    "sog_kn": 0,
-   "cog": 239.7,
-   "heading": 200,
-   "updated": "2026-12-13 10:32:00.006283782 +0000 UTC"
-  },
-  {
-   "mmsi": 367648240,
-   "name": "REDEEMER",
-   "lat": 46.30393,
-   "lon": -124.04084,
-   "sog_kn": 0,
-   "cog": 0,
+   "cog": 9.7,
    "heading": 511,
-   "updated": "2026-12-13 10:32:07.094008116 +0000 UTC"
+   "updated": "2026-12-13 11:02:06.183076364 +0000 UTC"
+  },
+  {
+   "mmsi": 353446000,
+   "name": "BALTIC ACE",
+   "lat": 46.21953,
+   "lon": -124.547,
+   "sog_kn": 10.9,
+   "cog": 100.8,
+   "heading": 106,
+   "updated": "2026-12-13 11:02:06.797936852 +0000 UTC"
+  },
+  {
+   "mmsi": 366999884,
+   "name": "CG47305",
+   "lat": 46.28121,
+   "lon": -124.04686,
+   "sog_kn": 0,
+   "cog": 77.3,
+   "heading": 511,
+   "updated": "2026-12-13 11:02:17.164071365 +0000 UTC"
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.1905,
+   "lon": -123.8297,
+   "sog_kn": 0.1,
+   "cog": 50,
+   "heading": 168,
+   "updated": "2026-12-13 11:02:25.6809921 +0000 UTC"
+  },
+  {
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.16812,
+   "lon": -123.91426,
+   "sog_kn": 0,
+   "cog": 8.3,
+   "heading": 511,
+   "updated": "2026-12-13 11:02:24.007506294 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18812,
+   "lon": -123.86172,
+   "sog_kn": 0,
+   "cog": 103.3,
+   "heading": 306,
+   "updated": "2026-12-13 11:02:20.104881927 +0000 UTC"
   }
  ]
 }
