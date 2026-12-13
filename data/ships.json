@@ -1,56 +1,84 @@
 {
- "fetched_at": "2026-12-13T01:31:36Z",
+ "fetched_at": "2026-12-13T02:01:37Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338570894,
-   "lat": 46.3036,
-   "lon": -124.04138,
+   "mmsi": 367176750,
+   "lat": 46.16723,
+   "lon": -123.91681,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-13 01:32:01.532900312 +0000 UTC"
+   "updated": "2026-12-13 02:02:16.065857315 +0000 UTC"
   },
   {
-   "mmsi": 368396890,
-   "name": "ARROW NO. 2",
-   "lat": 46.16799,
-   "lon": -123.92024,
+   "mmsi": 367648240,
+   "lat": 46.3039,
+   "lon": -124.04084,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-13 02:02:06.894401864 +0000 UTC"
+  },
+  {
+   "mmsi": 367605150,
+   "name": "ASTORIA",
+   "lat": 46.16838,
+   "lon": -123.91861,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-12-13 02:02:16.76223248 +0000 UTC"
+  },
+  {
+   "mmsi": 369493007,
+   "name": "CG47207",
+   "lat": 46.28159,
+   "lon": -124.04702,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-13 01:32:14.593356812 +0000 UTC"
+   "updated": "2026-12-13 02:02:10.76592729 +0000 UTC"
   },
   {
-   "mmsi": 367384780,
-   "name": "CAROLYN DOROTHY",
-   "lat": 46.19936,
-   "lon": -123.93194,
-   "sog_kn": 7.3,
-   "cog": 132.8,
-   "heading": 123,
-   "updated": "2026-12-13 01:32:01.081174786 +0000 UTC"
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19049,
+   "lon": -123.82969,
+   "sog_kn": 0,
+   "cog": 75.8,
+   "heading": 168,
+   "updated": "2026-12-13 02:02:22.326363161 +0000 UTC"
   },
   {
-   "mmsi": 414148000,
-   "name": "GUO YUAN 32",
-   "lat": 46.24095,
-   "lon": -123.72217,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US VAN",
-   "updated": "2026-12-13 01:32:27.34290656 +0000 UTC"
+   "mmsi": 248530000,
+   "name": "GLOVIS NOBLE",
+   "lat": 46.16483,
+   "lon": -124.31015,
+   "sog_kn": 15.8,
+   "cog": 65.2,
+   "heading": 65,
+   "updated": "2026-12-13 02:02:25.372655464 +0000 UTC"
   },
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25735,
-   "lon": -123.98376,
-   "sog_kn": 0.1,
-   "cog": 38.3,
-   "heading": 104,
-   "updated": "2026-12-13 01:32:21.342996599 +0000 UTC"
+   "mmsi": 338458681,
+   "name": "OMEGA 3",
+   "lat": 46.30469,
+   "lon": -124.03694,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 72,
+   "updated": "2026-12-13 02:02:24.920839834 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18811,
+   "lon": -123.86171,
+   "sog_kn": 0,
+   "cog": 300.4,
+   "heading": 307,
+   "updated": "2026-12-13 02:01:59.044084922 +0000 UTC"
   }
  ]
 }
