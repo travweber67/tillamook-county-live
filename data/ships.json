@@ -1,73 +1,66 @@
 {
- "fetched_at": "2026-12-13T09:01:41Z",
+ "fetched_at": "2026-12-13T09:31:41Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338570894,
-   "lat": 46.30359,
-   "lon": -124.04141,
-   "sog_kn": 0.1,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-13 09:02:01.512538767 +0000 UTC"
-  },
-  {
-   "mmsi": 366999892,
-   "lat": 46.28122,
-   "lon": -124.04624,
-   "sog_kn": 0.1,
-   "cog": 159.5,
-   "heading": 511,
-   "updated": "2026-12-13 09:01:58.656045293 +0000 UTC"
-  },
-  {
-   "mmsi": 368396890,
-   "lat": 46.16798,
-   "lon": -123.92025,
+   "mmsi": 368343780,
+   "lat": 46.1681,
+   "lon": -123.91912,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-13 09:02:16.096206025 +0000 UTC"
+   "heading": 83,
+   "updated": "2026-12-13 09:32:12.197012949 +0000 UTC"
   },
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16855,
-   "lon": -123.914,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-13 09:01:58.807997192 +0000 UTC"
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19049,
-   "lon": -123.82969,
-   "sog_kn": 0,
-   "cog": 92.5,
-   "heading": 170,
-   "updated": "2026-12-13 09:02:24.650071379 +0000 UTC"
-  },
-  {
-   "mmsi": 205426000,
-   "name": "GOLDEN FRIEND",
-   "lat": 46.21011,
-   "lon": -123.79755,
+   "mmsi": 353446000,
+   "name": "BALTIC ACE",
+   "lat": 46.25425,
+   "lon": -124.94424,
    "type_code": 70,
    "type": "Cargo ship",
-   "destination": "USKAL",
-   "updated": "2026-12-13 09:02:20.496943167 +0000 UTC"
+   "destination": "USPDX",
+   "updated": "2026-12-13 09:31:56.595110156 +0000 UTC"
   },
   {
-   "mmsi": 368278830,
-   "name": "MONTLAKE",
-   "lat": 46.21799,
-   "lon": -123.76459,
-   "sog_kn": 9.6,
-   "cog": 68.4,
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25752,
+   "lon": -123.98315,
+   "sog_kn": 0.2,
+   "cog": 253.3,
+   "heading": 235,
+   "updated": "2026-12-13 09:32:18.460256208 +0000 UTC"
+  },
+  {
+   "mmsi": 338458681,
+   "name": "OMEGA 3",
+   "lat": 46.30467,
+   "lon": -124.03695,
+   "sog_kn": 0,
+   "cog": 360,
    "heading": 71,
-   "updated": "2026-12-13 09:01:59.188546342 +0000 UTC"
+   "updated": "2026-12-13 09:32:26.541697123 +0000 UTC"
+  },
+  {
+   "mmsi": 367176750,
+   "name": "PACIFIC HOOKER",
+   "lat": 46.16725,
+   "lon": -123.91683,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-13 09:32:16.24521594 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16848,
+   "lon": -123.91405,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-13 09:32:07.074618543 +0000 UTC"
   }
  ]
 }
