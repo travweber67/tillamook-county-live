@@ -1,47 +1,75 @@
 {
- "fetched_at": "2026-12-13T22:01:50Z",
+ "fetched_at": "2026-12-13T22:31:50Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368155260,
-   "name": "FLASHER",
-   "lat": 46.27018,
-   "lon": -123.94625,
+   "mmsi": 367070360,
+   "lat": 46.16721,
+   "lon": -123.9174,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-13 22:02:36.295386074 +0000 UTC"
+   "updated": "2026-12-13 22:32:38.421891144 +0000 UTC"
   },
   {
-   "mmsi": 414148000,
-   "name": "GUO YUAN 32",
-   "lat": 46.24193,
-   "lon": -123.72135,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US VAN",
-   "updated": "2026-12-13 22:02:31.700743479 +0000 UTC"
+   "mmsi": 367397450,
+   "lat": 46.16719,
+   "lon": -123.91721,
+   "sog_kn": 0,
+   "cog": 263.1,
+   "heading": 511,
+   "updated": "2026-12-13 22:32:27.885578394 +0000 UTC"
   },
   {
-   "mmsi": 368502980,
-   "name": "TUULI C",
-   "lat": 46.11193,
-   "lon": -124.39865,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "US^0TDK>1059",
-   "updated": "2026-12-13 22:02:33.458493679 +0000 UTC"
+   "mmsi": 367762190,
+   "name": "BRANKO STORM",
+   "lat": 46.27036,
+   "lon": -123.94716,
+   "sog_kn": 0,
+   "cog": 34.6,
+   "heading": 511,
+   "updated": "2026-12-13 22:32:32.444867577 +0000 UTC"
   },
   {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18812,
-   "lon": -123.86173,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "SEATTLE",
-   "updated": "2026-12-13 22:02:46.094869486 +0000 UTC"
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16722,
+   "lon": -123.91709,
+   "sog_kn": 0,
+   "cog": 11.5,
+   "heading": 511,
+   "updated": "2026-12-13 22:32:56.293425772 +0000 UTC"
+  },
+  {
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.16809,
+   "lon": -123.9143,
+   "sog_kn": 0,
+   "cog": 2.1,
+   "heading": 511,
+   "updated": "2026-12-13 22:32:44.76718238 +0000 UTC"
+  },
+  {
+   "mmsi": 367439830,
+   "name": "KELTIE",
+   "lat": 46.16882,
+   "lon": -123.91389,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-13 22:32:33.507427893 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25693,
+   "lon": -123.98347,
+   "sog_kn": 0.6,
+   "cog": 339,
+   "heading": 0,
+   "updated": "2026-12-13 22:32:30.764080778 +0000 UTC"
   }
  ]
 }
