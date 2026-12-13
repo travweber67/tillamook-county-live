@@ -1,57 +1,35 @@
 {
- "fetched_at": "2026-12-13T07:01:39Z",
+ "fetched_at": "2026-12-13T07:31:39Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
+  {
+   "mmsi": 366999892,
+   "lat": 46.2812,
+   "lon": -124.04631,
+   "sog_kn": 0,
+   "cog": 159.5,
+   "heading": 511,
+   "updated": "2026-12-13 07:32:18.608716763 +0000 UTC"
+  },
+  {
+   "mmsi": 367176750,
+   "lat": 46.16725,
+   "lon": -123.91679,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-13 07:32:16.004243061 +0000 UTC"
+  },
   {
    "mmsi": 367529030,
    "name": "CONNOR FOSS",
    "lat": 46.1905,
-   "lon": -123.82971,
+   "lon": -123.8297,
    "sog_kn": 0,
    "cog": 92.5,
    "heading": 168,
-   "updated": "2026-12-13 07:02:26.370318887 +0000 UTC"
-  },
-  {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.1672,
-   "lon": -123.91707,
-   "sog_kn": 0,
-   "cog": 172.7,
-   "heading": 511,
-   "updated": "2026-12-13 07:02:06.551811645 +0000 UTC"
-  },
-  {
-   "mmsi": 440254000,
-   "name": "GLOVIS SPLENDOR",
-   "lat": 46.2234,
-   "lon": -124.26042,
-   "sog_kn": 12.8,
-   "cog": 295.3,
-   "heading": 289,
-   "updated": "2026-12-13 07:01:58.246294739 +0000 UTC"
-  },
-  {
-   "mmsi": 205426000,
-   "name": "GOLDEN FRIEND",
-   "lat": 46.20857,
-   "lon": -123.80307,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "USKAL",
-   "updated": "2026-12-13 07:02:20.450868723 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19988,
-   "lon": -123.76047,
-   "sog_kn": 0,
-   "cog": 174.9,
-   "heading": 511,
-   "updated": "2026-12-13 07:02:02.469738133 +0000 UTC"
+   "updated": "2026-12-13 07:32:25.858586252 +0000 UTC"
   }
  ]
 }
