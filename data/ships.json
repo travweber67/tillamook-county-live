@@ -1,36 +1,65 @@
 {
- "fetched_at": "2026-12-13T00:01:35Z",
+ "fetched_at": "2026-12-13T00:31:35Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368399510,
-   "lat": 46.20196,
-   "lon": -123.95213,
-   "sog_kn": 0.1,
+   "mmsi": 368396890,
+   "lat": 46.16798,
+   "lon": -123.92023,
+   "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-13 00:02:21.905973302 +0000 UTC"
+   "updated": "2026-12-13 00:32:15.712698391 +0000 UTC"
+  },
+  {
+   "mmsi": 369990145,
+   "name": "CG29145",
+   "lat": 46.27201,
+   "lon": -123.95193,
+   "sog_kn": 8.1,
+   "cog": 130.8,
+   "heading": 511,
+   "updated": "2026-12-13 00:32:10.094124267 +0000 UTC"
+  },
+  {
+   "mmsi": 366999884,
+   "name": "CG47305",
+   "lat": 46.28121,
+   "lon": -124.04685,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-13 00:32:06.942426364 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16841,
+   "lon": -123.91835,
+   "sog_kn": 0,
+   "cog": 21.2,
+   "heading": 350,
+   "updated": "2026-12-13 00:32:15.141477228 +0000 UTC"
   },
   {
    "mmsi": 367529030,
    "name": "CONNOR FOSS",
-   "lat": 46.19506,
-   "lon": -123.84471,
-   "sog_kn": 10.6,
-   "cog": 263.1,
-   "heading": 257,
-   "updated": "2026-12-13 00:02:13.774787379 +0000 UTC"
+   "lat": 46.19049,
+   "lon": -123.82969,
+   "sog_kn": 0,
+   "cog": 63.5,
+   "heading": 166,
+   "updated": "2026-12-13 00:32:02.868952635 +0000 UTC"
   },
   {
-   "mmsi": 367648240,
-   "name": "REDEEMER",
-   "lat": 46.30395,
-   "lon": -124.04083,
+   "mmsi": 368449610,
+   "name": "LISA GAYLE",
+   "lat": 46.30392,
+   "lon": -124.04105,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 83.9,
    "heading": 511,
-   "updated": "2026-12-13 00:02:06.71861183 +0000 UTC"
+   "updated": "2026-12-13 00:32:21.058021279 +0000 UTC"
   }
  ]
 }
