@@ -1,26 +1,54 @@
 {
- "fetched_at": "2026-12-13T03:31:37Z",
+ "fetched_at": "2026-12-13T04:01:38Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367648240,
-   "lat": 46.3039,
-   "lon": -124.04085,
+   "mmsi": 338424194,
+   "lat": 46.30559,
+   "lon": -124.03862,
+   "sog_kn": 0,
+   "cog": 47.1,
+   "heading": 511,
+   "updated": "2026-12-13 04:02:31.356333581 +0000 UTC"
+  },
+  {
+   "mmsi": 367176750,
+   "lat": 46.16724,
+   "lon": -123.91679,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-13 04:02:14.979833018 +0000 UTC"
+  },
+  {
+   "mmsi": 367439830,
+   "lat": 46.1688,
+   "lon": -123.91391,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-13 04:02:33.243892778 +0000 UTC"
+  },
+  {
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16855,
+   "lon": -123.91404,
    "sog_kn": 0,
    "cog": 0,
    "heading": 511,
-   "updated": "2026-12-13 03:32:08.297680844 +0000 UTC"
+   "updated": "2026-12-13 04:02:15.691873139 +0000 UTC"
   },
   {
-   "mmsi": 205426000,
-   "name": "GOLDEN FRIEND",
-   "lat": 46.2084,
-   "lon": -123.80309,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "USKAL",
-   "updated": "2026-12-13 03:32:15.572244442 +0000 UTC"
+   "mmsi": 367648240,
+   "name": "REDEEMER",
+   "lat": 46.30391,
+   "lon": -124.04084,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-13 04:02:06.812134177 +0000 UTC"
   }
  ]
 }
