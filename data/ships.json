@@ -1,35 +1,6 @@
 {
- "fetched_at": "2026-12-13T07:31:39Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": [
-  {
-   "mmsi": 366999892,
-   "lat": 46.2812,
-   "lon": -124.04631,
-   "sog_kn": 0,
-   "cog": 159.5,
-   "heading": 511,
-   "updated": "2026-12-13 07:32:18.608716763 +0000 UTC"
-  },
-  {
-   "mmsi": 367176750,
-   "lat": 46.16725,
-   "lon": -123.91679,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-13 07:32:16.004243061 +0000 UTC"
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.1905,
-   "lon": -123.8297,
-   "sog_kn": 0,
-   "cog": 92.5,
-   "heading": 168,
-   "updated": "2026-12-13 07:32:25.858586252 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-13T08:01:40Z",
+ "status": "error",
+ "note": "AISStream collection failed: AISStream handshake failed: HTTP/1.1 503 Service Unavailable",
+ "ships": []
 }
