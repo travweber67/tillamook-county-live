@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T14:32:52Z",
+ "fetched_at": "2026-12-13T15:02:47Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -14,12 +14,30 @@
  ],
  "stories": [
   {
+   "title": "TILLAMOOK COUNTY SHERIFF’S OFFICE: SEARCH & RESCUE ON HWY. 6 STARTED LATE DEC. 11; US COAST GUARD ASSISTS, MAN WHO FELL INTO WILSON RIVER FOUND DECEASED SATURDAY AFTERNOON DEC. 12",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/tillamook-county-sheriffs-office-search-us-coast-guard-assists-man-who-fell-into-wilson-river-found-deceased-saturday-afternoon-dec-12/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/TCSOWilsonRiverSAR12.11.jpg",
+   "date": "2026-12-13",
+   "summary": "UPDATE 12/12/26 @5PM: Update on Hwy 6 Search and Rescue The United States Coast Guard was requested by Deputies to assist in searching for the male subject that was missing after...",
+   "tier": "high"
+  },
+  {
    "title": "PELICAN BREWING LAUNCHES FUNDRAISING EFFORTS TO SUPPORT WILDLIFE CENTER OF THE NORTH COAST NAMESAKE PELICAN RESCUE EFFORTS",
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/pelican-brewing-launches-fundraising-efforts-to-support-wildlife-center-of-the-north-coast-namesake-pelican-rescue-efforts/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/PelicanBrewDropOffDonations-960x1200.jpg",
    "date": "2026-12-13",
    "summary": "The Brown Pelicans need our help. In response to the recent situation regarding the Brown Pelicans who are stranded and malnourished along the Oregon Coast, Pelican Brewing Company is working alongside the...",
+   "tier": "high"
+  },
+  {
+   "title": "Commission approves 1st yelloweye rockfish harvest opportunity in 20+ years",
+   "source": "Headlight Herald",
+   "url": "https://www.tillamookheadlightherald.com/news/commission-approves-1st-yelloweye-rockfish-harvest-opportunity-in-20-years/article_25224d77-0087-5eb9-be59-d235ac4a0c53.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/1/7d/17dafff5-88cd-532c-843a-bc87acc42d4f/6b1dc2bd2b6df.image.png?resize=300%2C180",
+   "date": "2026-12-12",
+   "summary": "Recreational anglers will be able to catch and keep limited yelloweye rockfish next year for the first time in 20+ years after the Oregon Department of Fish and Wildlife Commission approved 2027 groundfish regulations.",
    "tier": "high"
   },
   {
@@ -38,7 +56,7 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/oregon-dept-of-transportation-odot-update-u-s-20-odot-identifies-repair-plan-for-u-s-20-collapse-near-burnt-woods-crews-aim-to-reopen-by-early-next-week/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/ODOTphotos-of-u-s-20-culvert-collapse-near-burnt-woods-_crop.jpg",
-   "date": "2026-12-13",
+   "date": "2026-12-12",
    "summary": "A road collapse has closed U.S. 20 since Thursday December 10, 2026 near Burnt Woods west of Philomath. Passenger vehicles are being detoured via OR 180, Eddyville-Blodgett Road, while ODOT evaluates the...",
    "tier": "useful"
   },
@@ -47,7 +65,7 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/north-tillamook-county-food-bank-community-creativity-and-generosity-help-build-new-home-for-north-county-food-bank/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/NCFBRiverbendPlayersHolidayRaffle-232x300.jpg",
-   "date": "2026-12-12",
+   "date": "2026-12-11",
    "summary": "Surprising sparks of generosity are popping up across North Tillamook County this holiday season as grassroots fundraising efforts help North County Food Bank (NCFB) build its permanent home. From community theater...",
    "tier": "useful"
   },
@@ -56,17 +74,8 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/communitea-winter-concert-series-kathryn-claires-winter-songs-live-music-friday-dec-11-at-white-clover-grange/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/CommuniteaKatherineClaire12.11.jpeg",
-   "date": "2026-12-12",
+   "date": "2026-12-11",
    "summary": "Join Communitea at the White Clover Grange for an evening with local favorite, Kathryn Claire! Her touring show, Winter Songs, is inspired by the season with music to honor the shortest...",
-   "tier": "useful"
-  },
-  {
-   "title": "Plans move ahead for Salmonberry Trail from Manning to Stub Stewart State Park",
-   "source": "Salmonberry Magazine",
-   "url": "https://www.salmonberrytrail.com/salmonberry-trail-council-supports-foundation-license-for-catalyst-loop-county-takes-comments-through-dec-22/",
-   "img": "https://storage.ghost.io/c/65/10/65101974-f4c8-4f52-a984-a571db8c259b/content/images/2026/11/PXL_20230626_175438028.jpg",
-   "date": "2026-12-12",
-   "summary": "The Salmonberry Trail Executive Council voted Nov. 30 to support a license agreement that would make the Salmonberry Trail Foundation the lead party for building, running and maintaining the Catalyst Loop, a planned stretch of trail from Manning to L.L. Stub Stewart State Park.",
    "tier": "useful"
   },
   {
@@ -83,7 +92,7 @@
    "source": "Salmonberry Magazine",
    "url": "https://www.salmonberrytrail.com/man-falls-from-cliff-along-highway-6-search-underway/",
    "img": "https://storage.ghost.io/c/65/10/65101974-f4c8-4f52-a984-a571db8c259b/content/images/2026/12/tcso-waterfall-search.jpg",
-   "date": "2026-12-13",
+   "date": "2026-12-12",
    "summary": "A 51-year-old man who fell from a cliff along Highway 6 near milepost 20 Friday night was found dead Saturday about 6 miles down the Wilson River from where he fell, the Tillamook County Sheriff's Office said.",
    "tier": "routine"
   },
@@ -92,7 +101,7 @@
    "source": "Headlight Herald",
    "url": "https://www.tillamookheadlightherald.com/news/fast-eroding-mountains-add-carbon-to-atmosphere-osu-research-shows/article_f206890d-c945-57b0-b78c-a33ed3699c20.html",
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/5/73/573c0e13-2070-57bd-9e72-344f8c469ef0/6b1b5b860a650.image.png?resize=300%2C137",
-   "date": "2026-12-13",
+   "date": "2026-12-12",
    "summary": "Mountains that erode slowly are best for pulling carbon dioxide from the atmosphere, whereas ones that erode quickly can be a source of carbon emissions, according to new research by Oregon State University scientists.",
    "tier": "routine"
   },
@@ -101,17 +110,8 @@
    "source": "Headlight Herald",
    "url": "https://www.tillamookheadlightherald.com/community/how-the-national-diabetes-prevention-program-and-personalized-coaching-helped-marcia-and-robin-make-lasting/article_f7db0b38-0e91-4e98-acc4-6a845e0e1cbc.html",
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/8/30/830f3220-a098-11ef-8b6c-cf8e01f10e31/6732b46c94373.image.jpg?resize=300%2C202",
-   "date": "2026-12-12",
+   "date": "2026-12-11",
    "summary": "When Robin learned that his A1c was in the prediabetes range and his doctor wanted to put him on medication, he and his wife, Marcia, began looking for ways to improve his health. Marcia initially wanted to participate in the…",
-   "tier": "routine"
-  },
-  {
-   "title": "OREGON STATE POLICE: REMAINS RECOVERED NEAR LINCOLN COUNTY DEC. 5 IDENTIFIED AS CYRUS BUCHHOLZ",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/oregon-state-police-remains-recovered-near-lincoln-county-dec-5-identified-as-cyrus-buchholz/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2025/06/thumb_2023.Final_Black_OSP_Logo-1.png",
-   "date": "2026-12-12",
-   "summary": "(Lincoln County, OR) – On Saturday, December 5, 2026, the Oregon State Police responded to the area of God’s Thumb in north Lincoln County following a report that a body had washed...",
    "tier": "routine"
   }
  ]
