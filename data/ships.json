@@ -1,55 +1,56 @@
 {
- "fetched_at": "2026-12-13T01:01:36Z",
+ "fetched_at": "2026-12-13T01:31:36Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367648240,
-   "lat": 46.30392,
-   "lon": -124.04083,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-13 01:02:07.071198738 +0000 UTC"
-  },
-  {
-   "mmsi": 368343780,
-   "lat": 46.16811,
-   "lon": -123.91911,
+   "mmsi": 338570894,
+   "lat": 46.3036,
+   "lon": -124.04138,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 81,
-   "updated": "2026-12-13 01:02:08.697450049 +0000 UTC"
+   "heading": 511,
+   "updated": "2026-12-13 01:32:01.532900312 +0000 UTC"
   },
   {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19048,
-   "lon": -123.8297,
+   "mmsi": 368396890,
+   "name": "ARROW NO. 2",
+   "lat": 46.16799,
+   "lon": -123.92024,
    "sog_kn": 0,
-   "cog": 75.8,
-   "heading": 168,
-   "updated": "2026-12-13 01:02:21.723213457 +0000 UTC"
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-13 01:32:14.593356812 +0000 UTC"
   },
   {
-   "mmsi": 248530000,
-   "name": "GLOVIS NOBLE",
-   "lat": 46.08077,
-   "lon": -124.66162,
-   "sog_kn": 17.7,
-   "cog": 73.2,
-   "heading": 75,
-   "updated": "2026-12-13 01:02:11.083683016 +0000 UTC"
+   "mmsi": 367384780,
+   "name": "CAROLYN DOROTHY",
+   "lat": 46.19936,
+   "lon": -123.93194,
+   "sog_kn": 7.3,
+   "cog": 132.8,
+   "heading": 123,
+   "updated": "2026-12-13 01:32:01.081174786 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.91792,
-   "sog_kn": 0,
-   "cog": 328.2,
-   "heading": 177,
-   "updated": "2026-12-13 01:02:19.176900137 +0000 UTC"
+   "mmsi": 414148000,
+   "name": "GUO YUAN 32",
+   "lat": 46.24095,
+   "lon": -123.72217,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US VAN",
+   "updated": "2026-12-13 01:32:27.34290656 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25735,
+   "lon": -123.98376,
+   "sog_kn": 0.1,
+   "cog": 38.3,
+   "heading": 104,
+   "updated": "2026-12-13 01:32:21.342996599 +0000 UTC"
   }
  ]
 }
