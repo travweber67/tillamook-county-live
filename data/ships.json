@@ -1,87 +1,37 @@
 {
- "fetched_at": "2026-12-13T19:01:48Z",
+ "fetched_at": "2026-12-13T19:31:48Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367605150,
-   "name": "ASTORIA",
-   "lat": 46.22751,
-   "lon": -123.96326,
-   "sog_kn": 26.6,
-   "cog": 307.8,
-   "heading": 311,
-   "updated": "2026-12-13 19:02:45.850154776 +0000 UTC"
-  },
-  {
-   "mmsi": 366954430,
-   "name": "CAPT RYAN",
-   "lat": 46.25262,
-   "lon": -124.02905,
-   "sog_kn": 5.8,
-   "cog": 91,
-   "heading": 88,
-   "updated": "2026-12-13 19:02:27.765386863 +0000 UTC"
-  },
-  {
-   "mmsi": 367662190,
-   "name": "CASSANDRA ANN",
-   "lat": 46.16716,
-   "lon": -123.91838,
-   "sog_kn": 0,
-   "cog": 285,
+   "mmsi": 367089450,
+   "name": "JOHN M",
+   "lat": 46.19015,
+   "lon": -123.85638,
+   "sog_kn": 3.6,
+   "cog": 246.6,
    "heading": 511,
-   "updated": "2026-12-13 19:02:46.969201162 +0000 UTC"
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19048,
-   "lon": -123.8297,
-   "sog_kn": 0,
-   "cog": 49.9,
-   "heading": 167,
-   "updated": "2026-12-13 19:02:46.076810235 +0000 UTC"
-  },
-  {
-   "mmsi": 303679000,
-   "name": "DEFIANT",
-   "lat": 46.16935,
-   "lon": -123.91362,
-   "sog_kn": 0,
-   "cog": 338.8,
-   "heading": 511,
-   "updated": "2026-12-13 19:02:33.910570546 +0000 UTC"
+   "updated": "2026-12-13 19:32:35.486754911 +0000 UTC"
   },
   {
    "mmsi": 367388280,
    "name": "NEW LIFE",
-   "lat": 46.19062,
-   "lon": -123.90528,
-   "sog_kn": 7.3,
-   "cog": 280.2,
-   "heading": 286,
-   "updated": "2026-12-13 19:02:30.777803384 +0000 UTC"
+   "lat": 46.22712,
+   "lon": -123.97277,
+   "sog_kn": 7.1,
+   "cog": 311.3,
+   "heading": 307,
+   "updated": "2026-12-13 19:32:32.106820619 +0000 UTC"
   },
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25784,
-   "lon": -123.98681,
-   "sog_kn": 4.3,
-   "cog": 280.3,
-   "heading": 275,
-   "updated": "2026-12-13 19:02:32.737447243 +0000 UTC"
-  },
-  {
-   "mmsi": 311000847,
-   "name": "ORMOS",
-   "lat": 46.25789,
-   "lon": -124.06425,
-   "sog_kn": 10,
-   "cog": 261.7,
-   "heading": 258,
-   "updated": "2026-12-13 19:02:43.245686287 +0000 UTC"
+   "mmsi": 368502980,
+   "name": "TUULI C",
+   "lat": 46.35121,
+   "lon": -124.49189,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "US^0TDK>1059",
+   "updated": "2026-12-13 19:32:33.162029185 +0000 UTC"
   }
  ]
 }
