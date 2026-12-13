@@ -1,75 +1,65 @@
 {
- "fetched_at": "2026-12-13T05:01:38Z",
+ "fetched_at": "2026-12-13T05:31:38Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
    "mmsi": 366970430,
-   "lat": 46.18971,
-   "lon": -123.85402,
+   "lat": 46.18972,
+   "lon": -123.85401,
    "sog_kn": 0,
    "cog": 343.6,
    "heading": 511,
-   "updated": "2026-12-13 05:02:17.231429509 +0000 UTC"
+   "updated": "2026-12-13 05:32:17.005904286 +0000 UTC"
   },
   {
-   "mmsi": 368343780,
-   "lat": 46.16812,
-   "lon": -123.91913,
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16722,
+   "lon": -123.91707,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-13 05:32:15.344462684 +0000 UTC"
+  },
+  {
+   "mmsi": 440254000,
+   "name": "GLOVIS SPLENDOR",
+   "lat": 46.19613,
+   "lon": -123.82705,
+   "sog_kn": 10.1,
+   "cog": 249.4,
+   "heading": 248,
+   "updated": "2026-12-13 05:31:57.758846556 +0000 UTC"
+  },
+  {
+   "mmsi": 205426000,
+   "name": "GOLDEN FRIEND",
+   "lat": 46.20802,
+   "lon": -123.80285,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "USKAL",
+   "updated": "2026-12-13 05:31:59.741447962 +0000 UTC"
+  },
+  {
+   "mmsi": 367161930,
+   "name": "PACIFIC CONQUEST",
+   "lat": 46.16892,
+   "lon": -123.91383,
+   "sog_kn": 0.1,
+   "cog": 295.6,
+   "heading": 511,
+   "updated": "2026-12-13 05:32:01.246620517 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16847,
+   "lon": -123.9141,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 79,
-   "updated": "2026-12-13 05:02:10.224796199 +0000 UTC"
-  },
-  {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16837,
-   "lon": -123.91837,
-   "sog_kn": 0,
-   "cog": 21.2,
-   "heading": 350,
-   "updated": "2026-12-13 05:01:55.355492151 +0000 UTC"
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19073,
-   "lon": -123.82725,
-   "sog_kn": 8.9,
-   "cog": 97.4,
-   "heading": 101,
-   "updated": "2026-12-13 05:02:23.545385229 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16862,
-   "lon": -123.91398,
-   "sog_kn": 0,
-   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-13 05:02:18.335091428 +0000 UTC"
-  },
-  {
-   "mmsi": 368410780,
-   "name": "GAMBLER",
-   "lat": 46.19151,
-   "lon": -123.92468,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "US^0UDW>0ZET",
-   "updated": "2026-12-13 05:02:04.779949748 +0000 UTC"
-  },
-  {
-   "mmsi": 367023320,
-   "name": "SWIFT",
-   "lat": 46.19033,
-   "lon": -123.82952,
-   "sog_kn": 0,
-   "cog": 6.6,
-   "heading": 116,
-   "updated": "2026-12-13 05:01:55.81671691 +0000 UTC"
+   "updated": "2026-12-13 05:32:06.281780563 +0000 UTC"
   }
  ]
 }
