@@ -1,57 +1,96 @@
 {
- "fetched_at": "2026-12-13T12:01:42Z",
+ "fetched_at": "2026-12-13T12:31:43Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367662190,
-   "name": "CASSANDRA ANN",
-   "lat": 46.16717,
-   "lon": -123.91839,
+   "mmsi": 367605150,
+   "name": "ASTORIA",
+   "lat": 46.16838,
+   "lon": -123.91861,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-12-13 12:32:21.364416147 +0000 UTC"
+  },
+  {
+   "mmsi": 353446000,
+   "name": "BALTIC ACE",
+   "lat": 46.21946,
+   "lon": -124.42075,
+   "sog_kn": 1.8,
+   "cog": 30,
+   "heading": 309,
+   "updated": "2026-12-13 12:32:16.653814029 +0000 UTC"
+  },
+  {
+   "mmsi": 366954430,
+   "name": "CAPT RYAN",
+   "lat": 46.38969,
+   "lon": -124.40992,
+   "sog_kn": 5.1,
+   "cog": 133.1,
+   "heading": 146,
+   "updated": "2026-12-13 12:32:11.46208353 +0000 UTC"
+  },
+  {
+   "mmsi": 367397450,
+   "name": "CAROL M",
+   "lat": 46.16719,
+   "lon": -123.9172,
    "sog_kn": 0,
-   "cog": 285,
+   "cog": 263.1,
    "heading": 511,
-   "updated": "2026-12-13 12:02:49.993004371 +0000 UTC"
+   "updated": "2026-12-13 12:32:26.952050925 +0000 UTC"
   },
   {
    "mmsi": 367529030,
    "name": "CONNOR FOSS",
-   "lat": 46.19012,
-   "lon": -123.82585,
-   "sog_kn": 0,
-   "cog": 249.7,
-   "heading": 171,
-   "updated": "2026-12-13 12:02:36.153972858 +0000 UTC"
+   "lat": 46.21373,
+   "lon": -123.78448,
+   "sog_kn": 16.6,
+   "cog": 59.9,
+   "heading": 60,
+   "updated": "2026-12-13 12:32:16.166109047 +0000 UTC"
   },
   {
-   "mmsi": 367037240,
-   "name": "IRON LADY",
-   "lat": 46.16812,
-   "lon": -123.91427,
+   "mmsi": 367388280,
+   "name": "NEW LIFE",
+   "lat": 46.18857,
+   "lon": -123.86255,
    "sog_kn": 0,
-   "cog": 274.9,
+   "cog": 188.5,
+   "heading": 306,
+   "updated": "2026-12-13 12:32:11.839168018 +0000 UTC"
+  },
+  {
+   "mmsi": 563253800,
+   "name": "ORIENT POINT",
+   "lat": 46.19834,
+   "lon": -123.81803,
+   "sog_kn": 8.7,
+   "cog": 239.5,
+   "heading": 242,
+   "updated": "2026-12-13 12:32:11.670402187 +0000 UTC"
+  },
+  {
+   "mmsi": 367176750,
+   "name": "PACIFIC HOOKER",
+   "lat": 46.16724,
+   "lon": -123.9168,
+   "sog_kn": 0,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-13 12:02:24.630000653 +0000 UTC"
+   "updated": "2026-12-13 12:32:17.349993956 +0000 UTC"
   },
   {
-   "mmsi": 366999936,
-   "name": "MLB 47283",
-   "lat": 46.28159,
-   "lon": -124.04678,
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18809,
+   "lon": -123.86164,
    "sog_kn": 0,
-   "cog": 28.2,
-   "heading": 511,
-   "updated": "2026-12-13 12:02:36.454270895 +0000 UTC"
-  },
-  {
-   "mmsi": 366766530,
-   "name": "SALVAGE CHIEF",
-   "lat": 46.19637,
-   "lon": -123.79707,
-   "type_code": 90,
-   "type": "Other vessel",
-   "destination": "AWAITING;ORDERS",
-   "updated": "2026-12-13 12:02:43.473378888 +0000 UTC"
+   "cog": 180.7,
+   "heading": 307,
+   "updated": "2026-12-13 12:32:07.909671813 +0000 UTC"
   }
  ]
 }
