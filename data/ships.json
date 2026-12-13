@@ -1,66 +1,26 @@
 {
- "fetched_at": "2026-12-13T03:01:37Z",
+ "fetched_at": "2026-12-13T03:31:37Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367397450,
-   "lat": 46.16719,
-   "lon": -123.91721,
-   "sog_kn": 0,
-   "cog": 263.1,
-   "heading": 511,
-   "updated": "2026-12-13 03:02:27.847494861 +0000 UTC"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30461,
-   "lon": -124.0403,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-13 03:02:17.842896233 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19994,
-   "lon": -123.76049,
-   "sog_kn": 0,
-   "cog": 108.4,
-   "heading": 511,
-   "updated": "2026-12-13 03:02:20.442030951 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25741,
-   "lon": -123.9837,
-   "sog_kn": 0.2,
-   "cog": 318.9,
-   "heading": 110,
-   "updated": "2026-12-13 03:02:22.338720558 +0000 UTC"
-  },
-  {
    "mmsi": 367648240,
-   "name": "REDEEMER",
    "lat": 46.3039,
    "lon": -124.04085,
    "sog_kn": 0,
    "cog": 0,
    "heading": 511,
-   "updated": "2026-12-13 03:02:06.726511401 +0000 UTC"
+   "updated": "2026-12-13 03:32:08.297680844 +0000 UTC"
   },
   {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.1685,
-   "lon": -123.91406,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-13 03:02:06.30624665 +0000 UTC"
+   "mmsi": 205426000,
+   "name": "GOLDEN FRIEND",
+   "lat": 46.2084,
+   "lon": -123.80309,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "USKAL",
+   "updated": "2026-12-13 03:32:15.572244442 +0000 UTC"
   }
  ]
 }
