@@ -1,17 +1,6 @@
 {
- "fetched_at": "2026-12-13T18:01:47Z",
+ "fetched_at": "2026-12-13T18:31:48Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
- "aircraft": [
-  {
-   "hex": "a1b9d9",
-   "callsign": "N210DM",
-   "type": "T210",
-   "alt_ft": 4600,
-   "gs_kn": 97.0,
-   "track": 270.59,
-   "lat": 45.066147,
-   "lon": -123.474688
-  }
- ]
+ "aircraft": []
 }
