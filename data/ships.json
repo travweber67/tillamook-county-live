@@ -1,97 +1,93 @@
 {
- "fetched_at": "2026-12-13T16:01:46Z",
+ "fetched_at": "2026-12-13T16:31:46Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 353446000,
-   "name": "BALTIC ACE",
-   "lat": 46.19584,
-   "lon": -124.43499,
-   "sog_kn": 0.9,
-   "cog": 79.7,
-   "heading": 189,
-   "updated": "2026-12-13 16:02:46.609103387 +0000 UTC"
+   "mmsi": 367070360,
+   "lat": 46.1672,
+   "lon": -123.91742,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-13 16:32:41.999960274 +0000 UTC"
   },
   {
-   "mmsi": 367662190,
-   "name": "CASSANDRA ANN",
-   "lat": 46.16717,
-   "lon": -123.91839,
+   "mmsi": 367397450,
+   "lat": 46.16719,
+   "lon": -123.91717,
    "sog_kn": 0,
-   "cog": 285,
+   "cog": 263.1,
    "heading": 511,
-   "updated": "2026-12-13 16:02:48.760890636 +0000 UTC"
+   "updated": "2026-12-13 16:32:30.325071599 +0000 UTC"
+  },
+  {
+   "mmsi": 367762190,
+   "lat": 46.27034,
+   "lon": -123.94718,
+   "sog_kn": 0,
+   "cog": 34.6,
+   "heading": 511,
+   "updated": "2026-12-13 16:32:32.948260323 +0000 UTC"
+  },
+  {
+   "mmsi": 369493291,
+   "name": "CG47217",
+   "lat": 46.28136,
+   "lon": -124.04696,
+   "sog_kn": 0,
+   "cog": 125.8,
+   "heading": 511,
+   "updated": "2026-12-13 16:32:49.628794669 +0000 UTC"
   },
   {
    "mmsi": 367175590,
    "name": "FV  CHANDALAR",
-   "lat": 46.16718,
-   "lon": -123.9171,
-   "sog_kn": 0,
-   "cog": 166.3,
-   "heading": 511,
-   "updated": "2026-12-13 16:02:36.184900091 +0000 UTC"
+   "lat": 46.16722,
+   "lon": -123.91708,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-13 16:32:38.799966251 +0000 UTC"
   },
   {
-   "mmsi": 205426000,
-   "name": "GOLDEN FRIEND",
-   "lat": 46.20847,
-   "lon": -123.80324,
+   "mmsi": 563324400,
+   "name": "MAIPO RIVER",
+   "lat": 46.18289,
+   "lon": -124.21853,
    "type_code": 70,
    "type": "Cargo ship",
-   "destination": "USKAL",
-   "updated": "2026-12-13 16:02:34.806716815 +0000 UTC"
+   "destination": "SG SIN",
+   "updated": "2026-12-13 16:32:37.029693811 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.91792,
-   "sog_kn": 0,
-   "cog": 336.1,
-   "heading": 177,
-   "updated": "2026-12-13 16:02:58.807007755 +0000 UTC"
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25797,
+   "lon": -123.98863,
+   "sog_kn": 8.9,
+   "cog": 91.7,
+   "heading": 97,
+   "updated": "2026-12-13 16:32:52.429968117 +0000 UTC"
   },
   {
-   "mmsi": 372059000,
-   "name": "INDIGO ACE",
-   "lat": 46.23163,
-   "lon": -123.73791,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US VAN",
-   "updated": "2026-12-13 16:02:55.728910958 +0000 UTC"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30461,
-   "lon": -124.04025,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-13 16:02:57.454571774 +0000 UTC"
-  },
-  {
-   "mmsi": 366766530,
-   "name": "SALVAGE CHIEF",
-   "lat": 46.19638,
-   "lon": -123.79708,
-   "type_code": 90,
-   "type": "Other vessel",
-   "destination": "AWAITING;ORDERS",
-   "updated": "2026-12-13 16:02:45.104949526 +0000 UTC"
+   "mmsi": 563253800,
+   "name": "ORIENT POINT",
+   "lat": 46.12163,
+   "lon": -124.5464,
+   "sog_kn": 9.6,
+   "cog": 258.9,
+   "heading": 257,
+   "updated": "2026-12-13 16:32:50.495810816 +0000 UTC"
   },
   {
    "mmsi": 366264360,
    "name": "WESTERN   DAWN",
-   "lat": 46.18812,
-   "lon": -123.8617,
+   "lat": 46.18815,
+   "lon": -123.86171,
    "sog_kn": 0,
-   "cog": 301.8,
-   "heading": 307,
-   "updated": "2026-12-13 16:02:40.596950595 +0000 UTC"
+   "cog": 299.3,
+   "heading": 309,
+   "updated": "2026-12-13 16:32:28.778432424 +0000 UTC"
   }
  ]
 }
