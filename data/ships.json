@@ -1,93 +1,67 @@
 {
- "fetched_at": "2026-12-13T16:31:46Z",
+ "fetched_at": "2026-12-13T17:01:46Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367070360,
-   "lat": 46.1672,
-   "lon": -123.91742,
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19049,
+   "lon": -123.82971,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-13 16:32:41.999960274 +0000 UTC"
+   "cog": 251.1,
+   "heading": 167,
+   "updated": "2026-12-13 17:02:33.243865456 +0000 UTC"
   },
   {
-   "mmsi": 367397450,
-   "lat": 46.16719,
-   "lon": -123.91717,
-   "sog_kn": 0,
-   "cog": 263.1,
-   "heading": 511,
-   "updated": "2026-12-13 16:32:30.325071599 +0000 UTC"
-  },
-  {
-   "mmsi": 367762190,
-   "lat": 46.27034,
-   "lon": -123.94718,
-   "sog_kn": 0,
-   "cog": 34.6,
-   "heading": 511,
-   "updated": "2026-12-13 16:32:32.948260323 +0000 UTC"
-  },
-  {
-   "mmsi": 369493291,
-   "name": "CG47217",
-   "lat": 46.28136,
-   "lon": -124.04696,
-   "sog_kn": 0,
-   "cog": 125.8,
-   "heading": 511,
-   "updated": "2026-12-13 16:32:49.628794669 +0000 UTC"
-  },
-  {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16722,
-   "lon": -123.91708,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-13 16:32:38.799966251 +0000 UTC"
-  },
-  {
-   "mmsi": 563324400,
-   "name": "MAIPO RIVER",
-   "lat": 46.18289,
-   "lon": -124.21853,
+   "mmsi": 414148000,
+   "name": "GUO YUAN 32",
+   "lat": 46.24046,
+   "lon": -123.72234,
    "type_code": 70,
    "type": "Cargo ship",
-   "destination": "SG SIN",
-   "updated": "2026-12-13 16:32:37.029693811 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25797,
-   "lon": -123.98863,
-   "sog_kn": 8.9,
-   "cog": 91.7,
-   "heading": 97,
-   "updated": "2026-12-13 16:32:52.429968117 +0000 UTC"
+   "destination": "US VAN",
+   "updated": "2026-12-13 17:02:34.807745483 +0000 UTC"
   },
   {
    "mmsi": 563253800,
    "name": "ORIENT POINT",
-   "lat": 46.12163,
-   "lon": -124.5464,
-   "sog_kn": 9.6,
-   "cog": 258.9,
-   "heading": 257,
-   "updated": "2026-12-13 16:32:50.495810816 +0000 UTC"
+   "lat": 46.10144,
+   "lon": -124.65774,
+   "sog_kn": 9.8,
+   "cog": 253.2,
+   "heading": 251,
+   "updated": "2026-12-13 17:02:43.209645491 +0000 UTC"
   },
   {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18815,
-   "lon": -123.86171,
+   "mmsi": 367788590,
+   "name": "PROTECTOR",
+   "lat": 46.18863,
+   "lon": -123.85524,
    "sog_kn": 0,
-   "cog": 299.3,
-   "heading": 309,
-   "updated": "2026-12-13 16:32:28.778432424 +0000 UTC"
+   "cog": 336.4,
+   "heading": 511,
+   "updated": "2026-12-13 17:02:56.291188716 +0000 UTC"
+  },
+  {
+   "mmsi": 373773000,
+   "name": "SEAMASTER",
+   "lat": 45.99162,
+   "lon": -124.4184,
+   "sog_kn": 9.2,
+   "cog": 224.9,
+   "heading": 222,
+   "updated": "2026-12-13 17:02:37.759945599 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16827,
+   "lon": -123.91408,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-13 17:02:56.600186288 +0000 UTC"
   }
  ]
 }
