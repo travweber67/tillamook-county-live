@@ -1,57 +1,75 @@
 {
- "fetched_at": "2026-12-13T04:31:38Z",
+ "fetched_at": "2026-12-13T05:01:38Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367037240,
-   "name": "IRON LADY",
-   "lat": 46.16815,
-   "lon": -123.91423,
+   "mmsi": 366970430,
+   "lat": 46.18971,
+   "lon": -123.85402,
+   "sog_kn": 0,
+   "cog": 343.6,
+   "heading": 511,
+   "updated": "2026-12-13 05:02:17.231429509 +0000 UTC"
+  },
+  {
+   "mmsi": 368343780,
+   "lat": 46.16812,
+   "lon": -123.91913,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 79,
+   "updated": "2026-12-13 05:02:10.224796199 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16837,
+   "lon": -123.91837,
+   "sog_kn": 0,
+   "cog": 21.2,
+   "heading": 350,
+   "updated": "2026-12-13 05:01:55.355492151 +0000 UTC"
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19073,
+   "lon": -123.82725,
+   "sog_kn": 8.9,
+   "cog": 97.4,
+   "heading": 101,
+   "updated": "2026-12-13 05:02:23.545385229 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16862,
+   "lon": -123.91398,
    "sog_kn": 0,
    "cog": 0,
    "heading": 511,
-   "updated": "2026-12-13 04:32:24.454037697 +0000 UTC"
+   "updated": "2026-12-13 05:02:18.335091428 +0000 UTC"
   },
   {
-   "mmsi": 368449610,
-   "name": "LISA GAYLE",
-   "lat": 46.30387,
-   "lon": -124.04112,
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.19151,
+   "lon": -123.92468,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "US^0UDW>0ZET",
+   "updated": "2026-12-13 05:02:04.779949748 +0000 UTC"
+  },
+  {
+   "mmsi": 367023320,
+   "name": "SWIFT",
+   "lat": 46.19033,
+   "lon": -123.82952,
    "sog_kn": 0,
-   "cog": 311.2,
-   "heading": 511,
-   "updated": "2026-12-13 04:32:06.321631358 +0000 UTC"
-  },
-  {
-   "mmsi": 368278830,
-   "name": "MONTLAKE",
-   "lat": 46.29308,
-   "lon": -124.38352,
-   "sog_kn": 6.6,
-   "cog": 142.1,
-   "heading": 145,
-   "updated": "2026-12-13 04:32:07.086384251 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19995,
-   "lon": -123.76046,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-13 04:32:02.443583493 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18814,
-   "lon": -123.86172,
-   "sog_kn": 0,
-   "cog": 355.6,
-   "heading": 307,
-   "updated": "2026-12-13 04:32:08.82436129 +0000 UTC"
+   "cog": 6.6,
+   "heading": 116,
+   "updated": "2026-12-13 05:01:55.81671691 +0000 UTC"
   }
  ]
 }
