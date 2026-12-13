@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-13T04:02:48Z",
+ "fetched_at": "2026-12-13T04:32:34Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -14,6 +14,15 @@
  ],
  "stories": [
   {
+   "title": "PELICAN BREWING LAUNCHES FUNDRAISING EFFORTS TO SUPPORT WILDLIFE CENTER OF THE NORTH COAST NAMESAKE PELICAN RESCUE EFFORTS",
+   "source": "Tillamook County Pioneer",
+   "url": "https://www.tillamookcountypioneer.net/pelican-brewing-launches-fundraising-efforts-to-support-wildlife-center-of-the-north-coast-namesake-pelican-rescue-efforts/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/PelicanBrewDropOffDonations-960x1200.jpg",
+   "date": "2026-12-13",
+   "summary": "The Brown Pelicans need our help. In response to the recent situation regarding the Brown Pelicans who are stranded and malnourished along the Oregon Coast, Pelican Brewing Company is working alongside the...",
+   "tier": "high"
+  },
+  {
    "title": "Man Who Fell From Cliff on Highway 6 Found Dead in Wilson River",
    "source": "Tillamook County Live",
    "url": "https://tillamookcountylive.com/stories/search-resumes-highway-6-man-fell-cliff-milepost-20/",
@@ -25,13 +34,13 @@
    "tier": "high"
   },
   {
-   "title": "WILDLIFE CENTER OF NORTH COAST: EMERGENCY ORDER EXPANDS RESCUE AREA FOR PELICANS; EMERGENCY PELICAN STRANDING RESPONSE OPERATION – HOW YOU CAN HELP CARE FOR INFLUX OF PELICANS",
+   "title": "OREGON DEPT. OF TRANSPORTATION (ODOT): Update U.S. 20: ODOT identifies repair plan for U.S. 20 collapse near Burnt Woods; Crews aim to reopen by early next week",
    "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/wildlife-center-of-north-coast-emergency-order-expands-rescue-area-for-pelicans-emergency-pelican-stranding-response-operation-how-you-can-help-care-for-influx-of-pelicans/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/WCNCWhatdodoPelicans-960x1200.jpg",
-   "date": "2026-12-10",
-   "summary": "Volunteers, Supplies, Fish, Donations – Wish List for Wildlife Center of North Coast (WCNC) Wildlife Center of the North Coast is expanding our reach to help more Brown Pelicans in need! WCNC...",
-   "tier": "high"
+   "url": "https://www.tillamookcountypioneer.net/oregon-dept-of-transportation-odot-update-u-s-20-odot-identifies-repair-plan-for-u-s-20-collapse-near-burnt-woods-crews-aim-to-reopen-by-early-next-week/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/ODOTphotos-of-u-s-20-culvert-collapse-near-burnt-woods-_crop.jpg",
+   "date": "2026-12-13",
+   "summary": "A road collapse has closed U.S. 20 since Thursday December 10, 2026 near Burnt Woods west of Philomath. Passenger vehicles are being detoured via OR 180, Eddyville-Blodgett Road, while ODOT evaluates the...",
+   "tier": "useful"
   },
   {
    "title": "NORTH TILLAMOOK COUNTY FOOD BANK: Community Creativity and Generosity Help Build New Home for North County Food Bank",
@@ -61,22 +70,31 @@
    "tier": "useful"
   },
   {
-   "title": "OREGON FOOD BANK TILLAMOOK SERVICES FREE HOLIDAY FOOD PANTRY POP-UP AT RED BARN AT TILLAMOOK CREAMERY DEC. 21",
+   "title": "WILDLIFE CENTER OF THE NORTH COAST: COASTWIDE APPROVAL FOR PELICAN RESCUES",
    "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/oregon-food-bank-tillamook-services-free-holiday-food-pantry-pop-up-at-red-barn-at-tillamook-creamery-dec-21/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/OFBHolidayFoodPantry12.21spanish-928x1200.jpg",
-   "date": "2026-12-10",
-   "summary": "Oregon Food Bank Tillamook County Services wants to help spread the holiday cheer with a Free Holiday Food Pantry happening in Tillamook! Everyone is welcome, and no ID or qualifications are...",
-   "tier": "useful"
+   "url": "https://www.tillamookcountypioneer.net/wildlife-center-of-the-north-coast-coastwide-approval-for-pelican-rescues/",
+   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/WCNCPelicansMap-960x1200.jpg",
+   "date": "2026-12-13",
+   "summary": "As of December 11th, and after sustained advocacy, we have received written emergency authorization from ODFW to accept Brown Pelicans from the ENTIRE Oregon coastline. This is a huge step forward for...",
+   "tier": "routine"
   },
   {
-   "title": "Winter Storm Warning issued for the Cascades",
+   "title": "Man who fell from cliff along Highway 6 found dead on Wilson River",
+   "source": "Salmonberry Magazine",
+   "url": "https://www.salmonberrytrail.com/man-falls-from-cliff-along-highway-6-search-underway/",
+   "img": "https://storage.ghost.io/c/65/10/65101974-f4c8-4f52-a984-a571db8c259b/content/images/2026/12/tcso-waterfall-search.jpg",
+   "date": "2026-12-13",
+   "summary": "A 51-year-old man who fell from a cliff along Highway 6 near milepost 20 Friday night was found dead Saturday about 6 miles down the Wilson River from where he fell, the Tillamook County Sheriff's Office said.",
+   "tier": "routine"
+  },
+  {
+   "title": "Fast-eroding mountains add carbon to atmosphere, OSU research shows",
    "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/winter-storm-warning-issued-for-the-cascades/article_59178662-5f8a-5b23-8100-3198f27c40ef.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/3/f6/3f605dd1-4b24-513d-afbe-62a03bd42fb4/6b1a7001dbd26.image.png?resize=300%2C170",
-   "date": "2026-12-09",
-   "summary": "The National Weather Service has issued a Winter Storm Warning for the Cascades.",
-   "tier": "useful"
+   "url": "https://www.tillamookheadlightherald.com/news/fast-eroding-mountains-add-carbon-to-atmosphere-osu-research-shows/article_f206890d-c945-57b0-b78c-a33ed3699c20.html",
+   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/5/73/573c0e13-2070-57bd-9e72-344f8c469ef0/6b1b5b860a650.image.png?resize=300%2C137",
+   "date": "2026-12-13",
+   "summary": "Mountains that erode slowly are best for pulling carbon dioxide from the atmosphere, whereas ones that erode quickly can be a source of carbon emissions, according to new research by Oregon State University scientists.",
+   "tier": "routine"
   },
   {
    "title": "How the National Diabetes Prevention Program and personalized coaching helped Marcia and Robin make lasting lifestyle changes",
@@ -94,24 +112,6 @@
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2025/06/thumb_2023.Final_Black_OSP_Logo-1.png",
    "date": "2026-12-12",
    "summary": "(Lincoln County, OR) – On Saturday, December 5, 2026, the Oregon State Police responded to the area of God’s Thumb in north Lincoln County following a report that a body had washed...",
-   "tier": "routine"
-  },
-  {
-   "title": "OREGON HEALTH AUTHORITY: Family Connects Oregon expands newborn, family support to four counties, includes Tillamook County",
-   "source": "Tillamook County Pioneer",
-   "url": "https://www.tillamookcountypioneer.net/oregon-health-authority-family-connects-oregon-expands-newborn-family-support-to-four-counties-includes-tillamook-county/",
-   "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/OHAFamilyConnects.png",
-   "date": "2026-12-09",
-   "summary": "Federally funded expansion will bring newborn nurse home visits, provide connections to community resources (PORTLAND, OR)—More rural families will soon have access to support during their babies’ first weeks of...",
-   "tier": "routine"
-  },
-  {
-   "title": "Pump prices dropping below $3 a gallon",
-   "source": "Headlight Herald",
-   "url": "https://www.tillamookheadlightherald.com/news/pump-prices-dropping-below-3-a-gallon/article_895a580b-5f10-5a82-95d3-cb2181f28780.html",
-   "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/d/d3/dd36fd42-eafa-5441-83b2-fee67e6305a6/6b18d130c73db.image.png?resize=300%2C340",
-   "date": "2026-12-09",
-   "summary": "The average price for regular gas in Oregon has dipped below $4 a gallon for the first time since March 4, according to the latest American Automobile Association (AAA) survey.",
    "tier": "routine"
   }
  ]

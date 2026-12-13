@@ -1,54 +1,57 @@
 {
- "fetched_at": "2026-12-13T04:01:38Z",
+ "fetched_at": "2026-12-13T04:31:38Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338424194,
-   "lat": 46.30559,
-   "lon": -124.03862,
-   "sog_kn": 0,
-   "cog": 47.1,
-   "heading": 511,
-   "updated": "2026-12-13 04:02:31.356333581 +0000 UTC"
-  },
-  {
-   "mmsi": 367176750,
-   "lat": 46.16724,
-   "lon": -123.91679,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-13 04:02:14.979833018 +0000 UTC"
-  },
-  {
-   "mmsi": 367439830,
-   "lat": 46.1688,
-   "lon": -123.91391,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-13 04:02:33.243892778 +0000 UTC"
-  },
-  {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16855,
-   "lon": -123.91404,
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.16815,
+   "lon": -123.91423,
    "sog_kn": 0,
    "cog": 0,
    "heading": 511,
-   "updated": "2026-12-13 04:02:15.691873139 +0000 UTC"
+   "updated": "2026-12-13 04:32:24.454037697 +0000 UTC"
   },
   {
-   "mmsi": 367648240,
-   "name": "REDEEMER",
-   "lat": 46.30391,
-   "lon": -124.04084,
+   "mmsi": 368449610,
+   "name": "LISA GAYLE",
+   "lat": 46.30387,
+   "lon": -124.04112,
+   "sog_kn": 0,
+   "cog": 311.2,
+   "heading": 511,
+   "updated": "2026-12-13 04:32:06.321631358 +0000 UTC"
+  },
+  {
+   "mmsi": 368278830,
+   "name": "MONTLAKE",
+   "lat": 46.29308,
+   "lon": -124.38352,
+   "sog_kn": 6.6,
+   "cog": 142.1,
+   "heading": 145,
+   "updated": "2026-12-13 04:32:07.086384251 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19995,
+   "lon": -123.76046,
    "sog_kn": 0,
    "cog": 0,
    "heading": 511,
-   "updated": "2026-12-13 04:02:06.812134177 +0000 UTC"
+   "updated": "2026-12-13 04:32:02.443583493 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18814,
+   "lon": -123.86172,
+   "sog_kn": 0,
+   "cog": 355.6,
+   "heading": 307,
+   "updated": "2026-12-13 04:32:08.82436129 +0000 UTC"
   }
  ]
 }
