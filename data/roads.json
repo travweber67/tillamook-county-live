@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-13T00:31:35Z",
+ "fetched_at": "2026-12-13T01:01:36Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "3 incidents in the county scope; 46 active statewide."
+   "note": "4 incidents in the county scope; 48 active statewide."
   }
  ],
  "incidents": [
@@ -19,6 +19,19 @@
    "lon": -123.8331,
    "start": "2026-12-08T08:29:15.907-08:00",
    "updated": "2026-12-09T07:33:03-08:00",
+   "source": "ODOT TripCheck"
+  },
+  {
+   "title": "Obstruction \u2014 Rock Fall",
+   "desc": "A rock fall has occurred. Prepare to slow. Estimated delay under 20 minutes.",
+   "impact": "Estimated delay under 20 minutes",
+   "place": "ORE6, 18 miles East of Tillamook",
+   "route": "OR6",
+   "milepost": 18.0,
+   "lat": 45.54689,
+   "lon": -123.60319,
+   "start": "2026-12-12T16:26:03.777-08:00",
+   "updated": "2026-12-12T16:31:24-08:00",
    "source": "ODOT TripCheck"
   },
   {
@@ -48,5 +61,5 @@
    "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 46
+ "odot_active_statewide": 48
 }
