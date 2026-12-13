@@ -1,56 +1,27 @@
 {
- "fetched_at": "2026-12-13T20:31:49Z",
+ "fetched_at": "2026-12-13T21:01:49Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367397450,
-   "lat": 46.1672,
-   "lon": -123.91722,
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19992,
+   "lon": -123.76047,
    "sog_kn": 0,
-   "cog": 263.1,
+   "cog": 168.6,
    "heading": 511,
-   "updated": "2026-12-13 20:32:27.007046191 +0000 UTC"
+   "updated": "2026-12-13 21:02:43.401261714 +0000 UTC"
   },
   {
-   "mmsi": 338424194,
-   "name": "BLUEFIN",
-   "lat": 46.3056,
-   "lon": -124.03861,
-   "sog_kn": 0,
-   "cog": 91.9,
-   "heading": 511,
-   "updated": "2026-12-13 20:32:31.956019786 +0000 UTC"
-  },
-  {
-   "mmsi": 563324400,
-   "name": "MAIPO RIVER",
-   "lat": 45.5373,
-   "lon": -124.32316,
-   "sog_kn": 9.7,
-   "cog": 196.2,
-   "heading": 193,
-   "updated": "2026-12-13 20:32:45.478157681 +0000 UTC"
-  },
-  {
-   "mmsi": 338458681,
-   "name": "OMEGA 3",
-   "lat": 46.30468,
-   "lon": -124.03691,
+   "mmsi": 367070360,
+   "name": "SOJOURN",
+   "lat": 46.16718,
+   "lon": -123.9174,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 70,
-   "updated": "2026-12-13 20:32:26.351008716 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18812,
-   "lon": -123.8617,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "SEATTLE",
-   "updated": "2026-12-13 20:32:48.626232231 +0000 UTC"
+   "heading": 511,
+   "updated": "2026-12-13 21:02:38.731107846 +0000 UTC"
   }
  ]
 }
