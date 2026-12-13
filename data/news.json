@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T23:32:37Z",
+ "fetched_at": "2026-12-13T00:02:42Z",
  "sources": [
   {
    "name": "Oregon Civic Newsstand — Tillamook County week view",
@@ -9,7 +9,7 @@
   {
    "name": "Second-chance pictures (agent pass)",
    "status": "ok",
-   "note": "2 stories from data/news-extra.json merged: real local stories that had no source photo, given a sourced openly-licensed photo or a generated generic subject image by the agent pass (Travis, 2026-11-21). Each carries img_origin / img_credit in its record."
+   "note": "1 stories from data/news-extra.json merged: real local stories that had no source photo, given a sourced openly-licensed photo or a generated generic subject image by the agent pass (Travis, 2026-11-21). Each carries img_origin / img_credit in its record."
   }
  ],
  "stories": [
@@ -34,22 +34,11 @@
    "tier": "high"
   },
   {
-   "title": "Crabbing Closed in Nestucca Bay; Netarts and Tillamook Bays Still Open",
-   "source": "Tillamook County Live",
-   "url": "https://myodfw.com/recreation-report/crabbing-clamming-report/marine-zone",
-   "img": "img/news/crab-closure.jpg",
-   "date": "2026-12-02",
-   "summary": "Recreational crabbing is closed in Nestucca Bay, and in all ocean and bay waters from Cape Lookout south to Tahkenitch Creek, after Dungeness crab samples came back with domoic acid above the safety threshold, the Oregon Department of Agriculture and the Oregon Department of Fish and Wildlife announced Wednesday. Crabbing stays open from the Washington border to Cape Lookout, which includes Tillamook Bay and Netarts Bay. Cooking does not remove the toxin, and reopening an area takes two consecutive tests below the safety limit. Before harvesting any shellfish, call the Shellfish Safety Hotline at 1-800-448-2474 or check the ODA recreational shellfish biotoxin closures page for the latest status.",
-   "img_origin": "licensed",
-   "img_credit": "Photo of a Dungeness crab by Dan Boone via Wikimedia Commons, public domain (Tillamook County Live, 2026-12-02).",
-   "tier": "high"
-  },
-  {
    "title": "NORTH TILLAMOOK COUNTY FOOD BANK: Community Creativity and Generosity Help Build New Home for North County Food Bank",
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/north-tillamook-county-food-bank-community-creativity-and-generosity-help-build-new-home-for-north-county-food-bank/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/NCFBRiverbendPlayersHolidayRaffle-232x300.jpg",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "summary": "Surprising sparks of generosity are popping up across North Tillamook County this holiday season as grassroots fundraising efforts help North County Food Bank (NCFB) build its permanent home. From community theater...",
    "tier": "useful"
   },
@@ -58,7 +47,7 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/communitea-winter-concert-series-kathryn-claires-winter-songs-live-music-friday-dec-11-at-white-clover-grange/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2026/12/CommuniteaKatherineClaire12.11.jpeg",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "summary": "Join Communitea at the White Clover Grange for an evening with local favorite, Kathryn Claire! Her touring show, Winter Songs, is inspired by the season with music to honor the shortest...",
    "tier": "useful"
   },
@@ -67,7 +56,7 @@
    "source": "Salmonberry Magazine",
    "url": "https://www.salmonberrytrail.com/salmonberry-trail-council-supports-foundation-license-for-catalyst-loop-county-takes-comments-through-dec-22/",
    "img": "https://storage.ghost.io/c/65/10/65101974-f4c8-4f52-a984-a571db8c259b/content/images/2026/11/PXL_20230626_175438028.jpg",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "summary": "The Salmonberry Trail Executive Council voted Nov. 30 to support a license agreement that would make the Salmonberry Trail Foundation the lead party for building, running and maintaining the Catalyst Loop, a planned stretch of trail from Manning to L.L. Stub Stewart State Park.",
    "tier": "useful"
   },
@@ -94,7 +83,7 @@
    "source": "Headlight Herald",
    "url": "https://www.tillamookheadlightherald.com/community/how-the-national-diabetes-prevention-program-and-personalized-coaching-helped-marcia-and-robin-make-lasting/article_f7db0b38-0e91-4e98-acc4-6a845e0e1cbc.html",
    "img": "https://bloximages.chicago2.vip.townnews.com/tillamookheadlightherald.com/content/tncms/assets/v3/editorial/8/30/830f3220-a098-11ef-8b6c-cf8e01f10e31/6732b46c94373.image.jpg?resize=300%2C202",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "summary": "When Robin learned that his A1c was in the prediabetes range and his doctor wanted to put him on medication, he and his wife, Marcia, began looking for ways to improve his health. Marcia initially wanted to participate in the…",
    "tier": "routine"
   },
@@ -103,7 +92,7 @@
    "source": "Tillamook County Pioneer",
    "url": "https://www.tillamookcountypioneer.net/oregon-state-police-remains-recovered-near-lincoln-county-dec-5-identified-as-cyrus-buchholz/",
    "img": "https://www.tillamookcountypioneer.net/wp-content/uploads/2025/06/thumb_2023.Final_Black_OSP_Logo-1.png",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "summary": "(Lincoln County, OR) – On Saturday, December 5, 2026, the Oregon State Police responded to the area of God’s Thumb in north Lincoln County following a report that a body had washed...",
    "tier": "routine"
   },

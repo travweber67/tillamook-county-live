@@ -1,56 +1,36 @@
 {
- "fetched_at": "2026-12-12T23:31:35Z",
+ "fetched_at": "2026-12-13T00:01:35Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366970430,
-   "lat": 46.22309,
-   "lon": -123.74858,
-   "sog_kn": 7.7,
-   "cog": 245.8,
+   "mmsi": 368399510,
+   "lat": 46.20196,
+   "lon": -123.95213,
+   "sog_kn": 0.1,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-12 23:31:55.28829472 +0000 UTC"
+   "updated": "2026-12-13 00:02:21.905973302 +0000 UTC"
   },
   {
    "mmsi": 367529030,
    "name": "CONNOR FOSS",
-   "lat": 46.20497,
-   "lon": -123.78497,
-   "sog_kn": 15.1,
-   "cog": 58.6,
-   "heading": 58,
-   "updated": "2026-12-12 23:32:19.203151204 +0000 UTC"
-  },
-  {
-   "mmsi": 375098000,
-   "name": "ISLAND 10",
-   "lat": 46.174,
-   "lon": -125.08299,
+   "lat": 46.19506,
+   "lon": -123.84471,
    "sog_kn": 10.6,
-   "cog": 349.3,
-   "heading": 355,
-   "updated": "2026-12-12 23:32:15.464374298 +0000 UTC"
+   "cog": 263.1,
+   "heading": 257,
+   "updated": "2026-12-13 00:02:13.774787379 +0000 UTC"
   },
   {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19999,
-   "lon": -123.76047,
+   "mmsi": 367648240,
+   "name": "REDEEMER",
+   "lat": 46.30395,
+   "lon": -124.04083,
    "sog_kn": 0,
-   "cog": 1.7,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-12 23:32:21.007710855 +0000 UTC"
-  },
-  {
-   "mmsi": 368343780,
-   "name": "WESTERN SURF",
-   "lat": 46.16811,
-   "lon": -123.9191,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 82,
-   "updated": "2026-12-12 23:32:08.729126239 +0000 UTC"
+   "updated": "2026-12-13 00:02:06.71861183 +0000 UTC"
   }
  ]
 }
