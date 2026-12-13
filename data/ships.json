@@ -1,36 +1,86 @@
 {
- "fetched_at": "2026-12-13T06:01:38Z",
+ "fetched_at": "2026-12-13T06:31:39Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338458681,
-   "lat": 46.30472,
-   "lon": -124.03692,
+   "mmsi": 366999892,
+   "lat": 46.28126,
+   "lon": -124.04633,
+   "sog_kn": 0,
+   "cog": 159.5,
+   "heading": 511,
+   "updated": "2026-12-13 06:32:09.938136164 +0000 UTC"
+  },
+  {
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16855,
+   "lon": -123.91404,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-13 06:32:15.24368895 +0000 UTC"
+  },
+  {
+   "mmsi": 368396890,
+   "name": "ARROW NO. 2",
+   "lat": 46.16799,
+   "lon": -123.92024,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 70,
-   "updated": "2026-12-13 06:02:24.205385835 +0000 UTC"
-  },
-  {
-   "mmsi": 366999884,
-   "name": "CG47305",
-   "lat": 46.28122,
-   "lon": -124.04686,
-   "sog_kn": 0,
-   "cog": 77.3,
    "heading": 511,
-   "updated": "2026-12-13 06:02:14.554759427 +0000 UTC"
+   "updated": "2026-12-13 06:32:14.557145483 +0000 UTC"
   },
   {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18814,
-   "lon": -123.86172,
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19049,
+   "lon": -123.82971,
    "sog_kn": 0,
-   "cog": 221.6,
-   "heading": 308,
-   "updated": "2026-12-13 06:02:20.255155641 +0000 UTC"
+   "cog": 92.5,
+   "heading": 168,
+   "updated": "2026-12-13 06:32:05.998025151 +0000 UTC"
+  },
+  {
+   "mmsi": 205426000,
+   "name": "GOLDEN FRIEND",
+   "lat": 46.20823,
+   "lon": -123.80278,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "USKAL",
+   "updated": "2026-12-13 06:32:07.005551999 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.91792,
+   "sog_kn": 0,
+   "cog": 191.4,
+   "heading": 177,
+   "updated": "2026-12-13 06:32:18.808727016 +0000 UTC"
+  },
+  {
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.16811,
+   "lon": -123.91423,
+   "sog_kn": 0,
+   "cog": 175.3,
+   "heading": 511,
+   "updated": "2026-12-13 06:32:24.455761292 +0000 UTC"
+  },
+  {
+   "mmsi": 367648240,
+   "name": "REDEEMER",
+   "lat": 46.30392,
+   "lon": -124.04082,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-13 06:32:06.893600177 +0000 UTC"
   }
  ]
 }
