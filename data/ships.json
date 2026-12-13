@@ -1,67 +1,94 @@
 {
- "fetched_at": "2026-12-13T17:01:46Z",
+ "fetched_at": "2026-12-13T17:31:47Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19049,
-   "lon": -123.82971,
+   "mmsi": 338424194,
+   "lat": 46.30558,
+   "lon": -124.03862,
    "sog_kn": 0,
-   "cog": 251.1,
-   "heading": 167,
-   "updated": "2026-12-13 17:02:33.243865456 +0000 UTC"
+   "cog": 91.9,
+   "heading": 511,
+   "updated": "2026-12-13 17:32:31.333728729 +0000 UTC"
+  },
+  {
+   "mmsi": 367070360,
+   "lat": 46.16721,
+   "lon": -123.91741,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-13 17:32:37.936388154 +0000 UTC"
+  },
+  {
+   "mmsi": 367762190,
+   "lat": 46.27034,
+   "lon": -123.94717,
+   "sog_kn": 0,
+   "cog": 34.6,
+   "heading": 511,
+   "updated": "2026-12-13 17:32:32.747842237 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16841,
+   "lon": -123.91838,
+   "sog_kn": 0,
+   "cog": 32.1,
+   "heading": 349,
+   "updated": "2026-12-13 17:32:36.636914403 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16723,
+   "lon": -123.91709,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-13 17:32:45.289140953 +0000 UTC"
   },
   {
    "mmsi": 414148000,
    "name": "GUO YUAN 32",
-   "lat": 46.24046,
-   "lon": -123.72234,
+   "lat": 46.24045,
+   "lon": -123.72229,
    "type_code": 70,
    "type": "Cargo ship",
    "destination": "US VAN",
-   "updated": "2026-12-13 17:02:34.807745483 +0000 UTC"
+   "updated": "2026-12-13 17:32:39.82238361 +0000 UTC"
   },
   {
-   "mmsi": 563253800,
-   "name": "ORIENT POINT",
-   "lat": 46.10144,
-   "lon": -124.65774,
-   "sog_kn": 9.8,
-   "cog": 253.2,
-   "heading": 251,
-   "updated": "2026-12-13 17:02:43.209645491 +0000 UTC"
-  },
-  {
-   "mmsi": 367788590,
-   "name": "PROTECTOR",
-   "lat": 46.18863,
-   "lon": -123.85524,
-   "sog_kn": 0,
-   "cog": 336.4,
+   "mmsi": 367089450,
+   "name": "JOHN M",
+   "lat": 46.20041,
+   "lon": -123.80962,
+   "sog_kn": 11.3,
+   "cog": 242.1,
    "heading": 511,
-   "updated": "2026-12-13 17:02:56.291188716 +0000 UTC"
+   "updated": "2026-12-13 17:32:35.481579458 +0000 UTC"
   },
   {
-   "mmsi": 373773000,
-   "name": "SEAMASTER",
-   "lat": 45.99162,
-   "lon": -124.4184,
-   "sog_kn": 9.2,
-   "cog": 224.9,
-   "heading": 222,
-   "updated": "2026-12-13 17:02:37.759945599 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16827,
-   "lon": -123.91408,
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19994,
+   "lon": -123.76052,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 59.1,
    "heading": 511,
-   "updated": "2026-12-13 17:02:56.600186288 +0000 UTC"
+   "updated": "2026-12-13 17:32:43.228472652 +0000 UTC"
+  },
+  {
+   "mmsi": 311000847,
+   "name": "ORMOS",
+   "lat": 46.21382,
+   "lon": -123.77588,
+   "sog_kn": 11.1,
+   "cog": 242.7,
+   "heading": 243,
+   "updated": "2026-12-13 17:32:52.835860637 +0000 UTC"
   }
  ]
 }
