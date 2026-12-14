@@ -1,54 +1,47 @@
 {
- "fetched_at": "2026-12-14T01:31:53Z",
+ "fetched_at": "2026-12-14T02:01:53Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367531260,
-   "lat": 46.16873,
-   "lon": -123.91393,
+   "mmsi": 367397450,
+   "name": "CAROL M",
+   "lat": 46.16719,
+   "lon": -123.9172,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 263.1,
    "heading": 511,
-   "updated": "2026-12-14 01:32:54.041710424 +0000 UTC"
+   "updated": "2026-12-14 02:02:27.629477458 +0000 UTC"
   },
   {
-   "mmsi": 368449610,
-   "lat": 46.30386,
-   "lon": -124.0411,
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19051,
+   "lon": -123.82968,
    "sog_kn": 0,
-   "cog": 89.3,
-   "heading": 511,
-   "updated": "2026-12-14 01:32:54.191845242 +0000 UTC"
+   "cog": 130,
+   "heading": 168,
+   "updated": "2026-12-14 02:02:28.831500292 +0000 UTC"
   },
   {
-   "mmsi": 338424194,
-   "name": "BLUEFIN",
-   "lat": 46.3056,
-   "lon": -124.03861,
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.1681,
+   "lon": -123.91425,
    "sog_kn": 0,
-   "cog": 91.9,
+   "cog": 201.6,
    "heading": 511,
-   "updated": "2026-12-14 01:32:32.255437516 +0000 UTC"
+   "updated": "2026-12-14 02:02:23.893989978 +0000 UTC"
   },
   {
-   "mmsi": 366999922,
-   "name": "CG47284",
-   "lat": 46.28133,
-   "lon": -124.04675,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-14 01:32:38.186918066 +0000 UTC"
-  },
-  {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16722,
-   "lon": -123.9171,
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16783,
+   "lon": -123.91447,
    "sog_kn": 0,
-   "cog": 203.3,
+   "cog": 283,
    "heading": 511,
-   "updated": "2026-12-14 01:32:26.838555382 +0000 UTC"
+   "updated": "2026-12-14 02:02:21.942111822 +0000 UTC"
   }
  ]
 }
