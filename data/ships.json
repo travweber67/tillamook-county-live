@@ -1,93 +1,57 @@
 {
- "fetched_at": "2026-12-14T17:32:07Z",
+ "fetched_at": "2026-12-14T18:02:08Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338123766,
-   "lat": 46.27461,
-   "lon": -123.94727,
-   "sog_kn": 0.9,
-   "cog": 79.8,
-   "heading": 511,
-   "updated": "2026-12-14 17:32:58.806960344 +0000 UTC"
+   "mmsi": 369498000,
+   "name": "ALAN SHEPARD",
+   "lat": 46.26569,
+   "lon": -124.31085,
+   "sog_kn": 5.8,
+   "cog": 69.9,
+   "heading": 98,
+   "updated": "2026-12-14 18:03:00.086670118 +0000 UTC"
   },
   {
-   "mmsi": 367353590,
-   "lat": 46.16721,
-   "lon": -123.91701,
-   "sog_kn": 0,
-   "cog": 50.8,
-   "heading": 511,
-   "updated": "2026-12-14 17:33:13.521205667 +0000 UTC"
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.25575,
+   "lon": -123.98662,
+   "sog_kn": 4.1,
+   "cog": 176.9,
+   "heading": 186,
+   "updated": "2026-12-14 18:03:08.708455096 +0000 UTC"
   },
   {
-   "mmsi": 367788590,
-   "lat": 46.18864,
-   "lon": -123.85524,
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
    "sog_kn": 0,
-   "cog": 336.4,
-   "heading": 511,
-   "updated": "2026-12-14 17:32:56.139100628 +0000 UTC"
+   "cog": 338.6,
+   "heading": 177,
+   "updated": "2026-12-14 18:03:07.47361904 +0000 UTC"
   },
   {
-   "mmsi": 366999466,
-   "name": "CG47240",
-   "lat": 46.28137,
-   "lon": -124.04671,
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.1681,
+   "lon": -123.91424,
    "sog_kn": 0,
-   "cog": 189.7,
+   "cog": 192.1,
    "heading": 511,
-   "updated": "2026-12-14 17:33:15.17835615 +0000 UTC"
+   "updated": "2026-12-14 18:02:52.930914056 +0000 UTC"
   },
   {
    "mmsi": 367544180,
    "name": "JEANNE ARAIN",
    "lat": 46.30466,
-   "lon": -124.04027,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-14 17:33:17.759312002 +0000 UTC"
-  },
-  {
-   "mmsi": 538011229,
-   "name": "LYNX",
-   "lat": 46.24999,
-   "lon": -124.09077,
-   "sog_kn": 10.3,
-   "cog": 232.2,
-   "heading": 221,
-   "updated": "2026-12-14 17:33:17.759798418 +0000 UTC"
-  },
-  {
-   "mmsi": 563053200,
-   "name": "NORD KANMON",
-   "lat": 45.83392,
-   "lon": -124.2387,
-   "sog_kn": 10.6,
-   "cog": 184.9,
-   "heading": 185,
-   "updated": "2026-12-14 17:33:14.878094646 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25754,
-   "lon": -123.98342,
-   "sog_kn": 0.5,
-   "cog": 305.1,
-   "heading": 158,
-   "updated": "2026-12-14 17:33:15.965545103 +0000 UTC"
-  },
-  {
-   "mmsi": 367680750,
-   "name": "PROLIFIK",
-   "lat": 46.16899,
-   "lon": -123.91378,
+   "lon": -124.04028,
    "sog_kn": 0,
-   "cog": 103.4,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-14 17:33:00.307908538 +0000 UTC"
+   "updated": "2026-12-14 18:02:57.952064179 +0000 UTC"
   }
  ]
 }
