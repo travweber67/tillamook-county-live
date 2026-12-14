@@ -1,46 +1,57 @@
 {
- "fetched_at": "2026-12-14T11:02:00Z",
+ "fetched_at": "2026-12-14T11:32:01Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338424194,
-   "lat": 46.3056,
-   "lon": -124.03859,
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16856,
+   "lon": -123.91402,
    "sog_kn": 0,
-   "cog": 79.9,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-14 11:02:30.329082928 +0000 UTC"
+   "updated": "2026-12-14 11:33:04.78405996 +0000 UTC"
   },
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16861,
-   "lon": -123.91396,
+   "mmsi": 367662190,
+   "name": "CASSANDRA ANN",
+   "lat": 46.16717,
+   "lon": -123.91837,
    "sog_kn": 0,
-   "cog": 19.8,
+   "cog": 285,
    "heading": 511,
-   "updated": "2026-12-14 11:02:58.285276293 +0000 UTC"
+   "updated": "2026-12-14 11:32:46.88616087 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.1681,
+   "lon": -123.91424,
    "sog_kn": 0,
-   "cog": 121.7,
-   "heading": 176,
-   "updated": "2026-12-14 11:02:29.082050007 +0000 UTC"
+   "cog": 7.9,
+   "heading": 511,
+   "updated": "2026-12-14 11:32:44.799639471 +0000 UTC"
   },
   {
-   "mmsi": 366999936,
-   "name": "MLB 47283",
-   "lat": 46.28157,
-   "lon": -124.04679,
-   "sog_kn": 0,
-   "cog": 28.2,
+   "mmsi": 367788590,
+   "name": "PROTECTOR",
+   "lat": 46.18864,
+   "lon": -123.85524,
+   "sog_kn": 0.1,
+   "cog": 336.4,
    "heading": 511,
-   "updated": "2026-12-14 11:02:38.05427825 +0000 UTC"
+   "updated": "2026-12-14 11:32:56.137913154 +0000 UTC"
+  },
+  {
+   "mmsi": 368502980,
+   "name": "TUULI C",
+   "lat": 46.1486,
+   "lon": -124.19021,
+   "sog_kn": 3.8,
+   "cog": 136.7,
+   "heading": 214,
+   "updated": "2026-12-14 11:32:43.360256739 +0000 UTC"
   }
  ]
 }
