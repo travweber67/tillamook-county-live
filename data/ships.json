@@ -1,56 +1,64 @@
 {
- "fetched_at": "2026-12-14T21:02:10Z",
+ "fetched_at": "2026-12-14T21:32:10Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
    "mmsi": 269736000,
-   "lat": 46.19917,
-   "lon": -123.79076,
-   "sog_kn": 0.4,
-   "cog": 170.3,
+   "lat": 46.1992,
+   "lon": -123.79084,
+   "sog_kn": 0.3,
+   "cog": 106.4,
    "heading": 511,
-   "updated": "2026-12-14 21:03:10.745126583 +0000 UTC"
+   "updated": "2026-12-14 21:33:10.902119433 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
+   "mmsi": 367182290,
+   "lat": 46.30516,
+   "lon": -124.04028,
    "sog_kn": 0,
-   "cog": 252.7,
-   "heading": 177,
-   "updated": "2026-12-14 21:02:59.106013232 +0000 UTC"
-  },
-  {
-   "mmsi": 636021351,
-   "name": "HSL VARNA",
-   "lat": 46.20272,
-   "lon": -124.38477,
-   "sog_kn": 4.2,
-   "cog": 46.3,
-   "heading": 28,
-   "updated": "2026-12-14 21:02:49.575573722 +0000 UTC"
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-14 21:33:07.080489181 +0000 UTC"
   },
   {
    "mmsi": 367680750,
-   "name": "PROLIFIK",
-   "lat": 46.16898,
+   "lat": 46.16895,
    "lon": -123.9138,
    "sog_kn": 0,
    "cog": 103.4,
    "heading": 511,
-   "updated": "2026-12-14 21:02:59.34625182 +0000 UTC"
+   "updated": "2026-12-14 21:33:00.158036234 +0000 UTC"
   },
   {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18809,
-   "lon": -123.86168,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "SEATTLE",
-   "updated": "2026-12-14 21:02:50.079895313 +0000 UTC"
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16854,
+   "lon": -123.914,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-14 21:33:14.55509186 +0000 UTC"
+  },
+  {
+   "mmsi": 538011885,
+   "name": "FORTUNE RISE",
+   "lat": 46.20338,
+   "lon": -123.81549,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US KAM",
+   "updated": "2026-12-14 21:33:09.784845383 +0000 UTC"
+  },
+  {
+   "mmsi": 366608000,
+   "name": "SEAWARD EXPLORER",
+   "lat": 46.18893,
+   "lon": -123.8606,
+   "type_code": 0,
+   "type": "Vessel",
+   "destination": "ASTORIA,0R",
+   "updated": "2026-12-14 21:33:09.335320974 +0000 UTC"
   }
  ]
 }
