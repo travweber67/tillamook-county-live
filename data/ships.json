@@ -1,37 +1,55 @@
 {
- "fetched_at": "2026-12-14T15:02:03Z",
+ "fetched_at": "2026-12-14T15:32:04Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
-   "sog_kn": 0,
-   "cog": 290,
-   "heading": 177,
-   "updated": "2026-12-14 15:03:08.148231903 +0000 UTC"
-  },
-  {
-   "mmsi": 368502980,
-   "name": "TUULI C",
-   "lat": 46.15581,
-   "lon": -124.22344,
-   "sog_kn": 2.4,
-   "cog": 223.6,
-   "heading": 225,
-   "updated": "2026-12-14 15:03:01.435046336 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16847,
-   "lon": -123.91406,
+   "mmsi": 367070360,
+   "lat": 46.1672,
+   "lon": -123.91738,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-14 15:02:56.886376958 +0000 UTC"
+   "updated": "2026-12-14 15:32:40.896249678 +0000 UTC"
+  },
+  {
+   "mmsi": 368017810,
+   "lat": 46.16722,
+   "lon": -123.91833,
+   "sog_kn": 0,
+   "cog": 45.7,
+   "heading": 511,
+   "updated": "2026-12-14 15:32:35.379807439 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.1672,
+   "lon": -123.91707,
+   "sog_kn": 0,
+   "cog": 174.1,
+   "heading": 511,
+   "updated": "2026-12-14 15:32:35.931005048 +0000 UTC"
+  },
+  {
+   "mmsi": 367680750,
+   "name": "PROLIFIK",
+   "lat": 46.16897,
+   "lon": -123.91377,
+   "sog_kn": 0,
+   "cog": 103.4,
+   "heading": 511,
+   "updated": "2026-12-14 15:32:58.833662407 +0000 UTC"
+  },
+  {
+   "mmsi": 367788590,
+   "name": "PROTECTOR",
+   "lat": 46.18864,
+   "lon": -123.85524,
+   "sog_kn": 0,
+   "cog": 336.4,
+   "heading": 511,
+   "updated": "2026-12-14 15:32:57.38550104 +0000 UTC"
   }
  ]
 }
