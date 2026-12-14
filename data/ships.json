@@ -1,37 +1,36 @@
 {
- "fetched_at": "2026-12-14T19:32:09Z",
+ "fetched_at": "2026-12-14T20:02:09Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367182290,
-   "name": "LONG SHOT",
-   "lat": 46.30517,
-   "lon": -124.04031,
+   "mmsi": 367353590,
+   "lat": 46.16724,
+   "lon": -123.91702,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 50.8,
    "heading": 511,
-   "updated": "2026-12-14 19:33:07.078862195 +0000 UTC"
+   "updated": "2026-12-14 20:03:13.258032564 +0000 UTC"
   },
   {
-   "mmsi": 538011229,
-   "name": "LYNX",
-   "lat": 45.98663,
-   "lon": -124.31642,
-   "sog_kn": 9.5,
-   "cog": 185.9,
-   "heading": 189,
-   "updated": "2026-12-14 19:33:06.760472665 +0000 UTC"
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16852,
+   "lon": -123.91401,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-14 20:02:55.22264071 +0000 UTC"
   },
   {
-   "mmsi": 366608000,
-   "name": "SEAWARD EXPLORER",
-   "lat": 46.18894,
-   "lon": -123.8606,
-   "type_code": 0,
-   "type": "Vessel",
-   "destination": "ASTORIA,0R",
-   "updated": "2026-12-14 19:33:08.765573293 +0000 UTC"
+   "mmsi": 303436000,
+   "name": "MELISSA C",
+   "lat": 46.22218,
+   "lon": -124.31253,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US SEA",
+   "updated": "2026-12-14 20:03:01.411141734 +0000 UTC"
   }
  ]
 }
