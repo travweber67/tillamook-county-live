@@ -1,45 +1,6 @@
 {
- "fetched_at": "2026-12-14T09:01:59Z",
- "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": [
-  {
-   "mmsi": 366999922,
-   "name": "CG47284",
-   "lat": 46.28133,
-   "lon": -124.04675,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-14 09:02:51.348507444 +0000 UTC"
-  },
-  {
-   "mmsi": 303436000,
-   "name": "MELISSA C",
-   "lat": 46.16934,
-   "lon": -124.33345,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US SEA",
-   "updated": "2026-12-14 09:03:01.522070404 +0000 UTC"
-  },
-  {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16776,
-   "lon": -123.91444,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-14 09:02:45.430622483 +0000 UTC"
-  },
-  {
-   "mmsi": 367680750,
-   "name": "PROLIFIK",
-   "lat": 46.16898,
-   "lon": -123.91379,
-   "sog_kn": 0,
-   "cog": 103.4,
-   "heading": 511,
-   "updated": "2026-12-14 09:03:00.75978093 +0000 UTC"
-  }
- ]
+ "fetched_at": "2026-12-14T09:31:59Z",
+ "status": "error",
+ "note": "AISStream collection failed: timed out",
+ "ships": []
 }
