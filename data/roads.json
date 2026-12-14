@@ -1,12 +1,26 @@
 {
- "fetched_at": "2026-12-14T18:32:08Z",
+ "fetched_at": "2026-12-14T19:02:09Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "0 incidents in the county scope; 68 active statewide."
+   "note": "1 incidents in the county scope; 72 active statewide."
   }
  ],
- "incidents": [],
- "odot_active_statewide": 68
+ "incidents": [
+  {
+   "title": "Vehicle Incident \u2014 Crash",
+   "desc": "A crash has occurred. Prepare to slow or move over for worker safety. Estimated delay under 20 minutes.",
+   "impact": "Estimated delay under 20 minutes",
+   "place": "ORE18, 5 miles West of McMinnville",
+   "route": "OR18",
+   "milepost": 41.58,
+   "lat": 45.16559,
+   "lon": -123.25314,
+   "start": "2026-12-14T10:47:52.08-08:00",
+   "updated": "2026-12-14T10:52:00-08:00",
+   "source": "ODOT TripCheck"
+  }
+ ],
+ "odot_active_statewide": 72
 }
