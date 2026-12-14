@@ -1,56 +1,77 @@
 {
- "fetched_at": "2026-12-14T07:31:58Z",
+ "fetched_at": "2026-12-14T08:01:58Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368017810,
-   "lat": 46.16722,
-   "lon": -123.91831,
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.20107,
+   "lon": -123.80818,
+   "sog_kn": 1.1,
+   "cog": 62.6,
+   "heading": 66,
+   "updated": "2026-12-14 08:02:49.233085498 +0000 UTC"
+  },
+  {
+   "mmsi": 367662190,
+   "name": "CASSANDRA ANN",
+   "lat": 46.16716,
+   "lon": -123.91839,
    "sog_kn": 0,
-   "cog": 45.7,
+   "cog": 285,
    "heading": 511,
-   "updated": "2026-12-14 07:38:37.48380093 +0000 UTC"
+   "updated": "2026-12-14 08:02:47.677438485 +0000 UTC"
   },
   {
    "mmsi": 367529030,
    "name": "CONNOR FOSS",
-   "lat": 46.19047,
-   "lon": -123.82972,
+   "lat": 46.19048,
+   "lon": -123.82969,
    "sog_kn": 0,
    "cog": 166.4,
-   "heading": 167,
-   "updated": "2026-12-14 07:38:52.931766522 +0000 UTC"
+   "heading": 168,
+   "updated": "2026-12-14 08:02:42.155693706 +0000 UTC"
   },
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16864,
-   "lon": -123.91389,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-14 07:38:37.161720719 +0000 UTC"
-  },
-  {
-   "mmsi": 414148000,
-   "name": "GUO YUAN 32",
-   "lat": 46.24034,
-   "lon": -123.72225,
+   "mmsi": 372059000,
+   "name": "INDIGO ACE",
+   "lat": 46.23197,
+   "lon": -123.73769,
    "type_code": 70,
    "type": "Cargo ship",
    "destination": "US VAN",
-   "updated": "2026-12-14 07:38:49.7275453 +0000 UTC"
+   "updated": "2026-12-14 08:02:37.788809115 +0000 UTC"
   },
   {
-   "mmsi": 366766530,
-   "name": "SALVAGE CHIEF",
-   "lat": 46.19647,
-   "lon": -123.7971,
-   "type_code": 90,
-   "type": "Other vessel",
-   "destination": "AWAITING;ORDERS",
-   "updated": "2026-12-14 07:38:43.390872442 +0000 UTC"
+   "mmsi": 366999936,
+   "name": "MLB 47283",
+   "lat": 46.28158,
+   "lon": -124.04678,
+   "sog_kn": 0,
+   "cog": 28.2,
+   "heading": 511,
+   "updated": "2026-12-14 08:02:36.279821887 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16779,
+   "lon": -123.91438,
+   "sog_kn": 0,
+   "cog": 195.2,
+   "heading": 511,
+   "updated": "2026-12-14 08:03:01.845376242 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18812,
+   "lon": -123.86171,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "SEATTLE",
+   "updated": "2026-12-14 08:02:50.405589919 +0000 UTC"
   }
  ]
 }
