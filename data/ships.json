@@ -1,36 +1,27 @@
 {
- "fetched_at": "2026-12-14T20:02:09Z",
+ "fetched_at": "2026-12-14T20:32:09Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367353590,
-   "lat": 46.16724,
-   "lon": -123.91702,
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16721,
+   "lon": -123.91711,
    "sog_kn": 0,
-   "cog": 50.8,
+   "cog": 199.3,
    "heading": 511,
-   "updated": "2026-12-14 20:03:13.258032564 +0000 UTC"
+   "updated": "2026-12-14 20:32:46.539110612 +0000 UTC"
   },
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16852,
-   "lon": -123.91401,
-   "sog_kn": 0,
-   "cog": 0,
+   "mmsi": 367788590,
+   "name": "PROTECTOR",
+   "lat": 46.18863,
+   "lon": -123.85524,
+   "sog_kn": 0.1,
+   "cog": 336.4,
    "heading": 511,
-   "updated": "2026-12-14 20:02:55.22264071 +0000 UTC"
-  },
-  {
-   "mmsi": 303436000,
-   "name": "MELISSA C",
-   "lat": 46.22218,
-   "lon": -124.31253,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US SEA",
-   "updated": "2026-12-14 20:03:01.411141734 +0000 UTC"
+   "updated": "2026-12-14 20:32:56.29473227 +0000 UTC"
   }
  ]
 }
