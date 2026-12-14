@@ -1,103 +1,56 @@
 {
- "fetched_at": "2026-12-14T07:01:58Z",
+ "fetched_at": "2026-12-14T07:31:58Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367070360,
-   "lat": 46.16723,
-   "lon": -123.91739,
+   "mmsi": 368017810,
+   "lat": 46.16722,
+   "lon": -123.91831,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 45.7,
    "heading": 511,
-   "updated": "2026-12-14 07:02:38.979675824 +0000 UTC"
-  },
-  {
-   "mmsi": 367439830,
-   "lat": 46.16881,
-   "lon": -123.91389,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-14 07:02:32.705574892 +0000 UTC"
-  },
-  {
-   "mmsi": 367788590,
-   "lat": 46.18863,
-   "lon": -123.85524,
-   "sog_kn": 0,
-   "cog": 336.4,
-   "heading": 511,
-   "updated": "2026-12-14 07:02:56.563218348 +0000 UTC"
-  },
-  {
-   "mmsi": 367605150,
-   "name": "ASTORIA",
-   "lat": 46.16836,
-   "lon": -123.9186,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-14 07:02:33.326886404 +0000 UTC"
-  },
-  {
-   "mmsi": 338570000,
-   "name": "BAYPORT",
-   "lat": 46.19089,
-   "lon": -123.9146,
-   "sog_kn": 8.5,
-   "cog": 112.9,
-   "heading": 112,
-   "updated": "2026-12-14 07:02:50.026957664 +0000 UTC"
-  },
-  {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16839,
-   "lon": -123.91834,
-   "sog_kn": 0,
-   "cog": 80.2,
-   "heading": 350,
-   "updated": "2026-12-14 07:02:56.713747645 +0000 UTC"
+   "updated": "2026-12-14 07:38:37.48380093 +0000 UTC"
   },
   {
    "mmsi": 367529030,
    "name": "CONNOR FOSS",
-   "lat": 46.19049,
-   "lon": -123.8297,
+   "lat": 46.19047,
+   "lon": -123.82972,
    "sog_kn": 0,
-   "cog": 94.1,
+   "cog": 166.4,
    "heading": 167,
-   "updated": "2026-12-14 07:02:54.025225193 +0000 UTC"
+   "updated": "2026-12-14 07:38:52.931766522 +0000 UTC"
   },
   {
    "mmsi": 367327250,
    "name": "ENDEAVOR",
-   "lat": 46.1686,
-   "lon": -123.91391,
+   "lat": 46.16864,
+   "lon": -123.91389,
    "sog_kn": 0,
-   "cog": 154.7,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-14 07:02:49.731743325 +0000 UTC"
+   "updated": "2026-12-14 07:38:37.161720719 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
-   "sog_kn": 0,
-   "cog": 29.9,
-   "heading": 178,
-   "updated": "2026-12-14 07:02:49.731149882 +0000 UTC"
-  },
-  {
-   "mmsi": 372059000,
-   "name": "INDIGO ACE",
-   "lat": 46.2316,
-   "lon": -123.73774,
+   "mmsi": 414148000,
+   "name": "GUO YUAN 32",
+   "lat": 46.24034,
+   "lon": -123.72225,
    "type_code": 70,
    "type": "Cargo ship",
    "destination": "US VAN",
-   "updated": "2026-12-14 07:02:35.39947324 +0000 UTC"
+   "updated": "2026-12-14 07:38:49.7275453 +0000 UTC"
+  },
+  {
+   "mmsi": 366766530,
+   "name": "SALVAGE CHIEF",
+   "lat": 46.19647,
+   "lon": -123.7971,
+   "type_code": 90,
+   "type": "Other vessel",
+   "destination": "AWAITING;ORDERS",
+   "updated": "2026-12-14 07:38:43.390872442 +0000 UTC"
   }
  ]
 }
