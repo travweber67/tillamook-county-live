@@ -1,55 +1,77 @@
 {
- "fetched_at": "2026-12-14T15:32:04Z",
+ "fetched_at": "2026-12-14T16:02:05Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367070360,
-   "lat": 46.1672,
-   "lon": -123.91738,
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16855,
+   "lon": -123.914,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 167.5,
    "heading": 511,
-   "updated": "2026-12-14 15:32:40.896249678 +0000 UTC"
+   "updated": "2026-12-14 16:03:06.033884337 +0000 UTC"
   },
   {
-   "mmsi": 368017810,
-   "lat": 46.16722,
-   "lon": -123.91833,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16861,
+   "lon": -123.91396,
    "sog_kn": 0,
-   "cog": 45.7,
+   "cog": 171,
    "heading": 511,
-   "updated": "2026-12-14 15:32:35.379807439 +0000 UTC"
+   "updated": "2026-12-14 16:02:48.372588287 +0000 UTC"
   },
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.1672,
-   "lon": -123.91707,
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30465,
+   "lon": -124.04028,
    "sog_kn": 0,
-   "cog": 174.1,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-14 15:32:35.931005048 +0000 UTC"
+   "updated": "2026-12-14 16:02:55.207361223 +0000 UTC"
   },
   {
-   "mmsi": 367680750,
-   "name": "PROLIFIK",
-   "lat": 46.16897,
-   "lon": -123.91377,
-   "sog_kn": 0,
-   "cog": 103.4,
-   "heading": 511,
-   "updated": "2026-12-14 15:32:58.833662407 +0000 UTC"
+   "mmsi": 563150400,
+   "name": "MH ADAGIO",
+   "lat": 45.66367,
+   "lon": -124.3902,
+   "sog_kn": 9.6,
+   "cog": 201.4,
+   "heading": 199,
+   "updated": "2026-12-14 16:02:44.615181058 +0000 UTC"
   },
   {
    "mmsi": 367788590,
    "name": "PROTECTOR",
-   "lat": 46.18864,
-   "lon": -123.85524,
+   "lat": 46.18863,
+   "lon": -123.85523,
    "sog_kn": 0,
    "cog": 336.4,
    "heading": 511,
-   "updated": "2026-12-14 15:32:57.38550104 +0000 UTC"
+   "updated": "2026-12-14 16:02:56.311972873 +0000 UTC"
+  },
+  {
+   "mmsi": 367070360,
+   "name": "SOJOURN",
+   "lat": 46.16721,
+   "lon": -123.91739,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-14 16:02:40.050279041 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18811,
+   "lon": -123.86171,
+   "sog_kn": 0,
+   "cog": 315.1,
+   "heading": 308,
+   "updated": "2026-12-14 16:02:48.545707442 +0000 UTC"
   }
  ]
 }
