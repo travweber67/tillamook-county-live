@@ -1,65 +1,64 @@
 {
- "fetched_at": "2026-12-14T22:32:11Z",
+ "fetched_at": "2026-12-14T23:02:11Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367089450,
-   "lat": 46.19172,
-   "lon": -123.85449,
-   "sog_kn": 2.7,
-   "cog": 60.8,
-   "heading": 511,
-   "updated": "2026-12-14 22:32:50.402870901 +0000 UTC"
+   "mmsi": 303436012,
+   "lat": 46.19061,
+   "lon": -123.83399,
+   "sog_kn": 0.8,
+   "cog": 192.7,
+   "heading": 203,
+   "updated": "2026-12-14 23:02:45.916619275 +0000 UTC"
   },
   {
    "mmsi": 367397450,
-   "lat": 46.16719,
-   "lon": -123.9172,
+   "lat": 46.1672,
+   "lon": -123.91721,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-14 22:32:56.579191033 +0000 UTC"
+   "updated": "2026-12-14 23:02:56.135370715 +0000 UTC"
+  },
+  {
+   "mmsi": 368017810,
+   "lat": 46.16722,
+   "lon": -123.91833,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-14 23:02:44.281851519 +0000 UTC"
   },
   {
    "mmsi": 367175590,
    "name": "FV  CHANDALAR",
    "lat": 46.16723,
-   "lon": -123.91708,
+   "lon": -123.91709,
    "sog_kn": 0,
-   "cog": 1.9,
+   "cog": 178.8,
    "heading": 511,
-   "updated": "2026-12-14 22:33:06.520078848 +0000 UTC"
+   "updated": "2026-12-14 23:03:06.854625354 +0000 UTC"
   },
   {
-   "mmsi": 636021351,
-   "name": "HSL VARNA",
-   "lat": 46.24398,
-   "lon": -124.38968,
-   "sog_kn": 2.5,
-   "cog": 178.3,
-   "heading": 179,
-   "updated": "2026-12-14 22:32:59.298574225 +0000 UTC"
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25829,
+   "lon": -123.98517,
+   "sog_kn": 1.9,
+   "cog": 218.7,
+   "heading": 242,
+   "updated": "2026-12-14 23:03:00.541514442 +0000 UTC"
   },
   {
-   "mmsi": 367037240,
-   "name": "IRON LADY",
-   "lat": 46.16811,
-   "lon": -123.91427,
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.17019,
+   "lon": -123.91444,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 218.4,
    "heading": 511,
-   "updated": "2026-12-14 22:32:53.071613309 +0000 UTC"
-  },
-  {
-   "mmsi": 303436000,
-   "name": "MELISSA C",
-   "lat": 46.19604,
-   "lon": -123.92771,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US SEA",
-   "updated": "2026-12-14 22:33:01.8464723 +0000 UTC"
+   "updated": "2026-12-14 23:03:03.455817294 +0000 UTC"
   }
  ]
 }
