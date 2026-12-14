@@ -1,36 +1,16 @@
 {
- "fetched_at": "2026-12-14T00:01:51Z",
+ "fetched_at": "2026-12-14T00:31:52Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 1 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16856,
-   "lon": -123.91398,
+   "mmsi": 367439830,
+   "lat": 46.16881,
+   "lon": -123.9139,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-14 00:02:24.638602807 +0000 UTC"
-  },
-  {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
-   "sog_kn": 0,
-   "cog": 221.4,
-   "heading": 177,
-   "updated": "2026-12-14 00:02:28.485932451 +0000 UTC"
-  },
-  {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16775,
-   "lon": -123.9144,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-14 00:02:20.450397539 +0000 UTC"
+   "updated": "2026-12-14 00:32:33.756802281 +0000 UTC"
   }
  ]
 }
