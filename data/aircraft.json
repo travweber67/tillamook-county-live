@@ -1,17 +1,6 @@
 {
- "fetched_at": "2026-12-14T14:32:03Z",
- "status": "ok",
- "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
- "aircraft": [
-  {
-   "hex": "ac9f3e",
-   "callsign": "N912MT",
-   "type": "GL5T",
-   "alt_ft": null,
-   "gs_kn": 0.1,
-   "track": null,
-   "lat": 45.542084,
-   "lon": -122.956009
-  }
- ]
+ "fetched_at": "2026-12-14T15:02:03Z",
+ "status": "error",
+ "note": "adsb.fi returned HTTP 521.",
+ "aircraft": []
 }

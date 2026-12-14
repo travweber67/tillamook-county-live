@@ -1,95 +1,37 @@
 {
- "fetched_at": "2026-12-14T14:32:03Z",
+ "fetched_at": "2026-12-14T15:02:03Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367070360,
-   "lat": 46.16719,
-   "lon": -123.91734,
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-14 14:32:39.761009893 +0000 UTC"
-  },
-  {
-   "mmsi": 367182290,
-   "lat": 46.30516,
-   "lon": -124.04028,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-14 14:33:07.074358416 +0000 UTC"
-  },
-  {
-   "mmsi": 367397450,
-   "name": "CAROL M",
-   "lat": 46.16721,
-   "lon": -123.91721,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-14 14:32:41.865070466 +0000 UTC"
-  },
-  {
-   "mmsi": 369493291,
-   "name": "CG47217",
-   "lat": 46.28135,
-   "lon": -124.04694,
-   "sog_kn": 0,
-   "cog": 125.8,
-   "heading": 511,
-   "updated": "2026-12-14 14:32:49.39275948 +0000 UTC"
-  },
-  {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16839,
-   "lon": -123.91835,
-   "sog_kn": 0,
-   "cog": 80.2,
-   "heading": 350,
-   "updated": "2026-12-14 14:32:47.117229187 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16864,
-   "lon": -123.91396,
-   "sog_kn": 0,
-   "cog": 11.3,
-   "heading": 511,
-   "updated": "2026-12-14 14:32:57.790278553 +0000 UTC"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30464,
-   "lon": -124.04023,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-14 14:32:55.714638889 +0000 UTC"
+   "cog": 290,
+   "heading": 177,
+   "updated": "2026-12-14 15:03:08.148231903 +0000 UTC"
   },
   {
    "mmsi": 368502980,
    "name": "TUULI C",
-   "lat": 46.16407,
-   "lon": -124.19457,
-   "sog_kn": 1.4,
-   "cog": 245.9,
-   "heading": 241,
-   "updated": "2026-12-14 14:32:55.218764578 +0000 UTC"
+   "lat": 46.15581,
+   "lon": -124.22344,
+   "sog_kn": 2.4,
+   "cog": 223.6,
+   "heading": 225,
+   "updated": "2026-12-14 15:03:01.435046336 +0000 UTC"
   },
   {
    "mmsi": 367170860,
    "name": "WRANGLER",
-   "lat": 46.16849,
+   "lat": 46.16847,
    "lon": -123.91406,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-14 14:32:47.280677862 +0000 UTC"
+   "updated": "2026-12-14 15:02:56.886376958 +0000 UTC"
   }
  ]
 }
