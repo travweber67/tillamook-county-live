@@ -1,64 +1,36 @@
 {
- "fetched_at": "2026-12-14T23:02:11Z",
+ "fetched_at": "2026-12-14T23:32:12Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 303436012,
-   "lat": 46.19061,
-   "lon": -123.83399,
-   "sog_kn": 0.8,
-   "cog": 192.7,
-   "heading": 203,
-   "updated": "2026-12-14 23:02:45.916619275 +0000 UTC"
-  },
-  {
-   "mmsi": 367397450,
-   "lat": 46.1672,
-   "lon": -123.91721,
+   "mmsi": 368155260,
+   "lat": 46.27017,
+   "lon": -123.94625,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-14 23:02:56.135370715 +0000 UTC"
+   "updated": "2026-12-14 23:32:43.992269058 +0000 UTC"
   },
   {
-   "mmsi": 368017810,
-   "lat": 46.16722,
-   "lon": -123.91833,
-   "sog_kn": 0,
-   "cog": 360,
+   "mmsi": 367089450,
+   "name": "JOHN M",
+   "lat": 46.21078,
+   "lon": -123.78479,
+   "sog_kn": 17.4,
+   "cog": 245.3,
    "heading": 511,
-   "updated": "2026-12-14 23:02:44.281851519 +0000 UTC"
+   "updated": "2026-12-14 23:33:05.683208071 +0000 UTC"
   },
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16723,
-   "lon": -123.91709,
-   "sog_kn": 0,
-   "cog": 178.8,
-   "heading": 511,
-   "updated": "2026-12-14 23:03:06.854625354 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25829,
-   "lon": -123.98517,
-   "sog_kn": 1.9,
-   "cog": 218.7,
-   "heading": 242,
-   "updated": "2026-12-14 23:03:00.541514442 +0000 UTC"
-  },
-  {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.17019,
-   "lon": -123.91444,
-   "sog_kn": 0,
-   "cog": 218.4,
-   "heading": 511,
-   "updated": "2026-12-14 23:03:03.455817294 +0000 UTC"
+   "mmsi": 366608000,
+   "name": "SEAWARD EXPLORER",
+   "lat": 46.18892,
+   "lon": -123.8606,
+   "type_code": 0,
+   "type": "Vessel",
+   "destination": "ASTORIA,0R",
+   "updated": "2026-12-14 23:33:09.976784802 +0000 UTC"
   }
  ]
 }
