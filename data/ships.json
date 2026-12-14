@@ -1,27 +1,56 @@
 {
- "fetched_at": "2026-12-14T20:32:09Z",
+ "fetched_at": "2026-12-14T21:02:10Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16721,
-   "lon": -123.91711,
-   "sog_kn": 0,
-   "cog": 199.3,
+   "mmsi": 269736000,
+   "lat": 46.19917,
+   "lon": -123.79076,
+   "sog_kn": 0.4,
+   "cog": 170.3,
    "heading": 511,
-   "updated": "2026-12-14 20:32:46.539110612 +0000 UTC"
+   "updated": "2026-12-14 21:03:10.745126583 +0000 UTC"
   },
   {
-   "mmsi": 367788590,
-   "name": "PROTECTOR",
-   "lat": 46.18863,
-   "lon": -123.85524,
-   "sog_kn": 0.1,
-   "cog": 336.4,
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
+   "sog_kn": 0,
+   "cog": 252.7,
+   "heading": 177,
+   "updated": "2026-12-14 21:02:59.106013232 +0000 UTC"
+  },
+  {
+   "mmsi": 636021351,
+   "name": "HSL VARNA",
+   "lat": 46.20272,
+   "lon": -124.38477,
+   "sog_kn": 4.2,
+   "cog": 46.3,
+   "heading": 28,
+   "updated": "2026-12-14 21:02:49.575573722 +0000 UTC"
+  },
+  {
+   "mmsi": 367680750,
+   "name": "PROLIFIK",
+   "lat": 46.16898,
+   "lon": -123.9138,
+   "sog_kn": 0,
+   "cog": 103.4,
    "heading": 511,
-   "updated": "2026-12-14 20:32:56.29473227 +0000 UTC"
+   "updated": "2026-12-14 21:02:59.34625182 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18809,
+   "lon": -123.86168,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "SEATTLE",
+   "updated": "2026-12-14 21:02:50.079895313 +0000 UTC"
   }
  ]
 }
