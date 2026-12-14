@@ -1,82 +1,65 @@
 {
- "fetched_at": "2026-12-14T05:31:56Z",
+ "fetched_at": "2026-12-14T06:01:57Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338424194,
-   "lat": 46.30559,
-   "lon": -124.03862,
+   "mmsi": 303679000,
+   "lat": 46.16937,
+   "lon": -123.91361,
    "sog_kn": 0,
-   "cog": 69.9,
+   "cog": 111.5,
    "heading": 511,
-   "updated": "2026-12-14 05:32:32.066484653 +0000 UTC"
+   "updated": "2026-12-14 06:02:36.359694236 +0000 UTC"
   },
   {
-   "mmsi": 366999892,
-   "lat": 46.28124,
-   "lon": -124.04619,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-14 05:32:40.893859399 +0000 UTC"
+   "mmsi": 367397450,
+   "lat": 46.16721,
+   "lon": -123.9172,
+   "sog_kn": 0,
+   "cog": 263.1,
+   "heading": 511,
+   "updated": "2026-12-14 06:02:27.904682711 +0000 UTC"
   },
   {
-   "mmsi": 367531260,
-   "lat": 46.16873,
+   "mmsi": 367439830,
+   "name": "KELTIE",
+   "lat": 46.16881,
    "lon": -123.9139,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-14 05:32:52.333780108 +0000 UTC"
-  },
-  {
-   "mmsi": 367762190,
-   "lat": 46.27034,
-   "lon": -123.94718,
-   "sog_kn": 0,
-   "cog": 34.6,
-   "heading": 511,
-   "updated": "2026-12-14 05:32:32.662535373 +0000 UTC"
-  },
-  {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.1684,
-   "lon": -123.91834,
-   "sog_kn": 0,
-   "cog": 80.2,
-   "heading": 349,
-   "updated": "2026-12-14 05:32:37.239927793 +0000 UTC"
+   "updated": "2026-12-14 06:02:34.189376266 +0000 UTC"
   },
   {
    "mmsi": 366999936,
    "name": "MLB 47283",
    "lat": 46.28158,
-   "lon": -124.04679,
+   "lon": -124.04678,
    "sog_kn": 0,
    "cog": 28.2,
    "heading": 511,
-   "updated": "2026-12-14 05:32:36.27446646 +0000 UTC"
+   "updated": "2026-12-14 06:02:37.0940449 +0000 UTC"
   },
   {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19996,
-   "lon": -123.76045,
+   "mmsi": 367070360,
+   "name": "SOJOURN",
+   "lat": 46.16722,
+   "lon": -123.9174,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-14 05:32:42.006721005 +0000 UTC"
+   "updated": "2026-12-14 06:02:38.746336552 +0000 UTC"
   },
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25739,
-   "lon": -123.98324,
-   "sog_kn": 0.2,
-   "cog": 70.4,
-   "heading": 50,
-   "updated": "2026-12-14 05:32:33.086489576 +0000 UTC"
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18814,
+   "lon": -123.86171,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "SEATTLE",
+   "updated": "2026-12-14 06:02:49.909834715 +0000 UTC"
   }
  ]
 }
