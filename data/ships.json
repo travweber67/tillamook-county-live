@@ -1,97 +1,36 @@
 {
- "fetched_at": "2026-12-13T23:31:51Z",
+ "fetched_at": "2026-12-14T00:01:51Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367662190,
-   "lat": 46.16717,
-   "lon": -123.9184,
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16856,
+   "lon": -123.91398,
    "sog_kn": 0,
-   "cog": 285,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-13 23:32:47.547773126 +0000 UTC"
+   "updated": "2026-12-14 00:02:24.638602807 +0000 UTC"
   },
   {
-   "mmsi": 368017810,
-   "lat": 46.16721,
-   "lon": -123.91835,
-   "sog_kn": 0,
-   "cog": 45.7,
-   "heading": 511,
-   "updated": "2026-12-13 23:32:34.942263655 +0000 UTC"
-  },
-  {
-   "mmsi": 366999922,
-   "name": "CG47284",
-   "lat": 46.28132,
-   "lon": -124.04677,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-13 23:32:59.429965518 +0000 UTC"
-  },
-  {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
+   "mmsi": 367156340,
+   "name": "GRANADA",
    "lat": 46.16725,
-   "lon": -123.91709,
+   "lon": -123.9179,
    "sog_kn": 0,
-   "cog": 10.7,
-   "heading": 511,
-   "updated": "2026-12-13 23:32:36.194053245 +0000 UTC"
+   "cog": 221.4,
+   "heading": 177,
+   "updated": "2026-12-14 00:02:28.485932451 +0000 UTC"
   },
   {
-   "mmsi": 414148000,
-   "name": "GUO YUAN 32",
-   "lat": 46.24163,
-   "lon": -123.722,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US VAN",
-   "updated": "2026-12-13 23:32:56.152155045 +0000 UTC"
-  },
-  {
-   "mmsi": 367388280,
-   "name": "NEW LIFE",
-   "lat": 45.93963,
-   "lon": -124.11652,
-   "sog_kn": 6.6,
-   "cog": 176.3,
-   "heading": 173,
-   "updated": "2026-12-13 23:32:43.225429316 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25723,
-   "lon": -123.98381,
-   "sog_kn": 0.3,
-   "cog": 318.8,
-   "heading": 96,
-   "updated": "2026-12-13 23:32:44.589609119 +0000 UTC"
-  },
-  {
-   "mmsi": 367531260,
-   "name": "SOUTHEAST",
-   "lat": 46.16872,
-   "lon": -123.91391,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-13 23:32:52.510691581 +0000 UTC"
-  },
-  {
-   "mmsi": 368502980,
-   "name": "TUULI C",
-   "lat": 45.97631,
-   "lon": -124.33754,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "US^0TDK>1059",
-   "updated": "2026-12-13 23:32:49.404964972 +0000 UTC",
-   "sog_kn": 4.6,
-   "cog": 165.9,
-   "heading": 182
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16775,
+   "lon": -123.9144,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-14 00:02:20.450397539 +0000 UTC"
   }
  ]
 }
