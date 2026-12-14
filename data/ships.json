@@ -1,54 +1,86 @@
 {
- "fetched_at": "2026-12-14T16:32:05Z",
+ "fetched_at": "2026-12-14T17:02:06Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367070360,
-   "lat": 46.16719,
-   "lon": -123.91741,
+   "mmsi": 367089450,
+   "lat": 46.22652,
+   "lon": -123.9657,
+   "sog_kn": 19.2,
+   "cog": 324.5,
+   "heading": 511,
+   "updated": "2026-12-14 17:03:00.545364521 +0000 UTC"
+  },
+  {
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.1686,
+   "lon": -123.91404,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-14 17:02:48.136911992 +0000 UTC"
+  },
+  {
+   "mmsi": 366999466,
+   "name": "CG47240",
+   "lat": 46.2814,
+   "lon": -124.04671,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "destination": "YB",
+   "updated": "2026-12-14 17:02:59.854637203 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.1684,
+   "lon": -123.91837,
+   "sog_kn": 0,
+   "cog": 80.2,
+   "heading": 350,
+   "updated": "2026-12-14 17:02:47.663395656 +0000 UTC"
+  },
+  {
+   "mmsi": 368155260,
+   "name": "FLASHER",
+   "lat": 46.27019,
+   "lon": -123.94621,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-14 16:32:39.613627957 +0000 UTC"
+   "updated": "2026-12-14 17:03:00.005617128 +0000 UTC"
   },
   {
-   "mmsi": 367397450,
-   "lat": 46.1672,
-   "lon": -123.91722,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-14 16:32:43.378073905 +0000 UTC"
-  },
-  {
-   "mmsi": 369970644,
-   "lat": 46.20182,
-   "lon": -123.95416,
-   "sog_kn": 0.1,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-14 16:33:01.778235094 +0000 UTC"
+   "mmsi": 563053200,
+   "name": "NORD KANMON",
+   "lat": 45.92509,
+   "lon": -124.23151,
+   "sog_kn": 10.8,
+   "cog": 182,
+   "heading": 184,
+   "updated": "2026-12-14 17:02:53.487126624 +0000 UTC"
   },
   {
    "mmsi": 367046890,
    "name": "PACIFIC FUTURE",
-   "lat": 46.17015,
-   "lon": -123.91452,
+   "lat": 46.17012,
+   "lon": -123.91446,
    "sog_kn": 0,
-   "cog": 292.9,
+   "cog": 229.4,
    "heading": 511,
-   "updated": "2026-12-14 16:32:51.031187091 +0000 UTC"
+   "updated": "2026-12-14 17:03:03.306502368 +0000 UTC"
   },
   {
    "mmsi": 368502980,
    "name": "TUULI C",
-   "lat": 46.11305,
-   "lon": -124.29215,
-   "sog_kn": 2.1,
-   "cog": 165.8,
-   "heading": 222,
-   "updated": "2026-12-14 16:32:45.526819712 +0000 UTC"
+   "lat": 46.09943,
+   "lon": -124.31301,
+   "sog_kn": 1.9,
+   "cog": 262.9,
+   "heading": 221,
+   "updated": "2026-12-14 17:02:57.640203974 +0000 UTC"
   }
  ]
 }
