@@ -1,104 +1,66 @@
 {
- "fetched_at": "2026-12-14T12:02:01Z",
+ "fetched_at": "2026-12-14T12:32:01Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367070360,
-   "lat": 46.16719,
-   "lon": -123.91739,
+   "mmsi": 367788590,
+   "lat": 46.18863,
+   "lon": -123.85524,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 336.4,
    "heading": 511,
-   "updated": "2026-12-14 12:02:39.937134076 +0000 UTC"
+   "updated": "2026-12-14 12:32:56.142737159 +0000 UTC"
   },
   {
-   "mmsi": 367662190,
-   "lat": 46.16716,
-   "lon": -123.91839,
+   "mmsi": 366954430,
+   "name": "CAPT RYAN",
+   "lat": 46.17077,
+   "lon": -123.91361,
+   "sog_kn": 7.9,
+   "cog": 25.4,
+   "heading": 29,
+   "updated": "2026-12-14 12:32:45.279308877 +0000 UTC"
+  },
+  {
+   "mmsi": 538011885,
+   "name": "FORTUNE RISE",
+   "lat": 46.20267,
+   "lon": -123.81398,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US KAM",
+   "updated": "2026-12-14 12:33:09.510557383 +0000 UTC"
+  },
+  {
+   "mmsi": 414148000,
+   "name": "GUO YUAN 32",
+   "lat": 46.24173,
+   "lon": -123.71612,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US VAN",
+   "updated": "2026-12-14 12:32:44.147769734 +0000 UTC"
+  },
+  {
+   "mmsi": 367680750,
+   "name": "PROLIFIK",
+   "lat": 46.16897,
+   "lon": -123.91378,
    "sog_kn": 0,
-   "cog": 285,
+   "cog": 103.4,
    "heading": 511,
-   "updated": "2026-12-14 12:02:48.42620589 +0000 UTC"
+   "updated": "2026-12-14 12:33:01.250876922 +0000 UTC"
   },
   {
-   "mmsi": 369493291,
-   "name": "CG47217",
-   "lat": 46.28135,
-   "lon": -124.04696,
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.1881,
+   "lon": -123.86166,
    "sog_kn": 0,
-   "cog": 125.8,
-   "heading": 511,
-   "updated": "2026-12-14 12:02:52.376219246 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16861,
-   "lon": -123.91401,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-14 12:02:48.57802933 +0000 UTC"
-  },
-  {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16719,
-   "lon": -123.9171,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-14 12:02:44.965227148 +0000 UTC"
-  },
-  {
-   "mmsi": 368017810,
-   "name": "FV CHARLEY",
-   "lat": 46.16722,
-   "lon": -123.91833,
-   "sog_kn": 0,
-   "cog": 45.7,
-   "heading": 511,
-   "updated": "2026-12-14 12:02:37.100821167 +0000 UTC"
-  },
-  {
-   "mmsi": 367037240,
-   "name": "IRON LADY",
-   "lat": 46.16809,
-   "lon": -123.91426,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-14 12:02:44.276621627 +0000 UTC"
-  },
-  {
-   "mmsi": 366934290,
-   "name": "SANDRA FOSS",
-   "lat": 46.23713,
-   "lon": -123.98923,
-   "sog_kn": 7.2,
-   "cog": 133.4,
-   "heading": 139,
-   "updated": "2026-12-14 12:03:03.78494923 +0000 UTC"
-  },
-  {
-   "mmsi": 367023320,
-   "name": "SWIFT",
-   "lat": 46.19032,
-   "lon": -123.82952,
-   "sog_kn": 0.1,
-   "cog": 343,
-   "heading": 117,
-   "updated": "2026-12-14 12:02:54.439591418 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16845,
-   "lon": -123.91406,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-14 12:02:56.835400936 +0000 UTC"
+   "cog": 180.9,
+   "heading": 308,
+   "updated": "2026-12-14 12:32:48.032204457 +0000 UTC"
   }
  ]
 }
