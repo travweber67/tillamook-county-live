@@ -1,59 +1,37 @@
 {
- "fetched_at": "2026-12-14T19:02:09Z",
+ "fetched_at": "2026-12-14T19:32:09Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338123766,
-   "lat": 46.2747,
-   "lon": -123.94808,
-   "sog_kn": 3.8,
-   "cog": 163.5,
-   "heading": 511,
-   "updated": "2026-12-14 19:02:58.208669817 +0000 UTC"
-  },
-  {
-   "mmsi": 369493291,
-   "name": "CG47217",
-   "lat": 46.28135,
-   "lon": -124.04694,
+   "mmsi": 367182290,
+   "name": "LONG SHOT",
+   "lat": 46.30517,
+   "lon": -124.04031,
    "sog_kn": 0,
-   "cog": 112.4,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-14 19:02:53.085136276 +0000 UTC"
+   "updated": "2026-12-14 19:33:07.078862195 +0000 UTC"
   },
   {
-   "mmsi": 366999466,
-   "name": "CG47240",
-   "lat": 46.2813,
-   "lon": -124.04648,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "destination": "YB",
-   "updated": "2026-12-14 19:03:01.943497944 +0000 UTC"
+   "mmsi": 538011229,
+   "name": "LYNX",
+   "lat": 45.98663,
+   "lon": -124.31642,
+   "sog_kn": 9.5,
+   "cog": 185.9,
+   "heading": 189,
+   "updated": "2026-12-14 19:33:06.760472665 +0000 UTC"
   },
   {
-   "mmsi": 303436000,
-   "name": "MELISSA C",
-   "lat": 46.19661,
-   "lon": -124.27031,
-   "sog_kn": 2.6,
-   "cog": 315.1,
-   "heading": 282,
-   "updated": "2026-12-14 19:03:01.969582368 +0000 UTC",
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US SEA"
-  },
-  {
-   "mmsi": 368502980,
-   "name": "TUULI C",
-   "lat": 46.18161,
-   "lon": -124.22334,
-   "sog_kn": 4.8,
-   "cog": 19,
-   "heading": 41,
-   "updated": "2026-12-14 19:03:01.642650241 +0000 UTC"
+   "mmsi": 366608000,
+   "name": "SEAWARD EXPLORER",
+   "lat": 46.18894,
+   "lon": -123.8606,
+   "type_code": 0,
+   "type": "Vessel",
+   "destination": "ASTORIA,0R",
+   "updated": "2026-12-14 19:33:08.765573293 +0000 UTC"
   }
  ]
 }
