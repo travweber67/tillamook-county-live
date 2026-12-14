@@ -1,66 +1,36 @@
 {
- "fetched_at": "2026-12-14T12:32:01Z",
+ "fetched_at": "2026-12-14T13:02:01Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
    "mmsi": 367788590,
    "lat": 46.18863,
-   "lon": -123.85524,
+   "lon": -123.85523,
    "sog_kn": 0,
    "cog": 336.4,
    "heading": 511,
-   "updated": "2026-12-14 12:32:56.142737159 +0000 UTC"
+   "updated": "2026-12-14 13:02:56.001817629 +0000 UTC"
   },
   {
-   "mmsi": 366954430,
-   "name": "CAPT RYAN",
-   "lat": 46.17077,
-   "lon": -123.91361,
-   "sog_kn": 7.9,
-   "cog": 25.4,
-   "heading": 29,
-   "updated": "2026-12-14 12:32:45.279308877 +0000 UTC"
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19067,
+   "lon": -123.82982,
+   "sog_kn": 1.8,
+   "cog": 89.4,
+   "heading": 94,
+   "updated": "2026-12-14 13:02:56.302269536 +0000 UTC"
   },
   {
-   "mmsi": 538011885,
-   "name": "FORTUNE RISE",
-   "lat": 46.20267,
-   "lon": -123.81398,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US KAM",
-   "updated": "2026-12-14 12:33:09.510557383 +0000 UTC"
-  },
-  {
-   "mmsi": 414148000,
-   "name": "GUO YUAN 32",
-   "lat": 46.24173,
-   "lon": -123.71612,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US VAN",
-   "updated": "2026-12-14 12:32:44.147769734 +0000 UTC"
-  },
-  {
-   "mmsi": 367680750,
-   "name": "PROLIFIK",
-   "lat": 46.16897,
-   "lon": -123.91378,
-   "sog_kn": 0,
-   "cog": 103.4,
-   "heading": 511,
-   "updated": "2026-12-14 12:33:01.250876922 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.1881,
-   "lon": -123.86166,
-   "sog_kn": 0,
-   "cog": 180.9,
-   "heading": 308,
-   "updated": "2026-12-14 12:32:48.032204457 +0000 UTC"
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25751,
+   "lon": -123.98308,
+   "sog_kn": 0.6,
+   "cog": 11.4,
+   "heading": 157,
+   "updated": "2026-12-14 13:02:58.108151373 +0000 UTC"
   }
  ]
 }
