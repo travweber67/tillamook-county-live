@@ -1,45 +1,46 @@
 {
- "fetched_at": "2026-12-14T10:32:00Z",
+ "fetched_at": "2026-12-14T11:02:00Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367187080,
-   "lat": 46.16909,
-   "lon": -123.91375,
+   "mmsi": 338424194,
+   "lat": 46.3056,
+   "lon": -124.03859,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 79.9,
    "heading": 511,
-   "updated": "2026-12-14 10:33:15.910542368 +0000 UTC"
+   "updated": "2026-12-14 11:02:30.329082928 +0000 UTC"
   },
   {
-   "mmsi": 367353590,
-   "lat": 46.16723,
-   "lon": -123.91704,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16861,
+   "lon": -123.91396,
    "sog_kn": 0,
-   "cog": 50.8,
+   "cog": 19.8,
    "heading": 511,
-   "updated": "2026-12-14 10:33:14.027072594 +0000 UTC"
+   "updated": "2026-12-14 11:02:58.285276293 +0000 UTC"
   },
   {
    "mmsi": 367156340,
    "name": "GRANADA",
    "lat": 46.16725,
-   "lon": -123.91792,
+   "lon": -123.9179,
    "sog_kn": 0,
-   "cog": 150.4,
-   "heading": 177,
-   "updated": "2026-12-14 10:32:59.048352737 +0000 UTC"
+   "cog": 121.7,
+   "heading": 176,
+   "updated": "2026-12-14 11:02:29.082050007 +0000 UTC"
   },
   {
-   "mmsi": 367788590,
-   "name": "PROTECTOR",
-   "lat": 46.18864,
-   "lon": -123.85524,
+   "mmsi": 366999936,
+   "name": "MLB 47283",
+   "lat": 46.28157,
+   "lon": -124.04679,
    "sog_kn": 0,
-   "cog": 336.4,
+   "cog": 28.2,
    "heading": 511,
-   "updated": "2026-12-14 10:32:58.44564983 +0000 UTC"
+   "updated": "2026-12-14 11:02:38.05427825 +0000 UTC"
   }
  ]
 }
