@@ -1,57 +1,45 @@
 {
- "fetched_at": "2026-12-14T10:01:59Z",
+ "fetched_at": "2026-12-14T10:32:00Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
+  {
+   "mmsi": 367187080,
+   "lat": 46.16909,
+   "lon": -123.91375,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-14 10:33:15.910542368 +0000 UTC"
+  },
+  {
+   "mmsi": 367353590,
+   "lat": 46.16723,
+   "lon": -123.91704,
+   "sog_kn": 0,
+   "cog": 50.8,
+   "heading": 511,
+   "updated": "2026-12-14 10:33:14.027072594 +0000 UTC"
+  },
   {
    "mmsi": 367156340,
    "name": "GRANADA",
-   "lat": 46.16723,
-   "lon": -123.9179,
+   "lat": 46.16725,
+   "lon": -123.91792,
    "sog_kn": 0,
-   "cog": 226.3,
+   "cog": 150.4,
    "heading": 177,
-   "updated": "2026-12-14 10:02:57.505960385 +0000 UTC"
+   "updated": "2026-12-14 10:32:59.048352737 +0000 UTC"
   },
   {
-   "mmsi": 366999936,
-   "name": "MLB 47283",
-   "lat": 46.28158,
-   "lon": -124.04678,
+   "mmsi": 367788590,
+   "name": "PROTECTOR",
+   "lat": 46.18864,
+   "lon": -123.85524,
    "sog_kn": 0,
-   "cog": 28.2,
+   "cog": 336.4,
    "heading": 511,
-   "updated": "2026-12-14 10:02:36.517400806 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19994,
-   "lon": -123.76044,
-   "sog_kn": 0,
-   "cog": 8.6,
-   "heading": 511,
-   "updated": "2026-12-14 10:02:51.17555168 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25734,
-   "lon": -123.98277,
-   "sog_kn": 0.5,
-   "cog": 27.3,
-   "heading": 261,
-   "updated": "2026-12-14 10:02:32.289093705 +0000 UTC"
-  },
-  {
-   "mmsi": 368502980,
-   "name": "TUULI C",
-   "lat": 46.12728,
-   "lon": -124.22482,
-   "sog_kn": 4,
-   "cog": 49.3,
-   "heading": 54,
-   "updated": "2026-12-14 10:02:31.375120032 +0000 UTC"
+   "updated": "2026-12-14 10:32:58.44564983 +0000 UTC"
   }
  ]
 }
