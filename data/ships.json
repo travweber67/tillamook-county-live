@@ -1,57 +1,104 @@
 {
- "fetched_at": "2026-12-14T11:32:01Z",
+ "fetched_at": "2026-12-14T12:02:01Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16856,
-   "lon": -123.91402,
+   "mmsi": 367070360,
+   "lat": 46.16719,
+   "lon": -123.91739,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-14 11:33:04.78405996 +0000 UTC"
+   "updated": "2026-12-14 12:02:39.937134076 +0000 UTC"
   },
   {
    "mmsi": 367662190,
-   "name": "CASSANDRA ANN",
-   "lat": 46.16717,
-   "lon": -123.91837,
+   "lat": 46.16716,
+   "lon": -123.91839,
    "sog_kn": 0,
    "cog": 285,
    "heading": 511,
-   "updated": "2026-12-14 11:32:46.88616087 +0000 UTC"
+   "updated": "2026-12-14 12:02:48.42620589 +0000 UTC"
+  },
+  {
+   "mmsi": 369493291,
+   "name": "CG47217",
+   "lat": 46.28135,
+   "lon": -124.04696,
+   "sog_kn": 0,
+   "cog": 125.8,
+   "heading": 511,
+   "updated": "2026-12-14 12:02:52.376219246 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16861,
+   "lon": -123.91401,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-14 12:02:48.57802933 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16719,
+   "lon": -123.9171,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-14 12:02:44.965227148 +0000 UTC"
+  },
+  {
+   "mmsi": 368017810,
+   "name": "FV CHARLEY",
+   "lat": 46.16722,
+   "lon": -123.91833,
+   "sog_kn": 0,
+   "cog": 45.7,
+   "heading": 511,
+   "updated": "2026-12-14 12:02:37.100821167 +0000 UTC"
   },
   {
    "mmsi": 367037240,
    "name": "IRON LADY",
-   "lat": 46.1681,
-   "lon": -123.91424,
+   "lat": 46.16809,
+   "lon": -123.91426,
    "sog_kn": 0,
-   "cog": 7.9,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-14 11:32:44.799639471 +0000 UTC"
+   "updated": "2026-12-14 12:02:44.276621627 +0000 UTC"
   },
   {
-   "mmsi": 367788590,
-   "name": "PROTECTOR",
-   "lat": 46.18864,
-   "lon": -123.85524,
+   "mmsi": 366934290,
+   "name": "SANDRA FOSS",
+   "lat": 46.23713,
+   "lon": -123.98923,
+   "sog_kn": 7.2,
+   "cog": 133.4,
+   "heading": 139,
+   "updated": "2026-12-14 12:03:03.78494923 +0000 UTC"
+  },
+  {
+   "mmsi": 367023320,
+   "name": "SWIFT",
+   "lat": 46.19032,
+   "lon": -123.82952,
    "sog_kn": 0.1,
-   "cog": 336.4,
-   "heading": 511,
-   "updated": "2026-12-14 11:32:56.137913154 +0000 UTC"
+   "cog": 343,
+   "heading": 117,
+   "updated": "2026-12-14 12:02:54.439591418 +0000 UTC"
   },
   {
-   "mmsi": 368502980,
-   "name": "TUULI C",
-   "lat": 46.1486,
-   "lon": -124.19021,
-   "sog_kn": 3.8,
-   "cog": 136.7,
-   "heading": 214,
-   "updated": "2026-12-14 11:32:43.360256739 +0000 UTC"
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16845,
+   "lon": -123.91406,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-14 12:02:56.835400936 +0000 UTC"
   }
  ]
 }
