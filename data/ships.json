@@ -1,116 +1,56 @@
 {
- "fetched_at": "2026-12-14T04:01:55Z",
+ "fetched_at": "2026-12-14T04:31:55Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 11 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367762190,
-   "name": "BRANKO STORM",
-   "lat": 46.27033,
-   "lon": -123.9472,
-   "sog_kn": 0,
-   "cog": 34.6,
-   "heading": 511,
-   "updated": "2026-12-14 04:02:32.744753334 +0000 UTC"
-  },
-  {
-   "mmsi": 366999922,
-   "name": "CG47284",
-   "lat": 46.28132,
-   "lon": -124.04677,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-14 04:02:25.064235895 +0000 UTC"
-  },
-  {
-   "mmsi": 303679000,
-   "name": "DEFIANT",
-   "lat": 46.16934,
-   "lon": -123.91361,
-   "sog_kn": 0,
-   "cog": 6,
-   "heading": 511,
-   "updated": "2026-12-14 04:02:36.702678959 +0000 UTC"
-  },
-  {
-   "mmsi": 368017810,
-   "name": "FV CHARLEY",
-   "lat": 46.16722,
-   "lon": -123.91834,
-   "sog_kn": 0,
-   "cog": 45.7,
-   "heading": 511,
-   "updated": "2026-12-14 04:02:34.940604224 +0000 UTC"
-  },
-  {
-   "mmsi": 372059000,
-   "name": "INDIGO ACE",
-   "lat": 46.23162,
-   "lon": -123.73784,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US VAN",
-   "updated": "2026-12-14 04:02:25.214822132 +0000 UTC"
-  },
-  {
-   "mmsi": 367037240,
-   "name": "IRON LADY",
-   "lat": 46.16812,
-   "lon": -123.91422,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-14 04:02:44.827359742 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25717,
-   "lon": -123.98377,
-   "sog_kn": 0.2,
-   "cog": 176.4,
-   "heading": 134,
-   "updated": "2026-12-14 04:02:42.647497099 +0000 UTC"
-  },
-  {
-   "mmsi": 366766530,
-   "name": "SALVAGE CHIEF",
-   "lat": 46.19638,
-   "lon": -123.79712,
-   "type_code": 90,
-   "type": "Other vessel",
-   "destination": "AWAITING;ORDERS",
-   "updated": "2026-12-14 04:02:43.800013572 +0000 UTC"
-  },
-  {
-   "mmsi": 367531260,
-   "name": "SOUTHEAST",
-   "lat": 46.16874,
-   "lon": -123.9139,
+   "mmsi": 367070360,
+   "lat": 46.16719,
+   "lon": -123.91738,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-14 04:02:52.05308481 +0000 UTC"
+   "updated": "2026-12-14 04:32:41.225960083 +0000 UTC"
   },
   {
-   "mmsi": 368502980,
-   "name": "TUULI C",
-   "lat": 46.02165,
-   "lon": -124.25192,
-   "sog_kn": 5.7,
-   "cog": 21.6,
-   "heading": 17,
-   "updated": "2026-12-14 04:02:26.25396163 +0000 UTC"
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19048,
+   "lon": -123.8297,
+   "sog_kn": 0,
+   "cog": 173.3,
+   "heading": 168,
+   "updated": "2026-12-14 04:32:32.362554222 +0000 UTC"
+  },
+  {
+   "mmsi": 366999936,
+   "name": "MLB 47283",
+   "lat": 46.28158,
+   "lon": -124.04678,
+   "sog_kn": 0,
+   "cog": 28.2,
+   "heading": 511,
+   "updated": "2026-12-14 04:32:37.118025349 +0000 UTC"
+  },
+  {
+   "mmsi": 338458681,
+   "name": "OMEGA 3",
+   "lat": 46.3047,
+   "lon": -124.0369,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 72,
+   "updated": "2026-12-14 04:32:26.275268632 +0000 UTC"
   },
   {
    "mmsi": 366264360,
    "name": "WESTERN   DAWN",
-   "lat": 46.18812,
-   "lon": -123.86169,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "SEATTLE",
-   "updated": "2026-12-14 04:02:46.950080052 +0000 UTC"
+   "lat": 46.18809,
+   "lon": -123.8617,
+   "sog_kn": 0,
+   "cog": 246.5,
+   "heading": 307,
+   "updated": "2026-12-14 04:32:29.054161682 +0000 UTC"
   }
  ]
 }
