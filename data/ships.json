@@ -1,56 +1,46 @@
 {
- "fetched_at": "2026-12-15T08:32:19Z",
+ "fetched_at": "2026-12-15T09:02:19Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367662190,
-   "lat": 46.16715,
-   "lon": -123.91836,
+   "mmsi": 367680750,
+   "lat": 46.16896,
+   "lon": -123.91379,
    "sog_kn": 0,
-   "cog": 285,
+   "cog": 103.4,
    "heading": 511,
-   "updated": "2026-12-15 08:32:47.565838456 +0000 UTC"
+   "updated": "2026-12-15 09:03:02.40123628 +0000 UTC"
   },
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16852,
-   "lon": -123.91398,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16862,
+   "lon": -123.91395,
    "sog_kn": 0,
-   "cog": 188.2,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-15 08:32:45.082278803 +0000 UTC"
+   "updated": "2026-12-15 09:03:07.651953673 +0000 UTC"
   },
   {
-   "mmsi": 538011885,
-   "name": "FORTUNE RISE",
-   "lat": 46.20162,
-   "lon": -123.81805,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US KAM",
-   "updated": "2026-12-15 08:33:09.915290741 +0000 UTC"
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.20029,
+   "lon": -123.76132,
+   "sog_kn": 0,
+   "cog": 236.6,
+   "heading": 343,
+   "updated": "2026-12-15 09:02:45.835192013 +0000 UTC"
   },
   {
-   "mmsi": 414148000,
-   "name": "GUO YUAN 32",
-   "lat": 46.24041,
-   "lon": -123.71877,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US VAN",
-   "updated": "2026-12-15 08:32:52.629240119 +0000 UTC"
-  },
-  {
-   "mmsi": 303436000,
-   "name": "MELISSA C",
-   "lat": 46.1891,
-   "lon": -123.85925,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US SEA",
-   "updated": "2026-12-15 08:32:58.462620587 +0000 UTC"
+   "mmsi": 366608000,
+   "name": "SEAWARD EXPLORER",
+   "lat": 46.18894,
+   "lon": -123.86058,
+   "type_code": 0,
+   "type": "Vessel",
+   "destination": "ASTORIA,0R",
+   "updated": "2026-12-15 09:03:09.382137651 +0000 UTC"
   }
  ]
 }
