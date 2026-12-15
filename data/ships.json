@@ -1,36 +1,46 @@
 {
- "fetched_at": "2026-12-14T23:32:12Z",
+ "fetched_at": "2026-12-15T00:02:12Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368155260,
-   "lat": 46.27017,
-   "lon": -123.94625,
+   "mmsi": 367397450,
+   "lat": 46.16719,
+   "lon": -123.91722,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-14 23:32:43.992269058 +0000 UTC"
+   "updated": "2026-12-15 00:02:55.780745965 +0000 UTC"
   },
   {
-   "mmsi": 367089450,
-   "name": "JOHN M",
-   "lat": 46.21078,
-   "lon": -123.78479,
-   "sog_kn": 17.4,
-   "cog": 245.3,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16863,
+   "lon": -123.91395,
+   "sog_kn": 0,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-14 23:33:05.683208071 +0000 UTC"
+   "updated": "2026-12-15 00:03:08.490650286 +0000 UTC"
   },
   {
-   "mmsi": 366608000,
-   "name": "SEAWARD EXPLORER",
-   "lat": 46.18892,
-   "lon": -123.8606,
-   "type_code": 0,
-   "type": "Vessel",
-   "destination": "ASTORIA,0R",
-   "updated": "2026-12-14 23:33:09.976784802 +0000 UTC"
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.17007,
+   "lon": -123.91447,
+   "sog_kn": 0,
+   "cog": 253.9,
+   "heading": 511,
+   "updated": "2026-12-15 00:02:51.640750942 +0000 UTC"
+  },
+  {
+   "mmsi": 367680750,
+   "name": "PROLIFIK",
+   "lat": 46.16897,
+   "lon": -123.91378,
+   "sog_kn": 0,
+   "cog": 103.4,
+   "heading": 511,
+   "updated": "2026-12-15 00:02:58.972250481 +0000 UTC"
   }
  ]
 }
