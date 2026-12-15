@@ -1,55 +1,64 @@
 {
- "fetched_at": "2026-12-15T15:32:26Z",
+ "fetched_at": "2026-12-15T16:02:26Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367680750,
-   "lat": 46.16897,
-   "lon": -123.91382,
+   "mmsi": 367603130,
+   "lat": 46.16723,
+   "lon": -123.9163,
    "sog_kn": 0,
-   "cog": 103.4,
-   "heading": 511,
-   "updated": "2026-12-15 15:32:58.880154504 +0000 UTC"
-  },
-  {
-   "mmsi": 368449610,
-   "lat": 46.30384,
-   "lon": -124.0411,
-   "sog_kn": 0,
-   "cog": 331,
-   "heading": 511,
-   "updated": "2026-12-15 15:32:53.845884431 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16861,
-   "lon": -123.91395,
-   "sog_kn": 0,
-   "cog": 173.5,
-   "heading": 511,
-   "updated": "2026-12-15 15:32:58.281992144 +0000 UTC"
-  },
-  {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16722,
-   "lon": -123.91709,
-   "sog_kn": 0,
-   "cog": 172.3,
-   "heading": 511,
-   "updated": "2026-12-15 15:33:06.000193463 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25805,
-   "lon": -123.98789,
-   "sog_kn": 102.3,
    "cog": 360,
-   "heading": 145,
-   "updated": "2026-12-15 15:33:12.40501463 +0000 UTC"
+   "heading": 511,
+   "updated": "2026-12-15 16:03:23.328862717 +0000 UTC"
+  },
+  {
+   "mmsi": 368327020,
+   "lat": 46.27075,
+   "lon": -123.94662,
+   "sog_kn": 0.2,
+   "cog": 4.2,
+   "heading": 511,
+   "updated": "2026-12-15 16:02:54.420260448 +0000 UTC"
+  },
+  {
+   "mmsi": 367241000,
+   "name": "ATLANTIS",
+   "lat": 45.94021,
+   "lon": -124.4486,
+   "sog_kn": 9.3,
+   "cog": 98.4,
+   "heading": 96,
+   "updated": "2026-12-15 16:03:02.820132453 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16727,
+   "lon": -123.91792,
+   "sog_kn": 0,
+   "cog": 165.1,
+   "heading": 177,
+   "updated": "2026-12-15 16:03:07.987597781 +0000 UTC"
+  },
+  {
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.17002,
+   "lon": -123.91452,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-15 16:02:57.622830443 +0000 UTC"
+  },
+  {
+   "mmsi": 368502980,
+   "name": "TUULI C",
+   "lat": 46.18872,
+   "lon": -123.86028,
+   "sog_kn": 0,
+   "cog": 16.9,
+   "heading": 123,
+   "updated": "2026-12-15 16:03:01.220019731 +0000 UTC"
   }
  ]
 }
