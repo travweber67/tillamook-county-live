@@ -1,45 +1,64 @@
 {
- "fetched_at": "2026-12-15T01:32:14Z",
+ "fetched_at": "2026-12-15T02:02:14Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367070360,
-   "lat": 46.16723,
-   "lon": -123.91737,
+   "mmsi": 367353590,
+   "lat": 46.16722,
+   "lon": -123.91702,
+   "sog_kn": 0,
+   "cog": 50.8,
+   "heading": 511,
+   "updated": "2026-12-15 02:03:15.302949683 +0000 UTC"
+  },
+  {
+   "mmsi": 367397450,
+   "lat": 46.16721,
+   "lon": -123.91719,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-15 01:32:39.061036273 +0000 UTC"
+   "updated": "2026-12-15 02:02:56.401837587 +0000 UTC"
   },
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.1672,
-   "lon": -123.91708,
+   "mmsi": 367662190,
+   "name": "CASSANDRA ANN",
+   "lat": 46.16717,
+   "lon": -123.91839,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 285,
    "heading": 511,
-   "updated": "2026-12-15 01:32:46.204298144 +0000 UTC"
+   "updated": "2026-12-15 02:02:46.983625421 +0000 UTC"
   },
   {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.17001,
-   "lon": -123.91452,
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.20468,
+   "lon": -123.808,
+   "sog_kn": 4.6,
+   "cog": 50.2,
+   "heading": 59,
+   "updated": "2026-12-15 02:03:01.352480198 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.1686,
+   "lon": -123.91396,
+   "sog_kn": 0,
+   "cog": 61.7,
+   "heading": 511,
+   "updated": "2026-12-15 02:02:48.357962443 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.3046,
+   "lon": -124.04026,
    "type_code": 30,
    "type": "Fishing",
-   "updated": "2026-12-15 01:32:56.442148498 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16849,
-   "lon": -123.91407,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-15 01:32:46.352744674 +0000 UTC"
+   "updated": "2026-12-15 02:03:15.154514987 +0000 UTC"
   }
  ]
 }
