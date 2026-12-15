@@ -1,46 +1,55 @@
 {
- "fetched_at": "2026-12-15T13:32:23Z",
+ "fetched_at": "2026-12-15T14:02:24Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367353590,
-   "lat": 46.16725,
-   "lon": -123.91701,
+   "mmsi": 367662190,
+   "lat": 46.16717,
+   "lon": -123.9184,
    "sog_kn": 0,
-   "cog": 50.8,
+   "cog": 285,
    "heading": 511,
-   "updated": "2026-12-15 13:33:14.40244856 +0000 UTC"
+   "updated": "2026-12-15 14:02:48.320729887 +0000 UTC"
   },
   {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19048,
-   "lon": -123.8297,
-   "sog_kn": 0.1,
-   "cog": 44.7,
-   "heading": 167,
-   "updated": "2026-12-15 13:33:17.292730234 +0000 UTC"
+   "mmsi": 368444690,
+   "lat": 46.16744,
+   "lon": -123.91515,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-15 14:03:15.081644231 +0000 UTC"
   },
   {
-   "mmsi": 538012808,
-   "name": "GRAND AURORA",
-   "lat": 46.0956,
-   "lon": -124.96397,
-   "sog_kn": 3.7,
-   "cog": 77.6,
-   "heading": 63,
-   "updated": "2026-12-15 13:32:49.385386489 +0000 UTC"
+   "mmsi": 367241000,
+   "name": "ATLANTIS",
+   "lat": 45.93987,
+   "lon": -124.89624,
+   "sog_kn": 9,
+   "cog": 91.9,
+   "heading": 91,
+   "updated": "2026-12-15 14:02:46.805224442 +0000 UTC"
   },
   {
-   "mmsi": 636015993,
-   "name": "SIEM NEWTON",
-   "lat": 45.99263,
-   "lon": -124.88437,
-   "sog_kn": 14.3,
-   "cog": 67,
-   "heading": 66,
-   "updated": "2026-12-15 13:32:55.414552537 +0000 UTC"
+   "mmsi": 367664560,
+   "name": "EXCALIBUR",
+   "lat": 46.18795,
+   "lon": -123.85834,
+   "sog_kn": 0,
+   "cog": 32.2,
+   "heading": 226,
+   "updated": "2026-12-15 14:03:05.256478994 +0000 UTC"
+  },
+  {
+   "mmsi": 367788590,
+   "name": "PROTECTOR",
+   "lat": 46.18863,
+   "lon": -123.85525,
+   "sog_kn": 0,
+   "cog": 359.8,
+   "heading": 511,
+   "updated": "2026-12-15 14:03:12.660314942 +0000 UTC"
   }
  ]
 }
