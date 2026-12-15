@@ -1,58 +1,27 @@
 {
- "fetched_at": "2026-12-15T04:32:16Z",
+ "fetched_at": "2026-12-15T05:02:17Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367680750,
-   "lat": 46.16896,
-   "lon": -123.91378,
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
    "sog_kn": 0,
-   "cog": 103.4,
-   "heading": 511,
-   "updated": "2026-12-15 04:32:58.80513 +0000 UTC"
-  },
-  {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.17004,
-   "lon": -123.91452,
-   "sog_kn": 0,
-   "cog": 261.5,
-   "heading": 187,
-   "updated": "2026-12-15 04:32:53.972068592 +0000 UTC",
-   "type_code": 30,
-   "type": "Fishing"
-  },
-  {
-   "mmsi": 414148000,
-   "name": "GUO YUAN 32",
-   "lat": 46.23944,
-   "lon": -123.71952,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US VAN",
-   "updated": "2026-12-15 04:32:46.657911989 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.21056,
-   "lon": -123.77136,
-   "sog_kn": 8.1,
-   "cog": 58,
-   "heading": 60,
-   "updated": "2026-12-15 04:33:08.557689651 +0000 UTC"
+   "cog": 307.5,
+   "heading": 177,
+   "updated": "2026-12-15 05:03:07.711981026 +0000 UTC"
   },
   {
    "mmsi": 367046890,
    "name": "PACIFIC FUTURE",
-   "lat": 46.16777,
-   "lon": -123.91441,
+   "lat": 46.16778,
+   "lon": -123.91439,
    "sog_kn": 0,
-   "cog": 284.4,
+   "cog": 273.7,
    "heading": 511,
-   "updated": "2026-12-15 04:33:01.433456262 +0000 UTC"
+   "updated": "2026-12-15 05:02:41.456167576 +0000 UTC"
   }
  ]
 }
