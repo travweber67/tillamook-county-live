@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-15T22:32:31Z",
+ "fetched_at": "2026-12-15T23:02:31Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "2 incidents in the county scope; 44 active statewide."
+   "note": "1 incidents in the county scope; 40 active statewide."
   }
  ],
  "incidents": [
@@ -20,20 +20,7 @@
    "start": "2026-12-15T14:19:23.737-08:00",
    "updated": "2026-12-15T14:23:55-08:00",
    "source": "ODOT TripCheck"
-  },
-  {
-   "title": "Vehicle Incident \u2014 Crash",
-   "desc": "A crash has occurred. Prepare to slow or move over for worker safety. Estimated delay under 20 minutes.",
-   "impact": "Estimated delay under 20 minutes",
-   "place": "US101, 10 miles North of Cloverdale",
-   "route": "US101",
-   "milepost": 76.84,
-   "lat": 45.32029,
-   "lon": -123.84153,
-   "start": "2026-12-15T14:11:11.713-08:00",
-   "updated": "2026-12-15T14:20:05-08:00",
-   "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 44
+ "odot_active_statewide": 40
 }
