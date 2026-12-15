@@ -1,76 +1,71 @@
 {
- "fetched_at": "2026-12-15T21:32:30Z",
+ "fetched_at": "2026-12-15T22:02:30Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367516350,
-   "lat": 46.19027,
-   "lon": -123.85675,
+   "mmsi": 367187080,
+   "lat": 46.16904,
+   "lon": -123.91375,
    "sog_kn": 0,
-   "cog": 161.3,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-15 21:33:16.470932847 +0000 UTC"
+   "updated": "2026-12-15 22:03:16.205847739 +0000 UTC"
   },
   {
-   "mmsi": 367241000,
-   "name": "ATLANTIS",
-   "lat": 45.92165,
-   "lon": -124.3348,
-   "sog_kn": 0.5,
-   "cog": 217.4,
-   "heading": 282,
-   "updated": "2026-12-15 21:33:01.680701372 +0000 UTC"
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19013,
+   "lon": -123.82582,
+   "sog_kn": 0.8,
+   "cog": 172.8,
+   "heading": 191,
+   "updated": "2026-12-15 22:03:10.987642301 +0000 UTC",
+   "type_code": 57,
+   "type": "Vessel"
   },
   {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16838,
-   "lon": -123.91839,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16867,
+   "lon": -123.91403,
    "sog_kn": 0,
-   "cog": 80.2,
-   "heading": 350,
-   "updated": "2026-12-15 21:33:17.369318008 +0000 UTC"
+   "cog": 347,
+   "heading": 511,
+   "updated": "2026-12-15 22:03:08.994304972 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30463,
+   "lon": -124.04025,
+   "sog_kn": 0,
+   "cog": 13.6,
+   "heading": 511,
+   "updated": "2026-12-15 22:02:55.48754951 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.23521,
-   "lon": -124.13331,
+   "lat": 46.22231,
+   "lon": -124.1694,
+   "sog_kn": 3.3,
+   "cog": 246.8,
+   "heading": 511,
+   "updated": "2026-12-15 22:03:04.654979159 +0000 UTC",
    "type_code": 52,
    "type": "Tug",
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-15 21:33:08.816154221 +0000 UTC"
+   "destination": "SEATTLE WA"
   },
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25697,
-   "lon": -123.9829,
-   "sog_kn": 1.8,
-   "cog": 105.2,
-   "heading": 283,
-   "updated": "2026-12-15 21:33:00.030818064 +0000 UTC"
-  },
-  {
-   "mmsi": 366608000,
-   "name": "SEAWARD EXPLORER",
-   "lat": 46.18894,
-   "lon": -123.8606,
-   "type_code": 0,
-   "type": "Vessel",
-   "destination": "ASTORIA,0R",
-   "updated": "2026-12-15 21:33:09.915394391 +0000 UTC"
-  },
-  {
-   "mmsi": 368502980,
-   "name": "TUULI C",
-   "lat": 46.18871,
-   "lon": -123.86029,
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16846,
+   "lon": -123.91402,
    "sog_kn": 0,
-   "cog": 16.9,
-   "heading": 124,
-   "updated": "2026-12-15 21:33:05.42223547 +0000 UTC"
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-15 22:03:17.270485713 +0000 UTC"
   }
  ]
 }
