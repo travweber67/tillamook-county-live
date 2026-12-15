@@ -1,47 +1,36 @@
 {
- "fetched_at": "2026-12-15T10:02:20Z",
+ "fetched_at": "2026-12-15T10:32:21Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.17003,
-   "lon": -123.9145,
-   "sog_kn": 0,
-   "cog": 348.2,
-   "heading": 186,
-   "updated": "2026-12-15 10:03:02.40241325 +0000 UTC"
+   "mmsi": 367397450,
+   "lat": 46.16719,
+   "lon": -123.91721,
+   "sog_kn": 0.1,
+   "cog": 93.5,
+   "heading": 511,
+   "updated": "2026-12-15 10:32:55.986280784 +0000 UTC"
   },
   {
-   "mmsi": 367187080,
-   "name": "OCEAN BEAUT",
-   "lat": 46.16905,
-   "lon": -123.91376,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-15 10:03:16.920574025 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19994,
-   "lon": -123.76047,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-15 10:03:10.590844245 +0000 UTC"
+   "mmsi": 366608000,
+   "name": "SEAWARD EXPLORER",
+   "lat": 46.18891,
+   "lon": -123.86062,
+   "type_code": 0,
+   "type": "Vessel",
+   "destination": "ASTORIA,0R",
+   "updated": "2026-12-15 10:33:09.91665215 +0000 UTC"
   },
   {
    "mmsi": 366264360,
    "name": "WESTERN   DAWN",
-   "lat": 46.18811,
-   "lon": -123.86171,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "SEATTLE",
-   "updated": "2026-12-15 10:02:50.864486723 +0000 UTC"
+   "lat": 46.18812,
+   "lon": -123.8617,
+   "sog_kn": 0,
+   "cog": 203,
+   "heading": 308,
+   "updated": "2026-12-15 10:32:48.192445427 +0000 UTC"
   }
  ]
 }
