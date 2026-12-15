@@ -1,37 +1,76 @@
 {
- "fetched_at": "2026-12-15T18:02:28Z",
+ "fetched_at": "2026-12-15T18:32:28Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19067,
-   "lon": -123.82727,
-   "sog_kn": 7.5,
-   "cog": 287.7,
-   "heading": 282,
-   "updated": "2026-12-15 18:03:09.831635745 +0000 UTC"
+   "mmsi": 368468580,
+   "name": "BLUEJAY.CAL29",
+   "lat": 46.18912,
+   "lon": -123.85609,
+   "sog_kn": 0.1,
+   "cog": 360,
+   "heading": 251,
+   "updated": "2026-12-15 18:32:46.404144197 +0000 UTC"
   },
   {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19992,
-   "lon": -123.76044,
+   "mmsi": 367662190,
+   "name": "CASSANDRA ANN",
+   "lat": 46.16716,
+   "lon": -123.91838,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 285,
    "heading": 511,
-   "updated": "2026-12-15 18:03:00.362097094 +0000 UTC"
+   "updated": "2026-12-15 18:32:47.000773029 +0000 UTC"
   },
   {
-   "mmsi": 368502980,
-   "name": "TUULI C",
-   "lat": 46.18873,
-   "lon": -123.86028,
+   "mmsi": 369990213,
+   "name": "CG29213",
+   "lat": 46.28014,
+   "lon": -124.04546,
    "sog_kn": 0,
-   "cog": 16.9,
-   "heading": 124,
-   "updated": "2026-12-15 18:03:01.840862812 +0000 UTC"
+   "cog": 76,
+   "heading": 511,
+   "updated": "2026-12-15 18:32:47.148335827 +0000 UTC"
+  },
+  {
+   "mmsi": 369493291,
+   "name": "CG47217",
+   "lat": 46.28135,
+   "lon": -124.04694,
+   "sog_kn": 0,
+   "cog": 123.2,
+   "heading": 511,
+   "updated": "2026-12-15 18:32:51.369280019 +0000 UTC"
+  },
+  {
+   "mmsi": 367384460,
+   "name": "MAVERICK",
+   "lat": 46.16709,
+   "lon": -123.91811,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-15 18:32:46.553870711 +0000 UTC"
+  },
+  {
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.23539,
+   "lon": -123.72196,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-15 18:33:04.168658289 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18811,
+   "lon": -123.86172,
+   "sog_kn": 0,
+   "cog": 275.5,
+   "heading": 309,
+   "updated": "2026-12-15 18:32:48.15266343 +0000 UTC"
   }
  ]
 }
