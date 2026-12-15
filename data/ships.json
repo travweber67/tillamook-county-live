@@ -1,27 +1,36 @@
 {
- "fetched_at": "2026-12-15T05:02:17Z",
+ "fetched_at": "2026-12-15T05:32:17Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
+   "mmsi": 367397450,
+   "lat": 46.16721,
+   "lon": -123.9172,
    "sog_kn": 0,
-   "cog": 307.5,
-   "heading": 177,
-   "updated": "2026-12-15 05:03:07.711981026 +0000 UTC"
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-15 05:32:56.773199805 +0000 UTC"
   },
   {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16778,
-   "lon": -123.91439,
+   "mmsi": 367384460,
+   "name": "MAVERICK",
+   "lat": 46.16709,
+   "lon": -123.91809,
    "sog_kn": 0,
-   "cog": 273.7,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-15 05:02:41.456167576 +0000 UTC"
+   "updated": "2026-12-15 05:32:53.304835792 +0000 UTC"
+  },
+  {
+   "mmsi": 367680750,
+   "name": "PROLIFIK",
+   "lat": 46.16897,
+   "lon": -123.91379,
+   "sog_kn": 0,
+   "cog": 103.4,
+   "heading": 511,
+   "updated": "2026-12-15 05:32:59.555473995 +0000 UTC"
   }
  ]
 }
