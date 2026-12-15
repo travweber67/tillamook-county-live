@@ -1,46 +1,46 @@
 {
- "fetched_at": "2026-12-15T00:02:12Z",
+ "fetched_at": "2026-12-15T00:32:13Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367397450,
-   "lat": 46.16719,
-   "lon": -123.91722,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-15 00:02:55.780745965 +0000 UTC"
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19048,
+   "lon": -123.8297,
+   "type_code": 57,
+   "type": "Vessel",
+   "updated": "2026-12-15 00:33:09.393431674 +0000 UTC"
   },
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16863,
-   "lon": -123.91395,
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
+   "sog_kn": 0,
+   "cog": 191,
+   "heading": 177,
+   "updated": "2026-12-15 00:32:48.191708494 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30464,
+   "lon": -124.04025,
    "sog_kn": 0,
    "cog": 0,
    "heading": 511,
-   "updated": "2026-12-15 00:03:08.490650286 +0000 UTC"
+   "updated": "2026-12-15 00:33:15.174379174 +0000 UTC"
   },
   {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.17007,
-   "lon": -123.91447,
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19997,
+   "lon": -123.76044,
    "sog_kn": 0,
-   "cog": 253.9,
+   "cog": 7.5,
    "heading": 511,
-   "updated": "2026-12-15 00:02:51.640750942 +0000 UTC"
-  },
-  {
-   "mmsi": 367680750,
-   "name": "PROLIFIK",
-   "lat": 46.16897,
-   "lon": -123.91378,
-   "sog_kn": 0,
-   "cog": 103.4,
-   "heading": 511,
-   "updated": "2026-12-15 00:02:58.972250481 +0000 UTC"
+   "updated": "2026-12-15 00:32:50.274157613 +0000 UTC"
   }
  ]
 }
