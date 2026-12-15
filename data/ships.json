@@ -1,37 +1,45 @@
 {
- "fetched_at": "2026-12-15T03:02:15Z",
+ "fetched_at": "2026-12-15T03:32:15Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16841,
-   "lon": -123.91837,
+   "mmsi": 367070360,
+   "lat": 46.16721,
+   "lon": -123.91741,
    "sog_kn": 0,
-   "cog": 80.2,
-   "heading": 350,
-   "updated": "2026-12-15 03:03:07.352274395 +0000 UTC"
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-15 03:32:42.77562469 +0000 UTC"
   },
   {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.17001,
-   "lon": -123.91451,
-   "sog_kn": 0,
-   "cog": 266.6,
-   "heading": 187,
-   "updated": "2026-12-15 03:02:51.795862063 +0000 UTC"
+   "mmsi": 367161930,
+   "lat": 46.16871,
+   "lon": -123.91336,
+   "sog_kn": 0.5,
+   "cog": 120.9,
+   "heading": 511,
+   "updated": "2026-12-15 03:32:45.087462067 +0000 UTC"
   },
   {
-   "mmsi": 367503980,
-   "name": "OCEAN FREEDOM",
-   "lat": 46.24077,
-   "lon": -124.11276,
-   "sog_kn": 12.8,
-   "cog": 56.6,
-   "heading": 60,
-   "updated": "2026-12-15 03:03:04.8438119 +0000 UTC"
+   "mmsi": 367664560,
+   "name": "EXCALIBUR",
+   "lat": 45.89573,
+   "lon": -124.47573,
+   "sog_kn": 5,
+   "cog": 36.8,
+   "heading": 28,
+   "updated": "2026-12-15 03:33:03.455137589 +0000 UTC"
+  },
+  {
+   "mmsi": 366766530,
+   "name": "SALVAGE CHIEF",
+   "lat": 46.19637,
+   "lon": -123.7971,
+   "type_code": 90,
+   "type": "Other vessel",
+   "destination": "AWAITING;ORDERS",
+   "updated": "2026-12-15 03:32:42.892070987 +0000 UTC"
   }
  ]
 }
