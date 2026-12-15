@@ -1,17 +1,6 @@
 {
- "fetched_at": "2026-12-15T14:02:24Z",
+ "fetched_at": "2026-12-15T14:32:24Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
- "aircraft": [
-  {
-   "hex": "a6dbf3",
-   "callsign": "DAL440",
-   "type": "A21N",
-   "alt_ft": 33150,
-   "gs_kn": 420.7,
-   "track": 41.72,
-   "lat": 45.56749,
-   "lon": -122.823397
-  }
- ]
+ "aircraft": []
 }

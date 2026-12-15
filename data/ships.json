@@ -1,55 +1,36 @@
 {
- "fetched_at": "2026-12-15T14:02:24Z",
+ "fetched_at": "2026-12-15T14:32:24Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367662190,
-   "lat": 46.16717,
-   "lon": -123.9184,
+   "mmsi": 367182290,
+   "lat": 46.30516,
+   "lon": -124.04029,
    "sog_kn": 0,
-   "cog": 285,
+   "cog": 96.3,
    "heading": 511,
-   "updated": "2026-12-15 14:02:48.320729887 +0000 UTC"
+   "updated": "2026-12-15 14:33:06.361292069 +0000 UTC"
   },
   {
-   "mmsi": 368444690,
-   "lat": 46.16744,
-   "lon": -123.91515,
-   "sog_kn": 0,
-   "cog": 360,
+   "mmsi": 367516350,
+   "name": "MISS MOLLY",
+   "lat": 46.19028,
+   "lon": -123.85673,
+   "sog_kn": 0.1,
+   "cog": 326.9,
    "heading": 511,
-   "updated": "2026-12-15 14:03:15.081644231 +0000 UTC"
+   "updated": "2026-12-15 14:33:21.775448327 +0000 UTC"
   },
   {
-   "mmsi": 367241000,
-   "name": "ATLANTIS",
-   "lat": 45.93987,
-   "lon": -124.89624,
-   "sog_kn": 9,
-   "cog": 91.9,
-   "heading": 91,
-   "updated": "2026-12-15 14:02:46.805224442 +0000 UTC"
-  },
-  {
-   "mmsi": 367664560,
-   "name": "EXCALIBUR",
-   "lat": 46.18795,
-   "lon": -123.85834,
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16778,
+   "lon": -123.91439,
    "sog_kn": 0,
-   "cog": 32.2,
-   "heading": 226,
-   "updated": "2026-12-15 14:03:05.256478994 +0000 UTC"
-  },
-  {
-   "mmsi": 367788590,
-   "name": "PROTECTOR",
-   "lat": 46.18863,
-   "lon": -123.85525,
-   "sog_kn": 0,
-   "cog": 359.8,
+   "cog": 314.6,
    "heading": 511,
-   "updated": "2026-12-15 14:03:12.660314942 +0000 UTC"
+   "updated": "2026-12-15 14:33:01.672226808 +0000 UTC"
   }
  ]
 }
