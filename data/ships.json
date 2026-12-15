@@ -1,36 +1,45 @@
 {
- "fetched_at": "2026-12-15T10:32:21Z",
+ "fetched_at": "2026-12-15T11:02:21Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367397450,
-   "lat": 46.16719,
-   "lon": -123.91721,
+   "mmsi": 367353590,
+   "lat": 46.16722,
+   "lon": -123.91699,
    "sog_kn": 0.1,
-   "cog": 93.5,
+   "cog": 50.8,
    "heading": 511,
-   "updated": "2026-12-15 10:32:55.986280784 +0000 UTC"
+   "updated": "2026-12-15 11:03:17.003122312 +0000 UTC"
   },
   {
-   "mmsi": 366608000,
-   "name": "SEAWARD EXPLORER",
-   "lat": 46.18891,
-   "lon": -123.86062,
-   "type_code": 0,
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.1905,
+   "lon": -123.8297,
+   "type_code": 57,
    "type": "Vessel",
-   "destination": "ASTORIA,0R",
-   "updated": "2026-12-15 10:33:09.91665215 +0000 UTC"
+   "updated": "2026-12-15 11:03:08.699735332 +0000 UTC"
   },
   {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18812,
-   "lon": -123.8617,
+   "mmsi": 538011885,
+   "name": "FORTUNE RISE",
+   "lat": 46.20328,
+   "lon": -123.81434,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US KAM",
+   "updated": "2026-12-15 11:03:11.039095041 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16777,
+   "lon": -123.91439,
    "sog_kn": 0,
-   "cog": 203,
-   "heading": 308,
-   "updated": "2026-12-15 10:32:48.192445427 +0000 UTC"
+   "cog": 174.2,
+   "heading": 511,
+   "updated": "2026-12-15 11:03:01.38257373 +0000 UTC"
   }
  ]
 }
