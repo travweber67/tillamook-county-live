@@ -1,54 +1,47 @@
 {
- "fetched_at": "2026-12-15T12:32:22Z",
+ "fetched_at": "2026-12-15T13:02:23Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367516350,
-   "lat": 46.19028,
-   "lon": -123.85676,
-   "sog_kn": 0.1,
-   "cog": 323.1,
-   "heading": 511,
-   "updated": "2026-12-15 12:33:21.750363875 +0000 UTC"
-  },
-  {
-   "mmsi": 367788590,
-   "lat": 46.18864,
-   "lon": -123.85524,
+   "mmsi": 368444690,
+   "name": "ALYSSA ANN",
+   "lat": 46.16742,
+   "lon": -123.91511,
    "sog_kn": 0,
-   "cog": 306.5,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-15 12:33:14.442231703 +0000 UTC"
+   "updated": "2026-12-15 13:03:14.90739664 +0000 UTC"
   },
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.1686,
-   "lon": -123.91397,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-15 12:33:33.288462755 +0000 UTC"
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.18972,
+   "lon": -123.90243,
+   "sog_kn": 4.9,
+   "cog": 106.8,
+   "heading": 101,
+   "updated": "2026-12-15 13:03:09.217792756 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19996,
+   "lon": -123.76049,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-15 13:02:51.493119217 +0000 UTC"
   },
   {
    "mmsi": 368486640,
    "name": "OCEAN JOY",
-   "lat": 46.25693,
-   "lon": -123.98282,
-   "sog_kn": 1.1,
-   "cog": 171.8,
-   "heading": 270,
-   "updated": "2026-12-15 12:33:32.629541717 +0000 UTC"
-  },
-  {
-   "mmsi": 367740820,
-   "name": "RELIEF",
-   "lat": 46.18995,
-   "lon": -123.85417,
-   "sog_kn": 0,
-   "cog": 225.5,
-   "heading": 511,
-   "updated": "2026-12-15 12:33:29.676577494 +0000 UTC"
+   "lat": 46.25722,
+   "lon": -123.98271,
+   "sog_kn": 0.6,
+   "cog": 231.5,
+   "heading": 246,
+   "updated": "2026-12-15 13:02:52.728334223 +0000 UTC"
   }
  ]
 }
