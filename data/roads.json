@@ -1,39 +1,12 @@
 {
- "fetched_at": "2026-12-15T15:02:25Z",
+ "fetched_at": "2026-12-15T15:32:26Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "2 incidents in the county scope; 49 active statewide."
+   "note": "0 incidents in the county scope; 50 active statewide."
   }
  ],
- "incidents": [
-  {
-   "title": "Obstruction \u2014 Hazardous Tree Or Vegetation",
-   "desc": "Hazardous tree or vegetation is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
-   "impact": "No to Minimum Delay",
-   "place": "ORE53, 6 miles South of Intersection with Sunset Highway US26",
-   "route": "OR53",
-   "milepost": 6.0,
-   "lat": 45.83242,
-   "lon": -123.77668,
-   "start": "2026-12-15T05:59:38.15-08:00",
-   "updated": "2026-12-15T06:03:44-08:00",
-   "source": "ODOT TripCheck"
-  },
-  {
-   "title": "Obstruction \u2014 Hazardous Tree Or Vegetation",
-   "desc": "Hazardous tree or vegetation is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
-   "impact": "No to Minimum Delay",
-   "place": "ORE53, 6 miles South of Intersection with Sunset Highway US26",
-   "route": "OR53",
-   "milepost": 6.0,
-   "lat": 45.83242,
-   "lon": -123.77668,
-   "start": "2026-12-15T05:59:38.15-08:00",
-   "updated": "2026-12-15T06:03:44-08:00",
-   "source": "ODOT TripCheck"
-  }
- ],
- "odot_active_statewide": 49
+ "incidents": [],
+ "odot_active_statewide": 50
 }
