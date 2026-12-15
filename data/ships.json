@@ -1,46 +1,37 @@
 {
- "fetched_at": "2026-12-15T02:32:14Z",
+ "fetched_at": "2026-12-15T03:02:15Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368017810,
-   "lat": 46.16721,
-   "lon": -123.91833,
-   "sog_kn": 0.1,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-15 02:32:43.374397092 +0000 UTC"
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16841,
+   "lon": -123.91837,
+   "sog_kn": 0,
+   "cog": 80.2,
+   "heading": 350,
+   "updated": "2026-12-15 03:03:07.352274395 +0000 UTC"
   },
   {
-   "mmsi": 303436000,
-   "name": "MELISSA C",
-   "lat": 46.18913,
-   "lon": -123.85927,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US SEA",
-   "updated": "2026-12-15 02:32:58.196939809 +0000 UTC"
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.17001,
+   "lon": -123.91451,
+   "sog_kn": 0,
+   "cog": 266.6,
+   "heading": 187,
+   "updated": "2026-12-15 03:02:51.795862063 +0000 UTC"
   },
   {
-   "mmsi": 636023793,
-   "name": "W-LUNA",
-   "lat": 46.21873,
-   "lon": -124.15104,
-   "sog_kn": 8.5,
-   "cog": 228.9,
-   "heading": 226,
-   "updated": "2026-12-15 02:32:42.538700529 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18812,
-   "lon": -123.86172,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "SEATTLE",
-   "updated": "2026-12-15 02:32:52.312363359 +0000 UTC"
+   "mmsi": 367503980,
+   "name": "OCEAN FREEDOM",
+   "lat": 46.24077,
+   "lon": -124.11276,
+   "sog_kn": 12.8,
+   "cog": 56.6,
+   "heading": 60,
+   "updated": "2026-12-15 03:03:04.8438119 +0000 UTC"
   }
  ]
 }
