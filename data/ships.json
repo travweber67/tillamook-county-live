@@ -1,37 +1,47 @@
 {
- "fetched_at": "2026-12-15T11:32:21Z",
+ "fetched_at": "2026-12-15T12:02:22Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 303436000,
-   "name": "MELISSA C",
-   "lat": 46.18909,
-   "lon": -123.85923,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US SEA",
-   "updated": "2026-12-15 11:32:58.629109462 +0000 UTC"
+   "mmsi": 367397450,
+   "name": "CAROL M",
+   "lat": 46.16721,
+   "lon": -123.91721,
+   "sog_kn": 0,
+   "cog": 93.5,
+   "heading": 511,
+   "updated": "2026-12-15 12:02:56.402338769 +0000 UTC"
   },
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.20388,
-   "lon": -123.93768,
-   "sog_kn": 4.9,
-   "cog": 311.5,
-   "heading": 307,
-   "updated": "2026-12-15 11:33:13.349438866 +0000 UTC"
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16839,
+   "lon": -123.91841,
+   "sog_kn": 0,
+   "cog": 80.2,
+   "heading": 350,
+   "updated": "2026-12-15 12:03:18.112758945 +0000 UTC"
   },
   {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.1881,
-   "lon": -123.86172,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "SEATTLE",
-   "updated": "2026-12-15 11:32:49.419734144 +0000 UTC"
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16859,
+   "lon": -123.91402,
+   "sog_kn": 0,
+   "cog": 195.5,
+   "heading": 511,
+   "updated": "2026-12-15 12:03:08.90514162 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.1672,
+   "lon": -123.91712,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-15 12:03:05.834159833 +0000 UTC"
   }
  ]
 }
