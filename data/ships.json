@@ -1,46 +1,73 @@
 {
- "fetched_at": "2026-12-15T16:32:27Z",
+ "fetched_at": "2026-12-15T17:02:27Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368155260,
-   "lat": 46.27017,
-   "lon": -123.94625,
+   "mmsi": 367187080,
+   "lat": 46.16909,
+   "lon": -123.91373,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-15 16:32:57.855490425 +0000 UTC"
+   "updated": "2026-12-15 17:03:15.917105594 +0000 UTC"
   },
   {
-   "mmsi": 367241000,
-   "name": "ATLANTIS",
-   "lat": 45.93372,
-   "lon": -124.3395,
-   "type_code": 99,
-   "type": "Other vessel",
-   "destination": "US SAN>US PDX",
-   "updated": "2026-12-15 16:33:16.147634726 +0000 UTC"
-  },
-  {
-   "mmsi": 636015993,
-   "name": "SIEM NEWTON",
-   "lat": 46.2414,
-   "lon": -124.102,
-   "sog_kn": 10.8,
-   "cog": 44,
-   "heading": 43,
-   "updated": "2026-12-15 16:33:06.221749406 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16843,
-   "lon": -123.91405,
+   "mmsi": 367603130,
+   "lat": 46.16726,
+   "lon": -123.91632,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-15 16:33:07.363001585 +0000 UTC"
+   "updated": "2026-12-15 17:03:22.994957493 +0000 UTC"
+  },
+  {
+   "mmsi": 369990213,
+   "name": "CG29213",
+   "lat": 46.28014,
+   "lon": -124.04538,
+   "sog_kn": 0,
+   "cog": 76,
+   "heading": 511,
+   "updated": "2026-12-15 17:03:27.950805989 +0000 UTC"
+  },
+  {
+   "mmsi": 366999922,
+   "name": "CG47284",
+   "lat": 46.28152,
+   "lon": -124.04694,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-15 17:03:22.548580326 +0000 UTC"
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19049,
+   "lon": -123.82971,
+   "sog_kn": 0.1,
+   "cog": 261.3,
+   "heading": 168,
+   "updated": "2026-12-15 17:03:20.28501433 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16867,
+   "lon": -123.91395,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-15 17:03:28.099850634 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25729,
+   "lon": -123.98373,
+   "sog_kn": 0.1,
+   "cog": 307.5,
+   "heading": 112,
+   "updated": "2026-12-15 17:03:21.765026244 +0000 UTC"
   }
  ]
 }
