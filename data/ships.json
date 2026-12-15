@@ -1,46 +1,65 @@
 {
- "fetched_at": "2026-12-15T09:02:19Z",
+ "fetched_at": "2026-12-15T09:32:20Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367680750,
-   "lat": 46.16896,
-   "lon": -123.91379,
-   "sog_kn": 0,
-   "cog": 103.4,
+   "mmsi": 368327020,
+   "lat": 46.27084,
+   "lon": -123.94665,
+   "sog_kn": 0.4,
+   "cog": 314.1,
    "heading": 511,
-   "updated": "2026-12-15 09:03:02.40123628 +0000 UTC"
+   "updated": "2026-12-15 09:32:58.992598103 +0000 UTC"
   },
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16862,
-   "lon": -123.91395,
+   "mmsi": 368444690,
+   "name": "ALYSSA ANN",
+   "lat": 46.16745,
+   "lon": -123.91515,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-15 09:03:07.651953673 +0000 UTC"
+   "updated": "2026-12-15 09:33:16.081593356 +0000 UTC"
   },
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.20029,
-   "lon": -123.76132,
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19049,
+   "lon": -123.82971,
    "sog_kn": 0,
-   "cog": 236.6,
-   "heading": 343,
-   "updated": "2026-12-15 09:02:45.835192013 +0000 UTC"
+   "cog": 135.3,
+   "heading": 168,
+   "updated": "2026-12-15 09:32:56.699622283 +0000 UTC"
   },
   {
-   "mmsi": 366608000,
-   "name": "SEAWARD EXPLORER",
-   "lat": 46.18894,
-   "lon": -123.86058,
-   "type_code": 0,
-   "type": "Vessel",
-   "destination": "ASTORIA,0R",
-   "updated": "2026-12-15 09:03:09.382137651 +0000 UTC"
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.17,
+   "lon": -123.91449,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-15 09:32:57.923407825 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16777,
+   "lon": -123.91442,
+   "sog_kn": 0,
+   "cog": 321.9,
+   "heading": 511,
+   "updated": "2026-12-15 09:32:51.603677547 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18811,
+   "lon": -123.86169,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "SEATTLE",
+   "updated": "2026-12-15 09:32:50.701120936 +0000 UTC"
   }
  ]
 }

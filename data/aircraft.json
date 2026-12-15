@@ -1,6 +1,17 @@
 {
- "fetched_at": "2026-12-15T09:02:19Z",
+ "fetched_at": "2026-12-15T09:32:20Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
- "aircraft": []
+ "aircraft": [
+  {
+   "hex": "aaf927",
+   "callsign": "N806LF",
+   "type": "EC35",
+   "alt_ft": 1500,
+   "gs_kn": 112.4,
+   "track": 212.28,
+   "lat": 45.302673,
+   "lon": -122.918047
+  }
+ ]
 }
