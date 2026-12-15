@@ -1,44 +1,45 @@
 {
- "fetched_at": "2026-12-15T01:02:13Z",
+ "fetched_at": "2026-12-15T01:32:14Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367397450,
-   "lat": 46.1672,
-   "lon": -123.9172,
+   "mmsi": 367070360,
+   "lat": 46.16723,
+   "lon": -123.91737,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-15 01:02:55.752972256 +0000 UTC"
-  },
-  {
-   "mmsi": 367662190,
-   "lat": 46.16717,
-   "lon": -123.91837,
-   "sog_kn": 0,
-   "cog": 285,
-   "heading": 511,
-   "updated": "2026-12-15 01:02:47.526805162 +0000 UTC"
+   "updated": "2026-12-15 01:32:39.061036273 +0000 UTC"
   },
   {
    "mmsi": 367175590,
    "name": "FV  CHANDALAR",
-   "lat": 46.16721,
-   "lon": -123.9171,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-15 01:02:51.599690327 +0000 UTC"
+   "lat": 46.1672,
+   "lon": -123.91708,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-15 01:32:46.204298144 +0000 UTC"
   },
   {
    "mmsi": 367450580,
    "name": "GRUMPY J",
-   "lat": 46.20463,
-   "lon": -123.94164,
-   "sog_kn": 6.6,
-   "cog": 128.4,
-   "heading": 112,
-   "updated": "2026-12-15 01:02:54.844364797 +0000 UTC"
+   "lat": 46.17001,
+   "lon": -123.91452,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-15 01:32:56.442148498 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16849,
+   "lon": -123.91407,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-15 01:32:46.352744674 +0000 UTC"
   }
  ]
 }
