@@ -1,73 +1,75 @@
 {
- "fetched_at": "2026-12-15T17:02:27Z",
+ "fetched_at": "2026-12-15T17:32:28Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367187080,
-   "lat": 46.16909,
-   "lon": -123.91373,
+   "mmsi": 367788590,
+   "lat": 46.18863,
+   "lon": -123.85525,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 359.8,
    "heading": 511,
-   "updated": "2026-12-15 17:03:15.917105594 +0000 UTC"
+   "updated": "2026-12-15 17:33:13.290701536 +0000 UTC"
   },
   {
-   "mmsi": 367603130,
-   "lat": 46.16726,
-   "lon": -123.91632,
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16854,
+   "lon": -123.91402,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-15 17:03:22.994957493 +0000 UTC"
+   "updated": "2026-12-15 17:33:15.762569317 +0000 UTC"
   },
   {
-   "mmsi": 369990213,
-   "name": "CG29213",
-   "lat": 46.28014,
-   "lon": -124.04538,
+   "mmsi": 367241000,
+   "name": "ATLANTIS",
+   "lat": 45.92852,
+   "lon": -124.33352,
+   "sog_kn": 1,
+   "cog": 182,
+   "heading": 280,
+   "updated": "2026-12-15 17:32:57.033690211 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
    "sog_kn": 0,
-   "cog": 76,
-   "heading": 511,
-   "updated": "2026-12-15 17:03:27.950805989 +0000 UTC"
+   "cog": 153.8,
+   "heading": 176,
+   "updated": "2026-12-15 17:33:09.198080323 +0000 UTC"
   },
   {
-   "mmsi": 366999922,
-   "name": "CG47284",
-   "lat": 46.28152,
-   "lon": -124.04694,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-15 17:03:22.548580326 +0000 UTC"
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19049,
-   "lon": -123.82971,
-   "sog_kn": 0.1,
-   "cog": 261.3,
-   "heading": 168,
-   "updated": "2026-12-15 17:03:20.28501433 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16867,
-   "lon": -123.91395,
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30465,
+   "lon": -124.04025,
    "type_code": 30,
    "type": "Fishing",
-   "updated": "2026-12-15 17:03:28.099850634 +0000 UTC"
+   "updated": "2026-12-15 17:33:20.7260524 +0000 UTC"
   },
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25729,
-   "lon": -123.98373,
-   "sog_kn": 0.1,
-   "cog": 307.5,
-   "heading": 112,
-   "updated": "2026-12-15 17:03:21.765026244 +0000 UTC"
+   "mmsi": 636015993,
+   "name": "SIEM NEWTON",
+   "lat": 46.19285,
+   "lon": -123.8601,
+   "type_code": 79,
+   "type": "Cargo ship",
+   "destination": "USPDX",
+   "updated": "2026-12-15 17:33:18.057148475 +0000 UTC"
+  },
+  {
+   "mmsi": 367047250,
+   "name": "VOYAGER",
+   "lat": 46.20084,
+   "lon": -123.75887,
+   "sog_kn": 7.5,
+   "cog": 252.2,
+   "heading": 511,
+   "updated": "2026-12-15 17:33:15.457737346 +0000 UTC"
   }
  ]
 }
