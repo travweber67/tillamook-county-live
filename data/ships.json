@@ -1,59 +1,55 @@
 {
- "fetched_at": "2026-12-15T07:02:18Z",
+ "fetched_at": "2026-12-15T07:32:18Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.17002,
-   "lon": -123.9145,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-15 07:03:02.440717224 +0000 UTC",
+   "mmsi": 367008550,
+   "lat": 46.20455,
+   "lon": -123.76289,
+   "sog_kn": 0.5,
+   "cog": 128.4,
+   "heading": 511,
+   "updated": "2026-12-15 07:32:50.421166763 +0000 UTC"
+  },
+  {
+   "mmsi": 367680750,
+   "lat": 46.16896,
+   "lon": -123.91379,
    "sog_kn": 0,
-   "cog": 328.1,
-   "heading": 186
+   "cog": 103.4,
+   "heading": 511,
+   "updated": "2026-12-15 07:32:59.113363847 +0000 UTC"
+  },
+  {
+   "mmsi": 367182290,
+   "name": "LONG SHOT",
+   "lat": 46.30516,
+   "lon": -124.0403,
+   "sog_kn": 0,
+   "cog": 96.3,
+   "heading": 511,
+   "updated": "2026-12-15 07:33:07.393472458 +0000 UTC"
   },
   {
    "mmsi": 303436000,
    "name": "MELISSA C",
-   "lat": 46.18911,
-   "lon": -123.85925,
+   "lat": 46.1891,
+   "lon": -123.85927,
    "type_code": 70,
    "type": "Cargo ship",
    "destination": "US SEA",
-   "updated": "2026-12-15 07:02:58.407465965 +0000 UTC"
+   "updated": "2026-12-15 07:32:58.77177374 +0000 UTC"
   },
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.2003,
-   "lon": -123.76133,
-   "sog_kn": 0,
-   "cog": 296.5,
-   "heading": 342,
-   "updated": "2026-12-15 07:03:03.452405959 +0000 UTC"
-  },
-  {
-   "mmsi": 367161930,
-   "name": "PACIFIC CONQUEST",
-   "lat": 46.16894,
-   "lon": -123.91396,
-   "sog_kn": 0.2,
-   "cog": 146.3,
-   "heading": 511,
-   "updated": "2026-12-15 07:02:52.793143028 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16846,
-   "lon": -123.91401,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-15 07:02:55.81271582 +0000 UTC"
+   "mmsi": 636023793,
+   "name": "W-LUNA",
+   "lat": 46.11685,
+   "lon": -124.8818,
+   "sog_kn": 5.7,
+   "cog": 288.8,
+   "heading": 283,
+   "updated": "2026-12-15 07:33:03.451818352 +0000 UTC"
   }
  ]
 }
