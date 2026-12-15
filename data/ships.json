@@ -1,115 +1,77 @@
 {
- "fetched_at": "2026-12-15T20:32:29Z",
+ "fetched_at": "2026-12-15T21:02:29Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 11 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
-  {
-   "mmsi": 368486640,
-   "lat": 46.25715,
-   "lon": -123.98284,
-   "sog_kn": 0.7,
-   "cog": 340.6,
-   "heading": 296,
-   "updated": "2026-12-15 20:32:42.805059148 +0000 UTC"
-  },
   {
    "mmsi": 367529030,
    "name": "CONNOR FOSS",
-   "lat": 46.19048,
-   "lon": -123.8297,
+   "lat": 46.19098,
+   "lon": -123.82996,
+   "sog_kn": 2.6,
+   "cog": 340.3,
+   "heading": 186,
+   "updated": "2026-12-15 21:03:10.312121697 +0000 UTC"
+  },
+  {
+   "mmsi": 367664560,
+   "name": "EXCALIBUR",
+   "lat": 46.18793,
+   "lon": -123.85834,
    "sog_kn": 0,
-   "cog": 50,
-   "heading": 168,
-   "updated": "2026-12-15 20:32:39.599227387 +0000 UTC"
+   "cog": 217.4,
+   "heading": 225,
+   "updated": "2026-12-15 21:03:07.07084742 +0000 UTC"
   },
   {
-   "mmsi": 369970121,
-   "name": "ELTON",
-   "lat": 46.19056,
-   "lon": -123.85699,
-   "type_code": 35,
-   "type": "Military",
-   "updated": "2026-12-15 20:32:51.697357005 +0000 UTC"
+   "mmsi": 538012808,
+   "name": "GRAND AURORA",
+   "lat": 46.19477,
+   "lon": -123.83377,
+   "sog_kn": 6.5,
+   "cog": 84.9,
+   "heading": 85,
+   "updated": "2026-12-15 21:02:57.814691912 +0000 UTC"
   },
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16863,
-   "lon": -123.91397,
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30465,
+   "lon": -124.04024,
    "sog_kn": 0,
-   "cog": 194.5,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-15 20:33:07.528045573 +0000 UTC"
+   "updated": "2026-12-15 21:03:25.430760967 +0000 UTC"
   },
   {
-   "mmsi": 538011885,
-   "name": "FORTUNE RISE",
-   "lat": 46.20148,
-   "lon": -123.82065,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US KAM",
-   "updated": "2026-12-15 20:33:09.892295479 +0000 UTC"
-  },
-  {
-   "mmsi": 368327020,
-   "name": "GRACEE B",
-   "lat": 46.27077,
-   "lon": -123.94663,
-   "sog_kn": 0.2,
-   "cog": 165.9,
+   "mmsi": 367327440,
+   "name": "KATHRYN B.",
+   "lat": 46.19181,
+   "lon": -123.92604,
+   "sog_kn": 0.3,
+   "cog": 173.1,
    "heading": 511,
-   "updated": "2026-12-15 20:32:56.55927273 +0000 UTC"
+   "updated": "2026-12-15 21:03:20.254502643 +0000 UTC"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.25601,
-   "lon": -124.03938,
+   "lat": 46.2495,
+   "lon": -124.09,
    "type_code": 52,
    "type": "Tug",
    "destination": "SEATTLE WA",
-   "updated": "2026-12-15 20:33:04.802100267 +0000 UTC"
+   "updated": "2026-12-15 21:03:05.709940863 +0000 UTC"
   },
   {
-   "mmsi": 367680750,
-   "name": "PROLIFIK",
-   "lat": 46.16897,
-   "lon": -123.91377,
-   "sog_kn": 0,
-   "cog": 103.4,
-   "heading": 511,
-   "updated": "2026-12-15 20:32:59.488800677 +0000 UTC"
-  },
-  {
-   "mmsi": 352003804,
-   "name": "SEA GOAT",
-   "lat": 45.9848,
-   "lon": -124.48934,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US LOG",
-   "updated": "2026-12-15 20:33:07.351122322 +0000 UTC"
-  },
-  {
-   "mmsi": 431300000,
-   "name": "TRITON HIGHWAY",
-   "lat": 46.07094,
-   "lon": -124.36907,
-   "sog_kn": 5.9,
-   "cog": 53,
-   "heading": 51,
-   "updated": "2026-12-15 20:33:07.959422654 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18812,
-   "lon": -123.86171,
-   "sog_kn": 0,
-   "cog": 238.9,
-   "heading": 307,
-   "updated": "2026-12-15 20:32:59.137590288 +0000 UTC"
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25705,
+   "lon": -123.98284,
+   "sog_kn": 0.7,
+   "cog": 195.3,
+   "heading": 277,
+   "updated": "2026-12-15 21:03:21.806211189 +0000 UTC"
   }
  ]
 }
