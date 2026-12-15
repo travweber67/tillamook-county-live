@@ -1,26 +1,12 @@
 {
- "fetched_at": "2026-12-15T23:02:31Z",
+ "fetched_at": "2026-12-15T23:32:32Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "1 incidents in the county scope; 40 active statewide."
+   "note": "0 incidents in the county scope; 38 active statewide."
   }
  ],
- "incidents": [
-  {
-   "title": "Obstruction \u2014 Hazardous Debris",
-   "desc": "An unconfirmed report of hazardous debris has been received. Use caution.",
-   "impact": "Unconfirmed",
-   "place": "US101, 1 mile South of Nehalem",
-   "route": "US101",
-   "milepost": 45.98,
-   "lat": 45.70652,
-   "lon": -123.88573,
-   "start": "2026-12-15T14:19:23.737-08:00",
-   "updated": "2026-12-15T14:23:55-08:00",
-   "source": "ODOT TripCheck"
-  }
- ],
- "odot_active_statewide": 40
+ "incidents": [],
+ "odot_active_statewide": 38
 }

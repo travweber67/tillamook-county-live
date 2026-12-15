@@ -1,69 +1,67 @@
 {
- "fetched_at": "2026-12-15T23:02:31Z",
+ "fetched_at": "2026-12-15T23:32:32Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16724,
-   "lon": -123.91705,
+   "mmsi": 367187080,
+   "lat": 46.16909,
+   "lon": -123.91378,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-15 23:33:18.005446811 +0000 UTC"
+  },
+  {
+   "mmsi": 367680750,
+   "lat": 46.16897,
+   "lon": -123.91382,
+   "sog_kn": 0,
+   "cog": 103.4,
+   "heading": 511,
+   "updated": "2026-12-15 23:32:58.286758448 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30465,
+   "lon": -124.04026,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-15 23:33:20.817994815 +0000 UTC",
    "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-15 23:02:48.042040543 +0000 UTC"
-  },
-  {
-   "mmsi": 414148000,
-   "name": "GUO YUAN 32",
-   "lat": 46.2418,
-   "lon": -123.71996,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US VAN",
-   "updated": "2026-12-15 23:03:03.589954057 +0000 UTC"
-  },
-  {
-   "mmsi": 372059000,
-   "name": "INDIGO ACE",
-   "lat": 46.23443,
-   "lon": -123.73465,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US VAN",
-   "updated": "2026-12-15 23:02:50.777759574 +0000 UTC"
+   "type": "Fishing"
   },
   {
    "mmsi": 367573820,
    "name": "OCEAN EAGLE",
-   "lat": 46.30769,
-   "lon": -124.22109,
+   "lat": 46.37327,
+   "lon": -124.23377,
    "type_code": 52,
    "type": "Tug",
    "destination": "SEATTLE WA",
-   "updated": "2026-12-15 23:03:05.914458268 +0000 UTC"
+   "updated": "2026-12-15 23:33:03.612197918 +0000 UTC"
+  },
+  {
+   "mmsi": 367167180,
+   "name": "PERSEVERANCE",
+   "lat": 46.16811,
+   "lon": -123.75339,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "ASTORIA",
+   "updated": "2026-12-15 23:33:22.075324337 +0000 UTC"
   },
   {
    "mmsi": 366608000,
    "name": "SEAWARD EXPLORER",
-   "lat": 46.18892,
-   "lon": -123.8606,
+   "lat": 46.18893,
+   "lon": -123.86059,
    "type_code": 0,
    "type": "Vessel",
    "destination": "ASTORIA,0R",
-   "updated": "2026-12-15 23:03:09.964713363 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18812,
-   "lon": -123.86171,
-   "sog_kn": 0,
-   "cog": 177.8,
-   "heading": 307,
-   "updated": "2026-12-15 23:02:50.862346135 +0000 UTC",
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "SEATTLE"
+   "updated": "2026-12-15 23:33:09.925822298 +0000 UTC"
   }
  ]
 }
