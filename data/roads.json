@@ -1,39 +1,12 @@
 {
- "fetched_at": "2026-12-15T05:32:17Z",
+ "fetched_at": "2026-12-15T06:02:17Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "2 incidents in the county scope; 42 active statewide."
+   "note": "0 incidents in the county scope; 39 active statewide."
   }
  ],
- "incidents": [
-  {
-   "title": "Obstruction \u2014 Hazardous Tree Or Vegetation",
-   "desc": "Hazardous tree or vegetation. Prepare to slow. Estimated delay under 20 minutes.",
-   "impact": "Estimated delay under 20 minutes",
-   "place": "ORE6, 16 miles West of Glenwood",
-   "route": "OR6",
-   "milepost": 22.64,
-   "lat": 45.58684,
-   "lon": -123.55389,
-   "start": "2026-12-14T21:03:08.65-08:00",
-   "updated": "2026-12-14T21:11:10-08:00",
-   "source": "ODOT TripCheck"
-  },
-  {
-   "title": "Obstruction \u2014 Hazardous Tree Or Vegetation",
-   "desc": "Hazardous tree or vegetation. Prepare to slow. Estimated delay under 20 minutes.",
-   "impact": "Estimated delay under 20 minutes",
-   "place": "US26, 6 miles West of Manning",
-   "route": "US26",
-   "milepost": 40.99,
-   "lat": 45.72973,
-   "lon": -123.25044,
-   "start": "2026-12-14T21:24:45.117-08:00",
-   "updated": "2026-12-14T21:26:17-08:00",
-   "source": "ODOT TripCheck"
-  }
- ],
- "odot_active_statewide": 42
+ "incidents": [],
+ "odot_active_statewide": 39
 }

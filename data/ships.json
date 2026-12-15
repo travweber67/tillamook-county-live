@@ -1,36 +1,56 @@
 {
- "fetched_at": "2026-12-15T05:32:17Z",
+ "fetched_at": "2026-12-15T06:02:17Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367397450,
-   "lat": 46.16721,
-   "lon": -123.9172,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-15 05:32:56.773199805 +0000 UTC"
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.1905,
+   "lon": -123.82971,
+   "type_code": 57,
+   "type": "Vessel",
+   "updated": "2026-12-15 06:03:09.544128079 +0000 UTC"
   },
   {
-   "mmsi": 367384460,
-   "name": "MAVERICK",
-   "lat": 46.16709,
-   "lon": -123.91809,
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
    "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-15 05:32:53.304835792 +0000 UTC"
+   "cog": 43,
+   "heading": 178,
+   "updated": "2026-12-15 06:03:07.983462317 +0000 UTC"
   },
   {
-   "mmsi": 367680750,
-   "name": "PROLIFIK",
-   "lat": 46.16897,
-   "lon": -123.91379,
+   "mmsi": 414148000,
+   "name": "GUO YUAN 32",
+   "lat": 46.24128,
+   "lon": -123.72154,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US VAN",
+   "updated": "2026-12-15 06:02:53.994847703 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19997,
+   "lon": -123.76048,
    "sog_kn": 0,
-   "cog": 103.4,
+   "cog": 163.1,
    "heading": 511,
-   "updated": "2026-12-15 05:32:59.555473995 +0000 UTC"
+   "updated": "2026-12-15 06:03:00.150057491 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18813,
+   "lon": -123.86172,
+   "sog_kn": 0,
+   "cog": 197.7,
+   "heading": 307,
+   "updated": "2026-12-15 06:03:07.642032719 +0000 UTC"
   }
  ]
 }
