@@ -1,75 +1,37 @@
 {
- "fetched_at": "2026-12-15T17:32:28Z",
+ "fetched_at": "2026-12-15T18:02:28Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367788590,
-   "lat": 46.18863,
-   "lon": -123.85525,
-   "sog_kn": 0,
-   "cog": 359.8,
-   "heading": 511,
-   "updated": "2026-12-15 17:33:13.290701536 +0000 UTC"
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19067,
+   "lon": -123.82727,
+   "sog_kn": 7.5,
+   "cog": 287.7,
+   "heading": 282,
+   "updated": "2026-12-15 18:03:09.831635745 +0000 UTC"
   },
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16854,
-   "lon": -123.91402,
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19992,
+   "lon": -123.76044,
    "sog_kn": 0,
    "cog": 0,
    "heading": 511,
-   "updated": "2026-12-15 17:33:15.762569317 +0000 UTC"
+   "updated": "2026-12-15 18:03:00.362097094 +0000 UTC"
   },
   {
-   "mmsi": 367241000,
-   "name": "ATLANTIS",
-   "lat": 45.92852,
-   "lon": -124.33352,
-   "sog_kn": 1,
-   "cog": 182,
-   "heading": 280,
-   "updated": "2026-12-15 17:32:57.033690211 +0000 UTC"
-  },
-  {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
+   "mmsi": 368502980,
+   "name": "TUULI C",
+   "lat": 46.18873,
+   "lon": -123.86028,
    "sog_kn": 0,
-   "cog": 153.8,
-   "heading": 176,
-   "updated": "2026-12-15 17:33:09.198080323 +0000 UTC"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30465,
-   "lon": -124.04025,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-15 17:33:20.7260524 +0000 UTC"
-  },
-  {
-   "mmsi": 636015993,
-   "name": "SIEM NEWTON",
-   "lat": 46.19285,
-   "lon": -123.8601,
-   "type_code": 79,
-   "type": "Cargo ship",
-   "destination": "USPDX",
-   "updated": "2026-12-15 17:33:18.057148475 +0000 UTC"
-  },
-  {
-   "mmsi": 367047250,
-   "name": "VOYAGER",
-   "lat": 46.20084,
-   "lon": -123.75887,
-   "sog_kn": 7.5,
-   "cog": 252.2,
-   "heading": 511,
-   "updated": "2026-12-15 17:33:15.457737346 +0000 UTC"
+   "cog": 16.9,
+   "heading": 124,
+   "updated": "2026-12-15 18:03:01.840862812 +0000 UTC"
   }
  ]
 }
