@@ -1,66 +1,113 @@
 {
- "fetched_at": "2026-12-16T01:02:33Z",
+ "fetched_at": "2026-12-16T01:32:33Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 11 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368449610,
-   "lat": 46.30388,
-   "lon": -124.04113,
+   "mmsi": 367182290,
+   "lat": 46.30517,
+   "lon": -124.04028,
    "sog_kn": 0,
-   "cog": 114.1,
+   "cog": 96.3,
    "heading": 511,
-   "updated": "2026-12-16 01:03:50.239953489 +0000 UTC"
+   "updated": "2026-12-16 01:33:06.019792983 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.91792,
+   "mmsi": 367187080,
+   "lat": 46.16906,
+   "lon": -123.9138,
    "sog_kn": 0,
-   "cog": 339.9,
-   "heading": 181,
-   "updated": "2026-12-16 01:03:48.646467566 +0000 UTC"
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-16 01:33:16.886955913 +0000 UTC"
   },
   {
-   "mmsi": 368127260,
-   "name": "GREAT NORTHERN",
-   "lat": 46.16645,
-   "lon": -123.92201,
+   "mmsi": 368017810,
+   "lat": 46.16721,
+   "lon": -123.91833,
    "sog_kn": 0,
-   "cog": 237.3,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-16 01:03:43.786058267 +0000 UTC"
+   "updated": "2026-12-16 01:33:03.900449331 +0000 UTC"
   },
   {
-   "mmsi": 367740820,
-   "name": "RELIEF",
-   "lat": 46.18996,
-   "lon": -123.85422,
+   "mmsi": 368468580,
+   "lat": 46.18913,
+   "lon": -123.85605,
    "sog_kn": 0,
-   "cog": 301.1,
+   "cog": 360,
+   "heading": 259,
+   "updated": "2026-12-16 01:33:10.235676506 +0000 UTC"
+  },
+  {
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.19391,
+   "lon": -123.91505,
+   "sog_kn": 8.2,
+   "cog": 291.2,
+   "heading": 295,
+   "updated": "2026-12-16 01:33:09.790242516 +0000 UTC"
+  },
+  {
+   "mmsi": 367664560,
+   "name": "EXCALIBUR",
+   "lat": 46.18793,
+   "lon": -123.85835,
+   "sog_kn": 0,
+   "cog": 34.8,
+   "heading": 225,
+   "updated": "2026-12-16 01:33:06.712924082 +0000 UTC"
+  },
+  {
+   "mmsi": 414148000,
+   "name": "GUO YUAN 32",
+   "lat": 46.24109,
+   "lon": -123.72057,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US VAN",
+   "updated": "2026-12-16 01:33:09.344328241 +0000 UTC"
+  },
+  {
+   "mmsi": 367384460,
+   "name": "MAVERICK",
+   "lat": 46.16707,
+   "lon": -123.91808,
+   "sog_kn": 0,
+   "cog": 193.7,
    "heading": 511,
-   "updated": "2026-12-16 01:03:34.392854603 +0000 UTC"
+   "updated": "2026-12-16 01:32:52.631451021 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.2003,
+   "lon": -123.76133,
+   "sog_kn": 0.1,
+   "cog": 92,
+   "heading": 341,
+   "updated": "2026-12-16 01:33:03.454651882 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.1678,
+   "lon": -123.91442,
+   "sog_kn": 0,
+   "cog": 275.3,
+   "heading": 511,
+   "updated": "2026-12-16 01:33:11.952776953 +0000 UTC"
   },
   {
    "mmsi": 352003804,
    "name": "SEA GOAT",
-   "lat": 46.22057,
-   "lon": -123.9631,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US LOG",
-   "updated": "2026-12-16 01:03:23.83594074 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18811,
-   "lon": -123.86172,
-   "sog_kn": 0,
-   "cog": 314.9,
-   "heading": 306,
-   "updated": "2026-12-16 01:03:48.796385429 +0000 UTC"
+   "lat": 46.19301,
+   "lon": -123.8598,
+   "sog_kn": 7.8,
+   "cog": 82.5,
+   "heading": 81,
+   "updated": "2026-12-16 01:33:10.978134714 +0000 UTC"
   }
  ]
 }
