@@ -1,84 +1,66 @@
 {
- "fetched_at": "2026-12-16T00:32:33Z",
+ "fetched_at": "2026-12-16T01:02:33Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367161930,
-   "lat": 46.16888,
-   "lon": -123.91384,
-   "sog_kn": 0.7,
-   "cog": 322.9,
-   "heading": 511,
-   "updated": "2026-12-16 00:33:21.788340917 +0000 UTC"
-  },
-  {
-   "mmsi": 366999466,
-   "name": "CG47240",
-   "lat": 46.28165,
-   "lon": -124.04587,
-   "sog_kn": 0.1,
-   "cog": 313.3,
-   "heading": 511,
-   "updated": "2026-12-16 00:33:10.740872148 +0000 UTC"
-  },
-  {
-   "mmsi": 369970121,
-   "name": "ELTON",
-   "lat": 46.19055,
-   "lon": -123.85698,
-   "type_code": 35,
-   "type": "Military",
-   "updated": "2026-12-16 00:32:55.174541259 +0000 UTC"
-  },
-  {
-   "mmsi": 538011885,
-   "name": "FORTUNE RISE",
-   "lat": 46.20271,
-   "lon": -123.8207,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US KAM",
-   "updated": "2026-12-16 00:33:09.802448404 +0000 UTC"
-  },
-  {
-   "mmsi": 248530000,
-   "name": "GLOVIS NOBLE",
-   "lat": 46.23434,
-   "lon": -124.3628,
-   "sog_kn": 13.9,
-   "cog": 285.6,
-   "heading": 280,
-   "updated": "2026-12-16 00:33:14.548573272 +0000 UTC"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30463,
-   "lon": -124.04025,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-16 00:33:19.444647779 +0000 UTC"
-  },
-  {
-   "mmsi": 303436000,
-   "name": "MELISSA C",
-   "lat": 46.18907,
-   "lon": -123.85924,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US SEA",
-   "updated": "2026-12-16 00:32:58.803274193 +0000 UTC"
-  },
-  {
-   "mmsi": 368502980,
-   "name": "TUULI C",
-   "lat": 46.18872,
-   "lon": -123.86029,
+   "mmsi": 368449610,
+   "lat": 46.30388,
+   "lon": -124.04113,
    "sog_kn": 0,
-   "cog": 16.9,
-   "heading": 123,
-   "updated": "2026-12-16 00:33:04.361623371 +0000 UTC"
+   "cog": 114.1,
+   "heading": 511,
+   "updated": "2026-12-16 01:03:50.239953489 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.91792,
+   "sog_kn": 0,
+   "cog": 339.9,
+   "heading": 181,
+   "updated": "2026-12-16 01:03:48.646467566 +0000 UTC"
+  },
+  {
+   "mmsi": 368127260,
+   "name": "GREAT NORTHERN",
+   "lat": 46.16645,
+   "lon": -123.92201,
+   "sog_kn": 0,
+   "cog": 237.3,
+   "heading": 511,
+   "updated": "2026-12-16 01:03:43.786058267 +0000 UTC"
+  },
+  {
+   "mmsi": 367740820,
+   "name": "RELIEF",
+   "lat": 46.18996,
+   "lon": -123.85422,
+   "sog_kn": 0,
+   "cog": 301.1,
+   "heading": 511,
+   "updated": "2026-12-16 01:03:34.392854603 +0000 UTC"
+  },
+  {
+   "mmsi": 352003804,
+   "name": "SEA GOAT",
+   "lat": 46.22057,
+   "lon": -123.9631,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US LOG",
+   "updated": "2026-12-16 01:03:23.83594074 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18811,
+   "lon": -123.86172,
+   "sog_kn": 0,
+   "cog": 314.9,
+   "heading": 306,
+   "updated": "2026-12-16 01:03:48.796385429 +0000 UTC"
   }
  ]
 }
