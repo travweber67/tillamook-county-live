@@ -1,46 +1,64 @@
 {
- "fetched_at": "2026-12-16T10:02:37Z",
+ "fetched_at": "2026-12-16T10:32:38Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999892,
-   "lat": 46.28119,
-   "lon": -124.04619,
-   "sog_kn": 0,
-   "cog": 161.9,
-   "heading": 511,
-   "updated": "2026-12-16 10:03:26.737574557 +0000 UTC"
-  },
-  {
-   "mmsi": 369493007,
-   "name": "CG47207",
-   "lat": 46.28153,
-   "lon": -124.04667,
+   "mmsi": 367187080,
+   "lat": 46.16901,
+   "lon": -123.91376,
    "sog_kn": 0.1,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-16 10:03:16.287113262 +0000 UTC"
+   "updated": "2026-12-16 10:33:17.272648676 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
+   "mmsi": 367788590,
+   "lat": 46.18863,
+   "lon": -123.85525,
    "sog_kn": 0,
-   "cog": 184.5,
-   "heading": 180,
-   "updated": "2026-12-16 10:03:08.590902652 +0000 UTC"
-  },
-  {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16775,
-   "lon": -123.91443,
-   "sog_kn": 0,
-   "cog": 263.9,
+   "cog": 359.8,
    "heading": 511,
-   "updated": "2026-12-16 10:03:00.756471881 +0000 UTC"
+   "updated": "2026-12-16 10:33:13.241677521 +0000 UTC"
+  },
+  {
+   "mmsi": 368327020,
+   "lat": 46.27074,
+   "lon": -123.94668,
+   "sog_kn": 0.4,
+   "cog": 85.4,
+   "heading": 511,
+   "updated": "2026-12-16 10:32:57.223101525 +0000 UTC"
+  },
+  {
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16857,
+   "lon": -123.91398,
+   "sog_kn": 0,
+   "cog": 190.4,
+   "heading": 511,
+   "updated": "2026-12-16 10:33:25.483428707 +0000 UTC"
+  },
+  {
+   "mmsi": 367241000,
+   "name": "ATLANTIS",
+   "lat": 46.07876,
+   "lon": -124.29052,
+   "sog_kn": 0.4,
+   "cog": 243,
+   "heading": 249,
+   "updated": "2026-12-16 10:33:22.680811217 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16851,
+   "lon": -123.91411,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-16 10:33:07.378258892 +0000 UTC"
   }
  ]
 }
