@@ -1,56 +1,65 @@
 {
- "fetched_at": "2026-12-16T14:32:40Z",
+ "fetched_at": "2026-12-16T15:02:40Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999922,
-   "name": "CG47284",
-   "lat": 46.28151,
-   "lon": -124.04678,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-16 14:33:21.349415596 +0000 UTC"
-  },
-  {
-   "mmsi": 538011885,
-   "name": "FORTUNE RISE",
-   "lat": 46.20118,
-   "lon": -123.81471,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US KAM",
-   "updated": "2026-12-16 14:33:10.991238761 +0000 UTC"
-  },
-  {
-   "mmsi": 367182290,
-   "name": "LONG SHOT",
-   "lat": 46.30517,
-   "lon": -124.04028,
+   "mmsi": 367397450,
+   "lat": 46.1672,
+   "lon": -123.91721,
    "sog_kn": 0,
-   "cog": 96.3,
+   "cog": 93.5,
    "heading": 511,
-   "updated": "2026-12-16 14:33:05.848271867 +0000 UTC"
+   "updated": "2026-12-16 15:02:59.407942779 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30462,
+   "lon": -124.04026,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-16 15:03:14.825451398 +0000 UTC"
+  },
+  {
+   "mmsi": 538008520,
+   "name": "KASSIOPI.GR",
+   "lat": 45.95937,
+   "lon": -124.34101,
+   "sog_kn": 9.8,
+   "cog": 190.4,
+   "heading": 192,
+   "updated": "2026-12-16 15:03:06.535742649 +0000 UTC"
   },
   {
    "mmsi": 303436000,
    "name": "MELISSA C",
-   "lat": 46.18908,
-   "lon": -123.85925,
+   "lat": 46.18909,
+   "lon": -123.85924,
    "type_code": 70,
    "type": "Cargo ship",
    "destination": "US SEA",
-   "updated": "2026-12-16 14:32:59.397510494 +0000 UTC"
+   "updated": "2026-12-16 15:02:59.249397899 +0000 UTC"
   },
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.20698,
-   "lon": -123.75745,
-   "sog_kn": 4,
-   "cog": 197.1,
-   "heading": 191,
-   "updated": "2026-12-16 14:33:23.873890066 +0000 UTC"
+   "mmsi": 367680750,
+   "name": "PROLIFIK",
+   "lat": 46.16897,
+   "lon": -123.9138,
+   "sog_kn": 0,
+   "cog": 103.4,
+   "heading": 511,
+   "updated": "2026-12-16 15:02:58.312962713 +0000 UTC"
+  },
+  {
+   "mmsi": 352003804,
+   "name": "SEA GOAT",
+   "lat": 46.19863,
+   "lon": -123.82575,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US LOG",
+   "updated": "2026-12-16 15:03:14.739728388 +0000 UTC"
   }
  ]
 }
