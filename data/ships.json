@@ -1,102 +1,85 @@
 {
- "fetched_at": "2026-12-16T06:32:36Z",
+ "fetched_at": "2026-12-16T07:02:36Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999892,
-   "lat": 46.28123,
-   "lon": -124.0463,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-16 06:33:01.207186656 +0000 UTC"
+   "mmsi": 367187080,
+   "lat": 46.16906,
+   "lon": -123.91373,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-16 07:03:15.813594562 +0000 UTC"
   },
   {
-   "mmsi": 367397450,
-   "lat": 46.16719,
-   "lon": -123.91718,
-   "sog_kn": 0,
-   "cog": 93.5,
-   "heading": 511,
-   "updated": "2026-12-16 06:32:57.203281566 +0000 UTC"
+   "mmsi": 367241000,
+   "name": "ATLANTIS",
+   "lat": 45.98309,
+   "lon": -124.46771,
+   "type_code": 99,
+   "type": "Other vessel",
+   "destination": "US SAN>US PDX",
+   "updated": "2026-12-16 07:03:12.000419364 +0000 UTC"
   },
   {
-   "mmsi": 367516350,
-   "lat": 46.1903,
-   "lon": -123.85672,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-16 06:33:12.155843661 +0000 UTC"
-  },
-  {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16853,
-   "lon": -123.91405,
-   "sog_kn": 0,
-   "cog": 168.1,
-   "heading": 511,
-   "updated": "2026-12-16 06:33:06.169132731 +0000 UTC"
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.20322,
+   "lon": -123.9342,
+   "sog_kn": 10.8,
+   "cog": 311.8,
+   "heading": 314,
+   "updated": "2026-12-16 07:03:18.359909741 +0000 UTC"
   },
   {
    "mmsi": 367331730,
    "name": "COLUMBIA",
-   "lat": 46.16842,
-   "lon": -123.91838,
+   "lat": 46.16838,
+   "lon": -123.91839,
    "sog_kn": 0,
    "cog": 80.2,
    "heading": 350,
-   "updated": "2026-12-16 06:33:17.83339462 +0000 UTC"
+   "updated": "2026-12-16 07:02:57.497481346 +0000 UTC"
   },
   {
-   "mmsi": 367182290,
-   "name": "LONG SHOT",
-   "lat": 46.30516,
-   "lon": -124.04028,
+   "mmsi": 369970121,
+   "name": "ELTON",
+   "lat": 46.19057,
+   "lon": -123.85696,
+   "type_code": 35,
+   "type": "Military",
+   "updated": "2026-12-16 07:03:14.336723227 +0000 UTC"
+  },
+  {
+   "mmsi": 367516350,
+   "name": "MISS MOLLY",
+   "lat": 46.19027,
+   "lon": -123.85672,
    "sog_kn": 0,
-   "cog": 96.3,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-16 06:33:04.796849544 +0000 UTC"
+   "updated": "2026-12-16 07:03:13.346237729 +0000 UTC"
   },
   {
-   "mmsi": 367680750,
-   "name": "PROLIFIK",
-   "lat": 46.16897,
-   "lon": -123.91381,
-   "sog_kn": 0,
-   "cog": 103.4,
-   "heading": 511,
-   "updated": "2026-12-16 06:33:00.151773378 +0000 UTC"
-  },
-  {
-   "mmsi": 352006043,
-   "name": "UNITY ISLAND",
-   "lat": 46.09409,
-   "lon": -124.27581,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "USKAM-USSCK",
-   "updated": "2026-12-16 06:33:08.126730157 +0000 UTC"
+   "mmsi": 366608000,
+   "name": "SEAWARD EXPLORER",
+   "lat": 46.18895,
+   "lon": -123.86062,
+   "type_code": 0,
+   "type": "Vessel",
+   "destination": "ASTORIA,0R",
+   "updated": "2026-12-16 07:03:09.80575465 +0000 UTC"
   },
   {
    "mmsi": 366951000,
    "name": "USCGC ELM",
-   "lat": 46.20753,
-   "lon": -123.7691,
-   "type_code": 0,
-   "type": "Vessel",
-   "updated": "2026-12-16 06:33:18.448775882 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16849,
-   "lon": -123.91408,
+   "lat": 46.20754,
+   "lon": -123.76911,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-16 06:33:16.802647873 +0000 UTC"
+   "updated": "2026-12-16 07:03:19.503615468 +0000 UTC"
   }
  ]
 }
