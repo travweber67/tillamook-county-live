@@ -1,64 +1,47 @@
 {
- "fetched_at": "2026-12-16T10:32:38Z",
+ "fetched_at": "2026-12-16T11:02:38Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367187080,
-   "lat": 46.16901,
-   "lon": -123.91376,
-   "sog_kn": 0.1,
+   "mmsi": 367603130,
+   "name": "CAPE WINDY",
+   "lat": 46.16723,
+   "lon": -123.91631,
+   "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-16 10:33:17.272648676 +0000 UTC"
+   "updated": "2026-12-16 11:03:22.299407374 +0000 UTC"
   },
   {
-   "mmsi": 367788590,
-   "lat": 46.18863,
-   "lon": -123.85525,
+   "mmsi": 366608000,
+   "name": "SEAWARD EXPLORER",
+   "lat": 46.18893,
+   "lon": -123.86059,
+   "type_code": 0,
+   "type": "Vessel",
+   "destination": "ASTORIA,0R",
+   "updated": "2026-12-16 11:03:10.08569474 +0000 UTC"
+  },
+  {
+   "mmsi": 368502980,
+   "name": "TUULI C",
+   "lat": 46.18875,
+   "lon": -123.86034,
    "sog_kn": 0,
-   "cog": 359.8,
-   "heading": 511,
-   "updated": "2026-12-16 10:33:13.241677521 +0000 UTC"
-  },
-  {
-   "mmsi": 368327020,
-   "lat": 46.27074,
-   "lon": -123.94668,
-   "sog_kn": 0.4,
-   "cog": 85.4,
-   "heading": 511,
-   "updated": "2026-12-16 10:32:57.223101525 +0000 UTC"
-  },
-  {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16857,
-   "lon": -123.91398,
-   "sog_kn": 0,
-   "cog": 190.4,
-   "heading": 511,
-   "updated": "2026-12-16 10:33:25.483428707 +0000 UTC"
-  },
-  {
-   "mmsi": 367241000,
-   "name": "ATLANTIS",
-   "lat": 46.07876,
-   "lon": -124.29052,
-   "sog_kn": 0.4,
-   "cog": 243,
-   "heading": 249,
-   "updated": "2026-12-16 10:33:22.680811217 +0000 UTC"
+   "cog": 212.6,
+   "heading": 123,
+   "updated": "2026-12-16 11:03:06.683939046 +0000 UTC"
   },
   {
    "mmsi": 367170860,
    "name": "WRANGLER",
-   "lat": 46.16851,
-   "lon": -123.91411,
+   "lat": 46.16844,
+   "lon": -123.9141,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-16 10:33:07.378258892 +0000 UTC"
+   "updated": "2026-12-16 11:03:17.104779557 +0000 UTC"
   }
  ]
 }
