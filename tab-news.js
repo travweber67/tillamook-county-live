@@ -129,6 +129,9 @@
     return 'Story from ' + (s.source || '') + ', gathered by the Oregon Civic Newsstand.';
   }
   function isOwn(s) { return !!s && s.source === OWN_SOURCE; }
+  /* Dec 16, 2026: an own-source story flagged exclusive:false runs as a
+     regular story with no Exclusive badge or exclusive card styling. */
+  function isExclusive(s) { return isOwn(s) && s.exclusive !== false; }
   function badgeHTML() {
     return '<span class="nwsx-xbadge"><span class="nwsx-xlong">' + esc(OWN_SOURCE) + ' Exclusive</span><span class="nwsx-xshort">' + OWN_SHORT + ' Exclusive</span></span>';
   }
@@ -208,7 +211,7 @@
     for (var i = 0; i < list.length; i++) { if (list[i].featured) return list[i]; }
     for (var j = 0; j < list.length; j++) {
       var s = list[j];
-      if (isOwn(s) && (s.summary || '').length > 600) return s;
+      if (isExclusive(s) && (s.summary || '').length > 600) return s;
     }
     return null;
   }
@@ -218,11 +221,11 @@
     if (dek.length > 320) dek = dek.slice(0, dek.lastIndexOf(' ', 320)) + '\u2026';
     return '<article class="card nwsx-feature nwsx-exclusive' + (onHome ? ' nwsx-feature-home' : '') + '">'
       + (s.img ? '<div class="nwsx-feature-media"><img src="' + esc(s.img) + '" alt="" loading="lazy" decoding="async">'
-        + badgeHTML()
+        + (isExclusive(s) ? badgeHTML() : '')
         + '</div>'
         + (s.img_credit ? '<p class="news-photo-credit nwsx-feature-credit">' + esc(s.img_credit) + '</p>' : '') : '')
       + '<div class="nwsx-feature-body">'
-      + (!s.img ? badgeHTML() : '')
+      + (!s.img && isExclusive(s) ? badgeHTML() : '')
       + '<h3 class="nwsx-feature-title">' + esc(s.title) + '</h3>'
       + (dek ? '<p class="nwsx-feature-dek">' + esc(dek) + '</p>' : '')
       + '<p class="nwsx-feature-meta">' + esc(s.byline || (s.source ? 'By ' + s.source : '')) + (s.date ? ' &middot; ' + esc(longDate(s.date)) : '') + '</p>'
@@ -326,9 +329,9 @@
 
     track.innerHTML = top.map(function (s, i) {
       var sp = splitStory(s);
-      return '<article class="nws-card nwsx-topcard' + (isOwn(s) ? ' nwsx-exclusive' : '') + '" data-top-idx="' + i + '" tabindex="0" role="button" aria-label="Read: ' + esc(s.title) + '">'
+      return '<article class="nws-card nwsx-topcard' + (isExclusive(s) ? ' nwsx-exclusive' : '') + '" data-top-idx="' + i + '" tabindex="0" role="button" aria-label="Read: ' + esc(s.title) + '">'
         + (s.img ? '<img class="nws-img" src="' + esc(s.img) + '" alt="" loading="lazy" decoding="async">' : '')
-        + '<span class="nws-body">' + (isOwn(s) ? badgeHTML() : '') + '<span class="nws-when">' + esc(whenLabel(s.date)) + (s.source ? ' · ' + esc(s.source) : '') + '</span>'
+        + '<span class="nws-body">' + (isExclusive(s) ? badgeHTML() : '') + '<span class="nws-when">' + esc(whenLabel(s.date)) + (s.source ? ' · ' + esc(s.source) : '') + '</span>'
         + labelHtml(s) + '<span class="nws-title nwsx-clamp3">' + esc(s.title) + '</span>'
         + (sp.deck ? '<span class="nwsx-sum">' + esc(sp.deck) + '</span>' : '')
         + shareBtnHtml(s)
@@ -343,12 +346,12 @@
     grid.innerHTML = rest.map(function (s, i) {
       var sp = splitStory(s);
       var more = hasMore(sp);
-      return '<article class="nwsx-gcard' + (s.img ? '' : ' nwsx-gcard-text') + (isOwn(s) ? ' nwsx-exclusive' : '') + '" data-gidx="' + i + '">'
+      return '<article class="nwsx-gcard' + (s.img ? '' : ' nwsx-gcard-text') + (isExclusive(s) ? ' nwsx-exclusive' : '') + '" data-gidx="' + i + '">'
         + (s.img ? '<div class="nwsx-gmedia"><img class="nwsx-gimg" src="' + esc(s.img) + '" alt="" loading="lazy" decoding="async">'
           + (s.img_credit ? '<p class="news-photo-credit nwsx-gcredit">' + esc(s.img_credit) + '</p>' : '')
-          + (isOwn(s) ? badgeHTML() : '') + '</div>' : '')
+          + (isExclusive(s) ? badgeHTML() : '') + '</div>' : '')
         + '<div class="nwsx-gbody">'
-        + (isOwn(s) && !s.img ? badgeHTML() : '')
+        + (isExclusive(s) && !s.img ? badgeHTML() : '')
         + '<p class="nwsx-meta">' + esc(whenLabel(s.date)) + (s.source ? ' · ' + esc(s.source) : '') + '</p>'
         + labelHtml(s) + '<h4 class="nwsx-gtitle">' + esc(s.title) + '</h4>'
         + (sp.deck ? '<p class="nwsx-deck">' + esc(sp.deck) + '</p>' : '')
@@ -458,6 +461,7 @@
     var seen = {};
     var slugMap = {};
     var featMap = {};
+    var exclMap = {};
     var merged = [];
     [res[0], res[1]].forEach(function (d) {
       ((d && d.stories) || []).forEach(function (s) {
@@ -465,6 +469,7 @@
         if (!key) return;
         if (s.slug) slugMap[key] = s.slug;
         if (s.featured) featMap[key] = true;
+        if (s.exclusive === false) exclMap[key] = true;
         if (key in seen) { /* index 0 is falsy: first story duplicated otherwise */
           var prev = merged[seen[key]];
           if ((s.summary || '').length > (prev.summary || '').length) merged[seen[key]] = s;
@@ -478,6 +483,7 @@
       var key = (s.title || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
       if (!s.slug && slugMap[key]) s.slug = slugMap[key];
       if (featMap[key]) s.featured = true;
+      if (exclMap[key]) s.exclusive = false;
       if (!s.slug) s.slug = slugify(s.title);
     });
     merged.sort(function (a, b) {

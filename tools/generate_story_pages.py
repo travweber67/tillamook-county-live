@@ -53,8 +53,10 @@ def norm_key(title):
 
 
 def _richness(s):
-    return sum(1 for k in ('slug', 'byline', 'dek', 'featured',
-                           'img_credit', 'img', 'url', 'docs') if s.get(k))
+    return (sum(1 for k in ('slug', 'byline', 'dek', 'featured',
+                            'img_credit', 'img', 'url', 'docs',
+                            'embed', 'sources') if s.get(k))
+            + (1 if 'exclusive' in s else 0))
 
 
 def load_stories(data_dir):
@@ -101,9 +103,12 @@ def load_stories(data_dir):
         twin = twins.get(key)
         if twin is not None and twin is not s:
             for field in ('byline', 'dek', 'featured',
-                          'img_credit', 'img_origin', 'docs'):
+                          'img_credit', 'img_origin', 'docs',
+                          'embed', 'sources'):
                 if not s.get(field) and twin.get(field):
                     s[field] = twin[field]
+            if 'exclusive' not in s and 'exclusive' in twin:
+                s['exclusive'] = twin['exclusive']
     merged.sort(key=lambda s: (s.get('date') or '',
                                len(s.get('summary') or '')), reverse=True)
     return merged
@@ -297,6 +302,9 @@ figure.docfig .docsrc{display:block;margin-top:3px;font-size:.78rem}
 .body{margin-top:14px}
 .body p{font-size:1.07rem;line-height:1.68;margin:0 0 1.15em}
 .body p:first-of-type{margin-top:6px}
+.sources{border-top:2px solid var(--border);margin-top:30px;padding-top:14px}
+.sources h2{font-family:var(--display);font-size:1.15rem;margin:0 0 8px}
+.sources li{margin:6px 0;line-height:1.45;color:var(--muted);font-size:.92rem}
 .srcline{margin-top:26px;padding:14px 16px;background:var(--panel-2);
   border:1px solid var(--border);border-radius:12px;font-size:.92rem;color:var(--muted)}
 .readfull{display:inline-block;margin-top:10px;font-weight:800;color:#b95e06;
@@ -522,7 +530,7 @@ def render_story(s, stories, cfg, today):
             cfg['wordmark_html'], esc(cfg['county'])))
     parts.append('<div class="wrap"><article class="story">')
     kicker = '<div class="kicker"><span class="src">%s</span>' % esc(s.get('source') or cfg['site_name'])
-    if own:
+    if own and s.get('exclusive') is not False:
         kicker += '<span class="xbadge">%s Exclusive</span>' % esc(cfg['site_name'])
     kicker += '</div>'
     parts.append(kicker)
@@ -538,12 +546,30 @@ def render_story(s, stories, cfg, today):
             ('<figcaption>%s</figcaption>' % esc(cap)) if cap else ''))
     parts.append('<div class="body">')
     docs = s.get('docs') or []
+    embed = s.get('embed') or {}
     for p in paras:
         parts.append('<p>%s</p>' % esc(p))
         for d in docs:
             if (d.get('after') or '') and d['after'] in p:
                 parts.append(docfig_html(d, base))
+        if embed.get('after') and embed['after'] in p:
+            # Hand-maintained embed fragment (e.g. interactive map),
+            # committed in the repo; path must stay inside the site.
+            epath = os.path.normpath(os.path.join(
+                cfg.get('site_dir') or '.', embed.get('file') or ''))
+            if epath.startswith(os.path.normpath(
+                    cfg.get('site_dir') or '.') + os.sep):
+                try:
+                    with open(epath, encoding='utf-8') as fh:
+                        parts.append(fh.read())
+                except OSError:
+                    pass
     parts.append('</div>')
+    if s.get('sources'):
+        parts.append('<section class="sources"><h2>Sources</h2><ul>'
+                     + ''.join('<li>%s</li>' % esc(x)
+                               for x in s['sources'])
+                     + '</ul></section>')
     if not own and s.get('url'):
         parts.append(
             '<div class="srcline">Story from %s, gathered by the Oregon '
@@ -671,6 +697,7 @@ def main(argv=None):
         today = dt.date.today()
 
     cfg = {
+        'site_dir': os.path.abspath(args.site_dir),
         'base_url': args.base_url.rstrip('/'),
         'site_name': args.site_name,
         'own_source': args.own_source,

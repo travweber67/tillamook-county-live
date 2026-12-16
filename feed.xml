@@ -6,7 +6,15 @@
 <atom:link href="https://tillamookcountylive.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Local news stories from Tillamook County Live — Tillamook County, Oregon.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 13 Dec 2026 09:00:00 -0800</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 09:00:00 -0800</lastBuildDate>
+<item>
+<title>The Fix Is Priced. So Why Is Highway 6 Still Crumbling?</title>
+<link>https://tillamookcountylive.com/stories/the-fix-is-priced-so-why-is-highway-6-still-crumbling/</link>
+<guid isPermaLink="true">https://tillamookcountylive.com/stories/the-fix-is-priced-so-why-is-highway-6-still-crumbling/</guid>
+<pubDate>Wed, 16 Dec 2026 09:00:00 -0800</pubDate>
+<description>ODOT's own study found mileposts 31 to 35 hold the worst severe crashes on Highway 6 and priced fixing the unstable slopes at $38 million to $49.4 million. Nearly a year after the road sank about 20 feet, Washington County says its emergency declaration brought no direct funding, and that fix still has no construction funding in the state program searched for this story.</description>
+<category>Tillamook County Live</category>
+</item>
 <item>
 <title>PELICAN BREWING LAUNCHES FUNDRAISING EFFORTS TO SUPPORT WILDLIFE CENTER OF THE NORTH COAST NAMESAKE PELICAN RESCUE EFFORTS</title>
 <link>https://tillamookcountylive.com/stories/pelican-brewing-launches-fundraising-efforts-to-support-wildlife/</link>
@@ -238,14 +246,6 @@
 <pubDate>Mon, 23 Nov 2026 09:00:00 -0800</pubDate>
 <description>A full holiday dinner is looking for a family in Pacific City, and it started with one post in a Facebook group. On Friday afternoon, Sarah Christine posted in the What's Up Pacific City group that she is passing along…</description>
 <category>Tillamook County Live</category>
-</item>
-<item>
-<title>Meet Jumpin' Jack Flash, United Paws' Cat of the Week</title>
-<link>https://tillamookcountylive.com/stories/meet-jumpin-jack-flash-united-paws-cat-of-the-week/</link>
-<guid isPermaLink="true">https://tillamookcountylive.com/stories/meet-jumpin-jack-flash-united-paws-cat-of-the-week/</guid>
-<pubDate>Mon, 23 Nov 2026 09:00:00 -0800</pubDate>
-<description>United Paws' Cat of the Week is Jumpin' Jack Flash — a white-and-gray tabby with soft green eyes who was abandoned about two years ago and rescued anemic, malnourished and bone tired. With his fosters' help he is now…</description>
-<category>Tillamook County Pioneer</category>
 </item>
 </channel>
 </rss>
