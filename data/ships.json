@@ -1,74 +1,94 @@
 {
- "fetched_at": "2026-12-16T12:32:39Z",
+ "fetched_at": "2026-12-16T13:02:39Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367241000,
-   "name": "ATLANTIS",
-   "lat": 46.09064,
-   "lon": -124.32619,
-   "type_code": 99,
-   "type": "Other vessel",
-   "destination": "US SAN>US PDX",
-   "updated": "2026-12-16 12:33:28.580457174 +0000 UTC"
+   "mmsi": 367516350,
+   "lat": 46.19027,
+   "lon": -123.85676,
+   "sog_kn": 0,
+   "cog": 123.8,
+   "heading": 511,
+   "updated": "2026-12-16 13:03:09.708767652 +0000 UTC"
   },
   {
    "mmsi": 369322000,
    "name": "CAPE ANN",
-   "lat": 46.20345,
-   "lon": -123.93531,
-   "sog_kn": 6.1,
-   "cog": 314,
-   "heading": 315,
-   "updated": "2026-12-16 12:33:01.49351362 +0000 UTC"
+   "lat": 46.24065,
+   "lon": -123.99286,
+   "sog_kn": 6.6,
+   "cog": 315.2,
+   "heading": 308,
+   "updated": "2026-12-16 13:03:11.643320992 +0000 UTC"
   },
   {
    "mmsi": 366999922,
    "name": "CG47284",
-   "lat": 46.2816,
-   "lon": -124.04697,
+   "lat": 46.28162,
+   "lon": -124.04694,
    "type_code": 51,
    "type": "Search & rescue",
-   "updated": "2026-12-16 12:33:04.95661349 +0000 UTC"
+   "updated": "2026-12-16 13:03:24.94905854 +0000 UTC"
   },
   {
    "mmsi": 367529030,
    "name": "CONNOR FOSS",
-   "lat": 46.19049,
+   "lat": 46.19048,
    "lon": -123.82971,
-   "type_code": 57,
-   "type": "Vessel",
-   "updated": "2026-12-16 12:33:12.299288397 +0000 UTC"
+   "sog_kn": 0.2,
+   "cog": 286.2,
+   "heading": 168,
+   "updated": "2026-12-16 13:03:01.738927066 +0000 UTC"
   },
   {
-   "mmsi": 368017810,
-   "name": "FV CHARLEY",
-   "lat": 46.16722,
-   "lon": -123.91836,
+   "mmsi": 538011885,
+   "name": "FORTUNE RISE",
+   "lat": 46.20256,
+   "lon": -123.81455,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US KAM",
+   "updated": "2026-12-16 13:03:11.060966273 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.1672,
+   "lon": -123.91711,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-16 12:33:03.739287074 +0000 UTC"
+   "updated": "2026-12-16 13:03:16.179146417 +0000 UTC"
   },
   {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16777,
-   "lon": -123.91444,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-16 12:33:14.732927777 +0000 UTC"
+   "mmsi": 538012586,
+   "name": "PALANCA TOKYO",
+   "lat": 45.96822,
+   "lon": -124.98588,
+   "sog_kn": 8.4,
+   "cog": 67.4,
+   "heading": 75,
+   "updated": "2026-12-16 13:03:12.389103424 +0000 UTC"
   },
   {
-   "mmsi": 366608000,
-   "name": "SEAWARD EXPLORER",
-   "lat": 46.18893,
-   "lon": -123.86061,
+   "mmsi": 366951000,
+   "name": "USCGC ELM",
+   "lat": 46.20752,
+   "lon": -123.76908,
    "type_code": 0,
    "type": "Vessel",
-   "destination": "ASTORIA,0R",
-   "updated": "2026-12-16 12:33:10.655910704 +0000 UTC"
+   "updated": "2026-12-16 13:03:21.775858958 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18812,
+   "lon": -123.86171,
+   "sog_kn": 0,
+   "cog": 105.8,
+   "heading": 307,
+   "updated": "2026-12-16 13:03:09.260932978 +0000 UTC"
   }
  ]
 }
