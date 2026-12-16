@@ -1,46 +1,56 @@
 {
- "fetched_at": "2026-12-16T14:02:40Z",
+ "fetched_at": "2026-12-16T14:32:40Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999892,
-   "lat": 46.28116,
-   "lon": -124.04627,
-   "sog_kn": 0,
-   "cog": 161.9,
-   "heading": 511,
-   "updated": "2026-12-16 14:03:30.305966467 +0000 UTC"
+   "mmsi": 366999922,
+   "name": "CG47284",
+   "lat": 46.28151,
+   "lon": -124.04678,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-16 14:33:21.349415596 +0000 UTC"
   },
   {
-   "mmsi": 368017810,
-   "name": "FV CHARLEY",
-   "lat": 46.16723,
-   "lon": -123.91833,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-16 14:03:04.052409597 +0000 UTC"
+   "mmsi": 538011885,
+   "name": "FORTUNE RISE",
+   "lat": 46.20118,
+   "lon": -123.81471,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US KAM",
+   "updated": "2026-12-16 14:33:10.991238761 +0000 UTC"
   },
   {
-   "mmsi": 538012586,
-   "name": "PALANCA TOKYO",
-   "lat": 46.03061,
-   "lon": -124.75443,
-   "sog_kn": 10.1,
-   "cog": 68.5,
-   "heading": 78,
-   "updated": "2026-12-16 14:03:25.214672046 +0000 UTC"
+   "mmsi": 367182290,
+   "name": "LONG SHOT",
+   "lat": 46.30517,
+   "lon": -124.04028,
+   "sog_kn": 0,
+   "cog": 96.3,
+   "heading": 511,
+   "updated": "2026-12-16 14:33:05.848271867 +0000 UTC"
   },
   {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16847,
-   "lon": -123.91406,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-16 14:03:16.205678863 +0000 UTC"
+   "mmsi": 303436000,
+   "name": "MELISSA C",
+   "lat": 46.18908,
+   "lon": -123.85925,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US SEA",
+   "updated": "2026-12-16 14:32:59.397510494 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.20698,
+   "lon": -123.75745,
+   "sog_kn": 4,
+   "cog": 197.1,
+   "heading": 191,
+   "updated": "2026-12-16 14:33:23.873890066 +0000 UTC"
   }
  ]
 }
