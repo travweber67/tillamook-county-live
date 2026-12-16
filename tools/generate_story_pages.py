@@ -48,6 +48,47 @@ from email.utils import format_datetime
 
 # ---------------------------------------------------------------- merge
 
+PROPER = {'tillamook':'Tillamook','columbia':'Columbia','pelican':'Pelican',
+ 'brewing':'Brewing','wildlife':'Wildlife','center':'Center','north':'North',
+ 'coast':'Coast','sheriff':'Sheriff','oregon':'Oregon','wilson':'Wilson',
+ 'river':'River','highway':'Highway','guard':'Guard','dept':'Dept',
+ 'department':'Department','transportation':'Transportation','food':'Food',
+ 'bank':'Bank','communitea':'CommuniTea','winter':'Winter','concert':'Concert',
+ 'series':'Series','kathryn':'Kathryn','claire':'Claire','white':'White',
+ 'clover':'Clover','grange':'Grange','friday':'Friday','saturday':'Saturday',
+ 'sunday':'Sunday','monday':'Monday','tuesday':'Tuesday','wednesday':'Wednesday',
+ 'thursday':'Thursday','jan':'Jan','feb':'Feb','mar':'Mar','apr':'Apr',
+ 'jun':'Jun','jul':'Jul','aug':'Aug','sep':'Sep','sept':'Sep','oct':'Oct',
+ 'nov':'Nov','dec':'Dec','hwy':'Hwy','st':'St','helens':'Helens',
+ 'scappoose':'Scappoose','rainier':'Rainier','vernonia':'Vernonia',
+ 'clatskanie':'Clatskanie','garibaldi':'Garibaldi','rockaway':'Rockaway',
+ 'beach':'Beach','manzanita':'Manzanita','nehalem':'Nehalem','wheeler':'Wheeler',
+ 'bay':'Bay','city':'City','pacific':'Pacific','gable':'Gable','road':'Road',
+ 'neahkahnie':'Neahkahnie','sunday':'Sunday','hike':'Hike','shuttle':'Shuttle',
+ 'trail':'Trail'}
+ACRONYM = {'us':'US','odot':'ODOT','nws':'NWS','osp':'OSP','fbi':'FBI','ccb':'CCB'}
+
+def norm_title(t):
+    """Mirror tab-news.js normTitle (Dec 16 QC: related-card and
+    story-page headlines arrived ALL-CAPS from agency feeds)."""
+    t = str(t or '')
+    letters = re.sub(r'[^A-Za-z]', '', t)
+    if not letters:
+        return t
+    caps = len(re.sub(r'[^A-Z]', '', letters)) / len(letters)
+    if caps < 0.6 and not re.match(r"^[A-Z][A-Z0-9 '&().,-]{12,}:", t):
+        return t
+    out = re.sub(r'\bu\.s\.', 'US', t, flags=re.I).lower()
+    def repl(m):
+        w = m.group(0); base = re.sub(r"'s$", '', w)
+        if base in ACRONYM: return ACRONYM[base] + w[len(base):]
+        if base in PROPER: return PROPER[base] + w[len(base):]
+        return w
+    out = re.sub(r"[a-z]+(?:'[a-z]+)?", repl, out)
+    out = re.sub(r'(^\s*[a-z])|([:;]\s*[a-z])',
+                 lambda m: m.group(0).upper(), out)
+    return out
+
 def norm_key(title):
     return re.sub(r'[^a-z0-9]+', ' ', (title or '').lower()).strip()
 
@@ -135,6 +176,7 @@ def assign_slugs(stories):
             n += 1
         used[slug] = True
         s['_slug'] = slug
+        s['title'] = norm_title(s.get('title'))
     return stories
 
 

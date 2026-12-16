@@ -10625,7 +10625,7 @@ function evsCardHtml(ev, used) {
     + '<span class="evs-body"><span class="evs-when">' + esc(evsWhen(ev))
     + (ev.featured ? '<span class="evs-tag evs-tag-featured">Featured</span>'
        : evsIsSpecial(ev) ? '<span class="evs-tag">Special</span>' : '') + '</span>'
-    + '<span class="evs-title">' + esc(ev.title || '') + '</span>'
+    + '<span class="evs-title">' + esc(newsNormTitle(ev.title || '')) + '</span>'
     + (ev.note ? '<span class="evs-note">' + esc(ev.note) + '</span>' : '')
     + '<span class="evs-loc">' + esc(ev.location || ev.source || '') + '</span></span></a>';
 }
@@ -10764,11 +10764,19 @@ function newsWhen(s) {
     return out;
   }
   function newsClusterKey(s) {
-    var t = ((s.title || '') + ' ' + (s.summary || '')).toLowerCase();
-    if (/(highway 6|hwy\.? 6)/.test(t) && /(wilson river|fell|cliff)/.test(t) &&
-        /(found|deceased|search|rescue)/.test(t)) return 'hwy6-mp20';
+    /* Title only (Dec 16 QC): body mentions must not cluster the
+       Highway 6 summit story with the MP20 search story. */
+    var t = (s.title || '').toLowerCase();
+    if (/(highway 6|hwy\.? 6)/.test(t) && /(wilson river|fell|cliff|search)/.test(t)) return 'hwy6-mp20';
     if (/pelican/.test(t) && /(wildlife center|rescue)/.test(t)) return 'pelican-rescue';
     return null;
+  }
+  function newsAgeDays(s) {
+    var d = new Date(((s && s.date) || '') + 'T12:00:00');
+    if (isNaN(d.getTime())) return 999;
+    var now = new Date();
+    return Math.round((new Date(now.getFullYear(), now.getMonth(), now.getDate()) -
+      new Date(d.getFullYear(), d.getMonth(), d.getDate())) / 86400000);
   }
   function newsClusterRank(s) {
     if (s.featured || newsIsOwnStory(s)) return 0;
@@ -10795,11 +10803,13 @@ function newsWhen(s) {
 
 function newsIsOwnStory(s) { return !!s && s.source === 'Tillamook County Live'; }
 function newsCardHtml(s, i) {
+  var sum = s.dek || String(s.summary || '').split(/\n\s*\n/)[0] || '';
+  if (sum.length > 220) sum = sum.slice(0, sum.lastIndexOf(' ', 220)) + '\u2026';
   return '<a class="nws-card" href="#news-card" data-news-idx="' + i + '">'
-    + '<img class="nws-img" src="' + esc(s.img || '') + '" alt="" loading="lazy" decoding="async">'
+    + (s.img ? '<img class="nws-img" src="' + esc(s.img) + '" alt="" loading="lazy" decoding="async">' : '')
     + '<span class="nws-body"><span class="nws-when">' + esc(newsWhen(s)) + '</span>'
     + newsLabelHtml(s) + '<span class="nws-title">' + esc(s.title || '') + '</span>'
-    + (s.summary ? '<span class="nws-sum">' + esc(s.summary) + '</span>' : '')
+    + (sum ? '<span class="nws-sum">' + esc(sum) + '</span>' : '')
     + (s.source ? '<span class="nws-loc">' + esc(s.source) + '</span>' : '')
     + '</span></a>';
 }
@@ -11001,8 +11011,27 @@ function buildNewsScroller() {
   const sec = document.getElementById('news-scroll');
   const track = document.getElementById('news-scroll-track');
   if (!sec || !track) return;
-  getSnapshot('news.json').then(data => {
-    const stories = newsOwnFirst(newsDedupeClusters(rankNewsStories((data && data.stories) || [])));
+  Promise.all([getSnapshot('news.json'),
+    getSnapshot('news-extra.json').catch(() => null)]).then(([data, extra]) => {
+    /* Merge recent own originals from news-extra (Dec 16 QC: the
+       Highway 6 story lived only there, so Today never showed it).
+       Gathered items older than 4 days leave the feed. */
+    const seen = {}; const merged = [];
+    [data, extra].forEach((d, di) => {
+      ((d && d.stories) || []).forEach(s => {
+        if (di === 1 && !(newsIsOwnStory(s) && newsAgeDays(s) <= 10)) return;
+        const key = (s.title || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+        if (!key) return;
+        if (key in seen) {
+          const prev = merged[seen[key]];
+          if ((s.summary || '').length > (prev.summary || '').length) merged[seen[key]] = s;
+          return;
+        }
+        seen[key] = merged.length; merged.push(s);
+      });
+    });
+    const fresh = merged.filter(s => newsIsOwnStory(s) || newsAgeDays(s) <= 4);
+    const stories = newsOwnFirst(newsDedupeClusters(rankNewsStories(fresh)));
     newsStoriesCache = stories;
     renderNewsList();
     const upd = document.getElementById('news-updated');

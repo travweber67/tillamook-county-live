@@ -73,11 +73,21 @@
     return out;
   }
   function clusterKey(s) {
-    var t = ((s.title || '') + ' ' + (s.summary || '')).toLowerCase();
-    if (/(highway 6|hwy\.? 6)/.test(t) && /(wilson river|fell|cliff)/.test(t) &&
-        /(found|deceased|search|rescue)/.test(t)) return 'hwy6-mp20';
+    /* Title only (Dec 16 QC): a Highway 6 summit story whose body
+       mentions the Wilson River search must not cluster with, and
+       dedupe away, the MP20 search story (that dropped the featured
+       story and fronted a Dec 2 exclusive on Today). */
+    var t = (s.title || '').toLowerCase();
+    if (/(highway 6|hwy\.? 6)/.test(t) && /(wilson river|fell|cliff|search)/.test(t)) return 'hwy6-mp20';
     if (/pelican/.test(t) && /(wildlife center|rescue)/.test(t)) return 'pelican-rescue';
     return null;
+  }
+  function ageDays(s) {
+    var d = new Date((s.date || '') + 'T12:00:00');
+    if (isNaN(d.getTime())) return 999;
+    var now = new Date();
+    return Math.round((new Date(now.getFullYear(), now.getMonth(), now.getDate()) -
+      new Date(d.getFullYear(), d.getMonth(), d.getDate())) / 86400000);
   }
   function clusterRank(s) {
     if (s.featured || isOwn(s)) return 0;
@@ -211,7 +221,7 @@
     for (var i = 0; i < list.length; i++) { if (list[i].featured) return list[i]; }
     for (var j = 0; j < list.length; j++) {
       var s = list[j];
-      if (isExclusive(s) && (s.summary || '').length > 600) return s;
+      if (isExclusive(s) && ageDays(s) <= 7 && (s.summary || '').length > 600) return s;
     }
     return null;
   }
@@ -219,7 +229,7 @@
     var sp = splitStory(s);
     var dek = s.dek || sp.deck;
     if (dek.length > 320) dek = dek.slice(0, dek.lastIndexOf(' ', 320)) + '\u2026';
-    return '<article class="card nwsx-feature nwsx-exclusive' + (onHome ? ' nwsx-feature-home' : '') + '">'
+    return '<article class="card nwsx-feature' + (isExclusive(s) ? ' nwsx-exclusive' : '') + (onHome ? ' nwsx-feature-home' : '') + '">'
       + (s.img ? '<div class="nwsx-feature-media"><img src="' + esc(s.img) + '" alt="" loading="lazy" decoding="async">'
         + (isExclusive(s) ? badgeHTML() : '')
         + '</div>'
@@ -491,7 +501,11 @@
       if (da !== db) return da < db ? 1 : -1;
       return (b.summary || '').length - (a.summary || '').length;
     });
-    stories = dedupeClusters(merged);
+    /* Stale gathered items (past concerts, aging evergreen) leave
+       the feed after 4 days; own originals stay. Story pages remain. */
+    stories = dedupeClusters(merged).filter(function (s) {
+      return isOwn(s) || ageDays(s) <= 4;
+    });
     if (!stories.length) {
       track.innerHTML = '<p class="loading">No stories right now.</p>';
       grid.innerHTML = '';
