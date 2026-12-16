@@ -1,65 +1,94 @@
 {
- "fetched_at": "2026-12-16T15:02:40Z",
+ "fetched_at": "2026-12-16T15:32:40Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367397450,
-   "lat": 46.1672,
-   "lon": -123.91721,
+   "mmsi": 368127260,
+   "lat": 46.16645,
+   "lon": -123.92201,
    "sog_kn": 0,
-   "cog": 93.5,
+   "cog": 85.6,
    "heading": 511,
-   "updated": "2026-12-16 15:02:59.407942779 +0000 UTC"
+   "updated": "2026-12-16 15:33:43.485276423 +0000 UTC"
   },
   {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30462,
-   "lon": -124.04026,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-16 15:03:14.825451398 +0000 UTC"
-  },
-  {
-   "mmsi": 538008520,
-   "name": "KASSIOPI.GR",
-   "lat": 45.95937,
-   "lon": -124.34101,
-   "sog_kn": 9.8,
-   "cog": 190.4,
-   "heading": 192,
-   "updated": "2026-12-16 15:03:06.535742649 +0000 UTC"
-  },
-  {
-   "mmsi": 303436000,
-   "name": "MELISSA C",
-   "lat": 46.18909,
-   "lon": -123.85924,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US SEA",
-   "updated": "2026-12-16 15:02:59.249397899 +0000 UTC"
-  },
-  {
-   "mmsi": 367680750,
-   "name": "PROLIFIK",
-   "lat": 46.16897,
-   "lon": -123.9138,
+   "mmsi": 368396890,
+   "lat": 46.16798,
+   "lon": -123.92023,
    "sog_kn": 0,
-   "cog": 103.4,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-16 15:02:58.312962713 +0000 UTC"
+   "updated": "2026-12-16 15:33:37.404683393 +0000 UTC"
+  },
+  {
+   "mmsi": 366979360,
+   "name": "ARTHUR FOSS",
+   "lat": 46.2006,
+   "lon": -123.75841,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 74,
+   "updated": "2026-12-16 15:33:28.627493063 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
+   "sog_kn": 0,
+   "cog": 204.9,
+   "heading": 181,
+   "updated": "2026-12-16 15:33:28.476105703 +0000 UTC"
+  },
+  {
+   "mmsi": 538012586,
+   "name": "PALANCA TOKYO",
+   "lat": 46.12069,
+   "lon": -124.41076,
+   "sog_kn": 9.5,
+   "cog": 69.2,
+   "heading": 80,
+   "updated": "2026-12-16 15:33:23.67804971 +0000 UTC"
   },
   {
    "mmsi": 352003804,
    "name": "SEA GOAT",
-   "lat": 46.19863,
-   "lon": -123.82575,
+   "lat": 46.2002,
+   "lon": -123.82853,
    "type_code": 70,
    "type": "Cargo ship",
    "destination": "US LOG",
-   "updated": "2026-12-16 15:03:14.739728388 +0000 UTC"
+   "updated": "2026-12-16 15:33:28.775207107 +0000 UTC"
+  },
+  {
+   "mmsi": 367353590,
+   "name": "SEA TOI",
+   "lat": 46.1672,
+   "lon": -123.91702,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-16 15:33:30.426582137 +0000 UTC"
+  },
+  {
+   "mmsi": 366970430,
+   "name": "TRIUMPH II",
+   "lat": 46.18972,
+   "lon": -123.85402,
+   "sog_kn": 0,
+   "cog": 47.7,
+   "heading": 511,
+   "updated": "2026-12-16 15:33:43.982133894 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16846,
+   "lon": -123.91409,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-16 15:33:46.282327094 +0000 UTC"
   }
  ]
 }

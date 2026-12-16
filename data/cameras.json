@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-16T15:02:40Z",
+ "fetched_at": "2026-12-16T15:32:40Z",
  "status": "ok",
- "note": "15 cameras verified live from the TripCheck inventory.",
+ "note": "14 cameras verified live from the TripCheck inventory. Dropped (listed in the inventory but the still image does not resolve): US101 at Lincoln City - D River Wayside.",
  "cameras": [
   {
    "name": "Cape Kiwanda Dr @ Webb Park Rd.",
@@ -72,13 +72,6 @@
    "lon": -124.00531,
    "route": "US101",
    "image_url": "https://www.tripcheck.com/roadcams/cams/LincolnCityUS101_pid634.jpg"
-  },
-  {
-   "name": "US101 at Lincoln City - D River Wayside",
-   "lat": 44.96706,
-   "lon": -124.01688,
-   "route": "US101",
-   "image_url": "https://www.tripcheck.com/roadcams/cams/US101%20at%20Lincoln%20City%20at%20D%20River_pid2989.JPG"
   },
   {
    "name": "US26 at Quartz Creek",
