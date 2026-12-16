@@ -1,37 +1,93 @@
 {
- "fetched_at": "2026-12-16T20:02:44Z",
+ "fetched_at": "2026-12-16T20:32:45Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999466,
-   "name": "CG47240",
-   "lat": 46.2813,
-   "lon": -124.04707,
-   "sog_kn": 2.2,
-   "cog": 96.9,
+   "mmsi": 367084780,
+   "lat": 46.19042,
+   "lon": -123.8545,
+   "sog_kn": 0.1,
+   "cog": 312.3,
    "heading": 511,
-   "updated": "2026-12-16 20:03:05.377580967 +0000 UTC"
+   "updated": "2026-12-16 20:33:53.545834745 +0000 UTC"
   },
   {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.1687,
-   "lon": -123.91402,
+   "mmsi": 367725050,
+   "lat": 46.16802,
+   "lon": -123.91426,
    "sog_kn": 0,
-   "cog": 98.9,
-   "heading": 97,
-   "updated": "2026-12-16 20:03:11.047444711 +0000 UTC"
+   "cog": 155.3,
+   "heading": 511,
+   "updated": "2026-12-16 20:33:30.755472838 +0000 UTC"
   },
   {
-   "mmsi": 414148000,
-   "name": "GUO YUAN 32",
-   "lat": 46.24073,
-   "lon": -123.72238,
+   "mmsi": 368396890,
+   "lat": 46.16798,
+   "lon": -123.92023,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 256,
+   "updated": "2026-12-16 20:33:37.392452339 +0000 UTC"
+  },
+  {
+   "mmsi": 367241000,
+   "name": "ATLANTIS",
+   "lat": 46.10641,
+   "lon": -124.38417,
+   "type_code": 99,
+   "type": "Other vessel",
+   "destination": "US SAN>US PDX",
+   "updated": "2026-12-16 20:33:31.050066449 +0000 UTC"
+  },
+  {
+   "mmsi": 303284000,
+   "name": "DISCOVERY",
+   "lat": 46.19739,
+   "lon": -123.76312,
    "type_code": 70,
    "type": "Cargo ship",
-   "destination": "US VAN",
-   "updated": "2026-12-16 20:03:06.92547771 +0000 UTC"
+   "destination": "USAST",
+   "updated": "2026-12-16 20:33:43.203904756 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.1672,
+   "lon": -123.9171,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-16 20:33:35.103936564 +0000 UTC"
+  },
+  {
+   "mmsi": 368127260,
+   "name": "GREAT NORTHERN",
+   "lat": 46.16645,
+   "lon": -123.92201,
+   "sog_kn": 0,
+   "cog": 167.2,
+   "heading": 511,
+   "updated": "2026-12-16 20:33:43.570194436 +0000 UTC"
+  },
+  {
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.16812,
+   "lon": -123.91424,
+   "sog_kn": 0,
+   "cog": 203.3,
+   "heading": 511,
+   "updated": "2026-12-16 20:33:52.824880907 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16847,
+   "lon": -123.91406,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-16 20:33:46.801738139 +0000 UTC"
   }
  ]
 }
