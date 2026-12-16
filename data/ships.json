@@ -1,55 +1,74 @@
 {
- "fetched_at": "2026-12-16T12:02:39Z",
+ "fetched_at": "2026-12-16T12:32:39Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
+   "mmsi": 367241000,
+   "name": "ATLANTIS",
+   "lat": 46.09064,
+   "lon": -124.32619,
+   "type_code": 99,
+   "type": "Other vessel",
+   "destination": "US SAN>US PDX",
+   "updated": "2026-12-16 12:33:28.580457174 +0000 UTC"
+  },
+  {
+   "mmsi": 369322000,
+   "name": "CAPE ANN",
+   "lat": 46.20345,
+   "lon": -123.93531,
+   "sog_kn": 6.1,
+   "cog": 314,
+   "heading": 315,
+   "updated": "2026-12-16 12:33:01.49351362 +0000 UTC"
+  },
+  {
+   "mmsi": 366999922,
+   "name": "CG47284",
+   "lat": 46.2816,
+   "lon": -124.04697,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-16 12:33:04.95661349 +0000 UTC"
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19049,
+   "lon": -123.82971,
+   "type_code": 57,
+   "type": "Vessel",
+   "updated": "2026-12-16 12:33:12.299288397 +0000 UTC"
+  },
+  {
    "mmsi": 368017810,
-   "lat": 46.1672,
+   "name": "FV CHARLEY",
+   "lat": 46.16722,
    "lon": -123.91836,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-16 12:03:05.545871608 +0000 UTC"
+   "updated": "2026-12-16 12:33:03.739287074 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
-   "sog_kn": 0,
-   "cog": 336.5,
-   "heading": 180,
-   "updated": "2026-12-16 12:03:07.357212836 +0000 UTC"
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16777,
+   "lon": -123.91444,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-16 12:33:14.732927777 +0000 UTC"
   },
   {
    "mmsi": 366608000,
    "name": "SEAWARD EXPLORER",
-   "lat": 46.18895,
+   "lat": 46.18893,
    "lon": -123.86061,
    "type_code": 0,
    "type": "Vessel",
    "destination": "ASTORIA,0R",
-   "updated": "2026-12-16 12:03:10.036155103 +0000 UTC"
-  },
-  {
-   "mmsi": 368502980,
-   "name": "TUULI C",
-   "lat": 46.18875,
-   "lon": -123.8603,
-   "sog_kn": 0,
-   "cog": 212.6,
-   "heading": 126,
-   "updated": "2026-12-16 12:03:09.140148561 +0000 UTC"
-  },
-  {
-   "mmsi": 366951000,
-   "name": "USCGC ELM",
-   "lat": 46.20752,
-   "lon": -123.7691,
-   "type_code": 0,
-   "type": "Vessel",
-   "updated": "2026-12-16 12:03:20.443134982 +0000 UTC"
+   "updated": "2026-12-16 12:33:10.655910704 +0000 UTC"
   }
  ]
 }
