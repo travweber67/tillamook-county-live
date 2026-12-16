@@ -1,36 +1,46 @@
 {
- "fetched_at": "2026-12-16T22:02:46Z",
+ "fetched_at": "2026-12-16T22:32:47Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367788590,
-   "lat": 46.18863,
-   "lon": -123.85524,
+   "mmsi": 367187080,
+   "lat": 46.16908,
+   "lon": -123.91376,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-16 22:03:28.926371831 +0000 UTC"
+   "updated": "2026-12-16 22:33:16.198279603 +0000 UTC"
   },
   {
-   "mmsi": 563305100,
-   "name": "KANGTING",
-   "lat": 46.24967,
-   "lon": -124.00424,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "JPOTR",
-   "updated": "2026-12-16 22:03:21.346981146 +0000 UTC"
+   "mmsi": 367241000,
+   "name": "ATLANTIS",
+   "lat": 46.19441,
+   "lon": -123.9236,
+   "sog_kn": 12.5,
+   "cog": 132.8,
+   "heading": 132,
+   "updated": "2026-12-16 22:33:36.395061573 +0000 UTC"
   },
   {
-   "mmsi": 303436000,
-   "name": "MELISSA C",
-   "lat": 46.1891,
-   "lon": -123.85927,
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.2003,
+   "lon": -123.76133,
    "sog_kn": 0,
-   "cog": 108.5,
-   "heading": 136,
-   "updated": "2026-12-16 22:03:32.850447947 +0000 UTC"
+   "cog": 250,
+   "heading": 342,
+   "updated": "2026-12-16 22:33:35.364883804 +0000 UTC"
+  },
+  {
+   "mmsi": 366608000,
+   "name": "SEAWARD EXPLORER",
+   "lat": 46.18892,
+   "lon": -123.86057,
+   "type_code": 0,
+   "type": "Vessel",
+   "destination": "ASTORIA,0R",
+   "updated": "2026-12-16 22:33:10.141624228 +0000 UTC"
   }
  ]
 }
