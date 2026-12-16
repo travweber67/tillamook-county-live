@@ -1,104 +1,84 @@
 {
- "fetched_at": "2026-12-16T16:02:41Z",
+ "fetched_at": "2026-12-16T16:32:41Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
+  {
+   "mmsi": 367089450,
+   "lat": 46.25628,
+   "lon": -123.99901,
+   "sog_kn": 2.2,
+   "cog": 256.2,
+   "heading": 511,
+   "updated": "2026-12-16 16:33:21.630428123 +0000 UTC"
+  },
   {
    "mmsi": 367182290,
    "lat": 46.30517,
-   "lon": -124.04028,
+   "lon": -124.04029,
    "sog_kn": 0,
    "cog": 96.3,
    "heading": 511,
-   "updated": "2026-12-16 16:03:07.053870646 +0000 UTC"
+   "updated": "2026-12-16 16:33:05.201331907 +0000 UTC"
   },
   {
-   "mmsi": 367788590,
-   "lat": 46.18863,
-   "lon": -123.85524,
+   "mmsi": 368017810,
+   "lat": 46.16724,
+   "lon": -123.91828,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-16 16:03:29.075058567 +0000 UTC"
-  },
-  {
-   "mmsi": 366954430,
-   "name": "CAPT RYAN",
-   "lat": 46.18351,
-   "lon": -123.90797,
-   "sog_kn": 5.6,
-   "cog": 193.8,
-   "heading": 192,
-   "updated": "2026-12-16 16:03:29.372459599 +0000 UTC"
+   "updated": "2026-12-16 16:33:05.200823885 +0000 UTC"
   },
   {
    "mmsi": 314692000,
    "name": "CENTURION JUKTAS",
-   "lat": 45.93739,
-   "lon": -124.35694,
+   "lat": 46.04672,
+   "lon": -124.30622,
    "sog_kn": 13.7,
-   "cog": 19.3,
-   "heading": 15,
-   "updated": "2026-12-16 16:03:07.354957631 +0000 UTC"
+   "cog": 18.8,
+   "heading": 17,
+   "updated": "2026-12-16 16:33:07.416796541 +0000 UTC"
   },
   {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19048,
-   "lon": -123.82973,
-   "sog_kn": 0.2,
-   "cog": 268.9,
-   "heading": 166,
-   "updated": "2026-12-16 16:03:21.646791387 +0000 UTC"
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16837,
+   "lon": -123.91836,
+   "sog_kn": 0,
+   "cog": 80.2,
+   "heading": 350,
+   "updated": "2026-12-16 16:33:17.73858311 +0000 UTC"
   },
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16862,
-   "lon": -123.91397,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-16 16:03:27.105389834 +0000 UTC"
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16873,
+   "lon": -123.91404,
+   "sog_kn": 0,
+   "cog": 233,
+   "heading": 97,
+   "updated": "2026-12-16 16:33:21.930108459 +0000 UTC"
   },
   {
-   "mmsi": 368017810,
-   "name": "FV CHARLEY",
-   "lat": 46.1672,
-   "lon": -123.91835,
+   "mmsi": 367353590,
+   "name": "SEA TOI",
+   "lat": 46.16723,
+   "lon": -123.917,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-16 16:03:05.020884887 +0000 UTC"
-  },
-  {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.18768,
-   "lon": -123.86288,
-   "sog_kn": 0.1,
-   "cog": 127.3,
-   "heading": 511,
-   "updated": "2026-12-16 16:03:22.623780908 +0000 UTC"
-  },
-  {
-   "mmsi": 636025233,
-   "name": "VOLARE",
-   "lat": 45.95475,
-   "lon": -124.51371,
-   "sog_kn": 8.2,
-   "cog": 217,
-   "heading": 217,
-   "updated": "2026-12-16 16:03:18.800263554 +0000 UTC"
+   "updated": "2026-12-16 16:33:29.854483947 +0000 UTC"
   },
   {
    "mmsi": 367170860,
    "name": "WRANGLER",
-   "lat": 46.16846,
-   "lon": -123.91405,
+   "lat": 46.16848,
+   "lon": -123.91404,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-16 16:03:16.20468379 +0000 UTC"
+   "updated": "2026-12-16 16:33:27.491829206 +0000 UTC"
   }
  ]
 }
