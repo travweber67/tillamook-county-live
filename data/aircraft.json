@@ -1,6 +1,17 @@
 {
- "fetched_at": "2026-12-16T11:32:38Z",
+ "fetched_at": "2026-12-16T12:02:39Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
- "aircraft": []
+ "aircraft": [
+  {
+   "hex": "a3ed89",
+   "callsign": "N352PJ",
+   "type": "LJ35",
+   "alt_ft": null,
+   "gs_kn": 0.0,
+   "track": null,
+   "lat": 45.540786,
+   "lon": -122.956221
+  }
+ ]
 }

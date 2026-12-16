@@ -1,57 +1,55 @@
 {
- "fetched_at": "2026-12-16T11:32:38Z",
+ "fetched_at": "2026-12-16T12:02:39Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 369322000,
-   "name": "CAPE ANN",
-   "lat": 46.20811,
-   "lon": -123.7912,
-   "sog_kn": 8.9,
-   "cog": 242.1,
-   "heading": 242,
-   "updated": "2026-12-16 11:33:00.1401997 +0000 UTC"
-  },
-  {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16841,
-   "lon": -123.91837,
-   "sog_kn": 0,
-   "cog": 80.2,
-   "heading": 350,
-   "updated": "2026-12-16 11:32:57.987377903 +0000 UTC"
-  },
-  {
-   "mmsi": 538011885,
-   "name": "FORTUNE RISE",
-   "lat": 46.20378,
-   "lon": -123.8171,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US KAM",
-   "updated": "2026-12-16 11:33:10.907192423 +0000 UTC"
-  },
-  {
-   "mmsi": 303436000,
-   "name": "MELISSA C",
-   "lat": 46.18909,
-   "lon": -123.85926,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US SEA",
-   "updated": "2026-12-16 11:32:59.24759715 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16847,
-   "lon": -123.91406,
+   "mmsi": 368017810,
+   "lat": 46.1672,
+   "lon": -123.91836,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-16 11:32:57.243020397 +0000 UTC"
+   "updated": "2026-12-16 12:03:05.545871608 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
+   "sog_kn": 0,
+   "cog": 336.5,
+   "heading": 180,
+   "updated": "2026-12-16 12:03:07.357212836 +0000 UTC"
+  },
+  {
+   "mmsi": 366608000,
+   "name": "SEAWARD EXPLORER",
+   "lat": 46.18895,
+   "lon": -123.86061,
+   "type_code": 0,
+   "type": "Vessel",
+   "destination": "ASTORIA,0R",
+   "updated": "2026-12-16 12:03:10.036155103 +0000 UTC"
+  },
+  {
+   "mmsi": 368502980,
+   "name": "TUULI C",
+   "lat": 46.18875,
+   "lon": -123.8603,
+   "sog_kn": 0,
+   "cog": 212.6,
+   "heading": 126,
+   "updated": "2026-12-16 12:03:09.140148561 +0000 UTC"
+  },
+  {
+   "mmsi": 366951000,
+   "name": "USCGC ELM",
+   "lat": 46.20752,
+   "lon": -123.7691,
+   "type_code": 0,
+   "type": "Vessel",
+   "updated": "2026-12-16 12:03:20.443134982 +0000 UTC"
   }
  ]
 }
