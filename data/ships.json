@@ -1,46 +1,84 @@
 {
- "fetched_at": "2026-12-16T00:02:32Z",
+ "fetched_at": "2026-12-16T00:32:33Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367680750,
-   "lat": 46.16898,
-   "lon": -123.91377,
-   "sog_kn": 0,
-   "cog": 103.4,
+   "mmsi": 367161930,
+   "lat": 46.16888,
+   "lon": -123.91384,
+   "sog_kn": 0.7,
+   "cog": 322.9,
    "heading": 511,
-   "updated": "2026-12-16 00:02:59.388737757 +0000 UTC"
+   "updated": "2026-12-16 00:33:21.788340917 +0000 UTC"
+  },
+  {
+   "mmsi": 366999466,
+   "name": "CG47240",
+   "lat": 46.28165,
+   "lon": -124.04587,
+   "sog_kn": 0.1,
+   "cog": 313.3,
+   "heading": 511,
+   "updated": "2026-12-16 00:33:10.740872148 +0000 UTC"
+  },
+  {
+   "mmsi": 369970121,
+   "name": "ELTON",
+   "lat": 46.19055,
+   "lon": -123.85698,
+   "type_code": 35,
+   "type": "Military",
+   "updated": "2026-12-16 00:32:55.174541259 +0000 UTC"
+  },
+  {
+   "mmsi": 538011885,
+   "name": "FORTUNE RISE",
+   "lat": 46.20271,
+   "lon": -123.8207,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US KAM",
+   "updated": "2026-12-16 00:33:09.802448404 +0000 UTC"
+  },
+  {
+   "mmsi": 248530000,
+   "name": "GLOVIS NOBLE",
+   "lat": 46.23434,
+   "lon": -124.3628,
+   "sog_kn": 13.9,
+   "cog": 285.6,
+   "heading": 280,
+   "updated": "2026-12-16 00:33:14.548573272 +0000 UTC"
   },
   {
    "mmsi": 367544180,
    "name": "JEANNE ARAIN",
-   "lat": 46.30464,
-   "lon": -124.04024,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-16 00:03:25.949661657 +0000 UTC"
-  },
-  {
-   "mmsi": 367167180,
-   "name": "PERSEVERANCE",
-   "lat": 46.16812,
-   "lon": -123.75341,
+   "lat": 46.30463,
+   "lon": -124.04025,
    "type_code": 30,
    "type": "Fishing",
-   "destination": "ASTORIA",
-   "updated": "2026-12-16 00:03:15.543559244 +0000 UTC"
+   "updated": "2026-12-16 00:33:19.444647779 +0000 UTC"
   },
   {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18814,
-   "lon": -123.86169,
+   "mmsi": 303436000,
+   "name": "MELISSA C",
+   "lat": 46.18907,
+   "lon": -123.85924,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US SEA",
+   "updated": "2026-12-16 00:32:58.803274193 +0000 UTC"
+  },
+  {
+   "mmsi": 368502980,
+   "name": "TUULI C",
+   "lat": 46.18872,
+   "lon": -123.86029,
    "sog_kn": 0,
-   "cog": 244.5,
-   "heading": 305,
-   "updated": "2026-12-16 00:02:58.67207832 +0000 UTC"
+   "cog": 16.9,
+   "heading": 123,
+   "updated": "2026-12-16 00:33:04.361623371 +0000 UTC"
   }
  ]
 }
