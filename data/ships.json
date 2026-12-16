@@ -1,94 +1,85 @@
 {
- "fetched_at": "2026-12-16T18:02:43Z",
+ "fetched_at": "2026-12-16T18:32:43Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999892,
-   "lat": 46.28118,
-   "lon": -124.04622,
+   "mmsi": 366970430,
+   "lat": 46.18971,
+   "lon": -123.85402,
    "sog_kn": 0,
-   "cog": 161.9,
+   "cog": 122.2,
    "heading": 511,
-   "updated": "2026-12-16 18:03:27.486509393 +0000 UTC"
+   "updated": "2026-12-16 18:33:30.743909888 +0000 UTC"
   },
   {
-   "mmsi": 368396890,
-   "lat": 46.168,
-   "lon": -123.92023,
+   "mmsi": 367725050,
+   "lat": 46.16804,
+   "lon": -123.91424,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 256,
-   "updated": "2026-12-16 18:03:35.980150408 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16861,
-   "lon": -123.91401,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-16 18:03:27.779508625 +0000 UTC"
-  },
-  {
-   "mmsi": 368326650,
-   "name": "JACK JACK",
-   "lat": 46.20299,
-   "lon": -123.95102,
-   "sog_kn": 0,
-   "cog": 360,
+   "cog": 283.3,
    "heading": 511,
-   "updated": "2026-12-16 18:03:20.141275645 +0000 UTC"
+   "updated": "2026-12-16 18:33:32.552809376 +0000 UTC"
+  },
+  {
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16853,
+   "lon": -123.91403,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-16 18:33:26.134170353 +0000 UTC"
+  },
+  {
+   "mmsi": 367241000,
+   "name": "ATLANTIS",
+   "lat": 46.05737,
+   "lon": -124.54303,
+   "type_code": 99,
+   "type": "Other vessel",
+   "destination": "US SAN>US PDX",
+   "updated": "2026-12-16 18:33:20.552334711 +0000 UTC"
+  },
+  {
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.16812,
+   "lon": -123.91428,
+   "sog_kn": 0,
+   "cog": 165.6,
+   "heading": 511,
+   "updated": "2026-12-16 18:33:12.948066828 +0000 UTC"
   },
   {
    "mmsi": 303436000,
    "name": "MELISSA C",
    "lat": 46.1891,
    "lon": -123.85926,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US SEA",
-   "updated": "2026-12-16 18:03:35.857020394 +0000 UTC"
+   "sog_kn": 0,
+   "cog": 108.5,
+   "heading": 137,
+   "updated": "2026-12-16 18:33:34.804470677 +0000 UTC"
   },
   {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.19037,
-   "lon": -123.87595,
-   "sog_kn": 10.2,
-   "cog": 263.8,
+   "mmsi": 367740820,
+   "name": "RELIEF",
+   "lat": 46.18992,
+   "lon": -123.85421,
+   "sog_kn": 0,
+   "cog": 2.3,
    "heading": 511,
-   "updated": "2026-12-16 18:03:22.495124455 +0000 UTC"
-  },
-  {
-   "mmsi": 366608000,
-   "name": "SEAWARD EXPLORER",
-   "lat": 46.18893,
-   "lon": -123.86061,
-   "type_code": 0,
-   "type": "Vessel",
-   "destination": "ASTORIA,0R",
-   "updated": "2026-12-16 18:03:10.140271137 +0000 UTC"
-  },
-  {
-   "mmsi": 352978234,
-   "name": "TAC IMOLA",
-   "lat": 46.17425,
-   "lon": -124.30423,
-   "sog_kn": 3.5,
-   "cog": 273.2,
-   "heading": 240,
-   "updated": "2026-12-16 18:03:39.755093344 +0000 UTC"
+   "updated": "2026-12-16 18:33:13.847101673 +0000 UTC"
   },
   {
    "mmsi": 368502980,
    "name": "TUULI C",
-   "lat": 46.18913,
-   "lon": -123.85962,
+   "lat": 46.18916,
+   "lon": -123.85965,
    "sog_kn": 0,
    "cog": 340,
    "heading": 143,
-   "updated": "2026-12-16 18:03:14.411378924 +0000 UTC"
+   "updated": "2026-12-16 18:33:13.995802475 +0000 UTC"
   }
  ]
 }
