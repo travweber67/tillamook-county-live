@@ -1,44 +1,67 @@
 {
- "fetched_at": "2026-12-16T07:32:36Z",
+ "fetched_at": "2026-12-16T08:02:37Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367603130,
-   "lat": 46.16723,
-   "lon": -123.91631,
-   "sog_kn": 0,
+   "mmsi": 369493007,
+   "name": "CG47207",
+   "lat": 46.28154,
+   "lon": -124.04668,
+   "sog_kn": 0.1,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-16 07:33:23.194084257 +0000 UTC"
+   "updated": "2026-12-16 08:03:15.217576993 +0000 UTC"
   },
   {
-   "mmsi": 368017810,
-   "lat": 46.16722,
-   "lon": -123.91833,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-16 07:33:06.172735626 +0000 UTC"
+   "mmsi": 538011885,
+   "name": "FORTUNE RISE",
+   "lat": 46.20171,
+   "lon": -123.82135,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US KAM",
+   "updated": "2026-12-16 08:03:09.89467643 +0000 UTC"
   },
   {
-   "mmsi": 367037240,
-   "name": "IRON LADY",
-   "lat": 46.1681,
-   "lon": -123.91424,
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30466,
+   "lon": -124.04027,
    "sog_kn": 0,
    "cog": 0,
    "heading": 511,
-   "updated": "2026-12-16 07:33:13.382414863 +0000 UTC"
+   "updated": "2026-12-16 08:02:55.224426571 +0000 UTC"
   },
   {
-   "mmsi": 366951000,
-   "name": "USCGC ELM",
-   "lat": 46.20754,
-   "lon": -123.76913,
-   "type_code": 0,
-   "type": "Vessel",
-   "updated": "2026-12-16 07:33:20.848146024 +0000 UTC"
+   "mmsi": 367516350,
+   "name": "MISS MOLLY",
+   "lat": 46.19027,
+   "lon": -123.85673,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-16 08:03:11.184286235 +0000 UTC"
+  },
+  {
+   "mmsi": 352006043,
+   "name": "UNITY ISLAND",
+   "lat": 45.93381,
+   "lon": -124.56369,
+   "sog_kn": 10.4,
+   "cog": 235.1,
+   "heading": 236,
+   "updated": "2026-12-16 08:03:14.957754116 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16845,
+   "lon": -123.91407,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-16 08:02:57.053261626 +0000 UTC"
   }
  ]
 }
