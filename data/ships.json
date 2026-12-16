@@ -1,62 +1,104 @@
 {
- "fetched_at": "2026-12-16T17:02:42Z",
+ "fetched_at": "2026-12-16T17:32:42Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367187080,
-   "lat": 46.16906,
-   "lon": -123.91375,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-16 17:03:16.943854628 +0000 UTC"
-  },
-  {
    "mmsi": 367516350,
-   "lat": 46.19031,
-   "lon": -123.85675,
+   "lat": 46.19028,
+   "lon": -123.85676,
    "sog_kn": 0,
-   "cog": 143.7,
+   "cog": 154,
    "heading": 511,
-   "updated": "2026-12-16 17:03:08.581666464 +0000 UTC"
+   "updated": "2026-12-16 17:33:05.879358333 +0000 UTC"
   },
   {
-   "mmsi": 367603130,
-   "lat": 46.16725,
-   "lon": -123.91632,
+   "mmsi": 367725050,
+   "lat": 46.16803,
+   "lon": -123.91427,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 356.3,
    "heading": 511,
-   "updated": "2026-12-16 17:03:23.006869991 +0000 UTC"
+   "updated": "2026-12-16 17:33:31.979386652 +0000 UTC"
   },
   {
    "mmsi": 367788590,
    "lat": 46.18863,
-   "lon": -123.85524,
+   "lon": -123.85525,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-16 17:03:28.955204411 +0000 UTC"
+   "updated": "2026-12-16 17:33:29.36099068 +0000 UTC"
+  },
+  {
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16855,
+   "lon": -123.91404,
+   "sog_kn": 0,
+   "cog": 188.4,
+   "heading": 511,
+   "updated": "2026-12-16 17:33:25.383869249 +0000 UTC"
+  },
+  {
+   "mmsi": 538008110,
+   "name": "BLUE HORIZON",
+   "lat": 46.14363,
+   "lon": -124.265,
+   "sog_kn": 8.5,
+   "cog": 48,
+   "heading": 46,
+   "updated": "2026-12-16 17:33:18.231425645 +0000 UTC"
+  },
+  {
+   "mmsi": 538011885,
+   "name": "FORTUNE RISE",
+   "lat": 46.20146,
+   "lon": -123.82065,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US KAM",
+   "updated": "2026-12-16 17:33:11.503972379 +0000 UTC"
+  },
+  {
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16869,
+   "lon": -123.91404,
+   "sog_kn": 0,
+   "cog": 243.6,
+   "heading": 97,
+   "updated": "2026-12-16 17:33:31.37803189 +0000 UTC"
   },
   {
    "mmsi": 367544180,
    "name": "JEANNE ARAIN",
-   "lat": 46.30464,
-   "lon": -124.04027,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-16 17:03:14.702427873 +0000 UTC"
+   "lat": 46.30463,
+   "lon": -124.04028,
+   "sog_kn": 0,
+   "cog": 188.5,
+   "heading": 511,
+   "updated": "2026-12-16 17:33:08.403291814 +0000 UTC"
   },
   {
-   "mmsi": 368502980,
-   "name": "TUULI C",
-   "lat": 46.18913,
-   "lon": -123.8596,
+   "mmsi": 538011810,
+   "name": "NEW ERA",
+   "lat": 46.26392,
+   "lon": -124.22415,
+   "sog_kn": 6.1,
+   "cog": 11.6,
+   "heading": 9,
+   "updated": "2026-12-16 17:33:15.796951788 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.1877,
+   "lon": -123.86287,
    "sog_kn": 0,
-   "cog": 340,
-   "heading": 143,
-   "updated": "2026-12-16 17:03:12.202970203 +0000 UTC"
+   "cog": 265.1,
+   "heading": 511,
+   "updated": "2026-12-16 17:33:11.067297831 +0000 UTC"
   }
  ]
 }
