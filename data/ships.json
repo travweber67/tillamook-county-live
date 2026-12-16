@@ -1,67 +1,46 @@
 {
- "fetched_at": "2026-12-16T08:02:37Z",
+ "fetched_at": "2026-12-16T08:32:37Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 369493007,
-   "name": "CG47207",
-   "lat": 46.28154,
-   "lon": -124.04668,
-   "sog_kn": 0.1,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-16 08:03:15.217576993 +0000 UTC"
+   "mmsi": 366954430,
+   "name": "CAPT RYAN",
+   "lat": 46.25677,
+   "lon": -124.03448,
+   "sog_kn": 6.9,
+   "cog": 275.3,
+   "heading": 278,
+   "updated": "2026-12-16 08:32:58.956156164 +0000 UTC"
   },
   {
-   "mmsi": 538011885,
-   "name": "FORTUNE RISE",
-   "lat": 46.20171,
-   "lon": -123.82135,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US KAM",
-   "updated": "2026-12-16 08:03:09.89467643 +0000 UTC"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30466,
-   "lon": -124.04027,
+   "mmsi": 303436000,
+   "name": "MELISSA C",
+   "lat": 46.18908,
+   "lon": -123.85923,
    "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-16 08:02:55.224426571 +0000 UTC"
+   "cog": 108.5,
+   "heading": 137,
+   "updated": "2026-12-16 08:33:26.968109622 +0000 UTC"
   },
   {
-   "mmsi": 367516350,
-   "name": "MISS MOLLY",
-   "lat": 46.19027,
-   "lon": -123.85673,
+   "mmsi": 368502980,
+   "name": "TUULI C",
+   "lat": 46.18874,
+   "lon": -123.86033,
    "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-16 08:03:11.184286235 +0000 UTC"
+   "cog": 287,
+   "heading": 128,
+   "updated": "2026-12-16 08:33:07.717420157 +0000 UTC"
   },
   {
-   "mmsi": 352006043,
-   "name": "UNITY ISLAND",
-   "lat": 45.93381,
-   "lon": -124.56369,
-   "sog_kn": 10.4,
-   "cog": 235.1,
-   "heading": 236,
-   "updated": "2026-12-16 08:03:14.957754116 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16845,
-   "lon": -123.91407,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-16 08:02:57.053261626 +0000 UTC"
+   "mmsi": 366951000,
+   "name": "USCGC ELM",
+   "lat": 46.20752,
+   "lon": -123.76911,
+   "type_code": 0,
+   "type": "Vessel",
+   "updated": "2026-12-16 08:33:21.603396953 +0000 UTC"
   }
  ]
 }
