@@ -1,102 +1,47 @@
 {
- "fetched_at": "2026-12-16T19:02:43Z",
+ "fetched_at": "2026-12-16T19:32:44Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338123766,
-   "lat": 46.2745,
-   "lon": -123.94705,
-   "sog_kn": 0.8,
-   "cog": 302.9,
+   "mmsi": 314692000,
+   "name": "CENTURION JUKTAS",
+   "lat": 46.21854,
+   "lon": -123.76083,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "USLOG",
+   "updated": "2026-12-16 19:33:27.718985726 +0000 UTC"
+  },
+  {
+   "mmsi": 369493024,
+   "name": "CG47223",
+   "lat": 45.5645,
+   "lon": -123.96383,
+   "sog_kn": 1.9,
+   "cog": 253.9,
    "heading": 511,
-   "updated": "2026-12-16 19:03:28.569600545 +0000 UTC"
+   "updated": "2026-12-16 19:33:32.14543792 +0000 UTC"
   },
   {
-   "mmsi": 366970430,
-   "lat": 46.18972,
-   "lon": -123.85402,
+   "mmsi": 367343270,
+   "name": "QUEST",
+   "lat": 46.16719,
+   "lon": -123.9181,
    "sog_kn": 0,
-   "cog": 122.2,
-   "heading": 511,
-   "updated": "2026-12-16 19:03:31.106045467 +0000 UTC"
+   "cog": 59,
+   "heading": 358,
+   "updated": "2026-12-16 19:33:46.734491375 +0000 UTC"
   },
   {
-   "mmsi": 367603130,
-   "lat": 46.16723,
-   "lon": -123.91631,
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18812,
+   "lon": -123.86171,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-16 19:03:25.745243646 +0000 UTC"
-  },
-  {
-   "mmsi": 366979360,
-   "name": "ARTHUR FOSS",
-   "lat": 46.20059,
-   "lon": -123.75841,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 74,
-   "updated": "2026-12-16 19:03:28.644982366 +0000 UTC"
-  },
-  {
-   "mmsi": 367241000,
-   "name": "ATLANTIS",
-   "lat": 46.03486,
-   "lon": -124.54932,
-   "sog_kn": 4.7,
-   "cog": 71.1,
-   "heading": 81,
-   "updated": "2026-12-16 19:03:12.155156428 +0000 UTC"
-  },
-  {
-   "mmsi": 369493007,
-   "name": "CG47207",
-   "lat": 46.28155,
-   "lon": -124.04666,
-   "sog_kn": 0.3,
-   "cog": 163.2,
-   "heading": 511,
-   "updated": "2026-12-16 19:03:13.328132485 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16855,
-   "lon": -123.91403,
-   "sog_kn": 0,
-   "cog": 157.5,
-   "heading": 511,
-   "updated": "2026-12-16 19:03:08.554011963 +0000 UTC"
-  },
-  {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.1687,
-   "lon": -123.91402,
-   "sog_kn": 0,
-   "cog": 285.5,
-   "heading": 97,
-   "updated": "2026-12-16 19:03:12.30439635 +0000 UTC"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30461,
-   "lon": -124.04027,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-16 19:03:14.719733569 +0000 UTC"
-  },
-  {
-   "mmsi": 366951000,
-   "name": "USCGC ELM",
-   "lat": 46.20753,
-   "lon": -123.7691,
-   "type_code": 55,
-   "type": "Law enforcement",
-   "updated": "2026-12-16 19:03:36.323287606 +0000 UTC"
+   "cog": 256.8,
+   "heading": 308,
+   "updated": "2026-12-16 19:33:47.436505724 +0000 UTC"
   }
  ]
 }
