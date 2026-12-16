@@ -1,78 +1,55 @@
 {
- "fetched_at": "2026-12-16T04:02:34Z",
+ "fetched_at": "2026-12-16T04:32:35Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
    "mmsi": 367680750,
-   "lat": 46.16897,
-   "lon": -123.91381,
+   "lat": 46.16896,
+   "lon": -123.91376,
    "sog_kn": 0,
    "cog": 103.4,
    "heading": 511,
-   "updated": "2026-12-16 04:02:59.398561277 +0000 UTC"
+   "updated": "2026-12-16 04:33:00.751015867 +0000 UTC"
   },
   {
-   "mmsi": 367241000,
-   "name": "ATLANTIS",
-   "lat": 45.96214,
-   "lon": -124.39419,
-   "sog_kn": 0.8,
-   "cog": 254.8,
-   "heading": 264,
-   "updated": "2026-12-16 04:03:01.929795103 +0000 UTC"
+   "mmsi": 366999922,
+   "name": "CG47284",
+   "lat": 46.28137,
+   "lon": -124.04693,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-16 04:32:57.68792966 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.91792,
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19047,
+   "lon": -123.82969,
    "sog_kn": 0,
-   "cog": 283.5,
+   "cog": 45.9,
+   "heading": 168,
+   "updated": "2026-12-16 04:33:13.206508635 +0000 UTC"
+  },
+  {
+   "mmsi": 367664560,
+   "name": "EXCALIBUR",
+   "lat": 46.04515,
+   "lon": -124.16732,
+   "sog_kn": 7.7,
+   "cog": 177.8,
    "heading": 179,
-   "updated": "2026-12-16 04:03:09.285710077 +0000 UTC"
+   "updated": "2026-12-16 04:33:13.056277603 +0000 UTC"
   },
   {
-   "mmsi": 303436000,
-   "name": "MELISSA C",
-   "lat": 46.18909,
-   "lon": -123.85927,
+   "mmsi": 414148000,
+   "name": "GUO YUAN 32",
+   "lat": 46.24076,
+   "lon": -123.72207,
    "type_code": 70,
    "type": "Cargo ship",
-   "destination": "US SEA",
-   "updated": "2026-12-16 04:02:59.058735791 +0000 UTC"
-  },
-  {
-   "mmsi": 366608000,
-   "name": "SEAWARD EXPLORER",
-   "lat": 46.18893,
-   "lon": -123.86061,
-   "type_code": 0,
-   "type": "Vessel",
-   "destination": "ASTORIA,0R",
-   "updated": "2026-12-16 04:03:09.882732265 +0000 UTC"
-  },
-  {
-   "mmsi": 352006043,
-   "name": "UNITY ISLAND",
-   "lat": 46.21996,
-   "lon": -123.76033,
-   "sog_kn": 11.3,
-   "cog": 250.2,
-   "heading": 246,
-   "updated": "2026-12-16 04:03:08.167827614 +0000 UTC",
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "USKAM-USSCK"
-  },
-  {
-   "mmsi": 366951000,
-   "name": "USCGC ELM",
-   "lat": 46.20753,
-   "lon": -123.7691,
-   "type_code": 0,
-   "type": "Vessel",
-   "updated": "2026-12-16 04:03:20.871866003 +0000 UTC"
+   "destination": "US VAN",
+   "updated": "2026-12-16 04:32:59.74835734 +0000 UTC"
   }
  ]
 }
