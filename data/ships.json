@@ -1,64 +1,88 @@
 {
- "fetched_at": "2026-12-16T05:02:35Z",
+ "fetched_at": "2026-12-16T05:32:35Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367182290,
-   "lat": 46.30517,
-   "lon": -124.0403,
-   "sog_kn": 0,
-   "cog": 96.3,
+   "mmsi": 369493007,
+   "name": "CG47207",
+   "lat": 46.28154,
+   "lon": -124.04666,
+   "sog_kn": 0.2,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-16 05:03:04.926395476 +0000 UTC"
+   "updated": "2026-12-16 05:33:15.75021015 +0000 UTC"
   },
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16856,
-   "lon": -123.91402,
+   "mmsi": 369970121,
+   "name": "ELTON",
+   "lat": 46.19058,
+   "lon": -123.85699,
+   "type_code": 35,
+   "type": "Military",
+   "updated": "2026-12-16 05:33:07.166703637 +0000 UTC"
+  },
+  {
+   "mmsi": 367664560,
+   "name": "EXCALIBUR",
+   "lat": 45.91818,
+   "lon": -124.15915,
+   "sog_kn": 7.5,
+   "cog": 180.3,
+   "heading": 176,
+   "updated": "2026-12-16 05:33:10.893200132 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.91792,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 3.3,
+   "heading": 180,
+   "updated": "2026-12-16 05:33:18.819053403 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.20029,
+   "lon": -123.76133,
+   "sog_kn": 0.1,
+   "cog": 253.1,
+   "heading": 341,
+   "updated": "2026-12-16 05:32:55.376994671 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16776,
+   "lon": -123.91438,
+   "sog_kn": 0,
+   "cog": 214.3,
    "heading": 511,
-   "updated": "2026-12-16 05:03:15.098717865 +0000 UTC"
-  },
-  {
-   "mmsi": 366999922,
-   "name": "CG47284",
-   "lat": 46.28139,
-   "lon": -124.04694,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-16 05:03:16.54702372 +0000 UTC"
-  },
-  {
-   "mmsi": 414148000,
-   "name": "GUO YUAN 32",
-   "lat": 46.24065,
-   "lon": -123.72211,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US VAN",
-   "updated": "2026-12-16 05:03:03.894921584 +0000 UTC"
-  },
-  {
-   "mmsi": 303436000,
-   "name": "MELISSA C",
-   "lat": 46.18909,
-   "lon": -123.85926,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US SEA",
-   "updated": "2026-12-16 05:02:59.121508521 +0000 UTC"
+   "updated": "2026-12-16 05:33:02.167712538 +0000 UTC"
   },
   {
    "mmsi": 366951000,
    "name": "USCGC ELM",
-   "lat": 46.20751,
-   "lon": -123.76914,
+   "lat": 46.20752,
+   "lon": -123.76911,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-16 05:33:20.899606935 +0000 UTC",
    "type_code": 0,
-   "type": "Vessel",
-   "updated": "2026-12-16 05:03:21.000608365 +0000 UTC"
+   "type": "Vessel"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18812,
+   "lon": -123.86172,
+   "sog_kn": 0,
+   "cog": 204.5,
+   "heading": 308,
+   "updated": "2026-12-16 05:33:18.646005131 +0000 UTC"
   }
  ]
 }
