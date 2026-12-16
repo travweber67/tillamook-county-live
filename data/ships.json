@@ -1,46 +1,66 @@
 {
- "fetched_at": "2026-12-16T22:32:47Z",
+ "fetched_at": "2026-12-16T23:02:47Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367187080,
-   "lat": 46.16908,
-   "lon": -123.91376,
+   "mmsi": 367397450,
+   "lat": 46.16721,
+   "lon": -123.9172,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-16 22:33:16.198279603 +0000 UTC"
+   "updated": "2026-12-16 23:03:09.806986751 +0000 UTC"
+  },
+  {
+   "mmsi": 367603130,
+   "lat": 46.16725,
+   "lon": -123.91633,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-16 23:03:22.682348863 +0000 UTC"
   },
   {
    "mmsi": 367241000,
    "name": "ATLANTIS",
-   "lat": 46.19441,
-   "lon": -123.9236,
-   "sog_kn": 12.5,
-   "cog": 132.8,
-   "heading": 132,
-   "updated": "2026-12-16 22:33:36.395061573 +0000 UTC"
+   "lat": 46.20135,
+   "lon": -123.80999,
+   "type_code": 99,
+   "type": "Other vessel",
+   "destination": "US SAN>US PDX",
+   "updated": "2026-12-16 23:03:33.623226686 +0000 UTC"
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19138,
+   "lon": -123.8256,
+   "sog_kn": 9.6,
+   "cog": 199.5,
+   "heading": 196,
+   "updated": "2026-12-16 23:03:11.70904582 +0000 UTC",
+   "type_code": 57,
+   "type": "Vessel"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30464,
+   "lon": -124.04027,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-16 23:03:14.145137994 +0000 UTC"
   },
   {
    "mmsi": 368486640,
    "name": "OCEAN JOY",
-   "lat": 46.2003,
+   "lat": 46.20032,
    "lon": -123.76133,
    "sog_kn": 0,
-   "cog": 250,
+   "cog": 131.3,
    "heading": 342,
-   "updated": "2026-12-16 22:33:35.364883804 +0000 UTC"
-  },
-  {
-   "mmsi": 366608000,
-   "name": "SEAWARD EXPLORER",
-   "lat": 46.18892,
-   "lon": -123.86057,
-   "type_code": 0,
-   "type": "Vessel",
-   "destination": "ASTORIA,0R",
-   "updated": "2026-12-16 22:33:10.141624228 +0000 UTC"
+   "updated": "2026-12-16 23:03:05.381216546 +0000 UTC"
   }
  ]
 }
