@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T20:32:45Z",
+ "fetched_at": "2026-12-16T21:02:46Z",
  "sources": [
   {
    "name": "Tillamook County calendar (CivicPlus)",
@@ -79,14 +79,14 @@
   {
    "date": "2026-12-30",
    "time": "9:00 AM",
-   "title": "Board of Commissioners' Meeting",
+   "title": "Board of Commissioners' Meeting - CANCELLED",
    "source": "Tillamook County",
    "url": "https://tillamookcounty.gov/Calendar.aspx?EID=1451"
   },
   {
    "date": "2026-12-30",
    "time": "2:00 PM",
-   "title": "Board Briefing",
+   "title": "Board Briefing - CANCELLED",
    "source": "Tillamook County",
    "url": "https://tillamookcounty.gov/Calendar.aspx?EID=721"
   }
