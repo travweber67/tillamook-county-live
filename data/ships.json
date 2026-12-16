@@ -1,95 +1,83 @@
 {
- "fetched_at": "2026-12-16T02:32:33Z",
+ "fetched_at": "2026-12-16T03:02:34Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367187080,
-   "lat": 46.16908,
-   "lon": -123.91373,
+   "mmsi": 367397450,
+   "lat": 46.1672,
+   "lon": -123.9172,
+   "sog_kn": 0,
+   "cog": 93.5,
+   "heading": 511,
+   "updated": "2026-12-16 03:03:00.38854907 +0000 UTC"
+  },
+  {
+   "mmsi": 367603130,
+   "lat": 46.16724,
+   "lon": -123.91629,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-16 02:33:16.822382805 +0000 UTC"
+   "updated": "2026-12-16 03:03:22.32857577 +0000 UTC"
   },
   {
-   "mmsi": 367680750,
-   "lat": 46.16899,
-   "lon": -123.91379,
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19048,
+   "lon": -123.8297,
+   "type_code": 57,
+   "type": "Vessel",
+   "updated": "2026-12-16 03:03:12.090474441 +0000 UTC"
+  },
+  {
+   "mmsi": 368017810,
+   "name": "FV CHARLEY",
+   "lat": 46.16722,
+   "lon": -123.91835,
    "sog_kn": 0,
-   "cog": 103.4,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-16 02:32:59.120024376 +0000 UTC"
+   "updated": "2026-12-16 03:03:06.86761311 +0000 UTC"
   },
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16854,
-   "lon": -123.91402,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-16 02:33:14.591735303 +0000 UTC"
-  },
-  {
-   "mmsi": 367664560,
-   "name": "EXCALIBUR",
-   "lat": 46.25299,
-   "lon": -124.03161,
-   "sog_kn": 11.2,
-   "cog": 275.8,
-   "heading": 278,
-   "updated": "2026-12-16 02:33:06.631800089 +0000 UTC"
-  },
-  {
-   "mmsi": 303436000,
-   "name": "MELISSA C",
-   "lat": 46.18909,
-   "lon": -123.85926,
+   "mmsi": 636024945,
+   "name": "GLOVIS TRUST",
+   "lat": 46.25418,
+   "lon": -124.01795,
    "type_code": 70,
    "type": "Cargo ship",
-   "destination": "US SEA",
-   "updated": "2026-12-16 02:32:58.971331567 +0000 UTC"
+   "destination": "USPDX",
+   "updated": "2026-12-16 03:03:14.267815217 +0000 UTC"
   },
   {
-   "mmsi": 366608000,
-   "name": "SEAWARD EXPLORER",
-   "lat": 46.18891,
-   "lon": -123.86062,
-   "type_code": 0,
-   "type": "Vessel",
-   "destination": "ASTORIA,0R",
-   "updated": "2026-12-16 02:33:09.792503282 +0000 UTC"
-  },
-  {
-   "mmsi": 367023320,
-   "name": "SWIFT",
-   "lat": 46.19024,
-   "lon": -123.82582,
-   "sog_kn": 3.6,
-   "cog": 12.8,
-   "heading": 206,
-   "updated": "2026-12-16 02:33:03.477109798 +0000 UTC"
-  },
-  {
-   "mmsi": 366951000,
-   "name": "USCGC ELM",
-   "lat": 46.20749,
-   "lon": -123.76912,
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-16 02:32:49.516627116 +0000 UTC"
+   "cog": 350.9,
+   "heading": 180,
+   "updated": "2026-12-16 03:03:08.270478419 +0000 UTC"
   },
   {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18812,
-   "lon": -123.86171,
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.1687,
+   "lon": -123.91404,
+   "sog_kn": 0,
+   "cog": 257.5,
+   "heading": 97,
+   "updated": "2026-12-16 03:03:01.508850512 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30462,
+   "lon": -124.04027,
    "type_code": 30,
    "type": "Fishing",
-   "destination": "SEATTLE",
-   "updated": "2026-12-16 02:32:54.193278999 +0000 UTC"
+   "updated": "2026-12-16 03:03:13.827007644 +0000 UTC"
   }
  ]
 }
