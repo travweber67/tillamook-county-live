@@ -1,94 +1,55 @@
 {
- "fetched_at": "2026-12-16T13:02:39Z",
+ "fetched_at": "2026-12-16T13:32:40Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367516350,
-   "lat": 46.19027,
-   "lon": -123.85676,
+   "mmsi": 367187080,
+   "lat": 46.16909,
+   "lon": -123.91376,
    "sog_kn": 0,
-   "cog": 123.8,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-16 13:03:09.708767652 +0000 UTC"
+   "updated": "2026-12-16 13:33:15.790082445 +0000 UTC"
   },
   {
-   "mmsi": 369322000,
-   "name": "CAPE ANN",
-   "lat": 46.24065,
-   "lon": -123.99286,
-   "sog_kn": 6.6,
-   "cog": 315.2,
-   "heading": 308,
-   "updated": "2026-12-16 13:03:11.643320992 +0000 UTC"
-  },
-  {
-   "mmsi": 366999922,
-   "name": "CG47284",
-   "lat": 46.28162,
-   "lon": -124.04694,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-16 13:03:24.94905854 +0000 UTC"
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19048,
-   "lon": -123.82971,
-   "sog_kn": 0.2,
-   "cog": 286.2,
-   "heading": 168,
-   "updated": "2026-12-16 13:03:01.738927066 +0000 UTC"
-  },
-  {
-   "mmsi": 538011885,
-   "name": "FORTUNE RISE",
-   "lat": 46.20256,
-   "lon": -123.81455,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US KAM",
-   "updated": "2026-12-16 13:03:11.060966273 +0000 UTC"
-  },
-  {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.1672,
-   "lon": -123.91711,
+   "mmsi": 367788590,
+   "lat": 46.18863,
+   "lon": -123.85525,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 359.8,
    "heading": 511,
-   "updated": "2026-12-16 13:03:16.179146417 +0000 UTC"
+   "updated": "2026-12-16 13:33:12.746845925 +0000 UTC"
   },
   {
-   "mmsi": 538012586,
-   "name": "PALANCA TOKYO",
-   "lat": 45.96822,
-   "lon": -124.98588,
-   "sog_kn": 8.4,
-   "cog": 67.4,
-   "heading": 75,
-   "updated": "2026-12-16 13:03:12.389103424 +0000 UTC"
+   "mmsi": 366979360,
+   "name": "ARTHUR FOSS",
+   "lat": 46.20061,
+   "lon": -123.7584,
+   "sog_kn": 0.1,
+   "cog": 360,
+   "heading": 73,
+   "updated": "2026-12-16 13:33:27.316739691 +0000 UTC"
   },
   {
-   "mmsi": 366951000,
-   "name": "USCGC ELM",
-   "lat": 46.20752,
-   "lon": -123.76908,
-   "type_code": 0,
-   "type": "Vessel",
-   "updated": "2026-12-16 13:03:21.775858958 +0000 UTC"
+   "mmsi": 369493007,
+   "name": "CG47207",
+   "lat": 46.28156,
+   "lon": -124.04666,
+   "sog_kn": 0.1,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-16 13:33:15.194326518 +0000 UTC"
   },
   {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18812,
-   "lon": -123.86171,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16861,
+   "lon": -123.91397,
    "sog_kn": 0,
-   "cog": 105.8,
-   "heading": 307,
-   "updated": "2026-12-16 13:03:09.260932978 +0000 UTC"
+   "cog": 173.5,
+   "heading": 511,
+   "updated": "2026-12-16 13:33:11.853438315 +0000 UTC"
   }
  ]
 }
