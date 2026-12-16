@@ -1,36 +1,26 @@
 {
- "fetched_at": "2026-12-16T09:32:37Z",
+ "fetched_at": "2026-12-16T10:02:37Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367187080,
-   "lat": 46.16906,
-   "lon": -123.91379,
+   "mmsi": 366999892,
+   "lat": 46.28119,
+   "lon": -124.04619,
+   "sog_kn": 0,
+   "cog": 161.9,
+   "heading": 511,
+   "updated": "2026-12-16 10:03:26.737574557 +0000 UTC"
+  },
+  {
+   "mmsi": 369493007,
+   "name": "CG47207",
+   "lat": 46.28153,
+   "lon": -124.04667,
    "sog_kn": 0.1,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-16 09:33:15.789047549 +0000 UTC"
-  },
-  {
-   "mmsi": 366954430,
-   "name": "CAPT RYAN",
-   "lat": 46.24008,
-   "lon": -124.21416,
-   "sog_kn": 8.1,
-   "cog": 264.6,
-   "heading": 263,
-   "updated": "2026-12-16 09:33:08.988400484 +0000 UTC"
-  },
-  {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16723,
-   "lon": -123.91711,
-   "sog_kn": 0.1,
-   "cog": 353.5,
-   "heading": 511,
-   "updated": "2026-12-16 09:32:55.226135585 +0000 UTC"
+   "updated": "2026-12-16 10:03:16.287113262 +0000 UTC"
   },
   {
    "mmsi": 367156340,
@@ -38,9 +28,19 @@
    "lat": 46.16725,
    "lon": -123.9179,
    "sog_kn": 0,
-   "cog": 177.4,
+   "cog": 184.5,
    "heading": 180,
-   "updated": "2026-12-16 09:33:17.703093995 +0000 UTC"
+   "updated": "2026-12-16 10:03:08.590902652 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16775,
+   "lon": -123.91443,
+   "sog_kn": 0,
+   "cog": 263.9,
+   "heading": 511,
+   "updated": "2026-12-16 10:03:00.756471881 +0000 UTC"
   }
  ]
 }
