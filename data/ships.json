@@ -1,66 +1,104 @@
 {
- "fetched_at": "2026-12-16T23:02:47Z",
+ "fetched_at": "2026-12-16T23:32:48Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367397450,
-   "lat": 46.16721,
-   "lon": -123.9172,
+   "mmsi": 367187080,
+   "lat": 46.16905,
+   "lon": -123.91375,
+   "sog_kn": 0.1,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-16 23:33:17.079504812 +0000 UTC"
+  },
+  {
+   "mmsi": 367516350,
+   "lat": 46.19028,
+   "lon": -123.85675,
+   "sog_kn": 0,
+   "cog": 139.6,
+   "heading": 511,
+   "updated": "2026-12-16 23:33:03.985814291 +0000 UTC"
+  },
+  {
+   "mmsi": 367725050,
+   "lat": 46.16801,
+   "lon": -123.91425,
+   "sog_kn": 0,
+   "cog": 150.3,
+   "heading": 511,
+   "updated": "2026-12-16 23:33:32.179837321 +0000 UTC"
+  },
+  {
+   "mmsi": 366979360,
+   "name": "ARTHUR FOSS",
+   "lat": 46.20058,
+   "lon": -123.7584,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 74,
+   "updated": "2026-12-16 23:33:28.026892448 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.14073,
+   "lon": -124.19194,
+   "sog_kn": 9.2,
+   "cog": 206.2,
+   "heading": 209,
+   "updated": "2026-12-16 23:33:29.465843814 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16862,
+   "lon": -123.91395,
+   "sog_kn": 0,
+   "cog": 195.5,
+   "heading": 511,
+   "updated": "2026-12-16 23:33:07.355288927 +0000 UTC"
+  },
+  {
+   "mmsi": 372213000,
+   "name": "GEMINI OCEAN",
+   "lat": 46.10858,
+   "lon": -124.61407,
+   "sog_kn": 9.5,
+   "cog": 258.6,
+   "heading": 258,
+   "updated": "2026-12-16 23:33:33.973096065 +0000 UTC"
+  },
+  {
+   "mmsi": 368326650,
+   "name": "JACK JACK",
+   "lat": 46.20298,
+   "lon": -123.95015,
+   "sog_kn": 0.1,
+   "cog": 240.2,
+   "heading": 511,
+   "updated": "2026-12-16 23:33:18.474227492 +0000 UTC"
+  },
+  {
+   "mmsi": 563305100,
+   "name": "KANGTING",
+   "lat": 46.20539,
+   "lon": -124.24797,
+   "sog_kn": 3.5,
+   "cog": 239.8,
+   "heading": 242,
+   "updated": "2026-12-16 23:33:27.604826898 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16845,
+   "lon": -123.91405,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-16 23:03:09.806986751 +0000 UTC"
-  },
-  {
-   "mmsi": 367603130,
-   "lat": 46.16725,
-   "lon": -123.91633,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-16 23:03:22.682348863 +0000 UTC"
-  },
-  {
-   "mmsi": 367241000,
-   "name": "ATLANTIS",
-   "lat": 46.20135,
-   "lon": -123.80999,
-   "type_code": 99,
-   "type": "Other vessel",
-   "destination": "US SAN>US PDX",
-   "updated": "2026-12-16 23:03:33.623226686 +0000 UTC"
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19138,
-   "lon": -123.8256,
-   "sog_kn": 9.6,
-   "cog": 199.5,
-   "heading": 196,
-   "updated": "2026-12-16 23:03:11.70904582 +0000 UTC",
-   "type_code": 57,
-   "type": "Vessel"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30464,
-   "lon": -124.04027,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-16 23:03:14.145137994 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.20032,
-   "lon": -123.76133,
-   "sog_kn": 0,
-   "cog": 131.3,
-   "heading": 342,
-   "updated": "2026-12-16 23:03:05.381216546 +0000 UTC"
+   "updated": "2026-12-16 23:33:17.377685247 +0000 UTC"
   }
  ]
 }
