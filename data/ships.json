@@ -1,94 +1,104 @@
 {
- "fetched_at": "2026-12-16T15:32:40Z",
+ "fetched_at": "2026-12-16T16:02:41Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368127260,
-   "lat": 46.16645,
-   "lon": -123.92201,
+   "mmsi": 367182290,
+   "lat": 46.30517,
+   "lon": -124.04028,
    "sog_kn": 0,
-   "cog": 85.6,
+   "cog": 96.3,
    "heading": 511,
-   "updated": "2026-12-16 15:33:43.485276423 +0000 UTC"
+   "updated": "2026-12-16 16:03:07.053870646 +0000 UTC"
   },
   {
-   "mmsi": 368396890,
-   "lat": 46.16798,
-   "lon": -123.92023,
+   "mmsi": 367788590,
+   "lat": 46.18863,
+   "lon": -123.85524,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-16 15:33:37.404683393 +0000 UTC"
+   "updated": "2026-12-16 16:03:29.075058567 +0000 UTC"
   },
   {
-   "mmsi": 366979360,
-   "name": "ARTHUR FOSS",
-   "lat": 46.2006,
-   "lon": -123.75841,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 74,
-   "updated": "2026-12-16 15:33:28.627493063 +0000 UTC"
+   "mmsi": 366954430,
+   "name": "CAPT RYAN",
+   "lat": 46.18351,
+   "lon": -123.90797,
+   "sog_kn": 5.6,
+   "cog": 193.8,
+   "heading": 192,
+   "updated": "2026-12-16 16:03:29.372459599 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
-   "sog_kn": 0,
-   "cog": 204.9,
-   "heading": 181,
-   "updated": "2026-12-16 15:33:28.476105703 +0000 UTC"
+   "mmsi": 314692000,
+   "name": "CENTURION JUKTAS",
+   "lat": 45.93739,
+   "lon": -124.35694,
+   "sog_kn": 13.7,
+   "cog": 19.3,
+   "heading": 15,
+   "updated": "2026-12-16 16:03:07.354957631 +0000 UTC"
   },
   {
-   "mmsi": 538012586,
-   "name": "PALANCA TOKYO",
-   "lat": 46.12069,
-   "lon": -124.41076,
-   "sog_kn": 9.5,
-   "cog": 69.2,
-   "heading": 80,
-   "updated": "2026-12-16 15:33:23.67804971 +0000 UTC"
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19048,
+   "lon": -123.82973,
+   "sog_kn": 0.2,
+   "cog": 268.9,
+   "heading": 166,
+   "updated": "2026-12-16 16:03:21.646791387 +0000 UTC"
   },
   {
-   "mmsi": 352003804,
-   "name": "SEA GOAT",
-   "lat": 46.2002,
-   "lon": -123.82853,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US LOG",
-   "updated": "2026-12-16 15:33:28.775207107 +0000 UTC"
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16862,
+   "lon": -123.91397,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-16 16:03:27.105389834 +0000 UTC"
   },
   {
-   "mmsi": 367353590,
-   "name": "SEA TOI",
+   "mmsi": 368017810,
+   "name": "FV CHARLEY",
    "lat": 46.1672,
-   "lon": -123.91702,
+   "lon": -123.91835,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-16 15:33:30.426582137 +0000 UTC"
+   "updated": "2026-12-16 16:03:05.020884887 +0000 UTC"
   },
   {
-   "mmsi": 366970430,
-   "name": "TRIUMPH II",
-   "lat": 46.18972,
-   "lon": -123.85402,
-   "sog_kn": 0,
-   "cog": 47.7,
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.18768,
+   "lon": -123.86288,
+   "sog_kn": 0.1,
+   "cog": 127.3,
    "heading": 511,
-   "updated": "2026-12-16 15:33:43.982133894 +0000 UTC"
+   "updated": "2026-12-16 16:03:22.623780908 +0000 UTC"
+  },
+  {
+   "mmsi": 636025233,
+   "name": "VOLARE",
+   "lat": 45.95475,
+   "lon": -124.51371,
+   "sog_kn": 8.2,
+   "cog": 217,
+   "heading": 217,
+   "updated": "2026-12-16 16:03:18.800263554 +0000 UTC"
   },
   {
    "mmsi": 367170860,
    "name": "WRANGLER",
    "lat": 46.16846,
-   "lon": -123.91409,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-16 15:33:46.282327094 +0000 UTC"
+   "lon": -123.91405,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-16 16:03:16.20468379 +0000 UTC"
   }
  ]
 }
