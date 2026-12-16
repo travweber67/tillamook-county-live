@@ -1,55 +1,64 @@
 {
- "fetched_at": "2026-12-16T04:32:35Z",
+ "fetched_at": "2026-12-16T05:02:35Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367680750,
-   "lat": 46.16896,
-   "lon": -123.91376,
+   "mmsi": 367182290,
+   "lat": 46.30517,
+   "lon": -124.0403,
    "sog_kn": 0,
-   "cog": 103.4,
+   "cog": 96.3,
    "heading": 511,
-   "updated": "2026-12-16 04:33:00.751015867 +0000 UTC"
+   "updated": "2026-12-16 05:03:04.926395476 +0000 UTC"
+  },
+  {
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16856,
+   "lon": -123.91402,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-16 05:03:15.098717865 +0000 UTC"
   },
   {
    "mmsi": 366999922,
    "name": "CG47284",
-   "lat": 46.28137,
-   "lon": -124.04693,
+   "lat": 46.28139,
+   "lon": -124.04694,
    "type_code": 51,
    "type": "Search & rescue",
-   "updated": "2026-12-16 04:32:57.68792966 +0000 UTC"
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19047,
-   "lon": -123.82969,
-   "sog_kn": 0,
-   "cog": 45.9,
-   "heading": 168,
-   "updated": "2026-12-16 04:33:13.206508635 +0000 UTC"
-  },
-  {
-   "mmsi": 367664560,
-   "name": "EXCALIBUR",
-   "lat": 46.04515,
-   "lon": -124.16732,
-   "sog_kn": 7.7,
-   "cog": 177.8,
-   "heading": 179,
-   "updated": "2026-12-16 04:33:13.056277603 +0000 UTC"
+   "updated": "2026-12-16 05:03:16.54702372 +0000 UTC"
   },
   {
    "mmsi": 414148000,
    "name": "GUO YUAN 32",
-   "lat": 46.24076,
-   "lon": -123.72207,
+   "lat": 46.24065,
+   "lon": -123.72211,
    "type_code": 70,
    "type": "Cargo ship",
    "destination": "US VAN",
-   "updated": "2026-12-16 04:32:59.74835734 +0000 UTC"
+   "updated": "2026-12-16 05:03:03.894921584 +0000 UTC"
+  },
+  {
+   "mmsi": 303436000,
+   "name": "MELISSA C",
+   "lat": 46.18909,
+   "lon": -123.85926,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US SEA",
+   "updated": "2026-12-16 05:02:59.121508521 +0000 UTC"
+  },
+  {
+   "mmsi": 366951000,
+   "name": "USCGC ELM",
+   "lat": 46.20751,
+   "lon": -123.76914,
+   "type_code": 0,
+   "type": "Vessel",
+   "updated": "2026-12-16 05:03:21.000608365 +0000 UTC"
   }
  ]
 }
