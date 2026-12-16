@@ -1,27 +1,102 @@
 {
- "fetched_at": "2026-12-16T06:02:35Z",
+ "fetched_at": "2026-12-16T06:32:36Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366979360,
-   "name": "ARTHUR FOSS",
-   "lat": 46.2006,
-   "lon": -123.75841,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 77,
-   "updated": "2026-12-16 06:03:27.108813194 +0000 UTC"
+   "mmsi": 366999892,
+   "lat": 46.28123,
+   "lon": -124.0463,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-16 06:33:01.207186656 +0000 UTC"
   },
   {
-   "mmsi": 367241000,
-   "name": "ATLANTIS",
-   "lat": 45.9762,
-   "lon": -124.4184,
-   "sog_kn": 0.7,
-   "cog": 85.3,
-   "heading": 260,
-   "updated": "2026-12-16 06:03:24.324086817 +0000 UTC"
+   "mmsi": 367397450,
+   "lat": 46.16719,
+   "lon": -123.91718,
+   "sog_kn": 0,
+   "cog": 93.5,
+   "heading": 511,
+   "updated": "2026-12-16 06:32:57.203281566 +0000 UTC"
+  },
+  {
+   "mmsi": 367516350,
+   "lat": 46.1903,
+   "lon": -123.85672,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-16 06:33:12.155843661 +0000 UTC"
+  },
+  {
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16853,
+   "lon": -123.91405,
+   "sog_kn": 0,
+   "cog": 168.1,
+   "heading": 511,
+   "updated": "2026-12-16 06:33:06.169132731 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16842,
+   "lon": -123.91838,
+   "sog_kn": 0,
+   "cog": 80.2,
+   "heading": 350,
+   "updated": "2026-12-16 06:33:17.83339462 +0000 UTC"
+  },
+  {
+   "mmsi": 367182290,
+   "name": "LONG SHOT",
+   "lat": 46.30516,
+   "lon": -124.04028,
+   "sog_kn": 0,
+   "cog": 96.3,
+   "heading": 511,
+   "updated": "2026-12-16 06:33:04.796849544 +0000 UTC"
+  },
+  {
+   "mmsi": 367680750,
+   "name": "PROLIFIK",
+   "lat": 46.16897,
+   "lon": -123.91381,
+   "sog_kn": 0,
+   "cog": 103.4,
+   "heading": 511,
+   "updated": "2026-12-16 06:33:00.151773378 +0000 UTC"
+  },
+  {
+   "mmsi": 352006043,
+   "name": "UNITY ISLAND",
+   "lat": 46.09409,
+   "lon": -124.27581,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "USKAM-USSCK",
+   "updated": "2026-12-16 06:33:08.126730157 +0000 UTC"
+  },
+  {
+   "mmsi": 366951000,
+   "name": "USCGC ELM",
+   "lat": 46.20753,
+   "lon": -123.7691,
+   "type_code": 0,
+   "type": "Vessel",
+   "updated": "2026-12-16 06:33:18.448775882 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16849,
+   "lon": -123.91408,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-16 06:33:16.802647873 +0000 UTC"
   }
  ]
 }
