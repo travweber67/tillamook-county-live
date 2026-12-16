@@ -1,55 +1,46 @@
 {
- "fetched_at": "2026-12-16T13:32:40Z",
+ "fetched_at": "2026-12-16T14:02:40Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367187080,
-   "lat": 46.16909,
-   "lon": -123.91376,
+   "mmsi": 366999892,
+   "lat": 46.28116,
+   "lon": -124.04627,
+   "sog_kn": 0,
+   "cog": 161.9,
+   "heading": 511,
+   "updated": "2026-12-16 14:03:30.305966467 +0000 UTC"
+  },
+  {
+   "mmsi": 368017810,
+   "name": "FV CHARLEY",
+   "lat": 46.16723,
+   "lon": -123.91833,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-16 13:33:15.790082445 +0000 UTC"
+   "updated": "2026-12-16 14:03:04.052409597 +0000 UTC"
   },
   {
-   "mmsi": 367788590,
-   "lat": 46.18863,
-   "lon": -123.85525,
+   "mmsi": 538012586,
+   "name": "PALANCA TOKYO",
+   "lat": 46.03061,
+   "lon": -124.75443,
+   "sog_kn": 10.1,
+   "cog": 68.5,
+   "heading": 78,
+   "updated": "2026-12-16 14:03:25.214672046 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16847,
+   "lon": -123.91406,
    "sog_kn": 0,
-   "cog": 359.8,
-   "heading": 511,
-   "updated": "2026-12-16 13:33:12.746845925 +0000 UTC"
-  },
-  {
-   "mmsi": 366979360,
-   "name": "ARTHUR FOSS",
-   "lat": 46.20061,
-   "lon": -123.7584,
-   "sog_kn": 0.1,
-   "cog": 360,
-   "heading": 73,
-   "updated": "2026-12-16 13:33:27.316739691 +0000 UTC"
-  },
-  {
-   "mmsi": 369493007,
-   "name": "CG47207",
-   "lat": 46.28156,
-   "lon": -124.04666,
-   "sog_kn": 0.1,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-16 13:33:15.194326518 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16861,
-   "lon": -123.91397,
-   "sog_kn": 0,
-   "cog": 173.5,
-   "heading": 511,
-   "updated": "2026-12-16 13:33:11.853438315 +0000 UTC"
+   "updated": "2026-12-16 14:03:16.205678863 +0000 UTC"
   }
  ]
 }
