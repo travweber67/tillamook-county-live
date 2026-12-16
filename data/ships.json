@@ -1,46 +1,57 @@
 {
- "fetched_at": "2026-12-16T08:32:37Z",
+ "fetched_at": "2026-12-16T09:02:37Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366954430,
-   "name": "CAPT RYAN",
-   "lat": 46.25677,
-   "lon": -124.03448,
-   "sog_kn": 6.9,
-   "cog": 275.3,
-   "heading": 278,
-   "updated": "2026-12-16 08:32:58.956156164 +0000 UTC"
+   "mmsi": 538011885,
+   "name": "FORTUNE RISE",
+   "lat": 46.20186,
+   "lon": -123.82132,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US KAM",
+   "updated": "2026-12-16 09:03:10.089668253 +0000 UTC"
   },
   {
-   "mmsi": 303436000,
-   "name": "MELISSA C",
-   "lat": 46.18908,
-   "lon": -123.85923,
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.91792,
    "sog_kn": 0,
-   "cog": 108.5,
-   "heading": 137,
-   "updated": "2026-12-16 08:33:26.968109622 +0000 UTC"
+   "cog": 201.2,
+   "heading": 180,
+   "updated": "2026-12-16 09:03:08.002879002 +0000 UTC"
   },
   {
-   "mmsi": 368502980,
-   "name": "TUULI C",
-   "lat": 46.18874,
-   "lon": -123.86033,
+   "mmsi": 367516350,
+   "name": "MISS MOLLY",
+   "lat": 46.19027,
+   "lon": -123.85676,
    "sog_kn": 0,
-   "cog": 287,
-   "heading": 128,
-   "updated": "2026-12-16 08:33:07.717420157 +0000 UTC"
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-16 09:03:12.309359347 +0000 UTC"
   },
   {
-   "mmsi": 366951000,
-   "name": "USCGC ELM",
-   "lat": 46.20752,
-   "lon": -123.76911,
-   "type_code": 0,
-   "type": "Vessel",
-   "updated": "2026-12-16 08:33:21.603396953 +0000 UTC"
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19992,
+   "lon": -123.76047,
+   "sog_kn": 0.1,
+   "cog": 354.7,
+   "heading": 511,
+   "updated": "2026-12-16 09:03:10.871342192 +0000 UTC"
+  },
+  {
+   "mmsi": 352006043,
+   "name": "UNITY ISLAND",
+   "lat": 45.83656,
+   "lon": -124.76068,
+   "sog_kn": 9.9,
+   "cog": 241.5,
+   "heading": 235,
+   "updated": "2026-12-16 09:03:15.603719335 +0000 UTC"
   }
  ]
 }
