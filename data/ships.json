@@ -1,47 +1,37 @@
 {
- "fetched_at": "2026-12-16T19:32:44Z",
+ "fetched_at": "2026-12-16T20:02:44Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 314692000,
-   "name": "CENTURION JUKTAS",
-   "lat": 46.21854,
-   "lon": -123.76083,
+   "mmsi": 366999466,
+   "name": "CG47240",
+   "lat": 46.2813,
+   "lon": -124.04707,
+   "sog_kn": 2.2,
+   "cog": 96.9,
+   "heading": 511,
+   "updated": "2026-12-16 20:03:05.377580967 +0000 UTC"
+  },
+  {
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.1687,
+   "lon": -123.91402,
+   "sog_kn": 0,
+   "cog": 98.9,
+   "heading": 97,
+   "updated": "2026-12-16 20:03:11.047444711 +0000 UTC"
+  },
+  {
+   "mmsi": 414148000,
+   "name": "GUO YUAN 32",
+   "lat": 46.24073,
+   "lon": -123.72238,
    "type_code": 70,
    "type": "Cargo ship",
-   "destination": "USLOG",
-   "updated": "2026-12-16 19:33:27.718985726 +0000 UTC"
-  },
-  {
-   "mmsi": 369493024,
-   "name": "CG47223",
-   "lat": 45.5645,
-   "lon": -123.96383,
-   "sog_kn": 1.9,
-   "cog": 253.9,
-   "heading": 511,
-   "updated": "2026-12-16 19:33:32.14543792 +0000 UTC"
-  },
-  {
-   "mmsi": 367343270,
-   "name": "QUEST",
-   "lat": 46.16719,
-   "lon": -123.9181,
-   "sog_kn": 0,
-   "cog": 59,
-   "heading": 358,
-   "updated": "2026-12-16 19:33:46.734491375 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18812,
-   "lon": -123.86171,
-   "sog_kn": 0,
-   "cog": 256.8,
-   "heading": 308,
-   "updated": "2026-12-16 19:33:47.436505724 +0000 UTC"
+   "destination": "US VAN",
+   "updated": "2026-12-16 20:03:06.92547771 +0000 UTC"
   }
  ]
 }
