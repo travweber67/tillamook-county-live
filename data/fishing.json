@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T20:33:03Z",
+ "fetched_at": "2026-12-17T21:03:03Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions",
  "places": [
   {
@@ -8,19 +8,13 @@
    "sub": "Garibaldi and the open water \u2014 all three bays work off this coast",
    "status": "ok",
    "wind_now": {
-    "mph": 25,
-    "gust_mph": 31,
-    "dir_deg": 180,
+    "mph": 27,
+    "gust_mph": 34,
+    "dir_deg": 190,
     "src": "buoy",
-    "t": 1797537600000
+    "t": 1797539400000
    },
    "wind_series": [
-    {
-     "t": 1797537600000,
-     "mph": 13,
-     "gust_mph": 21,
-     "dir_deg": 180
-    },
     {
      "t": 1797541200000,
      "mph": 13,
@@ -167,9 +161,9 @@
     },
     {
      "t": 1797627600000,
-     "mph": 6,
-     "gust_mph": 10,
-     "dir_deg": 227
+     "mph": 10,
+     "gust_mph": 18,
+     "dir_deg": 230
     },
     {
      "t": 1797631200000,
@@ -1460,31 +1454,37 @@
      "mph": 2,
      "gust_mph": 3,
      "dir_deg": 360
+    },
+    {
+     "t": 1798405200000,
+     "mph": 3,
+     "gust_mph": 3,
+     "dir_deg": 339
     }
    ],
    "wave_now": {
-    "ft": 18.7,
-    "dir_deg": 281,
+    "ft": 14.8,
+    "dir_deg": 271,
     "period_s": 17.0,
     "src": "buoy",
-    "t": 1797537000000
+    "t": 1797538800000
    },
    "wave_series": [],
    "tides": [
     {
      "label": "Garibaldi",
-     "state": "falling",
+     "state": "rising",
      "cur_ft": 3.1,
      "next": {
-      "type": "L",
-      "v": 3.054,
-      "t": 1797540360000
+      "type": "H",
+      "v": 5.905,
+      "t": 1797560880000
      }
     },
     {
      "label": "Netarts",
      "state": "falling",
-     "cur_ft": 2.5,
+     "cur_ft": 2.2,
      "next": {
       "type": "L",
       "v": 2.17,
@@ -1494,7 +1494,7 @@
     {
      "label": "Nehalem",
      "state": "falling",
-     "cur_ft": 2.4,
+     "cur_ft": 2.1,
      "next": {
       "type": "L",
       "v": 1.915,
