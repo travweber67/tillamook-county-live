@@ -1,74 +1,75 @@
 {
- "fetched_at": "2026-12-17T11:32:56Z",
+ "fetched_at": "2026-12-17T12:02:56Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367098090,
-   "lat": 46.16718,
-   "lon": -123.91663,
-   "sog_kn": 0,
-   "cog": 360,
+   "mmsi": 367161930,
+   "lat": 46.16893,
+   "lon": -123.9138,
+   "sog_kn": 0.1,
+   "cog": 150.2,
    "heading": 511,
-   "updated": "2026-12-17 11:33:53.091315777 +0000 UTC"
+   "updated": "2026-12-17 12:03:28.801172654 +0000 UTC"
+  },
+  {
+   "mmsi": 366954430,
+   "name": "CAPT RYAN",
+   "lat": 46.16724,
+   "lon": -123.91597,
+   "sog_kn": 0,
+   "cog": 167.6,
+   "heading": 511,
+   "updated": "2026-12-17 12:03:38.494381219 +0000 UTC"
   },
   {
    "mmsi": 367688470,
-   "lat": 46.30426,
-   "lon": -124.03591,
+   "name": "CUTTING EDGE",
+   "lat": 46.30422,
+   "lon": -124.03595,
    "sog_kn": 0,
    "cog": 128.9,
    "heading": 511,
-   "updated": "2026-12-17 11:33:52.197948545 +0000 UTC"
-  },
-  {
-   "mmsi": 366979360,
-   "name": "ARTHUR FOSS",
-   "lat": 46.2006,
-   "lon": -123.75841,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 76,
-   "updated": "2026-12-17 11:33:27.136894721 +0000 UTC"
+   "updated": "2026-12-17 12:03:52.92872145 +0000 UTC"
   },
   {
    "mmsi": 367327250,
    "name": "ENDEAVOR",
-   "lat": 46.16861,
-   "lon": -123.91402,
+   "lat": 46.16854,
+   "lon": -123.91396,
    "type_code": 30,
    "type": "Fishing",
-   "updated": "2026-12-17 11:33:30.189843195 +0000 UTC"
+   "updated": "2026-12-17 12:03:35.076924865 +0000 UTC"
   },
   {
-   "mmsi": 538011810,
-   "name": "NEW ERA",
-   "lat": 46.20736,
-   "lon": -123.80858,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US VAN",
-   "updated": "2026-12-17 11:33:27.345488602 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.20031,
-   "lon": -123.76133,
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.16809,
+   "lon": -123.91427,
    "sog_kn": 0,
-   "cog": 331.5,
-   "heading": 341,
-   "updated": "2026-12-17 11:33:23.709615121 +0000 UTC"
+   "cog": 178.7,
+   "heading": 511,
+   "updated": "2026-12-17 12:03:32.435265581 +0000 UTC"
   },
   {
-   "mmsi": 366766530,
-   "name": "SALVAGE CHIEF",
-   "lat": 46.19637,
-   "lon": -123.79702,
-   "type_code": 90,
-   "type": "Other vessel",
-   "destination": "AWAITING;ORDERS",
-   "updated": "2026-12-17 11:33:31.744930841 +0000 UTC"
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.33321,
+   "lon": -124.23218,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-17 12:03:39.492724237 +0000 UTC"
+  },
+  {
+   "mmsi": 367167180,
+   "name": "PERSEVERANCE",
+   "lat": 46.19766,
+   "lon": -123.75046,
+   "sog_kn": 4.8,
+   "cog": 326.2,
+   "heading": 319,
+   "updated": "2026-12-17 12:03:41.189085765 +0000 UTC"
   }
  ]
 }
