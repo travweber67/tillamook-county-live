@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T10:02:54Z",
+ "fetched_at": "2026-12-17T10:32:55Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions",
  "places": [
   {
@@ -8,11 +8,11 @@
    "sub": "Garibaldi and the open water \u2014 all three bays work off this coast",
    "status": "ok",
    "wind_now": {
-    "mph": 18,
-    "gust_mph": 22,
-    "dir_deg": 230,
+    "mph": 16,
+    "gust_mph": 18,
+    "dir_deg": 210,
     "src": "buoy",
-    "t": 1797499200000
+    "t": 1797502200000
    },
    "wind_series": [
     {
@@ -1463,18 +1463,18 @@
     }
    ],
    "wave_now": {
-    "ft": 11.8,
-    "dir_deg": 285,
-    "period_s": 21.0,
+    "ft": 12.1,
+    "dir_deg": 253,
+    "period_s": 12.0,
     "src": "buoy",
-    "t": 1797499200000
+    "t": 1797501000000
    },
    "wave_series": [],
    "tides": [
     {
      "label": "Garibaldi",
      "state": "rising",
-     "cur_ft": 3.8,
+     "cur_ft": 4.5,
      "next": {
       "type": "H",
       "v": 7.708,
@@ -1484,7 +1484,7 @@
     {
      "label": "Netarts",
      "state": "rising",
-     "cur_ft": 2.3,
+     "cur_ft": 2.8,
      "next": {
       "type": "H",
       "v": 6.275,
@@ -1494,7 +1494,7 @@
     {
      "label": "Nehalem",
      "state": "rising",
-     "cur_ft": 2.0,
+     "cur_ft": 2.6,
      "next": {
       "type": "H",
       "v": 6.595,
@@ -1510,7 +1510,7 @@
     },
     {
      "name": "Cape Falcon to Cape Foulweather \u2014 Today",
-     "text": "S wind 20 to 25 kt with gusts up to 30 kt, becoming SW 15 to 20 kt with gusts up to 25 kt this afternoon. Seas 9 to 11 ft. Wave Detail: S 5 ft at 8 seconds and W 11 ft at 13 seconds. A chance of rain early this morning, then rain late this morning. A chance of rain this afternoon. Patchy fog late this morning."
+     "text": "S wind 15 to 20 kt with gusts up to 25 kt, rising to 20 to 25 kt with gusts up to 30 kt this afternoon. Seas 13 to 16 ft. Wave Detail: S 5 ft at 8 seconds and W 14 ft at 18 seconds. A chance of rain late."
     }
    ]
   }

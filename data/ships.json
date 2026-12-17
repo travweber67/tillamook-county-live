@@ -1,16 +1,25 @@
 {
- "fetched_at": "2026-12-17T10:02:54Z",
+ "fetched_at": "2026-12-17T10:32:55Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367084780,
-   "lat": 46.19042,
-   "lon": -123.85448,
+   "mmsi": 367098090,
+   "lat": 46.16723,
+   "lon": -123.91659,
    "sog_kn": 0,
-   "cog": 200.2,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-17 10:03:55.528393739 +0000 UTC"
+   "updated": "2026-12-17 10:33:50.066210675 +0000 UTC"
+  },
+  {
+   "mmsi": 367498220,
+   "lat": 46.16728,
+   "lon": -123.91621,
+   "sog_kn": 0,
+   "cog": 166.4,
+   "heading": 511,
+   "updated": "2026-12-17 10:33:53.71496787 +0000 UTC"
   },
   {
    "mmsi": 368127260,
@@ -19,46 +28,36 @@
    "sog_kn": 0,
    "cog": 26.5,
    "heading": 511,
-   "updated": "2026-12-17 10:03:43.461055639 +0000 UTC"
+   "updated": "2026-12-17 10:33:45.171037915 +0000 UTC"
   },
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16856,
-   "lon": -123.91405,
-   "sog_kn": 0.1,
-   "cog": 187.8,
-   "heading": 511,
-   "updated": "2026-12-17 10:03:55.379448004 +0000 UTC"
-  },
-  {
-   "mmsi": 538011810,
-   "name": "NEW ERA",
-   "lat": 46.20485,
-   "lon": -123.81195,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US VAN",
-   "updated": "2026-12-17 10:03:31.844153817 +0000 UTC"
-  },
-  {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16779,
-   "lon": -123.91442,
+   "mmsi": 368396890,
+   "lat": 46.168,
+   "lon": -123.92024,
    "sog_kn": 0,
-   "cog": 261.3,
-   "heading": 511,
-   "updated": "2026-12-17 10:03:32.148646295 +0000 UTC"
+   "cog": 360,
+   "heading": 256,
+   "updated": "2026-12-17 10:33:38.978420299 +0000 UTC"
   },
   {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16848,
-   "lon": -123.91403,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-17 10:03:56.294944791 +0000 UTC"
+   "mmsi": 368505520,
+   "name": "NIP N TUCK",
+   "lat": 46.18844,
+   "lon": -123.86224,
+   "sog_kn": 0,
+   "cog": 29.2,
+   "heading": 511,
+   "updated": "2026-12-17 10:33:43.433793799 +0000 UTC"
+  },
+  {
+   "mmsi": 366766530,
+   "name": "SALVAGE CHIEF",
+   "lat": 46.1964,
+   "lon": -123.79707,
+   "type_code": 90,
+   "type": "Other vessel",
+   "destination": "AWAITING;ORDERS",
+   "updated": "2026-12-17 10:33:45.346786677 +0000 UTC"
   }
  ]
 }
