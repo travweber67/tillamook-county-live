@@ -1,63 +1,103 @@
 {
- "fetched_at": "2026-12-17T07:02:52Z",
+ "fetched_at": "2026-12-17T07:32:53Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367788590,
-   "lat": 46.18863,
-   "lon": -123.85525,
+   "mmsi": 367531260,
+   "lat": 46.16871,
+   "lon": -123.91388,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-17 07:03:31.373792905 +0000 UTC"
+   "updated": "2026-12-17 07:33:42.047247597 +0000 UTC"
   },
   {
-   "mmsi": 441307000,
-   "lat": 45.90858,
-   "lon": -125.12147,
-   "sog_kn": 3,
-   "cog": 41.3,
-   "heading": 31,
-   "updated": "2026-12-17 07:03:21.904233672 +0000 UTC"
+   "mmsi": 368127260,
+   "lat": 46.16646,
+   "lon": -123.92201,
+   "sog_kn": 0,
+   "cog": 181.4,
+   "heading": 511,
+   "updated": "2026-12-17 07:33:43.97844486 +0000 UTC"
   },
   {
    "mmsi": 367529030,
    "name": "CONNOR FOSS",
-   "lat": 46.19049,
+   "lat": 46.19048,
    "lon": -123.82972,
-   "type_code": 57,
-   "type": "Vessel",
-   "updated": "2026-12-17 07:03:15.766540572 +0000 UTC"
+   "sog_kn": 0,
+   "cog": 158.9,
+   "heading": 168,
+   "updated": "2026-12-17 07:33:22.323686293 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16863,
+   "lon": -123.91394,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-17 07:33:33.74302379 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16717,
+   "lon": -123.91708,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-17 07:33:36.633036546 +0000 UTC"
   },
   {
    "mmsi": 367544180,
    "name": "JEANNE ARAIN",
    "lat": 46.30464,
-   "lon": -124.04024,
+   "lon": -124.04023,
    "type_code": 30,
    "type": "Fishing",
-   "updated": "2026-12-17 07:03:15.321096989 +0000 UTC"
+   "updated": "2026-12-17 07:33:20.71886526 +0000 UTC"
   },
   {
    "mmsi": 303436000,
    "name": "MELISSA C",
-   "lat": 46.18913,
-   "lon": -123.85926,
+   "lat": 46.1891,
+   "lon": -123.85927,
    "sog_kn": 0,
    "cog": 108.5,
    "heading": 137,
-   "updated": "2026-12-17 07:03:38.697275106 +0000 UTC"
+   "updated": "2026-12-17 07:33:38.770942557 +0000 UTC"
   },
   {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18815,
-   "lon": -123.86175,
+   "mmsi": 368505520,
+   "name": "NIP N TUCK",
+   "lat": 46.18843,
+   "lon": -123.86226,
    "sog_kn": 0,
-   "cog": 326.4,
-   "heading": 306,
-   "updated": "2026-12-17 07:03:38.696623739 +0000 UTC"
+   "cog": 322.5,
+   "heading": 511,
+   "updated": "2026-12-17 07:33:40.48101586 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19995,
+   "lon": -123.76047,
+   "sog_kn": 0,
+   "cog": 316.2,
+   "heading": 511,
+   "updated": "2026-12-17 07:33:21.661388335 +0000 UTC"
+  },
+  {
+   "mmsi": 367353590,
+   "name": "SEA TOI",
+   "lat": 46.16726,
+   "lon": -123.91702,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-17 07:33:29.483371234 +0000 UTC"
   }
  ]
 }
