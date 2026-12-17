@@ -1,92 +1,53 @@
 {
- "fetched_at": "2026-12-17T03:02:50Z",
+ "fetched_at": "2026-12-17T03:32:50Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999892,
-   "lat": 46.28123,
-   "lon": -124.0463,
-   "sog_kn": 0,
-   "cog": 161.9,
-   "heading": 511,
-   "updated": "2026-12-17 03:03:29.508278294 +0000 UTC"
-  },
-  {
-   "mmsi": 367098090,
-   "lat": 46.1672,
-   "lon": -123.91662,
+   "mmsi": 367531260,
+   "lat": 46.16873,
+   "lon": -123.91391,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-17 03:03:52.32961296 +0000 UTC"
+   "updated": "2026-12-17 03:33:42.157929858 +0000 UTC"
   },
   {
-   "mmsi": 367688470,
-   "lat": 46.30426,
-   "lon": -124.03592,
+   "mmsi": 367603130,
+   "lat": 46.16723,
+   "lon": -123.9163,
    "sog_kn": 0,
-   "cog": 128.9,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-17 03:03:53.843849966 +0000 UTC"
+   "updated": "2026-12-17 03:33:23.274127257 +0000 UTC"
   },
   {
-   "mmsi": 303436000,
-   "name": "MELISSA C",
-   "lat": 46.18911,
-   "lon": -123.85927,
-   "sog_kn": 0,
-   "cog": 108.5,
-   "heading": 137,
-   "updated": "2026-12-17 03:03:39.013201708 +0000 UTC"
+   "mmsi": 369970121,
+   "name": "ELTON",
+   "lat": 46.19055,
+   "lon": -123.85696,
+   "type_code": 35,
+   "type": "Military",
+   "updated": "2026-12-17 03:33:24.970294921 +0000 UTC"
   },
   {
    "mmsi": 367343270,
    "name": "QUEST",
-   "lat": 46.1672,
+   "lat": 46.16721,
    "lon": -123.9181,
-   "sog_kn": 0,
-   "cog": 262.3,
-   "heading": 358,
-   "updated": "2026-12-17 03:03:44.715187008 +0000 UTC"
-  },
-  {
-   "mmsi": 367725050,
-   "name": "SWELL RIDER",
-   "lat": 46.16804,
-   "lon": -123.91425,
-   "sog_kn": 0,
-   "cog": 204.3,
-   "heading": 511,
-   "updated": "2026-12-17 03:03:30.975438998 +0000 UTC"
-  },
-  {
-   "mmsi": 367023320,
-   "name": "SWIFT",
-   "lat": 46.19032,
-   "lon": -123.82951,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-17 03:03:35.116128996 +0000 UTC"
-  },
-  {
-   "mmsi": 366951000,
-   "name": "USCGC ELM",
-   "lat": 46.20754,
-   "lon": -123.7691,
-   "sog_kn": 0,
-   "cog": 345.3,
-   "heading": 133,
-   "updated": "2026-12-17 03:03:27.361942374 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16847,
-   "lon": -123.91409,
    "type_code": 30,
    "type": "Fishing",
-   "updated": "2026-12-17 03:03:52.841337445 +0000 UTC"
+   "updated": "2026-12-17 03:33:31.03370272 +0000 UTC"
+  },
+  {
+   "mmsi": 367353590,
+   "name": "SEA TOI",
+   "lat": 46.16723,
+   "lon": -123.91701,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-17 03:33:29.790343118 +0000 UTC"
   }
  ]
 }
