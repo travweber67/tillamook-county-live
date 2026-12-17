@@ -1,6 +1,17 @@
 {
- "fetched_at": "2026-12-17T09:02:54Z",
+ "fetched_at": "2026-12-17T09:32:54Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
- "aircraft": []
+ "aircraft": [
+  {
+   "hex": "3c4584",
+   "callsign": "BOX563",
+   "type": "B77L",
+   "alt_ft": 35000,
+   "gs_kn": 534.1,
+   "track": 93.65,
+   "lat": 45.510498,
+   "lon": -123.416159
+  }
+ ]
 }

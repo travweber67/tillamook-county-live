@@ -1,76 +1,83 @@
 {
- "fetched_at": "2026-12-17T09:02:54Z",
+ "fetched_at": "2026-12-17T09:32:54Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367050280,
-   "lat": 46.16718,
-   "lon": -123.91729,
+   "mmsi": 367098090,
+   "lat": 46.16721,
+   "lon": -123.91665,
    "sog_kn": 0,
-   "cog": 104,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-17 09:03:23.32808617 +0000 UTC"
+   "updated": "2026-12-17 09:33:49.488307179 +0000 UTC"
+  },
+  {
+   "mmsi": 367531260,
+   "lat": 46.16874,
+   "lon": -123.9139,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-17 09:33:42.737014956 +0000 UTC"
+  },
+  {
+   "mmsi": 368127260,
+   "lat": 46.16647,
+   "lon": -123.92201,
+   "sog_kn": 0,
+   "cog": 26.5,
+   "heading": 511,
+   "updated": "2026-12-17 09:33:43.886354906 +0000 UTC"
+  },
+  {
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16855,
+   "lon": -123.91402,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-17 09:33:45.592987674 +0000 UTC"
+  },
+  {
+   "mmsi": 441307000,
+   "name": "BOYANG TAURUS",
+   "lat": 46.01878,
+   "lon": -124.85327,
+   "sog_kn": 7.4,
+   "cog": 66.2,
+   "heading": 70,
+   "updated": "2026-12-17 09:33:30.846544639 +0000 UTC"
+  },
+  {
+   "mmsi": 303436000,
+   "name": "MELISSA C",
+   "lat": 46.18909,
+   "lon": -123.85926,
+   "sog_kn": 0,
+   "cog": 108.5,
+   "heading": 137,
+   "updated": "2026-12-17 09:33:38.155594096 +0000 UTC"
   },
   {
    "mmsi": 367353590,
-   "lat": 46.16722,
-   "lon": -123.91705,
+   "name": "SEA TOI",
+   "lat": 46.16725,
+   "lon": -123.91702,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-17 09:03:31.982252026 +0000 UTC"
+   "updated": "2026-12-17 09:33:30.807232506 +0000 UTC"
   },
   {
-   "mmsi": 368449610,
-   "lat": 46.30379,
-   "lon": -124.04116,
-   "sog_kn": 0.1,
-   "cog": 214.6,
-   "heading": 511,
-   "updated": "2026-12-17 09:03:26.939682582 +0000 UTC"
-  },
-  {
-   "mmsi": 366979360,
-   "name": "ARTHUR FOSS",
-   "lat": 46.20059,
-   "lon": -123.75841,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 75,
-   "updated": "2026-12-17 09:03:28.071223218 +0000 UTC"
-  },
-  {
-   "mmsi": 368410780,
-   "name": "GAMBLER",
-   "lat": 46.19148,
-   "lon": -123.92468,
-   "sog_kn": 0.1,
-   "cog": 156.1,
-   "heading": 293,
-   "updated": "2026-12-17 09:03:21.039163672 +0000 UTC"
-  },
-  {
-   "mmsi": 538011810,
-   "name": "NEW ERA",
-   "lat": 46.20451,
-   "lon": -123.81177,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US VAN",
-   "updated": "2026-12-17 09:03:25.233222761 +0000 UTC"
-  },
-  {
-   "mmsi": 367023320,
-   "name": "SWIFT",
-   "lat": 46.19032,
-   "lon": -123.82953,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-17 09:03:35.501789293 +0000 UTC",
-   "sog_kn": 0.1,
-   "cog": 174.9,
-   "heading": 115
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16847,
+   "lon": -123.91406,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-17 09:33:46.937894634 +0000 UTC"
   }
  ]
 }
