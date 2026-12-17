@@ -1,56 +1,36 @@
 {
- "fetched_at": "2026-12-17T19:03:02Z",
+ "fetched_at": "2026-12-17T19:33:02Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367725050,
-   "lat": 46.16802,
-   "lon": -123.91423,
+   "mmsi": 366954430,
+   "name": "CAPT RYAN",
+   "lat": 46.16724,
+   "lon": -123.91594,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "",
+   "updated": "2026-12-17 19:33:46.840005354 +0000 UTC"
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19049,
+   "lon": -123.82969,
+   "type_code": 57,
+   "type": "Vessel",
+   "updated": "2026-12-17 19:33:56.954321783 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.91792,
    "sog_kn": 0,
-   "cog": 97.6,
-   "heading": 511,
-   "updated": "2026-12-17 19:03:31.230115742 +0000 UTC"
-  },
-  {
-   "mmsi": 368127260,
-   "name": "GREAT NORTHERN",
-   "lat": 46.16645,
-   "lon": -123.922,
-   "sog_kn": 0,
-   "cog": 158.1,
-   "heading": 511,
-   "updated": "2026-12-17 19:03:45.172850526 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.22163,
-   "lon": -123.96735,
-   "sog_kn": 3.8,
-   "cog": 135.1,
-   "heading": 131,
-   "updated": "2026-12-17 19:03:52.803058884 +0000 UTC"
-  },
-  {
-   "mmsi": 366951000,
-   "name": "USCGC ELM",
-   "lat": 46.20754,
-   "lon": -123.76911,
-   "sog_kn": 0,
-   "cog": 7.8,
-   "heading": 133,
-   "updated": "2026-12-17 19:03:38.323703915 +0000 UTC"
-  },
-  {
-   "mmsi": 367047250,
-   "name": "VOYAGER",
-   "lat": 46.20588,
-   "lon": -123.79032,
-   "type_code": 31,
-   "type": "Towing",
-   "destination": "PORTLAND",
-   "updated": "2026-12-17 19:03:32.644809836 +0000 UTC"
+   "cog": 178.1,
+   "heading": 178,
+   "updated": "2026-12-17 19:33:28.803562105 +0000 UTC"
   }
  ]
 }
