@@ -1,63 +1,45 @@
 {
- "fetched_at": "2026-12-17T10:32:55Z",
+ "fetched_at": "2026-12-17T11:02:55Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367098090,
-   "lat": 46.16723,
-   "lon": -123.91659,
+   "mmsi": 367161930,
+   "lat": 46.16888,
+   "lon": -123.91387,
+   "sog_kn": 0.1,
+   "cog": 296.4,
+   "heading": 511,
+   "updated": "2026-12-17 11:03:34.124902151 +0000 UTC"
+  },
+  {
+   "mmsi": 367788590,
+   "lat": 46.18863,
+   "lon": -123.85525,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-17 10:33:50.066210675 +0000 UTC"
+   "updated": "2026-12-17 11:03:29.869009661 +0000 UTC"
   },
   {
-   "mmsi": 367498220,
-   "lat": 46.16728,
-   "lon": -123.91621,
+   "mmsi": 367384460,
+   "name": "MAVERICK",
+   "lat": 46.1671,
+   "lon": -123.91832,
    "sog_kn": 0,
-   "cog": 166.4,
+   "cog": 249.8,
    "heading": 511,
-   "updated": "2026-12-17 10:33:53.71496787 +0000 UTC"
+   "updated": "2026-12-17 11:03:52.124985655 +0000 UTC"
   },
   {
-   "mmsi": 368127260,
-   "lat": 46.16646,
-   "lon": -123.92201,
+   "mmsi": 303436000,
+   "name": "MELISSA C",
+   "lat": 46.18908,
+   "lon": -123.85928,
    "sog_kn": 0,
-   "cog": 26.5,
-   "heading": 511,
-   "updated": "2026-12-17 10:33:45.171037915 +0000 UTC"
-  },
-  {
-   "mmsi": 368396890,
-   "lat": 46.168,
-   "lon": -123.92024,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 256,
-   "updated": "2026-12-17 10:33:38.978420299 +0000 UTC"
-  },
-  {
-   "mmsi": 368505520,
-   "name": "NIP N TUCK",
-   "lat": 46.18844,
-   "lon": -123.86224,
-   "sog_kn": 0,
-   "cog": 29.2,
-   "heading": 511,
-   "updated": "2026-12-17 10:33:43.433793799 +0000 UTC"
-  },
-  {
-   "mmsi": 366766530,
-   "name": "SALVAGE CHIEF",
-   "lat": 46.1964,
-   "lon": -123.79707,
-   "type_code": 90,
-   "type": "Other vessel",
-   "destination": "AWAITING;ORDERS",
-   "updated": "2026-12-17 10:33:45.346786677 +0000 UTC"
+   "cog": 108.5,
+   "heading": 137,
+   "updated": "2026-12-17 11:03:41.619896573 +0000 UTC"
   }
  ]
 }
