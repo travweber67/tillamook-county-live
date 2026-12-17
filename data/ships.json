@@ -1,53 +1,65 @@
 {
- "fetched_at": "2026-12-17T03:32:50Z",
+ "fetched_at": "2026-12-17T04:02:51Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367531260,
-   "lat": 46.16873,
-   "lon": -123.91391,
+   "mmsi": 367050280,
+   "lat": 46.16719,
+   "lon": -123.91733,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 139.3,
    "heading": 511,
-   "updated": "2026-12-17 03:33:42.157929858 +0000 UTC"
-  },
-  {
-   "mmsi": 367603130,
-   "lat": 46.16723,
-   "lon": -123.9163,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-17 03:33:23.274127257 +0000 UTC"
-  },
-  {
-   "mmsi": 369970121,
-   "name": "ELTON",
-   "lat": 46.19055,
-   "lon": -123.85696,
-   "type_code": 35,
-   "type": "Military",
-   "updated": "2026-12-17 03:33:24.970294921 +0000 UTC"
-  },
-  {
-   "mmsi": 367343270,
-   "name": "QUEST",
-   "lat": 46.16721,
-   "lon": -123.9181,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-17 03:33:31.03370272 +0000 UTC"
+   "updated": "2026-12-17 04:03:20.993177225 +0000 UTC"
   },
   {
    "mmsi": 367353590,
-   "name": "SEA TOI",
    "lat": 46.16723,
-   "lon": -123.91701,
+   "lon": -123.91704,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-17 03:33:29.790343118 +0000 UTC"
+   "updated": "2026-12-17 04:03:29.437938613 +0000 UTC"
+  },
+  {
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16855,
+   "lon": -123.91403,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-17 04:03:26.452965164 +0000 UTC"
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.2072,
+   "lon": -123.7929,
+   "sog_kn": 10,
+   "cog": 244.1,
+   "heading": 247,
+   "updated": "2026-12-17 04:03:33.273493174 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16865,
+   "lon": -123.91394,
+   "sog_kn": 0,
+   "cog": 357.5,
+   "heading": 511,
+   "updated": "2026-12-17 04:03:28.779888048 +0000 UTC"
+  },
+  {
+   "mmsi": 303436000,
+   "name": "MELISSA C",
+   "lat": 46.18909,
+   "lon": -123.8593,
+   "sog_kn": 0,
+   "cog": 108.5,
+   "heading": 136,
+   "updated": "2026-12-17 04:03:40.772558341 +0000 UTC"
   }
  ]
 }
