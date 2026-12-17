@@ -1,65 +1,43 @@
 {
- "fetched_at": "2026-12-17T04:02:51Z",
+ "fetched_at": "2026-12-17T04:32:51Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367050280,
-   "lat": 46.16719,
-   "lon": -123.91733,
+   "mmsi": 366999892,
+   "lat": 46.2812,
+   "lon": -124.0462,
    "sog_kn": 0,
-   "cog": 139.3,
+   "cog": 161.9,
    "heading": 511,
-   "updated": "2026-12-17 04:03:20.993177225 +0000 UTC"
+   "updated": "2026-12-17 04:33:26.987286311 +0000 UTC"
   },
   {
-   "mmsi": 367353590,
-   "lat": 46.16723,
-   "lon": -123.91704,
+   "mmsi": 367531260,
+   "lat": 46.16874,
+   "lon": -123.91393,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-17 04:03:29.437938613 +0000 UTC"
+   "updated": "2026-12-17 04:33:42.34351221 +0000 UTC"
   },
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16855,
-   "lon": -123.91403,
+   "mmsi": 367788590,
+   "lat": 46.18863,
+   "lon": -123.85524,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-17 04:03:26.452965164 +0000 UTC"
+   "updated": "2026-12-17 04:33:30.341014167 +0000 UTC"
   },
   {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.2072,
-   "lon": -123.7929,
-   "sog_kn": 10,
-   "cog": 244.1,
-   "heading": 247,
-   "updated": "2026-12-17 04:03:33.273493174 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16865,
-   "lon": -123.91394,
-   "sog_kn": 0,
-   "cog": 357.5,
-   "heading": 511,
-   "updated": "2026-12-17 04:03:28.779888048 +0000 UTC"
-  },
-  {
-   "mmsi": 303436000,
-   "name": "MELISSA C",
-   "lat": 46.18909,
-   "lon": -123.8593,
-   "sog_kn": 0,
-   "cog": 108.5,
-   "heading": 136,
-   "updated": "2026-12-17 04:03:40.772558341 +0000 UTC"
+   "mmsi": 367384460,
+   "name": "MAVERICK",
+   "lat": 46.1671,
+   "lon": -123.91832,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-17 04:33:31.439016421 +0000 UTC"
   }
  ]
 }
