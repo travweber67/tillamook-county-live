@@ -121,7 +121,8 @@
    "summary": "Recreational crabbing reopened coastwide in Oregon ocean and bay waters on December 16, 2026, including Nestucca Bay, after marine biotoxin levels in crab tested below the alert level, the Oregon Department of Agriculture and Oregon Department of Fish and Wildlife announced. Mussels and bay clams are also open coastwide. Razor clams remain closed to all harvest coastwide. Before harvesting any shellfish, call the Shellfish Safety Hotline at 1-800-448-2474 for the latest status.",
    "tier": "standard",
    "title": "Crabbing Reopens Coastwide, Including Nestucca Bay; Razor Clams Still Closed",
-   "url": "https://myodfw.com/news/recreational-crabbing-reopens-coastwide"
+   "url": "https://myodfw.com/news/recreational-crabbing-reopens-coastwide",
+   "exclusive": false
   },
   {
    "date": "2026-12-01",
