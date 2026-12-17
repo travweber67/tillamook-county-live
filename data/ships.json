@@ -1,66 +1,92 @@
 {
- "fetched_at": "2026-12-17T22:03:03Z",
+ "fetched_at": "2026-12-17T22:33:04Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367008550,
-   "lat": 46.20448,
-   "lon": -123.76291,
-   "sog_kn": 0.2,
-   "cog": 332.7,
-   "heading": 511,
-   "updated": "2026-12-17 22:03:56.402413323 +0000 UTC"
-  },
-  {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16854,
-   "lon": -123.914,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-17 22:03:36.255344957 +0000 UTC"
-  },
-  {
-   "mmsi": 366954430,
-   "name": "CAPT RYAN",
-   "lat": 46.16725,
-   "lon": -123.91597,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-17 22:03:50.40375931 +0000 UTC"
-  },
-  {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16838,
-   "lon": -123.91839,
-   "sog_kn": 0,
-   "cog": 37.7,
-   "heading": 350,
-   "updated": "2026-12-17 22:03:45.625457511 +0000 UTC"
-  },
-  {
-   "mmsi": 368326650,
-   "name": "JACK JACK",
-   "lat": 46.20384,
-   "lon": -123.95109,
+   "mmsi": 367098090,
+   "lat": 46.1672,
+   "lon": -123.91662,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-17 22:03:30.334001906 +0000 UTC"
+   "updated": "2026-12-17 22:33:49.203639223 +0000 UTC"
   },
   {
-   "mmsi": 303436000,
-   "name": "MELISSA C",
-   "lat": 46.18907,
-   "lon": -123.85925,
+   "mmsi": 368396890,
+   "lat": 46.16799,
+   "lon": -123.92023,
    "sog_kn": 0,
-   "cog": 108.5,
-   "heading": 136,
-   "updated": "2026-12-17 22:03:38.508834915 +0000 UTC"
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-17 22:33:37.260302308 +0000 UTC"
+  },
+  {
+   "mmsi": 369493026,
+   "lat": 46.28227,
+   "lon": -124.04764,
+   "sog_kn": 3,
+   "cog": 136.3,
+   "heading": 511,
+   "updated": "2026-12-17 22:33:47.143230222 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16861,
+   "lon": -123.91396,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-17 22:33:32.584043973 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16721,
+   "lon": -123.91711,
+   "sog_kn": 0,
+   "cog": 8,
+   "heading": 511,
+   "updated": "2026-12-17 22:33:45.752200792 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
+   "sog_kn": 0,
+   "cog": 163.2,
+   "heading": 178,
+   "updated": "2026-12-17 22:33:29.255320414 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30465,
+   "lon": -124.04025,
+   "sog_kn": 0,
+   "cog": 352.8,
+   "heading": 511,
+   "updated": "2026-12-17 22:33:36.343977622 +0000 UTC"
+  },
+  {
+   "mmsi": 367084780,
+   "name": "TRIUMPH V",
+   "lat": 46.1908,
+   "lon": -123.8551,
+   "sog_kn": 0,
+   "cog": 341,
+   "heading": 511,
+   "updated": "2026-12-17 22:33:55.998231058 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16847,
+   "lon": -123.91407,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-17 22:33:46.990511051 +0000 UTC"
   }
  ]
 }
