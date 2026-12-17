@@ -132,7 +132,7 @@ var SHELL = [
   'index.html',
   'style.css?v=106',
   'app.js?v=106',
-  'tab-news.js?v=10',
+  'tab-news.js?v=11',
   'offline-map/offline-map.css',
   'offline-map/offline-map.js',
   'offline-map/vendor/maplibre-gl.css',
