@@ -1,104 +1,57 @@
 {
- "fetched_at": "2026-12-16T23:32:48Z",
+ "fetched_at": "2026-12-17T00:02:48Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367187080,
-   "lat": 46.16905,
-   "lon": -123.91375,
-   "sog_kn": 0.1,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-16 23:33:17.079504812 +0000 UTC"
-  },
-  {
-   "mmsi": 367516350,
-   "lat": 46.19028,
-   "lon": -123.85675,
+   "mmsi": 366954430,
+   "name": "CAPT RYAN",
+   "lat": 46.16723,
+   "lon": -123.91592,
    "sog_kn": 0,
-   "cog": 139.6,
+   "cog": 190.5,
    "heading": 511,
-   "updated": "2026-12-16 23:33:03.985814291 +0000 UTC"
+   "updated": "2026-12-17 00:03:38.988206392 +0000 UTC"
   },
   {
-   "mmsi": 367725050,
-   "lat": 46.16801,
-   "lon": -123.91425,
+   "mmsi": 538011810,
+   "name": "NEW ERA",
+   "lat": 46.2427,
+   "lon": -124.4234,
+   "sog_kn": 7.5,
+   "cog": 89.3,
+   "heading": 101,
+   "updated": "2026-12-17 00:03:37.205105487 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.2003,
+   "lon": -123.76133,
    "sog_kn": 0,
-   "cog": 150.3,
-   "heading": 511,
-   "updated": "2026-12-16 23:33:32.179837321 +0000 UTC"
+   "cog": 245,
+   "heading": 343,
+   "updated": "2026-12-17 00:03:22.7081792 +0000 UTC"
   },
   {
-   "mmsi": 366979360,
-   "name": "ARTHUR FOSS",
-   "lat": 46.20058,
-   "lon": -123.7584,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 74,
-   "updated": "2026-12-16 23:33:28.026892448 +0000 UTC"
+   "mmsi": 366766530,
+   "name": "SALVAGE CHIEF",
+   "lat": 46.19639,
+   "lon": -123.79708,
+   "type_code": 90,
+   "type": "Other vessel",
+   "destination": "AWAITING;ORDERS",
+   "updated": "2026-12-17 00:03:33.491026489 +0000 UTC"
   },
   {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.14073,
-   "lon": -124.19194,
-   "sog_kn": 9.2,
-   "cog": 206.2,
-   "heading": 209,
-   "updated": "2026-12-16 23:33:29.465843814 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16862,
-   "lon": -123.91395,
-   "sog_kn": 0,
-   "cog": 195.5,
-   "heading": 511,
-   "updated": "2026-12-16 23:33:07.355288927 +0000 UTC"
-  },
-  {
-   "mmsi": 372213000,
-   "name": "GEMINI OCEAN",
-   "lat": 46.10858,
-   "lon": -124.61407,
-   "sog_kn": 9.5,
-   "cog": 258.6,
-   "heading": 258,
-   "updated": "2026-12-16 23:33:33.973096065 +0000 UTC"
-  },
-  {
-   "mmsi": 368326650,
-   "name": "JACK JACK",
-   "lat": 46.20298,
-   "lon": -123.95015,
-   "sog_kn": 0.1,
-   "cog": 240.2,
-   "heading": 511,
-   "updated": "2026-12-16 23:33:18.474227492 +0000 UTC"
-  },
-  {
-   "mmsi": 563305100,
-   "name": "KANGTING",
-   "lat": 46.20539,
-   "lon": -124.24797,
-   "sog_kn": 3.5,
-   "cog": 239.8,
-   "heading": 242,
-   "updated": "2026-12-16 23:33:27.604826898 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16845,
-   "lon": -123.91405,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-16 23:33:17.377685247 +0000 UTC"
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18812,
+   "lon": -123.86166,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "SEATTLE",
+   "updated": "2026-12-17 00:03:35.746240165 +0000 UTC"
   }
  ]
 }
