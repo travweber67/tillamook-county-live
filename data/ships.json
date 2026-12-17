@@ -1,73 +1,92 @@
 {
- "fetched_at": "2026-12-17T02:32:49Z",
+ "fetched_at": "2026-12-17T03:02:50Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
    "mmsi": 366999892,
-   "lat": 46.28115,
-   "lon": -124.0462,
+   "lat": 46.28123,
+   "lon": -124.0463,
    "sog_kn": 0,
    "cog": 161.9,
    "heading": 511,
-   "updated": "2026-12-17 02:33:30.769344726 +0000 UTC"
+   "updated": "2026-12-17 03:03:29.508278294 +0000 UTC"
   },
   {
-   "mmsi": 367725050,
-   "lat": 46.16801,
-   "lon": -123.91427,
-   "sog_kn": 0,
-   "cog": 212,
-   "heading": 511,
-   "updated": "2026-12-17 02:33:31.292063593 +0000 UTC"
-  },
-  {
-   "mmsi": 367788590,
-   "lat": 46.18864,
-   "lon": -123.85524,
+   "mmsi": 367098090,
+   "lat": 46.1672,
+   "lon": -123.91662,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-17 02:33:30.19544798 +0000 UTC"
+   "updated": "2026-12-17 03:03:52.32961296 +0000 UTC"
   },
   {
-   "mmsi": 368127260,
-   "lat": 46.16646,
-   "lon": -123.922,
+   "mmsi": 367688470,
+   "lat": 46.30426,
+   "lon": -124.03592,
    "sog_kn": 0,
-   "cog": 186.8,
+   "cog": 128.9,
    "heading": 511,
-   "updated": "2026-12-17 02:33:43.513345744 +0000 UTC"
+   "updated": "2026-12-17 03:03:53.843849966 +0000 UTC"
   },
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16852,
-   "lon": -123.91404,
+   "mmsi": 303436000,
+   "name": "MELISSA C",
+   "lat": 46.18911,
+   "lon": -123.85927,
    "sog_kn": 0,
-   "cog": 13.1,
-   "heading": 511,
-   "updated": "2026-12-17 02:33:16.244056806 +0000 UTC"
+   "cog": 108.5,
+   "heading": 137,
+   "updated": "2026-12-17 03:03:39.013201708 +0000 UTC"
   },
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16721,
-   "lon": -123.91709,
+   "mmsi": 367343270,
+   "name": "QUEST",
+   "lat": 46.1672,
+   "lon": -123.9181,
    "sog_kn": 0,
-   "cog": 4.7,
-   "heading": 511,
-   "updated": "2026-12-17 02:33:28.925280149 +0000 UTC"
+   "cog": 262.3,
+   "heading": 358,
+   "updated": "2026-12-17 03:03:44.715187008 +0000 UTC"
   },
   {
-   "mmsi": 368505520,
-   "name": "NIP N TUCK",
-   "lat": 46.18842,
-   "lon": -123.86225,
+   "mmsi": 367725050,
+   "name": "SWELL RIDER",
+   "lat": 46.16804,
+   "lon": -123.91425,
    "sog_kn": 0,
-   "cog": 188.9,
+   "cog": 204.3,
    "heading": 511,
-   "updated": "2026-12-17 02:33:41.193501572 +0000 UTC"
+   "updated": "2026-12-17 03:03:30.975438998 +0000 UTC"
+  },
+  {
+   "mmsi": 367023320,
+   "name": "SWIFT",
+   "lat": 46.19032,
+   "lon": -123.82951,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-12-17 03:03:35.116128996 +0000 UTC"
+  },
+  {
+   "mmsi": 366951000,
+   "name": "USCGC ELM",
+   "lat": 46.20754,
+   "lon": -123.7691,
+   "sog_kn": 0,
+   "cog": 345.3,
+   "heading": 133,
+   "updated": "2026-12-17 03:03:27.361942374 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16847,
+   "lon": -123.91409,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-17 03:03:52.841337445 +0000 UTC"
   }
  ]
 }
