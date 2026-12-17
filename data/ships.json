@@ -1,85 +1,72 @@
 {
- "fetched_at": "2026-12-17T00:32:48Z",
+ "fetched_at": "2026-12-17T01:02:48Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367603130,
-   "lat": 46.16722,
-   "lon": -123.91632,
+   "mmsi": 367008550,
+   "lat": 46.20452,
+   "lon": -123.76301,
+   "sog_kn": 0.2,
+   "cog": 333.5,
+   "heading": 511,
+   "updated": "2026-12-17 01:03:15.406474681 +0000 UTC"
+  },
+  {
+   "mmsi": 368396890,
+   "lat": 46.16799,
+   "lon": -123.92023,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-17 00:33:22.511197246 +0000 UTC"
+   "updated": "2026-12-17 01:03:35.9413405 +0000 UTC"
   },
   {
-   "mmsi": 366979360,
-   "name": "ARTHUR FOSS",
-   "lat": 46.2006,
-   "lon": -123.7584,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 74,
-   "updated": "2026-12-17 00:33:27.218028605 +0000 UTC"
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19049,
+   "lon": -123.82971,
+   "type_code": 57,
+   "type": "Vessel",
+   "updated": "2026-12-17 01:03:13.906907076 +0000 UTC"
   },
   {
-   "mmsi": 369970121,
-   "name": "ELTON",
-   "lat": 46.19058,
-   "lon": -123.85698,
-   "type_code": 35,
-   "type": "Military",
-   "updated": "2026-12-17 00:33:21.647249455 +0000 UTC"
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16859,
+   "lon": -123.91393,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-17 01:03:27.577050008 +0000 UTC"
   },
   {
-   "mmsi": 538011885,
-   "name": "FORTUNE RISE",
-   "lat": 46.20357,
-   "lon": -123.81489,
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30463,
+   "lon": -124.04023,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-17 01:03:20.876107479 +0000 UTC"
+  },
+  {
+   "mmsi": 563305100,
+   "name": "KANGTING",
+   "lat": 45.99262,
+   "lon": -124.33924,
    "type_code": 70,
    "type": "Cargo ship",
-   "destination": "US KAM",
-   "updated": "2026-12-17 00:33:10.87256853 +0000 UTC"
+   "destination": "JPOTR",
+   "updated": "2026-12-17 01:03:28.648138052 +0000 UTC"
   },
   {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16869,
-   "lon": -123.91405,
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.20029,
+   "lon": -123.76132,
    "sog_kn": 0,
-   "cog": 263.6,
-   "heading": 98,
-   "updated": "2026-12-17 00:33:31.194390226 +0000 UTC"
-  },
-  {
-   "mmsi": 368326650,
-   "name": "JACK JACK",
-   "lat": 46.20296,
-   "lon": -123.95013,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-17 00:33:20.691161046 +0000 UTC"
-  },
-  {
-   "mmsi": 367788590,
-   "name": "PROTECTOR",
-   "lat": 46.18864,
-   "lon": -123.85524,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-17 00:33:31.491451679 +0000 UTC"
-  },
-  {
-   "mmsi": 366951000,
-   "name": "USCGC ELM",
-   "lat": 46.20753,
-   "lon": -123.7691,
-   "sog_kn": 0,
-   "cog": 216.4,
-   "heading": 134,
-   "updated": "2026-12-17 00:33:18.143932174 +0000 UTC"
+   "cog": 329.5,
+   "heading": 342,
+   "updated": "2026-12-17 01:03:22.676630817 +0000 UTC"
   }
  ]
 }
