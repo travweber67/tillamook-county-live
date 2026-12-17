@@ -1,107 +1,56 @@
 {
- "fetched_at": "2026-12-17T18:33:01Z",
+ "fetched_at": "2026-12-17T19:03:02Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
+   "mmsi": 367725050,
+   "lat": 46.16802,
+   "lon": -123.91423,
+   "sog_kn": 0,
+   "cog": 97.6,
+   "heading": 511,
+   "updated": "2026-12-17 19:03:31.230115742 +0000 UTC"
+  },
+  {
    "mmsi": 368127260,
+   "name": "GREAT NORTHERN",
    "lat": 46.16645,
-   "lon": -123.92201,
+   "lon": -123.922,
    "sog_kn": 0,
-   "cog": 249.1,
+   "cog": 158.1,
    "heading": 511,
-   "updated": "2026-12-17 18:33:44.74151363 +0000 UTC"
-  },
-  {
-   "mmsi": 366999922,
-   "name": "CG47284",
-   "lat": 46.28153,
-   "lon": -124.04699,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-17 18:33:31.749051307 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16862,
-   "lon": -123.91398,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-17 18:33:58.489661199 +0000 UTC",
-   "sog_kn": 0.1,
-   "cog": 23.4,
-   "heading": 511
-  },
-  {
-   "mmsi": 368063170,
-   "name": "ERNIE G",
-   "lat": 46.25842,
-   "lon": -123.96986,
-   "sog_kn": 8.4,
-   "cog": 224.9,
-   "heading": 511,
-   "updated": "2026-12-17 18:33:38.435000167 +0000 UTC"
-  },
-  {
-   "mmsi": 368500930,
-   "name": "JAXX",
-   "lat": 46.19544,
-   "lon": -123.83277,
-   "sog_kn": 3.7,
-   "cog": 79.8,
-   "heading": 73,
-   "updated": "2026-12-17 18:33:39.503390306 +0000 UTC"
-  },
-  {
-   "mmsi": 303436000,
-   "name": "MELISSA C",
-   "lat": 46.18909,
-   "lon": -123.85924,
-   "sog_kn": 0,
-   "cog": 108.5,
-   "heading": 137,
-   "updated": "2026-12-17 18:33:41.945816031 +0000 UTC"
-  },
-  {
-   "mmsi": 538011810,
-   "name": "NEW ERA",
-   "lat": 46.20487,
-   "lon": -123.81209,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US VAN",
-   "updated": "2026-12-17 18:33:40.348511112 +0000 UTC"
+   "updated": "2026-12-17 19:03:45.172850526 +0000 UTC"
   },
   {
    "mmsi": 368486640,
    "name": "OCEAN JOY",
-   "lat": 46.25629,
-   "lon": -123.98523,
-   "sog_kn": 4.5,
-   "cog": 230.5,
-   "heading": 189,
-   "updated": "2026-12-17 18:33:33.223247037 +0000 UTC"
+   "lat": 46.22163,
+   "lon": -123.96735,
+   "sog_kn": 3.8,
+   "cog": 135.1,
+   "heading": 131,
+   "updated": "2026-12-17 19:03:52.803058884 +0000 UTC"
   },
   {
-   "mmsi": 367498220,
-   "name": "SOUTH BAY",
-   "lat": 46.16727,
-   "lon": -123.91625,
+   "mmsi": 366951000,
+   "name": "USCGC ELM",
+   "lat": 46.20754,
+   "lon": -123.76911,
    "sog_kn": 0,
-   "cog": 166.4,
-   "heading": 511,
-   "updated": "2026-12-17 18:33:54.423685605 +0000 UTC"
+   "cog": 7.8,
+   "heading": 133,
+   "updated": "2026-12-17 19:03:38.323703915 +0000 UTC"
   },
   {
    "mmsi": 367047250,
    "name": "VOYAGER",
-   "lat": 46.19601,
-   "lon": -123.83045,
+   "lat": 46.20588,
+   "lon": -123.79032,
    "type_code": 31,
    "type": "Towing",
    "destination": "PORTLAND",
-   "updated": "2026-12-17 18:33:33.198297671 +0000 UTC"
+   "updated": "2026-12-17 19:03:32.644809836 +0000 UTC"
   }
  ]
 }
