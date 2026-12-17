@@ -1,17 +1,6 @@
 {
- "fetched_at": "2026-12-17T08:32:54Z",
+ "fetched_at": "2026-12-17T09:02:54Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
- "aircraft": [
-  {
-   "hex": "abb288",
-   "callsign": "N853AL",
-   "type": "PC12",
-   "alt_ft": 5700,
-   "gs_kn": 245.3,
-   "track": 9.39,
-   "lat": 45.419037,
-   "lon": -122.831334
-  }
- ]
+ "aircraft": []
 }

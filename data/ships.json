@@ -1,55 +1,76 @@
 {
- "fetched_at": "2026-12-17T08:32:54Z",
+ "fetched_at": "2026-12-17T09:02:54Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367531260,
-   "lat": 46.1687,
-   "lon": -123.91392,
+   "mmsi": 367050280,
+   "lat": 46.16718,
+   "lon": -123.91729,
+   "sog_kn": 0,
+   "cog": 104,
+   "heading": 511,
+   "updated": "2026-12-17 09:03:23.32808617 +0000 UTC"
+  },
+  {
+   "mmsi": 367353590,
+   "lat": 46.16722,
+   "lon": -123.91705,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-17 08:33:41.050434782 +0000 UTC"
+   "updated": "2026-12-17 09:03:31.982252026 +0000 UTC"
   },
   {
-   "mmsi": 368396890,
-   "lat": 46.16797,
-   "lon": -123.92025,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 256,
-   "updated": "2026-12-17 08:33:36.180719017 +0000 UTC"
-  },
-  {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16852,
-   "lon": -123.91398,
+   "mmsi": 368449610,
+   "lat": 46.30379,
+   "lon": -124.04116,
    "sog_kn": 0.1,
-   "cog": 189.6,
+   "cog": 214.6,
    "heading": 511,
-   "updated": "2026-12-17 08:33:45.602675645 +0000 UTC"
+   "updated": "2026-12-17 09:03:26.939682582 +0000 UTC"
   },
   {
-   "mmsi": 303436000,
-   "name": "MELISSA C",
-   "lat": 46.18908,
-   "lon": -123.85924,
+   "mmsi": 366979360,
+   "name": "ARTHUR FOSS",
+   "lat": 46.20059,
+   "lon": -123.75841,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 75,
+   "updated": "2026-12-17 09:03:28.071223218 +0000 UTC"
+  },
+  {
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.19148,
+   "lon": -123.92468,
+   "sog_kn": 0.1,
+   "cog": 156.1,
+   "heading": 293,
+   "updated": "2026-12-17 09:03:21.039163672 +0000 UTC"
+  },
+  {
+   "mmsi": 538011810,
+   "name": "NEW ERA",
+   "lat": 46.20451,
+   "lon": -123.81177,
    "type_code": 70,
    "type": "Cargo ship",
-   "destination": "US SEA",
-   "updated": "2026-12-17 08:33:52.77961728 +0000 UTC"
+   "destination": "US VAN",
+   "updated": "2026-12-17 09:03:25.233222761 +0000 UTC"
   },
   {
-   "mmsi": 366766530,
-   "name": "SALVAGE CHIEF",
-   "lat": 46.19639,
-   "lon": -123.79704,
-   "type_code": 90,
-   "type": "Other vessel",
-   "destination": "AWAITING;ORDERS",
-   "updated": "2026-12-17 08:33:30.59860661 +0000 UTC"
+   "mmsi": 367023320,
+   "name": "SWIFT",
+   "lat": 46.19032,
+   "lon": -123.82953,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-12-17 09:03:35.501789293 +0000 UTC",
+   "sog_kn": 0.1,
+   "cog": 174.9,
+   "heading": 115
   }
  ]
 }
