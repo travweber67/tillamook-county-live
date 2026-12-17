@@ -1,72 +1,86 @@
 {
- "fetched_at": "2026-12-17T01:02:48Z",
+ "fetched_at": "2026-12-17T01:32:49Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367008550,
-   "lat": 46.20452,
-   "lon": -123.76301,
-   "sog_kn": 0.2,
-   "cog": 333.5,
-   "heading": 511,
-   "updated": "2026-12-17 01:03:15.406474681 +0000 UTC"
-  },
-  {
-   "mmsi": 368396890,
-   "lat": 46.16799,
-   "lon": -123.92023,
+   "mmsi": 366979360,
+   "name": "ARTHUR FOSS",
+   "lat": 46.20059,
+   "lon": -123.7584,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-17 01:03:35.9413405 +0000 UTC"
+   "heading": 76,
+   "updated": "2026-12-17 01:33:29.141871376 +0000 UTC"
   },
   {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19049,
-   "lon": -123.82971,
-   "type_code": 57,
-   "type": "Vessel",
-   "updated": "2026-12-17 01:03:13.906907076 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16859,
-   "lon": -123.91393,
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.1672,
+   "lon": -123.91709,
    "type_code": 30,
    "type": "Fishing",
-   "updated": "2026-12-17 01:03:27.577050008 +0000 UTC"
+   "updated": "2026-12-17 01:33:35.759170508 +0000 UTC"
+  },
+  {
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.19148,
+   "lon": -123.92468,
+   "sog_kn": 0.1,
+   "cog": 228.9,
+   "heading": 294,
+   "updated": "2026-12-17 01:33:39.33786079 +0000 UTC"
+  },
+  {
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16871,
+   "lon": -123.91402,
+   "sog_kn": 0,
+   "cog": 203.8,
+   "heading": 99,
+   "updated": "2026-12-17 01:33:31.501475514 +0000 UTC"
   },
   {
    "mmsi": 367544180,
    "name": "JEANNE ARAIN",
-   "lat": 46.30463,
-   "lon": -124.04023,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-17 01:03:20.876107479 +0000 UTC"
-  },
-  {
-   "mmsi": 563305100,
-   "name": "KANGTING",
-   "lat": 45.99262,
-   "lon": -124.33924,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "JPOTR",
-   "updated": "2026-12-17 01:03:28.648138052 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.20029,
-   "lon": -123.76132,
+   "lat": 46.30462,
+   "lon": -124.04026,
    "sog_kn": 0,
-   "cog": 329.5,
-   "heading": 342,
-   "updated": "2026-12-17 01:03:22.676630817 +0000 UTC"
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-17 01:33:36.529455866 +0000 UTC"
+  },
+  {
+   "mmsi": 368449610,
+   "name": "LISA GAYLE",
+   "lat": 46.30385,
+   "lon": -124.04111,
+   "sog_kn": 0,
+   "cog": 254.2,
+   "heading": 511,
+   "updated": "2026-12-17 01:33:34.454902106 +0000 UTC"
+  },
+  {
+   "mmsi": 538011810,
+   "name": "NEW ERA",
+   "lat": 46.19177,
+   "lon": -124.31638,
+   "sog_kn": 4,
+   "cog": 153.1,
+   "heading": 179,
+   "updated": "2026-12-17 01:33:15.954280291 +0000 UTC"
+  },
+  {
+   "mmsi": 440141000,
+   "name": "SM BUSAN",
+   "lat": 46.21186,
+   "lon": -123.7818,
+   "sog_kn": 10.5,
+   "cog": 62.3,
+   "heading": 61,
+   "updated": "2026-12-17 01:33:17.976484709 +0000 UTC"
   }
  ]
 }
