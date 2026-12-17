@@ -1,107 +1,56 @@
 {
- "fetched_at": "2026-12-17T17:33:00Z",
+ "fetched_at": "2026-12-17T18:03:01Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367008550,
-   "lat": 46.20451,
-   "lon": -123.76282,
-   "sog_kn": 1,
-   "cog": 155.1,
-   "heading": 511,
-   "updated": "2026-12-17 17:33:30.686202367 +0000 UTC"
-  },
-  {
-   "mmsi": 367098090,
-   "lat": 46.16722,
-   "lon": -123.91663,
+   "mmsi": 368127260,
+   "lat": 46.16645,
+   "lon": -123.92201,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 249.1,
    "heading": 511,
-   "updated": "2026-12-17 17:33:49.966016896 +0000 UTC"
+   "updated": "2026-12-17 18:03:45.649121297 +0000 UTC"
   },
   {
-   "mmsi": 367353590,
-   "lat": 46.16725,
-   "lon": -123.91701,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16864,
+   "lon": -123.91399,
+   "sog_kn": 0.1,
+   "cog": 0.8,
+   "heading": 511,
+   "updated": "2026-12-17 18:03:47.272088335 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16721,
+   "lon": -123.9171,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 9.3,
    "heading": 511,
-   "updated": "2026-12-17 17:33:30.521468078 +0000 UTC"
+   "updated": "2026-12-17 18:03:56.695567965 +0000 UTC"
   },
   {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.23839,
-   "lon": -123.71198,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-17 17:33:35.746566381 +0000 UTC",
-   "sog_kn": 6.5,
-   "cog": 51.9,
-   "heading": 511
+   "mmsi": 368500930,
+   "name": "JAXX",
+   "lat": 46.19218,
+   "lon": -123.8816,
+   "sog_kn": 2.9,
+   "cog": 91.1,
+   "heading": 87,
+   "updated": "2026-12-17 18:03:37.466801298 +0000 UTC"
   },
   {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19999,
-   "lon": -123.76044,
-   "sog_kn": 0,
-   "cog": 27.4,
-   "heading": 511,
-   "updated": "2026-12-17 17:33:40.904832893 +0000 UTC"
-  },
-  {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16776,
-   "lon": -123.91438,
-   "sog_kn": 0,
-   "cog": 259,
-   "heading": 511,
-   "updated": "2026-12-17 17:33:51.081892078 +0000 UTC"
-  },
-  {
-   "mmsi": 366766530,
-   "name": "SALVAGE CHIEF",
-   "lat": 46.19637,
-   "lon": -123.7971,
-   "type_code": 90,
-   "type": "Other vessel",
-   "destination": "AWAITING;ORDERS",
-   "updated": "2026-12-17 17:33:42.005944626 +0000 UTC"
-  },
-  {
-   "mmsi": 367047250,
-   "name": "VOYAGER",
-   "lat": 46.19778,
-   "lon": -123.92465,
-   "type_code": 31,
-   "type": "Towing",
-   "destination": "PORTLAND",
-   "updated": "2026-12-17 17:33:29.695133958 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18812,
-   "lon": -123.86171,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "SEATTLE",
-   "updated": "2026-12-17 17:33:45.889349441 +0000 UTC"
-  },
-  {
-   "mmsi": 367514070,
-   "name": "WORK BOAT 1",
-   "lat": 46.26447,
-   "lon": -123.96278,
-   "sog_kn": 0,
-   "cog": 210.7,
-   "heading": 511,
-   "updated": "2026-12-17 17:33:35.116474135 +0000 UTC"
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25731,
+   "lon": -123.9837,
+   "sog_kn": 0.2,
+   "cog": 333,
+   "heading": 112,
+   "updated": "2026-12-17 18:03:43.228890174 +0000 UTC"
   }
  ]
 }
