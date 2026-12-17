@@ -1,12 +1,26 @@
 {
- "fetched_at": "2026-12-17T04:32:51Z",
+ "fetched_at": "2026-12-17T05:02:51Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "0 incidents in the county scope; 35 active statewide."
+   "note": "1 incidents in the county scope; 35 active statewide."
   }
  ],
- "incidents": [],
+ "incidents": [
+  {
+   "title": "Obstruction \u2014 Hazardous Tree Or Vegetation",
+   "desc": "Hazardous tree or vegetation. Use an alternate route. Closure.",
+   "impact": "Closure",
+   "place": "US26, 12 miles West of Manning",
+   "route": "US26",
+   "milepost": 35.0,
+   "lat": 45.78057,
+   "lon": -123.34488,
+   "start": "2026-12-16T20:31:19.447-08:00",
+   "updated": "2026-12-16T20:32:53-08:00",
+   "source": "ODOT TripCheck"
+  }
+ ],
  "odot_active_statewide": 35
 }
