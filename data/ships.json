@@ -1,67 +1,90 @@
 {
- "fetched_at": "2026-12-17T21:03:03Z",
+ "fetched_at": "2026-12-17T21:33:03Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366954430,
-   "name": "CAPT RYAN",
-   "lat": 46.16721,
-   "lon": -123.91594,
-   "sog_kn": 0.1,
-   "cog": 198.8,
+   "mmsi": 368396890,
+   "name": "ARROW NO. 2",
+   "lat": 46.16798,
+   "lon": -123.92024,
+   "sog_kn": 0,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-17 21:03:50.261132724 +0000 UTC"
+   "updated": "2026-12-17 21:33:36.006057964 +0000 UTC"
   },
   {
-   "mmsi": 368063170,
-   "name": "ERNIE G",
-   "lat": 46.21383,
-   "lon": -123.76592,
-   "sog_kn": 5.5,
-   "cog": 75.8,
-   "heading": 511,
-   "updated": "2026-12-17 21:03:48.633591329 +0000 UTC"
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19048,
+   "lon": -123.82972,
+   "sog_kn": 0,
+   "cog": 76.4,
+   "heading": 168,
+   "updated": "2026-12-17 21:33:53.335434352 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "WARRENTON,OREGON",
-   "updated": "2026-12-17 21:03:57.297002722 +0000 UTC"
+   "mmsi": 367384460,
+   "name": "MAVERICK",
+   "lat": 46.16708,
+   "lon": -123.9183,
+   "sog_kn": 0,
+   "cog": 179.2,
+   "heading": 511,
+   "updated": "2026-12-17 21:33:51.905969212 +0000 UTC"
   },
   {
    "mmsi": 303436000,
    "name": "MELISSA C",
    "lat": 46.18908,
    "lon": -123.85925,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US SEA",
+   "updated": "2026-12-17 21:33:36.764303937 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19997,
+   "lon": -123.76047,
    "sog_kn": 0,
-   "cog": 108.5,
-   "heading": 136,
-   "updated": "2026-12-17 21:03:42.715862943 +0000 UTC"
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-17 21:33:38.62957823 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.20029,
+   "lon": -123.76132,
+   "sog_kn": 0.1,
+   "cog": 128.6,
+   "heading": 342,
+   "updated": "2026-12-17 21:33:45.788572295 +0000 UTC"
   },
   {
    "mmsi": 367084780,
    "name": "TRIUMPH V",
-   "lat": 46.19044,
-   "lon": -123.8545,
+   "lat": 46.19077,
+   "lon": -123.85511,
    "sog_kn": 0,
-   "cog": 259.4,
+   "cog": 341,
    "heading": 511,
-   "updated": "2026-12-17 21:03:56.006387164 +0000 UTC"
+   "updated": "2026-12-17 21:33:54.152291852 +0000 UTC"
   },
   {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16846,
-   "lon": -123.91403,
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18812,
+   "lon": -123.86172,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "SEATTLE",
+   "updated": "2026-12-17 21:33:58.478409796 +0000 UTC",
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-17 21:03:55.979475039 +0000 UTC"
+   "cog": 298.8,
+   "heading": 308
   }
  ]
 }
