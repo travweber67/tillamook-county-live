@@ -1,54 +1,63 @@
 {
- "fetched_at": "2026-12-17T06:32:52Z",
+ "fetched_at": "2026-12-17T07:02:52Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
-  {
-   "mmsi": 367603130,
-   "lat": 46.16723,
-   "lon": -123.91633,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-17 06:33:24.153862767 +0000 UTC"
-  },
   {
    "mmsi": 367788590,
    "lat": 46.18863,
-   "lon": -123.85524,
+   "lon": -123.85525,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-17 06:33:29.529303621 +0000 UTC"
+   "updated": "2026-12-17 07:03:31.373792905 +0000 UTC"
   },
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16857,
-   "lon": -123.91397,
+   "mmsi": 441307000,
+   "lat": 45.90858,
+   "lon": -125.12147,
+   "sog_kn": 3,
+   "cog": 41.3,
+   "heading": 31,
+   "updated": "2026-12-17 07:03:21.904233672 +0000 UTC"
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19049,
+   "lon": -123.82972,
+   "type_code": 57,
+   "type": "Vessel",
+   "updated": "2026-12-17 07:03:15.766540572 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30464,
+   "lon": -124.04024,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-17 07:03:15.321096989 +0000 UTC"
+  },
+  {
+   "mmsi": 303436000,
+   "name": "MELISSA C",
+   "lat": 46.18913,
+   "lon": -123.85926,
    "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-17 06:33:45.900057884 +0000 UTC"
+   "cog": 108.5,
+   "heading": 137,
+   "updated": "2026-12-17 07:03:38.697275106 +0000 UTC"
   },
   {
-   "mmsi": 366999922,
-   "name": "CG47284",
-   "lat": 46.28142,
-   "lon": -124.04685,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-17 06:33:25.200589707 +0000 UTC"
-  },
-  {
-   "mmsi": 367725050,
-   "name": "SWELL RIDER",
-   "lat": 46.16802,
-   "lon": -123.91426,
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18815,
+   "lon": -123.86175,
    "sog_kn": 0,
-   "cog": 214.1,
-   "heading": 511,
-   "updated": "2026-12-17 06:33:30.899053252 +0000 UTC"
+   "cog": 326.4,
+   "heading": 306,
+   "updated": "2026-12-17 07:03:38.696623739 +0000 UTC"
   }
  ]
 }
