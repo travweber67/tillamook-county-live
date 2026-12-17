@@ -1,37 +1,27 @@
 {
- "fetched_at": "2026-12-17T18:03:01Z",
+ "fetched_at": "2026-12-17T18:33:01Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
  "aircraft": [
   {
-   "hex": "aee7e6",
-   "callsign": "",
-   "type": "",
-   "alt_ft": 32000,
-   "gs_kn": 419.4,
-   "track": 214.41,
-   "lat": 46.169532,
-   "lon": -124.023766
+   "hex": "acd86e",
+   "callsign": "N927CS",
+   "type": "S22T",
+   "alt_ft": 6650,
+   "gs_kn": 156.6,
+   "track": 174.87,
+   "lat": 45.977457,
+   "lon": -123.056419
   },
   {
    "hex": "a3e6b8",
    "callsign": "N350VR",
    "type": "AS50",
-   "alt_ft": 325,
-   "gs_kn": 78.8,
-   "track": 113.96,
-   "lat": 45.198898,
-   "lon": -123.107888
-  },
-  {
-   "hex": "a129b0",
-   "callsign": "SKW3400",
-   "type": "E75L",
-   "alt_ft": 35000,
-   "gs_kn": 452.2,
-   "track": 175.82,
-   "lat": 45.626724,
-   "lon": -123.061144
+   "alt_ft": 700,
+   "gs_kn": 81.4,
+   "track": 152.18,
+   "lat": 45.256943,
+   "lon": -122.958527
   },
   {
    "hex": "aae967",
@@ -39,9 +29,59 @@
    "type": "GL5T",
    "alt_ft": null,
    "gs_kn": 0.0,
-   "track": 182.81,
+   "track": null,
    "lat": 45.542054,
-   "lon": -122.955518
+   "lon": -122.955534
+  },
+  {
+   "hex": "a4c3eb",
+   "callsign": "N406LF",
+   "type": "B407",
+   "alt_ft": null,
+   "gs_kn": 0.0,
+   "track": null,
+   "lat": 45.542324,
+   "lon": -122.955142
+  },
+  {
+   "hex": "a4bc2d",
+   "callsign": "N404HA",
+   "type": "UH1",
+   "alt_ft": null,
+   "gs_kn": 0.0,
+   "track": null,
+   "lat": 45.547885,
+   "lon": -122.953148
+  },
+  {
+   "hex": "a88491",
+   "callsign": "N648SP",
+   "type": "C172",
+   "alt_ft": -100,
+   "gs_kn": 57.8,
+   "track": 322.73,
+   "lat": 45.538147,
+   "lon": -122.947475
+  },
+  {
+   "hex": "ab6471",
+   "callsign": "N833KX",
+   "type": "C172",
+   "alt_ft": null,
+   "gs_kn": 4.8,
+   "track": null,
+   "lat": 45.534645,
+   "lon": -122.946592
+  },
+  {
+   "hex": "a58ed4",
+   "callsign": "N45720",
+   "type": "C150",
+   "alt_ft": 2525,
+   "gs_kn": 63.2,
+   "track": 175.46,
+   "lat": 45.310272,
+   "lon": -122.900718
   }
  ]
 }
