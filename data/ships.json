@@ -1,73 +1,37 @@
 {
- "fetched_at": "2026-12-17T13:02:57Z",
+ "fetched_at": "2026-12-17T13:32:58Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367725050,
-   "lat": 46.16805,
-   "lon": -123.91426,
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16842,
+   "lon": -123.9184,
    "sog_kn": 0,
-   "cog": 93.9,
-   "heading": 511,
-   "updated": "2026-12-17 13:03:30.600911123 +0000 UTC"
-  },
-  {
-   "mmsi": 368127260,
-   "lat": 46.16645,
-   "lon": -123.92201,
-   "sog_kn": 0,
-   "cog": 152.6,
-   "heading": 511,
-   "updated": "2026-12-17 13:03:43.992542209 +0000 UTC"
-  },
-  {
-   "mmsi": 368396890,
-   "lat": 46.16798,
-   "lon": -123.92024,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 256,
-   "updated": "2026-12-17 13:03:35.94610693 +0000 UTC"
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.20662,
-   "lon": -123.79526,
-   "type_code": 57,
-   "type": "Vessel",
-   "updated": "2026-12-17 13:03:55.532762198 +0000 UTC"
+   "cog": 37.7,
+   "heading": 350,
+   "updated": "2026-12-17 13:33:35.705492075 +0000 UTC"
   },
   {
    "mmsi": 368505520,
    "name": "NIP N TUCK",
-   "lat": 46.18841,
-   "lon": -123.86223,
+   "lat": 46.18843,
+   "lon": -123.86226,
    "sog_kn": 0,
-   "cog": 310.2,
+   "cog": 239,
    "heading": 511,
-   "updated": "2026-12-17 13:03:47.299397599 +0000 UTC"
+   "updated": "2026-12-17 13:33:41.631681069 +0000 UTC"
   },
   {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19995,
-   "lon": -123.76047,
-   "sog_kn": 0,
-   "cog": 143.6,
-   "heading": 511,
-   "updated": "2026-12-17 13:03:40.813830613 +0000 UTC"
-  },
-  {
-   "mmsi": 367353590,
-   "name": "SEA TOI",
-   "lat": 46.16721,
-   "lon": -123.91703,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-17 13:03:33.058766396 +0000 UTC"
+   "mmsi": 367573820,
+   "name": "OCEAN EAGLE",
+   "lat": 46.22029,
+   "lon": -124.17,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "SEATTLE WA",
+   "updated": "2026-12-17 13:33:26.11108238 +0000 UTC"
   }
  ]
 }
