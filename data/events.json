@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-17T13:32:58Z",
+ "fetched_at": "2026-12-17T14:02:58Z",
  "sources": [
   {
    "name": "Tillamook County calendar (CivicPlus)",
    "status": "ok",
-   "note": "9 events in the next 14 days."
+   "note": "9 events in the next 14 days. 1 day page(s) failed to load and were skipped."
   },
   {
    "name": "City of Tillamook calendar (CivicPlus)",
