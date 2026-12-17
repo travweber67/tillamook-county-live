@@ -1,45 +1,74 @@
 {
- "fetched_at": "2026-12-17T11:02:55Z",
+ "fetched_at": "2026-12-17T11:32:56Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367161930,
-   "lat": 46.16888,
-   "lon": -123.91387,
-   "sog_kn": 0.1,
-   "cog": 296.4,
-   "heading": 511,
-   "updated": "2026-12-17 11:03:34.124902151 +0000 UTC"
-  },
-  {
-   "mmsi": 367788590,
-   "lat": 46.18863,
-   "lon": -123.85525,
+   "mmsi": 367098090,
+   "lat": 46.16718,
+   "lon": -123.91663,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-17 11:03:29.869009661 +0000 UTC"
+   "updated": "2026-12-17 11:33:53.091315777 +0000 UTC"
   },
   {
-   "mmsi": 367384460,
-   "name": "MAVERICK",
-   "lat": 46.1671,
-   "lon": -123.91832,
+   "mmsi": 367688470,
+   "lat": 46.30426,
+   "lon": -124.03591,
    "sog_kn": 0,
-   "cog": 249.8,
+   "cog": 128.9,
    "heading": 511,
-   "updated": "2026-12-17 11:03:52.124985655 +0000 UTC"
+   "updated": "2026-12-17 11:33:52.197948545 +0000 UTC"
   },
   {
-   "mmsi": 303436000,
-   "name": "MELISSA C",
-   "lat": 46.18908,
-   "lon": -123.85928,
+   "mmsi": 366979360,
+   "name": "ARTHUR FOSS",
+   "lat": 46.2006,
+   "lon": -123.75841,
    "sog_kn": 0,
-   "cog": 108.5,
-   "heading": 137,
-   "updated": "2026-12-17 11:03:41.619896573 +0000 UTC"
+   "cog": 360,
+   "heading": 76,
+   "updated": "2026-12-17 11:33:27.136894721 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16861,
+   "lon": -123.91402,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-17 11:33:30.189843195 +0000 UTC"
+  },
+  {
+   "mmsi": 538011810,
+   "name": "NEW ERA",
+   "lat": 46.20736,
+   "lon": -123.80858,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US VAN",
+   "updated": "2026-12-17 11:33:27.345488602 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.20031,
+   "lon": -123.76133,
+   "sog_kn": 0,
+   "cog": 331.5,
+   "heading": 341,
+   "updated": "2026-12-17 11:33:23.709615121 +0000 UTC"
+  },
+  {
+   "mmsi": 366766530,
+   "name": "SALVAGE CHIEF",
+   "lat": 46.19637,
+   "lon": -123.79702,
+   "type_code": 90,
+   "type": "Other vessel",
+   "destination": "AWAITING;ORDERS",
+   "updated": "2026-12-17 11:33:31.744930841 +0000 UTC"
   }
  ]
 }
