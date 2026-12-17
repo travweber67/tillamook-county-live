@@ -1,103 +1,112 @@
 {
- "fetched_at": "2026-12-17T07:32:53Z",
+ "fetched_at": "2026-12-17T08:02:53Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 11 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
    "mmsi": 367531260,
-   "lat": 46.16871,
-   "lon": -123.91388,
+   "lat": 46.16872,
+   "lon": -123.91389,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-17 07:33:42.047247597 +0000 UTC"
+   "updated": "2026-12-17 08:03:41.755611811 +0000 UTC"
+  },
+  {
+   "mmsi": 367725050,
+   "lat": 46.16806,
+   "lon": -123.91425,
+   "sog_kn": 0,
+   "cog": 244.4,
+   "heading": 511,
+   "updated": "2026-12-17 08:03:34.872394934 +0000 UTC"
   },
   {
    "mmsi": 368127260,
-   "lat": 46.16646,
-   "lon": -123.92201,
+   "lat": 46.16647,
+   "lon": -123.922,
    "sog_kn": 0,
-   "cog": 181.4,
+   "cog": 131.9,
    "heading": 511,
-   "updated": "2026-12-17 07:33:43.97844486 +0000 UTC"
+   "updated": "2026-12-17 08:03:44.403107384 +0000 UTC"
   },
   {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19048,
-   "lon": -123.82972,
+   "mmsi": 441307000,
+   "lat": 45.94072,
+   "lon": -125.08551,
+   "sog_kn": 4.9,
+   "cog": 63.3,
+   "heading": 65,
+   "updated": "2026-12-17 08:03:41.013078055 +0000 UTC"
+  },
+  {
+   "mmsi": 366979360,
+   "name": "ARTHUR FOSS",
+   "lat": 46.20059,
+   "lon": -123.75839,
    "sog_kn": 0,
-   "cog": 158.9,
-   "heading": 168,
-   "updated": "2026-12-17 07:33:22.323686293 +0000 UTC"
+   "cog": 360,
+   "heading": 75,
+   "updated": "2026-12-17 08:03:30.035551903 +0000 UTC"
   },
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16863,
-   "lon": -123.91394,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-17 07:33:33.74302379 +0000 UTC"
-  },
-  {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16717,
-   "lon": -123.91708,
-   "sog_kn": 0,
-   "cog": 0,
+   "mmsi": 366954430,
+   "name": "CAPT RYAN",
+   "lat": 46.16724,
+   "lon": -123.91591,
+   "sog_kn": 0.1,
+   "cog": 180.6,
    "heading": 511,
-   "updated": "2026-12-17 07:33:36.633036546 +0000 UTC"
+   "updated": "2026-12-17 08:03:38.965391115 +0000 UTC"
   },
   {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30464,
-   "lon": -124.04023,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-17 07:33:20.71886526 +0000 UTC"
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.16811,
+   "lon": -123.91424,
+   "sog_kn": 0,
+   "cog": 188.2,
+   "heading": 511,
+   "updated": "2026-12-17 08:03:53.353563416 +0000 UTC"
+  },
+  {
+   "mmsi": 338110000,
+   "name": "LOUISIANA",
+   "lat": 46.37022,
+   "lon": -124.70951,
+   "sog_kn": 9.8,
+   "cog": 115.7,
+   "heading": 120,
+   "updated": "2026-12-17 08:03:33.619265395 +0000 UTC"
   },
   {
    "mmsi": 303436000,
    "name": "MELISSA C",
-   "lat": 46.1891,
-   "lon": -123.85927,
+   "lat": 46.18908,
+   "lon": -123.85925,
    "sog_kn": 0,
    "cog": 108.5,
    "heading": 137,
-   "updated": "2026-12-17 07:33:38.770942557 +0000 UTC"
+   "updated": "2026-12-17 08:03:38.423133917 +0000 UTC"
   },
   {
    "mmsi": 368505520,
    "name": "NIP N TUCK",
    "lat": 46.18843,
-   "lon": -123.86226,
+   "lon": -123.86225,
    "sog_kn": 0,
    "cog": 322.5,
    "heading": 511,
-   "updated": "2026-12-17 07:33:40.48101586 +0000 UTC"
+   "updated": "2026-12-17 08:03:44.255313728 +0000 UTC"
   },
   {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19995,
-   "lon": -123.76047,
-   "sog_kn": 0,
-   "cog": 316.2,
-   "heading": 511,
-   "updated": "2026-12-17 07:33:21.661388335 +0000 UTC"
-  },
-  {
-   "mmsi": 367353590,
-   "name": "SEA TOI",
-   "lat": 46.16726,
-   "lon": -123.91702,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-17 07:33:29.483371234 +0000 UTC"
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16844,
+   "lon": -123.91406,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-17 08:03:54.701027566 +0000 UTC"
   }
  ]
 }

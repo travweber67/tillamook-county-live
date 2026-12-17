@@ -1,17 +1,6 @@
 {
- "fetched_at": "2026-12-17T07:32:53Z",
+ "fetched_at": "2026-12-17T08:02:53Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
- "aircraft": [
-  {
-   "hex": "a431e8",
-   "callsign": "N37ET",
-   "type": "C550",
-   "alt_ft": 2850,
-   "gs_kn": 187.3,
-   "track": 186.75,
-   "lat": 45.201096,
-   "lon": -123.124629
-  }
- ]
+ "aircraft": []
 }

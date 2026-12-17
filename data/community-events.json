@@ -1,18 +1,6 @@
 {
  "events": [
   {
-   "date": "2026-12-16",
-   "img": "img/events/ev-blood-drive.jpg",
-   "img_credit": "Photo: ICSident via Wikimedia Commons, CC BY-SA 3.0",
-   "img_origin": "Wikimedia Commons, CC BY-SA 3.0 (sourced Dec 4, 2026)",
-   "location": "North County Recreation District, 36155 9th St, Nehalem",
-   "note": "A Red Cross blood drive at the North County Recreation District in Nehalem, running 10 AM to 3 PM. Sign up to give blood.",
-   "source": "Facebook",
-   "time": "10:00 AM",
-   "title": "Red Cross Blood Drive",
-   "url": "https://www.facebook.com/events/2138236953565839/"
-  },
-  {
    "date": "2026-12-17",
    "img": "img/events/ev-mahjong.jpg",
    "img_credit": "Photo: Cangjie6 via Wikimedia Commons, CC BY-SA 4.0",
