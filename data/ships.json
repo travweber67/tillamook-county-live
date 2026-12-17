@@ -1,84 +1,54 @@
 {
- "fetched_at": "2026-12-17T06:02:52Z",
+ "fetched_at": "2026-12-17T06:32:52Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367531260,
-   "lat": 46.16873,
-   "lon": -123.91393,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-17 06:03:41.538405865 +0000 UTC"
-  },
-  {
    "mmsi": 367603130,
-   "name": "CAPE WINDY",
-   "lat": 46.16722,
-   "lon": -123.91631,
+   "lat": 46.16723,
+   "lon": -123.91633,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-17 06:03:27.305087966 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16864,
-   "lon": -123.914,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-17 06:03:26.428931148 +0000 UTC"
-  },
-  {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.1672,
-   "lon": -123.9171,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-17 06:03:36.632405572 +0000 UTC"
-  },
-  {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16871,
-   "lon": -123.91401,
-   "sog_kn": 0,
-   "cog": 244.1,
-   "heading": 98,
-   "updated": "2026-12-17 06:03:41.050393805 +0000 UTC"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30465,
-   "lon": -124.04023,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-17 06:03:16.215473863 +0000 UTC"
+   "updated": "2026-12-17 06:33:24.153862767 +0000 UTC"
   },
   {
    "mmsi": 367788590,
-   "name": "PROTECTOR",
-   "lat": 46.18864,
+   "lat": 46.18863,
    "lon": -123.85524,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-17 06:03:29.723242597 +0000 UTC"
+   "updated": "2026-12-17 06:33:29.529303621 +0000 UTC"
+  },
+  {
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16857,
+   "lon": -123.91397,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-17 06:33:45.900057884 +0000 UTC"
+  },
+  {
+   "mmsi": 366999922,
+   "name": "CG47284",
+   "lat": 46.28142,
+   "lon": -124.04685,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-17 06:33:25.200589707 +0000 UTC"
   },
   {
    "mmsi": 367725050,
    "name": "SWELL RIDER",
-   "lat": 46.16801,
+   "lat": 46.16802,
    "lon": -123.91426,
    "sog_kn": 0,
-   "cog": 119.5,
+   "cog": 214.1,
    "heading": 511,
-   "updated": "2026-12-17 06:03:31.656776277 +0000 UTC"
+   "updated": "2026-12-17 06:33:30.899053252 +0000 UTC"
   }
  ]
 }
