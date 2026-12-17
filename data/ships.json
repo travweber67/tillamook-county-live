@@ -1,57 +1,56 @@
 {
- "fetched_at": "2026-12-17T14:32:58Z",
+ "fetched_at": "2026-12-17T15:02:59Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 441307000,
-   "name": "BOYANG TAURUS",
-   "lat": 46.18614,
-   "lon": -124.30786,
-   "sog_kn": 9.3,
-   "cog": 81.8,
-   "heading": 86,
-   "updated": "2026-12-17 14:33:32.284466584 +0000 UTC"
-  },
-  {
-   "mmsi": 205426000,
-   "name": "GOLDEN FRIEND",
-   "lat": 46.24637,
-   "lon": -124.09345,
-   "sog_kn": 10.8,
-   "cog": 230.9,
-   "heading": 230,
-   "updated": "2026-12-17 14:33:45.902227849 +0000 UTC"
-  },
-  {
-   "mmsi": 368500930,
-   "name": "JAXX",
-   "lat": 46.25723,
-   "lon": -123.98307,
-   "sog_kn": 0.3,
-   "cog": 236,
-   "heading": 217,
-   "updated": "2026-12-17 14:33:48.461751227 +0000 UTC"
-  },
-  {
-   "mmsi": 367573820,
-   "name": "OCEAN EAGLE",
-   "lat": 46.2588,
-   "lon": -124.07373,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "SEATTLE WA",
-   "updated": "2026-12-17 14:33:44.579585804 +0000 UTC"
-  },
-  {
-   "mmsi": 367353590,
-   "name": "SEA TOI",
-   "lat": 46.16723,
-   "lon": -123.91701,
+   "mmsi": 368127260,
+   "lat": 46.16646,
+   "lon": -123.922,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 51.6,
    "heading": 511,
-   "updated": "2026-12-17 14:33:31.377705922 +0000 UTC"
+   "updated": "2026-12-17 15:03:43.256015888 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16721,
+   "lon": -123.91711,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-17 15:03:36.473221226 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "WARRENTON,OREGON",
+   "updated": "2026-12-17 15:03:59.555279365 +0000 UTC"
+  },
+  {
+   "mmsi": 367498220,
+   "name": "SOUTH BAY",
+   "lat": 46.16723,
+   "lon": -123.9162,
+   "sog_kn": 0,
+   "cog": 166.4,
+   "heading": 511,
+   "updated": "2026-12-17 15:03:54.791973644 +0000 UTC"
+  },
+  {
+   "mmsi": 367047250,
+   "name": "VOYAGER",
+   "lat": 46.19485,
+   "lon": -123.84389,
+   "sog_kn": 5.7,
+   "cog": 261.5,
+   "heading": 511,
+   "updated": "2026-12-17 15:03:39.691620293 +0000 UTC"
   }
  ]
 }
