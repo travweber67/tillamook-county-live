@@ -1,76 +1,57 @@
 {
- "fetched_at": "2026-12-18T21:04:03Z",
+ "fetched_at": "2026-12-18T21:34:03Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
-  {
-   "mmsi": 367008550,
-   "lat": 46.20441,
-   "lon": -123.76274,
-   "sog_kn": 0.2,
-   "cog": 192.2,
-   "heading": 511,
-   "updated": "2026-12-18 21:04:55.092982894 +0000 UTC"
-  },
-  {
-   "mmsi": 366979360,
-   "name": "ARTHUR FOSS",
-   "lat": 46.20059,
-   "lon": -123.75839,
-   "type_code": 31,
-   "type": "Towing",
-   "destination": "SEATTLE",
-   "updated": "2026-12-18 21:04:53.365800951 +0000 UTC"
-  },
-  {
-   "mmsi": 367397450,
-   "name": "CAROL M",
-   "lat": 46.16719,
-   "lon": -123.9172,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-18 21:04:57.050094568 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16861,
-   "lon": -123.91398,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-18 21:04:29.879411176 +0000 UTC"
-  },
   {
    "mmsi": 367156340,
    "name": "GRANADA",
-   "lat": 46.24941,
-   "lon": -123.99908,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "WARRENTON,OREGON",
-   "updated": "2026-12-18 21:04:35.877818595 +0000 UTC"
+   "lat": 46.23206,
+   "lon": -123.98245,
+   "sog_kn": 5.1,
+   "cog": 117.6,
+   "heading": 123,
+   "updated": "2026-12-18 21:34:49.364374412 +0000 UTC"
   },
   {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16871,
-   "lon": -123.91403,
+   "mmsi": 372059000,
+   "name": "INDIGO ACE",
+   "lat": 46.23167,
+   "lon": -123.73692,
    "sog_kn": 0,
-   "cog": 330.1,
-   "heading": 98,
-   "updated": "2026-12-18 21:04:41.641349329 +0000 UTC"
+   "cog": 133.7,
+   "heading": 73,
+   "updated": "2026-12-18 21:34:59.265366721 +0000 UTC"
   },
   {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18811,
-   "lon": -123.86172,
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19996,
+   "lon": -123.76044,
    "sog_kn": 0,
-   "cog": 347.1,
-   "heading": 307,
-   "updated": "2026-12-18 21:04:38.763397633 +0000 UTC"
+   "cog": 200.8,
+   "heading": 511,
+   "updated": "2026-12-18 21:35:00.044018716 +0000 UTC"
+  },
+  {
+   "mmsi": 367648240,
+   "name": "REDEEMER",
+   "lat": 46.30392,
+   "lon": -124.04084,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-18 21:34:58.653746603 +0000 UTC"
+  },
+  {
+   "mmsi": 367023320,
+   "name": "SWIFT",
+   "lat": 46.19035,
+   "lon": -123.82953,
+   "sog_kn": 0.1,
+   "cog": 192.3,
+   "heading": 116,
+   "updated": "2026-12-18 21:34:44.742833995 +0000 UTC"
   }
  ]
 }
