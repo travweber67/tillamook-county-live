@@ -1,77 +1,55 @@
 {
- "fetched_at": "2026-12-18T03:33:42Z",
+ "fetched_at": "2026-12-18T04:03:43Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16855,
-   "lon": -123.91401,
+   "mmsi": 367439830,
+   "lat": 46.1688,
+   "lon": -123.9139,
    "sog_kn": 0,
-   "cog": 4.5,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-18 03:34:06.364997836 +0000 UTC"
+   "updated": "2026-12-18 04:04:03.234108846 +0000 UTC"
   },
   {
-   "mmsi": 366979360,
-   "name": "ARTHUR FOSS",
-   "lat": 46.20059,
-   "lon": -123.75839,
-   "type_code": 31,
-   "type": "Towing",
-   "destination": "SEATTLE",
-   "updated": "2026-12-18 03:34:05.182160379 +0000 UTC"
-  },
-  {
-   "mmsi": 369970121,
-   "name": "ELTON",
-   "lat": 46.19054,
-   "lon": -123.85696,
+   "mmsi": 367662190,
+   "lat": 46.16716,
+   "lon": -123.91839,
    "sog_kn": 0,
-   "cog": 344.9,
+   "cog": 328.8,
    "heading": 511,
-   "updated": "2026-12-18 03:34:22.768748915 +0000 UTC"
+   "updated": "2026-12-18 04:04:17.605907233 +0000 UTC"
   },
   {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16872,
-   "lon": -123.91403,
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.1684,
+   "lon": -123.91835,
    "sog_kn": 0,
-   "cog": 342.1,
-   "heading": 98,
-   "updated": "2026-12-18 03:34:11.216913565 +0000 UTC"
+   "cog": 29.1,
+   "heading": 350,
+   "updated": "2026-12-18 04:04:24.242857899 +0000 UTC"
   },
   {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30463,
-   "lon": -124.04024,
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.19148,
+   "lon": -123.92467,
    "sog_kn": 0,
-   "cog": 355.5,
-   "heading": 511,
-   "updated": "2026-12-18 03:34:05.183674679 +0000 UTC"
+   "cog": 349.8,
+   "heading": 291,
+   "updated": "2026-12-18 04:04:10.602764141 +0000 UTC"
   },
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.2003,
-   "lon": -123.76132,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "US^0ZFE>0ZFE",
-   "updated": "2026-12-18 03:34:12.144155975 +0000 UTC"
-  },
-  {
-   "mmsi": 366608000,
-   "name": "SEAWARD EXPLORER",
-   "lat": 46.18893,
-   "lon": -123.86061,
-   "type_code": 0,
-   "type": "Vessel",
-   "destination": "ASTORIA,0R",
-   "updated": "2026-12-18 03:33:56.408100131 +0000 UTC"
+   "mmsi": 538011810,
+   "name": "NEW ERA",
+   "lat": 46.20735,
+   "lon": -123.81025,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US VAN",
+   "updated": "2026-12-18 04:04:09.35150573 +0000 UTC"
   }
  ]
 }
