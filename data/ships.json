@@ -1,55 +1,56 @@
 {
- "fetched_at": "2026-12-18T12:03:53Z",
+ "fetched_at": "2026-12-18T12:33:54Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367070360,
-   "lat": 46.16718,
-   "lon": -123.91741,
+   "mmsi": 368063210,
+   "lat": 46.18731,
+   "lon": -123.86451,
    "sog_kn": 0,
-   "cog": 111.4,
-   "heading": 511,
-   "updated": "2026-12-18 12:04:21.145111795 +0000 UTC"
-  },
-  {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16855,
-   "lon": -123.91403,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-18 12:04:26.401135096 +0000 UTC"
-  },
-  {
-   "mmsi": 367701130,
-   "name": "CAP ELZA",
-   "lat": 46.27065,
-   "lon": -123.94647,
-   "sog_kn": 0.1,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-18 12:04:29.768256111 +0000 UTC"
+   "updated": "2026-12-18 12:34:29.567397839 +0000 UTC"
   },
   {
-   "mmsi": 564576000,
-   "name": "CAROLYN",
-   "lat": 46.36111,
-   "lon": -124.37537,
-   "sog_kn": 0.9,
-   "cog": 80.7,
-   "heading": 172,
-   "updated": "2026-12-18 12:04:43.670738492 +0000 UTC"
+   "mmsi": 374407000,
+   "name": "CEPHEUS OCEAN",
+   "lat": 45.99817,
+   "lon": -124.80452,
+   "sog_kn": 12,
+   "cog": 69.5,
+   "heading": 70,
+   "updated": "2026-12-18 12:34:25.867259905 +0000 UTC"
   },
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.1686,
-   "lon": -123.91399,
+   "mmsi": 369970121,
+   "name": "ELTON",
+   "lat": 46.19057,
+   "lon": -123.85699,
+   "sog_kn": 0,
+   "cog": 264.2,
+   "heading": 511,
+   "updated": "2026-12-18 12:34:24.636429766 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
    "type_code": 30,
    "type": "Fishing",
-   "updated": "2026-12-18 12:04:44.954999411 +0000 UTC"
+   "destination": "WARRENTON,OREGON",
+   "updated": "2026-12-18 12:34:36.735587099 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16849,
+   "lon": -123.91404,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-18 12:34:26.817789329 +0000 UTC"
   }
  ]
 }
