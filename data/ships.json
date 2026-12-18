@@ -1,16 +1,36 @@
 {
- "fetched_at": "2026-12-18T05:03:44Z",
+ "fetched_at": "2026-12-18T05:33:44Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367701130,
-   "lat": 46.27069,
-   "lon": -123.94648,
+   "mmsi": 367161930,
+   "lat": 46.1689,
+   "lon": -123.91381,
    "sog_kn": 0,
+   "cog": 295.7,
+   "heading": 511,
+   "updated": "2026-12-18 05:34:21.136429071 +0000 UTC"
+  },
+  {
+   "mmsi": 366979360,
+   "name": "ARTHUR FOSS",
+   "lat": 46.2006,
+   "lon": -123.75841,
+   "type_code": 31,
+   "type": "Towing",
+   "destination": "SEATTLE",
+   "updated": "2026-12-18 05:34:09.363071592 +0000 UTC"
+  },
+  {
+   "mmsi": 367701130,
+   "name": "CAP ELZA",
+   "lat": 46.27067,
+   "lon": -123.94646,
+   "sog_kn": 0.1,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-18 05:04:28.657892211 +0000 UTC"
+   "updated": "2026-12-18 05:34:30.492731515 +0000 UTC"
   },
   {
    "mmsi": 369493291,
@@ -19,27 +39,66 @@
    "lon": -124.04694,
    "type_code": 51,
    "type": "Search & rescue",
-   "updated": "2026-12-18 05:04:18.889779695 +0000 UTC"
+   "updated": "2026-12-18 05:34:20.581290558 +0000 UTC"
   },
   {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19049,
-   "lon": -123.82969,
+   "mmsi": 366999922,
+   "name": "CG47284",
+   "lat": 46.2815,
+   "lon": -124.0469,
    "sog_kn": 0,
-   "cog": 71.7,
-   "heading": 168,
-   "updated": "2026-12-18 05:04:23.260106453 +0000 UTC"
+   "cog": 143.6,
+   "heading": 511,
+   "updated": "2026-12-18 05:34:06.888661351 +0000 UTC"
   },
   {
-   "mmsi": 366608000,
-   "name": "SEAWARD EXPLORER",
-   "lat": 46.18894,
-   "lon": -123.86058,
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.19148,
+   "lon": -123.92467,
+   "sog_kn": 0.1,
+   "cog": 303.9,
+   "heading": 292,
+   "updated": "2026-12-18 05:34:31.101446153 +0000 UTC"
+  },
+  {
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.16813,
+   "lon": -123.91421,
    "sog_kn": 0,
-   "cog": 284.7,
-   "heading": 130,
-   "updated": "2026-12-18 05:04:17.425470214 +0000 UTC"
+   "cog": 5,
+   "heading": 511,
+   "updated": "2026-12-18 05:34:12.302080126 +0000 UTC"
+  },
+  {
+   "mmsi": 303436000,
+   "name": "MELISSA C",
+   "lat": 46.18911,
+   "lon": -123.85925,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US SEA",
+   "updated": "2026-12-18 05:34:32.425449335 +0000 UTC"
+  },
+  {
+   "mmsi": 367167180,
+   "name": "PERSEVERANCE",
+   "lat": 46.16812,
+   "lon": -123.75341,
+   "sog_kn": 0,
+   "cog": 220.7,
+   "heading": 201,
+   "updated": "2026-12-18 05:34:33.367421446 +0000 UTC"
+  },
+  {
+   "mmsi": 367023320,
+   "name": "SWIFT",
+   "lat": 46.19031,
+   "lon": -123.82951,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-12-18 05:34:16.777258028 +0000 UTC"
   }
  ]
 }
