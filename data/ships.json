@@ -1,65 +1,35 @@
 {
- "fetched_at": "2026-12-18T16:33:59Z",
+ "fetched_at": "2026-12-18T17:03:59Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367008550,
-   "lat": 46.20446,
-   "lon": -123.76285,
-   "sog_kn": 0.3,
-   "cog": 201,
-   "heading": 511,
-   "updated": "2026-12-18 16:34:34.654511486 +0000 UTC"
-  },
-  {
-   "mmsi": 368063210,
-   "lat": 46.18729,
-   "lon": -123.86452,
+   "mmsi": 338570894,
+   "lat": 46.30358,
+   "lon": -124.04141,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-18 16:34:29.30835547 +0000 UTC"
+   "updated": "2026-12-18 17:05:01.253688321 +0000 UTC"
   },
   {
-   "mmsi": 374407000,
-   "name": "CEPHEUS OCEAN",
-   "lat": 46.23454,
-   "lon": -123.98317,
-   "sog_kn": 12.7,
-   "cog": 132.3,
-   "heading": 135,
-   "updated": "2026-12-18 16:34:55.509145627 +0000 UTC"
+   "mmsi": 367008550,
+   "lat": 46.20452,
+   "lon": -123.7628,
+   "sog_kn": 0.5,
+   "cog": 224.5,
+   "heading": 511,
+   "updated": "2026-12-18 17:04:50.252616748 +0000 UTC"
   },
   {
-   "mmsi": 372059000,
-   "name": "INDIGO ACE",
-   "lat": 46.23399,
-   "lon": -123.73187,
-   "sog_kn": 0.1,
-   "cog": 208.6,
-   "heading": 242,
-   "updated": "2026-12-18 16:34:55.955850408 +0000 UTC"
-  },
-  {
-   "mmsi": 367167180,
-   "name": "PERSEVERANCE",
-   "lat": 46.16813,
-   "lon": -123.75341,
+   "mmsi": 368449610,
+   "name": "LISA GAYLE",
+   "lat": 46.30385,
+   "lon": -124.04113,
    "sog_kn": 0,
-   "cog": 10.7,
-   "heading": 200,
-   "updated": "2026-12-18 16:34:32.275742033 +0000 UTC"
-  },
-  {
-   "mmsi": 367343270,
-   "name": "QUEST",
-   "lat": 46.1778,
-   "lon": -123.90981,
-   "sog_kn": 7.6,
-   "cog": 19.9,
-   "heading": 20,
-   "updated": "2026-12-18 16:34:45.540989316 +0000 UTC"
+   "cog": 17.6,
+   "heading": 511,
+   "updated": "2026-12-18 17:04:40.025475125 +0000 UTC"
   },
   {
    "mmsi": 366951000,
@@ -68,17 +38,16 @@
    "lon": -123.7691,
    "type_code": 55,
    "type": "Law enforcement",
-   "updated": "2026-12-18 16:34:54.917805979 +0000 UTC"
+   "updated": "2026-12-18 17:04:55.222004544 +0000 UTC"
   },
   {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18813,
-   "lon": -123.86171,
-   "sog_kn": 0,
-   "cog": 19.1,
-   "heading": 308,
-   "updated": "2026-12-18 16:34:28.651197244 +0000 UTC"
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16753,
+   "lon": -123.91496,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-18 17:04:33.372286807 +0000 UTC"
   }
  ]
 }

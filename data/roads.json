@@ -1,12 +1,26 @@
 {
- "fetched_at": "2026-12-18T16:33:59Z",
+ "fetched_at": "2026-12-18T17:03:59Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "0 incidents in the county scope; 28 active statewide."
+   "note": "1 incidents in the county scope; 27 active statewide."
   }
  ],
- "incidents": [],
- "odot_active_statewide": 28
+ "incidents": [
+  {
+   "title": "Obstruction \u2014 Animal Struck - Hazard",
+   "desc": "An animal has been struck and is creating a hazard. There should be no to minimum delay to traffic. Use caution.",
+   "impact": "No to Minimum Delay",
+   "place": "US101, 5 miles South of Cannon Beach",
+   "route": "US101",
+   "milepost": 35.0,
+   "lat": 45.81112,
+   "lon": -123.96159,
+   "start": "2026-12-18T08:45:21.283-08:00",
+   "updated": "2026-12-18T08:50:28-08:00",
+   "source": "ODOT TripCheck"
+  }
+ ],
+ "odot_active_statewide": 27
 }
