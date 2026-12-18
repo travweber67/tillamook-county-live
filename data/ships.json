@@ -1,26 +1,54 @@
 {
- "fetched_at": "2026-12-18T11:03:51Z",
+ "fetched_at": "2026-12-18T11:33:52Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367701130,
-   "lat": 46.27065,
-   "lon": -123.94648,
-   "sog_kn": 0.1,
-   "cog": 360,
+   "mmsi": 338376911,
+   "lat": 46.16613,
+   "lon": -123.91807,
+   "sog_kn": 0,
+   "cog": 159.2,
    "heading": 511,
-   "updated": "2026-12-18 11:04:27.023458083 +0000 UTC"
+   "updated": "2026-12-18 11:34:34.129562901 +0000 UTC"
   },
   {
-   "mmsi": 367167180,
-   "name": "PERSEVERANCE",
-   "lat": 46.16811,
-   "lon": -123.7534,
+   "mmsi": 367161930,
+   "lat": 46.16891,
+   "lon": -123.91381,
    "sog_kn": 0,
-   "cog": 12.5,
-   "heading": 200,
-   "updated": "2026-12-18 11:04:32.274295019 +0000 UTC"
+   "cog": 349.1,
+   "heading": 511,
+   "updated": "2026-12-18 11:34:22.323827213 +0000 UTC"
+  },
+  {
+   "mmsi": 368063210,
+   "name": "AKVAVIT",
+   "lat": 46.1873,
+   "lon": -123.86451,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-18 11:34:28.991689702 +0000 UTC"
+  },
+  {
+   "mmsi": 366954430,
+   "name": "CAPT RYAN",
+   "lat": 46.16725,
+   "lon": -123.91595,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-18 11:34:49.68805849 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16863,
+   "lon": -123.91398,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-18 11:34:27.344049939 +0000 UTC"
   }
  ]
 }
