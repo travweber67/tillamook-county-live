@@ -1,30 +1,6 @@
 {
  "events": [
   {
-   "date": "2026-12-17",
-   "img": "img/events/ev-mahjong.jpg",
-   "img_credit": "Photo: Cangjie6 via Wikimedia Commons, CC BY-SA 4.0",
-   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
-   "location": "Manzanita Library, 571 Laneda Ave, Manzanita",
-   "note": "Mahjong at the Manzanita Library, 571 Laneda Ave. Free library program.",
-   "source": "Chamber calendar",
-   "time": "2:00 PM",
-   "title": "Mahjong at Manzanita Library",
-   "url": "https://tillamookchamber.org/events/list/page/9/?tribe-bar-date=2026-11-25&tribe_geofence=5"
-  },
-  {
-   "date": "2026-12-17",
-   "img": "img/events/ev-knitting-group.jpg",
-   "img_credit": "Photo: Friedrich Haag via Wikimedia Commons, CC BY-SA 4.0",
-   "img_origin": "Wikimedia Commons, CC BY-SA 4.0 (sourced Dec 4, 2026)",
-   "location": "North Tillamook Library, 571 Laneda Ave, Manzanita",
-   "note": "A knitting group at the North Tillamook Library in Manzanita, 571 Laneda Ave — the library lists the group on Thursdays, 4:00 to 5:30 PM. Free library program.",
-   "source": "Chamber calendar",
-   "time": "4:00 PM",
-   "title": "Knitting Group",
-   "url": "https://tillamookchamber.org/events/list/page/9/?tribe-bar-date=2026-11-25&tribe_geofence=5"
-  },
-  {
    "date": "2026-12-18",
    "img": "img/events/ev-storytime-goose.jpg",
    "img_credit": "Photo: Edward Bloomfield via Wikimedia Commons (public domain)",

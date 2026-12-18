@@ -1,37 +1,67 @@
 {
- "fetched_at": "2026-12-18T06:33:45Z",
+ "fetched_at": "2026-12-18T09:03:48Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.91792,
+   "mmsi": 367701130,
+   "lat": 46.27065,
+   "lon": -123.94643,
    "sog_kn": 0,
-   "cog": 194.7,
-   "heading": 178,
-   "updated": "2026-12-18 06:34:29.111907935 +0000 UTC"
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-18 09:04:27.614748595 +0000 UTC"
   },
   {
-   "mmsi": 367161930,
-   "name": "PACIFIC CONQUEST",
-   "lat": 46.1689,
-   "lon": -123.91378,
+   "mmsi": 368444690,
+   "lat": 46.16647,
+   "lon": -123.91727,
    "sog_kn": 0,
-   "cog": 324.6,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-18 06:34:22.484660792 +0000 UTC"
+   "updated": "2026-12-18 09:04:39.989314573 +0000 UTC"
   },
   {
-   "mmsi": 366766530,
-   "name": "SALVAGE CHIEF",
-   "lat": 46.19637,
-   "lon": -123.79705,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16862,
+   "lon": -123.91397,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-18 09:04:41.355388724 +0000 UTC",
    "sog_kn": 0,
-   "cog": 323.6,
-   "heading": 511,
-   "updated": "2026-12-18 06:34:30.065188483 +0000 UTC"
+   "cog": 1,
+   "heading": 511
+  },
+  {
+   "mmsi": 538011145,
+   "name": "FORTUNE BREEZE",
+   "lat": 46.11869,
+   "lon": -124.39014,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "SINGAPORE",
+   "updated": "2026-12-18 09:04:34.103854934 +0000 UTC"
+  },
+  {
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.19148,
+   "lon": -123.92467,
+   "sog_kn": 0,
+   "cog": 135,
+   "heading": 292,
+   "updated": "2026-12-18 09:04:49.058045022 +0000 UTC"
+  },
+  {
+   "mmsi": 367167180,
+   "name": "PERSEVERANCE",
+   "lat": 46.16812,
+   "lon": -123.75338,
+   "sog_kn": 0,
+   "cog": 311,
+   "heading": 201,
+   "updated": "2026-12-18 09:04:29.896078661 +0000 UTC"
   }
  ]
 }

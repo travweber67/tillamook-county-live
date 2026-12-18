@@ -1,12 +1,39 @@
 {
- "fetched_at": "2026-12-18T06:33:45Z",
+ "fetched_at": "2026-12-18T09:03:48Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "0 incidents in the county scope; 30 active statewide."
+   "note": "2 incidents in the county scope; 25 active statewide."
   }
  ],
- "incidents": [],
- "odot_active_statewide": 30
+ "incidents": [
+  {
+   "title": "Obstruction \u2014 Hazardous Debris",
+   "desc": "Hazardous debris on the road. Prepare to slow. Estimated delay under 20 minutes.",
+   "impact": "Estimated delay under 20 minutes",
+   "place": "ORE131, 3 miles East of Oceanside",
+   "route": "OR131",
+   "milepost": 2.97,
+   "lat": 45.43048,
+   "lon": -123.93979,
+   "start": "2026-12-18T00:48:54.617-08:00",
+   "updated": "2026-12-18T00:51:09-08:00",
+   "source": "ODOT TripCheck"
+  },
+  {
+   "title": "Obstruction \u2014 High-Water",
+   "desc": "High water. Prepare to slow. Estimated delay under 20 minutes.",
+   "impact": "Estimated delay under 20 minutes",
+   "place": "ORE6, 1 mile East of Tillamook",
+   "route": "OR6",
+   "milepost": 1.0,
+   "lat": 45.45765,
+   "lon": -123.82352,
+   "start": "2026-12-18T00:18:40.357-08:00",
+   "updated": "2026-12-18T00:19:15-08:00",
+   "source": "ODOT TripCheck"
+  }
+ ],
+ "odot_active_statewide": 25
 }
