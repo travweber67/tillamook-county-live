@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-18T09:33:49Z",
+ "fetched_at": "2026-12-18T10:03:50Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
    "mmsi": 367161930,
@@ -10,37 +10,56 @@
    "sog_kn": 0,
    "cog": 349.1,
    "heading": 511,
-   "updated": "2026-12-18 09:34:22.310348515 +0000 UTC"
+   "updated": "2026-12-18 10:04:20.943160934 +0000 UTC"
   },
   {
-   "mmsi": 368444690,
-   "name": "ALYSSA ANN",
-   "lat": 46.16646,
-   "lon": -123.91724,
+   "mmsi": 367662190,
+   "lat": 46.16716,
+   "lon": -123.91841,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 328.8,
    "heading": 511,
-   "updated": "2026-12-18 09:34:40.051465067 +0000 UTC"
+   "updated": "2026-12-18 10:04:20.941362938 +0000 UTC"
   },
   {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16872,
-   "lon": -123.91403,
+   "mmsi": 366979360,
+   "name": "ARTHUR FOSS",
+   "lat": 46.2006,
+   "lon": -123.75839,
+   "type_code": 31,
+   "type": "Towing",
+   "destination": "SEATTLE",
+   "updated": "2026-12-18 10:04:48.740252516 +0000 UTC"
+  },
+  {
+   "mmsi": 369970121,
+   "name": "ELTON",
+   "lat": 46.19058,
+   "lon": -123.85692,
    "sog_kn": 0,
-   "cog": 344.4,
-   "heading": 99,
-   "updated": "2026-12-18 09:34:21.82063052 +0000 UTC"
+   "cog": 325.4,
+   "heading": 511,
+   "updated": "2026-12-18 10:04:23.855072477 +0000 UTC"
   },
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.20029,
-   "lon": -123.76131,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "US^0ZFE>0ZFE",
-   "updated": "2026-12-18 09:34:45.590560725 +0000 UTC"
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.91792,
+   "sog_kn": 0,
+   "cog": 162.7,
+   "heading": 178,
+   "updated": "2026-12-18 10:04:40.550880019 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19995,
+   "lon": -123.76047,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-18 10:04:40.913473855 +0000 UTC"
   }
  ]
 }

@@ -1,26 +1,12 @@
 {
- "fetched_at": "2026-12-18T09:33:49Z",
+ "fetched_at": "2026-12-18T10:03:50Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "1 incidents in the county scope; 24 active statewide."
+   "note": "0 incidents in the county scope; 21 active statewide."
   }
  ],
- "incidents": [
-  {
-   "title": "Obstruction \u2014 High-Water",
-   "desc": "High water. Prepare to slow. Estimated delay under 20 minutes.",
-   "impact": "Estimated delay under 20 minutes",
-   "place": "ORE6, 1 mile East of Tillamook",
-   "route": "OR6",
-   "milepost": 1.0,
-   "lat": 45.45765,
-   "lon": -123.82352,
-   "start": "2026-12-18T00:18:40.357-08:00",
-   "updated": "2026-12-18T00:19:15-08:00",
-   "source": "ODOT TripCheck"
-  }
- ],
- "odot_active_statewide": 24
+ "incidents": [],
+ "odot_active_statewide": 21
 }
