@@ -1,26 +1,12 @@
 {
- "fetched_at": "2026-12-18T01:33:42Z",
+ "fetched_at": "2026-12-18T02:03:42Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "1 incidents in the county scope; 37 active statewide."
+   "note": "0 incidents in the county scope; 34 active statewide."
   }
  ],
- "incidents": [
-  {
-   "title": "Obstruction \u2014 Animal On Roadway",
-   "desc": "Animals are on the roadway. Prepare to slow. Estimated delay under 20 minutes.",
-   "impact": "Estimated delay under 20 minutes",
-   "place": "US101, Rockaway Beach",
-   "route": "US101",
-   "milepost": 51.35,
-   "lat": 45.60483,
-   "lon": -123.94528,
-   "start": "2026-12-17T17:02:26.06-08:00",
-   "updated": "2026-12-17T17:03:43-08:00",
-   "source": "ODOT TripCheck"
-  }
- ],
- "odot_active_statewide": 37
+ "incidents": [],
+ "odot_active_statewide": 34
 }
