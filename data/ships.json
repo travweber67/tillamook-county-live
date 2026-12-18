@@ -1,85 +1,37 @@
 {
- "fetched_at": "2026-12-18T06:03:45Z",
+ "fetched_at": "2026-12-18T06:33:45Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338376911,
-   "lat": 46.16614,
-   "lon": -123.91809,
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.91792,
    "sog_kn": 0,
-   "cog": 289.3,
-   "heading": 511,
-   "updated": "2026-12-18 06:04:33.772913997 +0000 UTC"
+   "cog": 194.7,
+   "heading": 178,
+   "updated": "2026-12-18 06:34:29.111907935 +0000 UTC"
   },
   {
-   "mmsi": 367701130,
-   "lat": 46.27067,
-   "lon": -123.94648,
-   "sog_kn": 0.1,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-18 06:04:27.067107032 +0000 UTC"
-  },
-  {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16856,
-   "lon": -123.91398,
+   "mmsi": 367161930,
+   "name": "PACIFIC CONQUEST",
+   "lat": 46.1689,
+   "lon": -123.91378,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 324.6,
    "heading": 511,
-   "updated": "2026-12-18 06:04:15.485005798 +0000 UTC"
+   "updated": "2026-12-18 06:34:22.484660792 +0000 UTC"
   },
   {
-   "mmsi": 367397450,
-   "name": "CAROL M",
-   "lat": 46.16721,
-   "lon": -123.9172,
+   "mmsi": 366766530,
+   "name": "SALVAGE CHIEF",
+   "lat": 46.19637,
+   "lon": -123.79705,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 323.6,
    "heading": 511,
-   "updated": "2026-12-18 06:04:25.259772511 +0000 UTC"
-  },
-  {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16838,
-   "lon": -123.91837,
-   "sog_kn": 0,
-   "cog": 29.1,
-   "heading": 350,
-   "updated": "2026-12-18 06:04:24.886789817 +0000 UTC"
-  },
-  {
-   "mmsi": 369970121,
-   "name": "ELTON",
-   "lat": 46.19055,
-   "lon": -123.85701,
-   "sog_kn": 0,
-   "cog": 309.7,
-   "heading": 511,
-   "updated": "2026-12-18 06:04:23.898039954 +0000 UTC"
-  },
-  {
-   "mmsi": 538011810,
-   "name": "NEW ERA",
-   "lat": 46.20454,
-   "lon": -123.81094,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US VAN",
-   "updated": "2026-12-18 06:04:36.150227499 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19995,
-   "lon": -123.76044,
-   "sog_kn": 0,
-   "cog": 340.7,
-   "heading": 511,
-   "updated": "2026-12-18 06:04:41.313944315 +0000 UTC"
+   "updated": "2026-12-18 06:34:30.065188483 +0000 UTC"
   }
  ]
 }
