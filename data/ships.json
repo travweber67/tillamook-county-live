@@ -1,56 +1,26 @@
 {
- "fetched_at": "2026-12-18T10:33:50Z",
+ "fetched_at": "2026-12-18T11:03:51Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367397450,
-   "name": "CAROL M",
-   "lat": 46.16721,
-   "lon": -123.91721,
-   "sog_kn": 0,
+   "mmsi": 367701130,
+   "lat": 46.27065,
+   "lon": -123.94648,
+   "sog_kn": 0.1,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-18 10:34:57.750553502 +0000 UTC"
+   "updated": "2026-12-18 11:04:27.023458083 +0000 UTC"
   },
   {
-   "mmsi": 564576000,
-   "name": "CAROLYN",
-   "lat": 46.34961,
-   "lon": -124.4108,
-   "sog_kn": 0.7,
-   "cog": 60.8,
-   "heading": 175,
-   "updated": "2026-12-18 10:35:01.904691209 +0000 UTC"
-  },
-  {
-   "mmsi": 372059000,
-   "name": "INDIGO ACE",
-   "lat": 46.23217,
-   "lon": -123.73667,
-   "sog_kn": 0.1,
-   "cog": 139.2,
-   "heading": 72,
-   "updated": "2026-12-18 10:34:54.262032718 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.2003,
-   "lon": -123.76133,
+   "mmsi": 367167180,
+   "name": "PERSEVERANCE",
+   "lat": 46.16811,
+   "lon": -123.7534,
    "sog_kn": 0,
-   "cog": 301.3,
-   "heading": 341,
-   "updated": "2026-12-18 10:34:54.0412212 +0000 UTC"
-  },
-  {
-   "mmsi": 366951000,
-   "name": "USCGC ELM",
-   "lat": 46.20754,
-   "lon": -123.7691,
-   "type_code": 55,
-   "type": "Law enforcement",
-   "updated": "2026-12-18 10:34:54.864077746 +0000 UTC"
+   "cog": 12.5,
+   "heading": 200,
+   "updated": "2026-12-18 11:04:32.274295019 +0000 UTC"
   }
  ]
 }
