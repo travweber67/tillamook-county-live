@@ -10713,8 +10713,7 @@ function buildEventScroller() {
 }
 
 /* ---------- local news: Today scroller + the News view ----------
-   Fed by data/news.json (fetcher/fetch_news.py — Oregon Civic
-   Newsstand, Tillamook County week page; picture required, no
+   Fed by data/news.json (fetcher/fetch_news.py; picture required, no
    politics, no heavy news, county-local only). The story view shows
    the aggregator's own published summary with source credit and a
    link out; full text is never scraped. */

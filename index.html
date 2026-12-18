@@ -34,7 +34,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 <link rel="alternate" type="application/rss+xml" title="Tillamook County Live — Stories" href="/feed.xml">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=2">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="style.css?v=108">
+<link rel="stylesheet" href="style.css?v=109">
 <link rel="stylesheet" href="merch.css?v=1">
 <link rel="icon" type="image/png" sizes="48x48" href="img/favicon-48.png?v=2">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png?v=2">
@@ -540,8 +540,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 
 <!-- tcl-v19 (Travis, 2026-11-21): GOOD NEWS AROUND THE COUNTY —
      Today's news scroller, ported from Columbia County Live: real
-     Tillamook County stories from data/news.json (Oregon Civic
-     Newsstand, county week page; picture required, no politics, no
+     Tillamook County stories from data/news.json (picture required, no politics, no
      heavy news — fetcher/fetch_news.py). Cards open the story
      inside the Local News view. Hidden until stories exist.
      Desktop arrows at the scroller's edges, never on top. -->
@@ -1220,8 +1219,7 @@ document.documentElement.setAttribute("data-theme",t);})();
      its Back button returns to whichever view the reader came from.
      Stories are the aggregator's headline + photo + published
      summary with source credit and a link out — full text is never
-     scraped (the Newsstand's terms reserve stories to the
-     newsrooms). -->
+     scraped (stories stay with their newsrooms). -->
 <section class="view" id="view-news" data-view="news" aria-label="Local news" hidden>
 <div class="card" id="news-card">
   <button class="news-back" id="news-view-back" type="button" data-i18n="newsbackview">&#8249; Back</button>
@@ -1595,7 +1593,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/satellite.js/5.0.0/satellite.min.js"></script>
-<script src="app.js?v=108"></script>
+<script src="app.js?v=109"></script>
 <script src="merch.js?v=1" defer></script>
 <script data-goatcounter="https://tillamookcountylive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <link rel="stylesheet" href="offline-map/offline-map.css">
