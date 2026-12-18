@@ -2,7 +2,7 @@
  "fetched_at": "2026-12-13T23:03:01Z",
  "sources": [
   {
-   "name": "Oregon Civic Newsstand — Tillamook County week view",
+   "name": "Local newsrooms",
    "status": "ok",
    "note": "Republishes the county's newsrooms (Tillamook County Pioneer, Headlight Herald, Pacific City Sun, Salmonberry Magazine et al.) filtered to Tillamook County, with headline, link, date, categories and the story's own photo. TCL filter applied: picture required for the main flow, no politics, no heavy news, county-local only; no-picture stories passing every other filter are collected in news-candidates.json for the second-chance picture pass (Travis, 2026-11-21)."
   },

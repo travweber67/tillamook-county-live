@@ -7604,7 +7604,7 @@ const LANG_ES = {
   newsscrollh2: 'Buenas noticias del condado',
   newsh2: 'Buenas noticias del condado',
   newsbackview: '‹ Volver',
-  newsnote: 'Historias locales de las propias redacciones del condado, reunidas por Oregon Civic Newsstand. Toca una historia para leerla aquí.',
+  newsnote: 'Historias locales de las propias redacciones del condado, de los medios locales. Toca una historia para leerla aquí.',
   newsseeall: 'Ver todas las noticias',
   dwfeatured: 'Negocios destacados',
   dwservices: 'Negocios locales',
@@ -10828,7 +10828,7 @@ function renderNewsList() {
     const credit = st.img_credit ? '<p class="news-photo-credit">' + esc(st.img_credit) + '</p>' : '';
     const foot = newsIsOriginal(st)
       ? '<p class="news-original"><span class="news-original-tag">' + (es ? 'Original de Tillamook County Live' : 'Tillamook County Live original') + '</span></p>'
-      : '<p class="news-story-credit">' + (es ? 'Historia de ' : 'Story from ') + esc(st.source || '') + (es ? ', reunida por Oregon Civic Newsstand.' : ', gathered by the Oregon Civic Newsstand.') + '</p>'
+      : '<p class="news-story-credit">' + (es ? 'Historia de ' : 'Story from ') + esc(st.source || '') + (es ? ', de medios locales.' : '.') + '</p>'
         + (st.url ? '<a class="news-readfull" href="' + esc(st.url) + '" target="_blank" rel="noopener">' + (es ? 'Leer la historia completa en ' : 'Read the full story at ') + esc(st.source || '') + ' \u2192</a>' : '');
     return '<div class="news-item" data-news-item="' + i + '">'
       + '<button class="news-row" type="button" data-news-idx="' + i + '" aria-expanded="false">'
@@ -10882,7 +10882,7 @@ function openNewsStory(i) {
     + (st.summary ? '<p class="news-story-summary">' + esc(st.summary) + '</p>' : '')
     + (newsIsOriginal(st)
       ? '<p class="news-original"><span class="news-original-tag">' + (es ? 'Original de Tillamook County Live' : 'Tillamook County Live original') + '</span></p>'
-      : '<p class="news-story-credit">' + (es ? 'Historia de ' : 'Story from ') + esc(st.source || '') + (es ? ', reunida por Oregon Civic Newsstand.' : ', gathered by the Oregon Civic Newsstand.') + '</p>'
+      : '<p class="news-story-credit">' + (es ? 'Historia de ' : 'Story from ') + esc(st.source || '') + (es ? ', de medios locales.' : '.') + '</p>'
         + '<a class="news-readfull" href="' + esc(st.url || '') + '" target="_blank" rel="noopener">' + (es ? 'Leer la historia completa en ' : 'Read the full story at ') + esc(st.source || '') + ' \u2192</a>');
   if (list) list.hidden = true;
   box.hidden = false;

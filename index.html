@@ -34,7 +34,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 <link rel="alternate" type="application/rss+xml" title="Tillamook County Live — Stories" href="/feed.xml">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=2">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="style.css?v=107">
+<link rel="stylesheet" href="style.css?v=108">
 <link rel="stylesheet" href="merch.css?v=1">
 <link rel="icon" type="image/png" sizes="48x48" href="img/favicon-48.png?v=2">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png?v=2">
@@ -971,14 +971,14 @@ document.documentElement.setAttribute("data-theme",t);})();
   <h3 class="nwsx-sub">More local news</h3>
   <div class="nwsx-grid" id="tab-news-grid"><p class="loading">Loading more stories&hellip;</p></div>
   <button class="nwsx-gridbtn" id="tab-news-gridbtn" type="button" aria-expanded="false" hidden>See more</button>
-  <p class="card-note small">Stories gathered by the Oregon Civic Newsstand. Photos are credited on each card; file photos are labeled as file photos.</p>
+  <p class="card-note small">Local stories from county newsrooms. Photos are credited on each card; file photos are labeled as file photos.</p>
 </section>
 <!-- tab-news loads here, not at page end: synchronous app.js can block
      the parser for a long stretch on desktop (maps), and a deferred
      tab-news never ran, leaving Today without its exclusive card
      (Watchdog Dec 13, 2026). DOM above exists; cclShowView is only
      needed on click, by then app.js has run. -->
-<script src="tab-news.js?v=11"></script>
+<script src="tab-news.js?v=12"></script>
 
 <div class="card photo-card" id="events-card">
       <div class="card-photo photo-courthouse"><img src="img/card-courthouse.jpg" alt="The Tillamook County Courthouse in Tillamook, Oregon" loading="lazy" decoding="async"><img class="photo-night" src="img/dusk/events-night.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"></div>
@@ -1229,7 +1229,7 @@ document.documentElement.setAttribute("data-theme",t);})();
     <img class="card-ico" src="img/icons/icon-news.png" alt="" aria-hidden="true"><h2 data-i18n="newsh2">Good news around the county</h2>
     <span class="updated" id="news-updated"></span>
   </div>
-  <p class="card-note" data-i18n="newsnote">Local stories from the county&rsquo;s own newsrooms, gathered by the Oregon Civic Newsstand. Tap a story to read it here.</p>
+  <p class="card-note" data-i18n="newsnote">Local stories from the county&rsquo;s own newsrooms. Tap a story to read it here.</p>
   <div id="news-list" class="news-list"><p class="loading">Loading the news…</p></div>
   <div id="news-story" class="news-story" hidden></div>
 </div>
@@ -1595,7 +1595,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/satellite.js/5.0.0/satellite.min.js"></script>
-<script src="app.js?v=107"></script>
+<script src="app.js?v=108"></script>
 <script src="merch.js?v=1" defer></script>
 <script data-goatcounter="https://tillamookcountylive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <link rel="stylesheet" href="offline-map/offline-map.css">

@@ -136,7 +136,7 @@
   function hasMore(sp) { return sp.rest.join(' ').length > 30; }
   function isExternal(s) { return s.source && s.source !== OWN_SOURCE && s.url; }
   function srcLine(s) {
-    return 'Story from ' + (s.source || '') + ', gathered by the Oregon Civic Newsstand.';
+    return 'Story from ' + (s.source || '') + '.';
   }
   function isOwn(s) { return !!s && s.source === OWN_SOURCE; }
   /* Dec 16, 2026: an own-source story flagged exclusive:false runs as a
