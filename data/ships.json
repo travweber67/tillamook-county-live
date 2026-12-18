@@ -1,46 +1,45 @@
 {
- "fetched_at": "2026-12-18T04:33:43Z",
+ "fetched_at": "2026-12-18T05:03:44Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 369493291,
-   "name": "CG47217",
-   "lat": 46.28133,
-   "lon": -124.04694,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-18 04:34:18.754477679 +0000 UTC"
-  },
-  {
-   "mmsi": 366999922,
-   "name": "CG47284",
-   "lat": 46.28141,
-   "lon": -124.04692,
-   "sog_kn": 0,
-   "cog": 342.8,
-   "heading": 511,
-   "updated": "2026-12-18 04:34:05.314781438 +0000 UTC"
-  },
-  {
-   "mmsi": 367167180,
-   "name": "PERSEVERANCE",
-   "lat": 46.16814,
-   "lon": -123.75339,
-   "sog_kn": 0,
-   "cog": 250.1,
-   "heading": 201,
-   "updated": "2026-12-18 04:34:22.970232281 +0000 UTC"
-  },
-  {
-   "mmsi": 303324000,
-   "name": "TAASINGE",
-   "lat": 46.16829,
-   "lon": -123.91413,
+   "mmsi": 367701130,
+   "lat": 46.27069,
+   "lon": -123.94648,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-18 04:34:05.991557837 +0000 UTC"
+   "updated": "2026-12-18 05:04:28.657892211 +0000 UTC"
+  },
+  {
+   "mmsi": 369493291,
+   "name": "CG47217",
+   "lat": 46.28136,
+   "lon": -124.04694,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-18 05:04:18.889779695 +0000 UTC"
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19049,
+   "lon": -123.82969,
+   "sog_kn": 0,
+   "cog": 71.7,
+   "heading": 168,
+   "updated": "2026-12-18 05:04:23.260106453 +0000 UTC"
+  },
+  {
+   "mmsi": 366608000,
+   "name": "SEAWARD EXPLORER",
+   "lat": 46.18894,
+   "lon": -123.86058,
+   "sog_kn": 0,
+   "cog": 284.7,
+   "heading": 130,
+   "updated": "2026-12-18 05:04:17.425470214 +0000 UTC"
   }
  ]
 }
