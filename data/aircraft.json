@@ -1,67 +1,67 @@
 {
- "fetched_at": "2026-12-18T03:03:42Z",
+ "fetched_at": "2026-12-18T03:33:42Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
  "aircraft": [
   {
-   "hex": "ad639e",
-   "callsign": "ASA238",
-   "type": "B39M",
-   "alt_ft": 30125,
-   "gs_kn": 443.9,
-   "track": 193.28,
-   "lat": 45.738318,
-   "lon": -123.67955
+   "hex": "c81e05",
+   "callsign": "ANZ23",
+   "type": "B77W",
+   "alt_ft": 29000,
+   "gs_kn": 470.4,
+   "track": 190.16,
+   "lat": 45.990026,
+   "lon": -123.710243
   },
   {
-   "hex": "a1c90e",
-   "callsign": "ASA840",
-   "type": "A21N",
-   "alt_ft": 10550,
-   "gs_kn": 387.7,
-   "track": 39.77,
-   "lat": 45.092056,
-   "lon": -123.347103
+   "hex": "c031ba",
+   "callsign": "ASP716",
+   "type": "C25B",
+   "alt_ft": 43000,
+   "gs_kn": 391.5,
+   "track": 355.02,
+   "lat": 45.594798,
+   "lon": -123.177406
   },
   {
-   "hex": "~836604",
-   "callsign": "",
-   "type": "",
-   "alt_ft": 3400,
-   "gs_kn": 56.8,
-   "track": 165.72,
-   "lat": 45.325836,
-   "lon": -123.087093
+   "hex": "ab6471",
+   "callsign": "N833KX",
+   "type": "C172",
+   "alt_ft": 3700,
+   "gs_kn": 96.8,
+   "track": 283.75,
+   "lat": 45.644348,
+   "lon": -123.054512
   },
   {
    "hex": "aa351b",
    "callsign": "N757LY",
    "type": "C152",
-   "alt_ft": 1200,
-   "gs_kn": 71.6,
-   "track": 138.96,
-   "lat": 45.590286,
-   "lon": -123.042789
+   "alt_ft": 0,
+   "gs_kn": 65.5,
+   "track": 325.58,
+   "lat": 45.547806,
+   "lon": -122.954094
   },
   {
-   "hex": "a55b7f",
-   "callsign": "N444WT",
-   "type": "GL7T",
+   "hex": "a65bab",
+   "callsign": "N509DA",
+   "type": "BE20",
    "alt_ft": null,
    "gs_kn": 0.0,
    "track": null,
-   "lat": 45.542147,
-   "lon": -122.955987
+   "lat": 45.540762,
+   "lon": -122.95391
   },
   {
-   "hex": "a11ce5",
-   "callsign": "N171AA",
-   "type": "C510",
-   "alt_ft": null,
-   "gs_kn": 0.0,
-   "track": null,
-   "lat": 45.541019,
-   "lon": -122.954456
+   "hex": "a11ad4",
+   "callsign": "SKW3371",
+   "type": "E75L",
+   "alt_ft": 2800,
+   "gs_kn": 226.7,
+   "track": 324.7,
+   "lat": 45.585617,
+   "lon": -122.848853
   }
  ]
 }
