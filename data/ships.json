@@ -1,36 +1,39 @@
 {
- "fetched_at": "2026-12-18T13:33:56Z",
+ "fetched_at": "2026-12-18T14:03:57Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367701130,
-   "lat": 46.27065,
-   "lon": -123.94646,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16864,
+   "lon": -123.91397,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 4,
    "heading": 511,
-   "updated": "2026-12-18 13:34:27.1925848 +0000 UTC"
+   "updated": "2026-12-18 14:04:57.41420528 +0000 UTC",
+   "type_code": 30,
+   "type": "Fishing"
   },
   {
-   "mmsi": 374407000,
-   "name": "CEPHEUS OCEAN",
-   "lat": 46.07164,
-   "lon": -124.52444,
-   "sog_kn": 12.4,
-   "cog": 69.6,
-   "heading": 72,
-   "updated": "2026-12-18 13:34:56.497668543 +0000 UTC"
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16871,
+   "lon": -123.91403,
+   "sog_kn": 0,
+   "cog": 324.5,
+   "heading": 98,
+   "updated": "2026-12-18 14:04:41.916912957 +0000 UTC"
   },
   {
-   "mmsi": 368449610,
-   "name": "LISA GAYLE",
-   "lat": 46.30384,
-   "lon": -124.04112,
-   "sog_kn": 0,
-   "cog": 114.8,
-   "heading": 511,
-   "updated": "2026-12-18 13:34:53.285850848 +0000 UTC"
+   "mmsi": 366608000,
+   "name": "SEAWARD EXPLORER",
+   "lat": 46.18893,
+   "lon": -123.86059,
+   "type_code": 0,
+   "type": "Vessel",
+   "destination": "ASTORIA,0R",
+   "updated": "2026-12-18 14:04:50.144574686 +0000 UTC"
   }
  ]
 }
