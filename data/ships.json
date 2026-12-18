@@ -1,57 +1,40 @@
 {
- "fetched_at": "2026-12-18T21:34:03Z",
+ "fetched_at": "2026-12-18T22:04:04Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
+  {
+   "mmsi": 368063210,
+   "name": "AKVAVIT",
+   "lat": 46.18729,
+   "lon": -123.86452,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-18 22:04:28.818087255 +0000 UTC"
+  },
+  {
+   "mmsi": 369970121,
+   "name": "ELTON",
+   "lat": 46.1905,
+   "lon": -123.85701,
+   "sog_kn": 0,
+   "cog": 283,
+   "heading": 511,
+   "updated": "2026-12-18 22:04:27.805461004 +0000 UTC"
+  },
   {
    "mmsi": 367156340,
    "name": "GRANADA",
-   "lat": 46.23206,
-   "lon": -123.98245,
-   "sog_kn": 5.1,
-   "cog": 117.6,
-   "heading": 123,
-   "updated": "2026-12-18 21:34:49.364374412 +0000 UTC"
-  },
-  {
-   "mmsi": 372059000,
-   "name": "INDIGO ACE",
-   "lat": 46.23167,
-   "lon": -123.73692,
-   "sog_kn": 0,
-   "cog": 133.7,
-   "heading": 73,
-   "updated": "2026-12-18 21:34:59.265366721 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19996,
-   "lon": -123.76044,
-   "sog_kn": 0,
-   "cog": 200.8,
-   "heading": 511,
-   "updated": "2026-12-18 21:35:00.044018716 +0000 UTC"
-  },
-  {
-   "mmsi": 367648240,
-   "name": "REDEEMER",
-   "lat": 46.30392,
-   "lon": -124.04084,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-18 21:34:58.653746603 +0000 UTC"
-  },
-  {
-   "mmsi": 367023320,
-   "name": "SWIFT",
-   "lat": 46.19035,
-   "lon": -123.82953,
-   "sog_kn": 0.1,
-   "cog": 192.3,
-   "heading": 116,
-   "updated": "2026-12-18 21:34:44.742833995 +0000 UTC"
+   "lat": 46.202,
+   "lon": -123.93894,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "WARRENTON,OREGON",
+   "updated": "2026-12-18 22:04:38.841230732 +0000 UTC",
+   "sog_kn": 5.8,
+   "cog": 126.8,
+   "heading": 127
   }
  ]
 }
