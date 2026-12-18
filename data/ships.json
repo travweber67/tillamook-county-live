@@ -1,56 +1,17 @@
 {
- "fetched_at": "2026-12-18T17:34:00Z",
+ "fetched_at": "2026-12-18T18:04:00Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 1 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368449610,
-   "lat": 46.30387,
-   "lon": -124.04112,
+   "mmsi": 366766530,
+   "name": "SALVAGE CHIEF",
+   "lat": 46.19636,
+   "lon": -123.79711,
    "sog_kn": 0,
-   "cog": 27,
+   "cog": 347.7,
    "heading": 511,
-   "updated": "2026-12-18 17:34:42.454659094 +0000 UTC"
-  },
-  {
-   "mmsi": 367397450,
-   "name": "CAROL M",
-   "lat": 46.16719,
-   "lon": -123.91721,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-18 17:34:56.58511632 +0000 UTC"
-  },
-  {
-   "mmsi": 374407000,
-   "name": "CEPHEUS OCEAN",
-   "lat": 46.21109,
-   "lon": -123.79433,
-   "sog_kn": 4.9,
-   "cog": 59.1,
-   "heading": 61,
-   "updated": "2026-12-18 17:34:56.886808167 +0000 UTC"
-  },
-  {
-   "mmsi": 369493291,
-   "name": "CG47217",
-   "lat": 46.28135,
-   "lon": -124.04694,
-   "sog_kn": 0,
-   "cog": 301,
-   "heading": 511,
-   "updated": "2026-12-18 17:35:06.190647686 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16863,
-   "lon": -123.914,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-18 17:34:38.778711123 +0000 UTC"
+   "updated": "2026-12-18 18:04:29.652288402 +0000 UTC"
   }
  ]
 }
