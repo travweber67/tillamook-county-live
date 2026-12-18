@@ -10520,38 +10520,38 @@ function emWireCoords() {
    Every event gets ONE picture, handed out so no picture repeats
    across the visible set: (1) the event's own photo when its data
    carries one; (2) a per-event title match; (3) a category set;
-   (4) a seasonal set; (5) the county's real photos. The generated
-   subject pictures live in img/events/ (generic subjects only —
-   never a fabricated photo of a real place or venue). */
+   (4) a seasonal set; (5) the county's real photos. REAL PHOTOS ONLY (Travis, 2026-12-18): no AI cartoons in news or
+   events. Pool art is licensed real photography; if no real photo
+   fits, fall through to the real county photos. */
 const EVS_BY_TITLE = [
-  [/gingerbread/i, ['img/events/ev-gingerbread.jpg']],
-  [/christmas tree lighting|tree lighting|lighting of the tree/i, ['img/events/ev-gingerbread.jpg', 'img/bg/bg-day-5.jpg']],
-  [/santa|reindeer/i, ['img/events/ev-gingerbread.jpg']],
-  [/thanksgiving|holiday closure|closed for the holiday/i, ['img/events/ev-thanksgiving.jpg']],
-  [/story ?time|storytime/i, ['img/events/ev-storytime.jpg']],
+  [/gingerbread/i, ['img/events/ev-gingerbread-party.jpg']],
+  [/christmas tree lighting|tree lighting|lighting of the tree/i, ['img/events/ev-gingerbread-party.jpg', 'img/bg/bg-day-5.jpg']],
+  [/santa|reindeer/i, ['img/events/ev-gingerbread-party.jpg']],
+  [/thanksgiving|holiday closure|closed for the holiday/i, ['img/events/ev-dinner-show.jpg']],
+  [/story ?time|storytime/i, ['img/events/ev-author-talk.jpg']],
   [/beach cleanup|clean-?up day|solve/i, ['img/events/ev-beachcleanup.jpg']],
   [/crab|crabbing/i, ['img/events/ev-crab.jpg']],
-  [/farmers market|saturday market|night market|holiday market|christmas market|winter market|craft fair|bazaar|boutique|makers market|vendor fair/i, ['img/events/ev-market.jpg']],
+  [/farmers market|saturday market|night market|holiday market|christmas market|winter market|craft fair|bazaar|boutique|makers market|vendor fair/i, ['img/events/ev-art-market.jpg']],
   [/movie|film|cinema/i, ['img/events/ev-movie.jpg']],
-  [/concert|live music|music in the park|band night|open mic|symphony|choral|choir/i, ['img/events/ev-music.jpg']],
-  [/community update|town hall|public meeting|council meeting|commission|board meeting|open house|listening session/i, ['img/events/ev-meeting.jpg']]
+  [/concert|live music|music in the park|band night|open mic|symphony|choral|choir/i, ['img/events/ev-live-music.jpg']],
+  [/community update|town hall|public meeting|council meeting|commission|board meeting|open house|listening session/i, ['img/events/ev-meeting-table.jpg']]
 ];
 const EVS_CATS = [
-  [/market|bazaar|boutique|craft|vendor|fair\b|book sale|yard sale|swap meet|fundraiser|auction|raffle/i, ['img/events/ev-market.jpg', 'img/card-courthouse.jpg']],
-  [/story|book|library|reading|author|poetry/i, ['img/events/ev-storytime.jpg']],
+  [/market|bazaar|boutique|craft|vendor|fair\b|book sale|yard sale|swap meet|fundraiser|auction|raffle/i, ['img/events/ev-art-market.jpg', 'img/card-courthouse.jpg']],
+  [/story|book|library|reading|author|poetry/i, ['img/events/ev-author-talk.jpg']],
   [/movie|film|cinema/i, ['img/events/ev-movie.jpg', 'img/bg/bg-day-9.jpg']],
-  [/music|concert|band|dance|theatre|theater|play|comedy/i, ['img/events/ev-music.jpg', 'img/bg/bg-day-9.jpg']],
+  [/music|concert|band|dance|theatre|theater|play|comedy/i, ['img/events/ev-live-music.jpg', 'img/bg/bg-day-9.jpg']],
   [/cleanup|clean up|volunteer|work party|trail work|planting/i, ['img/events/ev-beachcleanup.jpg', 'img/bg/bg-day-3.jpg']],
   [/crab|fish|clamming|tide ?pool|boat|ramp|harbor|bay\b/i, ['img/events/ev-crab.jpg', 'img/card-dock.jpg', 'img/card-bay.jpg']],
-  [/meeting|update|council|commission|board|forum|class|workshop|seminar|training|lecture|talk/i, ['img/events/ev-meeting.jpg']],
-  [/holiday|christmas|christmas eve|new year|thanksgiving|closed/i, ['img/events/ev-thanksgiving.jpg', 'img/events/ev-gingerbread.jpg']],
-  [/school|kids|youth|family|children|teen/i, ['img/events/ev-storytime.jpg', 'img/bg/bg-day-1.jpg']],
-  [/parade|festival|celebration|days\b|fair days|county fair/i, ['img/events/ev-music.jpg', 'img/events/ev-market.jpg']],
-  [/senior|lunch|breakfast|dinner|supper|meal|food|bake|pie|chowder|pancake/i, ['img/events/ev-thanksgiving.jpg', 'img/events/ev-market.jpg']],
+  [/meeting|update|council|commission|board|forum|class|workshop|seminar|training|lecture|talk/i, ['img/events/ev-meeting-table.jpg']],
+  [/holiday|christmas|christmas eve|new year|thanksgiving|closed/i, ['img/events/ev-dinner-show.jpg', 'img/events/ev-gingerbread-party.jpg']],
+  [/school|kids|youth|family|children|teen/i, ['img/events/ev-author-talk.jpg', 'img/bg/bg-day-1.jpg']],
+  [/parade|festival|celebration|days\b|fair days|county fair/i, ['img/events/ev-live-music.jpg', 'img/events/ev-art-market.jpg']],
+  [/senior|lunch|breakfast|dinner|supper|meal|food|bake|pie|chowder|pancake/i, ['img/events/ev-dinner-show.jpg', 'img/events/ev-art-market.jpg']],
   [/run|walk|race|ride|yoga|fitness|sports|game|tournament/i, ['img/events/ev-beachcleanup.jpg', 'img/bg/bg-day-4.jpg']],
-  [/art|paint|craft|knit|quilt|garden|flower/i, ['img/events/ev-market.jpg', 'img/bg/bg-day-6.jpg']]
+  [/art|paint|craft|knit|quilt|garden|flower/i, ['img/events/ev-art-market.jpg', 'img/bg/bg-day-6.jpg']]
 ];
-const EVS_SEASONAL = ['img/events/ev-thanksgiving.jpg', 'img/events/ev-gingerbread.jpg', 'img/events/ev-market.jpg'];
+const EVS_SEASONAL = ['img/events/ev-dinner-show.jpg', 'img/events/ev-gingerbread-party.jpg', 'img/events/ev-art-market.jpg'];
 const EVS_GENERIC = [
   'img/hero-bridge.jpg', 'img/card-bay.jpg', 'img/card-dock.jpg',
   'img/card-bridge-pano.jpg', 'img/card-courthouse.jpg',
