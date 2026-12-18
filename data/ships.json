@@ -1,56 +1,36 @@
 {
- "fetched_at": "2026-12-18T13:03:55Z",
+ "fetched_at": "2026-12-18T13:33:56Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368444690,
-   "name": "ALYSSA ANN",
-   "lat": 46.16644,
-   "lon": -123.91725,
+   "mmsi": 367701130,
+   "lat": 46.27065,
+   "lon": -123.94646,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-18 13:04:40.100158234 +0000 UTC"
+   "updated": "2026-12-18 13:34:27.1925848 +0000 UTC"
   },
   {
-   "mmsi": 369493291,
-   "name": "CG47217",
-   "lat": 46.28134,
-   "lon": -124.04693,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-18 13:04:55.149056651 +0000 UTC"
+   "mmsi": 374407000,
+   "name": "CEPHEUS OCEAN",
+   "lat": 46.07164,
+   "lon": -124.52444,
+   "sog_kn": 12.4,
+   "cog": 69.6,
+   "heading": 72,
+   "updated": "2026-12-18 13:34:56.497668543 +0000 UTC"
   },
   {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19048,
-   "lon": -123.82971,
+   "mmsi": 368449610,
+   "name": "LISA GAYLE",
+   "lat": 46.30384,
+   "lon": -124.04112,
    "sog_kn": 0,
-   "cog": 346.9,
-   "heading": 169,
-   "updated": "2026-12-18 13:04:56.726207395 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.1686,
-   "lon": -123.91397,
-   "sog_kn": 0,
-   "cog": 168.7,
+   "cog": 114.8,
    "heading": 511,
-   "updated": "2026-12-18 13:04:48.154970403 +0000 UTC"
-  },
-  {
-   "mmsi": 538011885,
-   "name": "FORTUNE RISE",
-   "lat": 46.20295,
-   "lon": -123.81564,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US KAM",
-   "updated": "2026-12-18 13:04:36.043031587 +0000 UTC"
+   "updated": "2026-12-18 13:34:53.285850848 +0000 UTC"
   }
  ]
 }
