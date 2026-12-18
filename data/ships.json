@@ -1,26 +1,45 @@
 {
- "fetched_at": "2026-12-18T14:33:58Z",
+ "fetched_at": "2026-12-18T15:03:58Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367008550,
-   "lat": 46.20446,
-   "lon": -123.76284,
-   "sog_kn": 0.1,
-   "cog": 179.8,
+   "mmsi": 338376911,
+   "lat": 46.16614,
+   "lon": -123.91808,
+   "sog_kn": 0,
+   "cog": 218.8,
    "heading": 511,
-   "updated": "2026-12-18 14:34:40.741203644 +0000 UTC"
+   "updated": "2026-12-18 15:04:34.100176189 +0000 UTC"
   },
   {
-   "mmsi": 564576000,
-   "name": "CAROLYN",
-   "lat": 46.35935,
-   "lon": -124.35609,
-   "sog_kn": 6.2,
-   "cog": 259.1,
-   "heading": 255,
-   "updated": "2026-12-18 14:34:53.117475562 +0000 UTC"
+   "mmsi": 367701130,
+   "lat": 46.27064,
+   "lon": -123.94646,
+   "sog_kn": 0.1,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-18 15:04:32.166905709 +0000 UTC"
+  },
+  {
+   "mmsi": 366979360,
+   "name": "ARTHUR FOSS",
+   "lat": 46.2006,
+   "lon": -123.75841,
+   "type_code": 31,
+   "type": "Towing",
+   "destination": "SEATTLE",
+   "updated": "2026-12-18 15:04:26.206169581 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.91792,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "WARRENTON,OREGON",
+   "updated": "2026-12-18 15:04:26.153612161 +0000 UTC"
   }
  ]
 }
