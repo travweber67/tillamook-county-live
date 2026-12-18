@@ -1,66 +1,65 @@
 {
- "fetched_at": "2026-12-18T15:33:58Z",
+ "fetched_at": "2026-12-18T16:04:04Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
    "mmsi": 367353590,
-   "lat": 46.16726,
-   "lon": -123.91703,
+   "lat": 46.16725,
+   "lon": -123.917,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-18 15:34:58.951241618 +0000 UTC"
+   "updated": "2026-12-18 16:04:59.484633026 +0000 UTC"
   },
   {
-   "mmsi": 367397450,
-   "lat": 46.1672,
-   "lon": -123.91724,
+   "mmsi": 367355270,
+   "lat": 46.16792,
+   "lon": -123.91429,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-18 15:34:56.8595727 +0000 UTC"
+   "updated": "2026-12-18 16:04:58.367740401 +0000 UTC"
   },
   {
-   "mmsi": 369493291,
-   "name": "CG47217",
-   "lat": 46.253,
-   "lon": -124.07857,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-18 15:34:59.099861348 +0000 UTC",
-   "sog_kn": 1.1,
-   "cog": 3.4,
-   "heading": 249
+   "mmsi": 366979360,
+   "name": "ARTHUR FOSS",
+   "lat": 46.2006,
+   "lon": -123.75841,
+   "type_code": 31,
+   "type": "Towing",
+   "destination": "SEATTLE",
+   "updated": "2026-12-18 16:04:36.750105979 +0000 UTC"
   },
   {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16839,
-   "lon": -123.91837,
+   "mmsi": 564576000,
+   "name": "CAROLYN",
+   "lat": 46.35284,
+   "lon": -124.39106,
+   "sog_kn": 0.4,
+   "cog": 62.2,
+   "heading": 185,
+   "updated": "2026-12-18 16:05:03.082247738 +0000 UTC"
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.19049,
+   "lon": -123.82972,
+   "sog_kn": 0.1,
+   "cog": 83.3,
+   "heading": 168,
+   "updated": "2026-12-18 16:04:46.658728638 +0000 UTC"
+  },
+  {
+   "mmsi": 367047250,
+   "name": "VOYAGER",
+   "lat": 46.20144,
+   "lon": -123.76304,
    "sog_kn": 0,
-   "cog": 29.1,
-   "heading": 350,
-   "updated": "2026-12-18 15:34:35.098015884 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19993,
-   "lon": -123.76046,
-   "sog_kn": 0,
-   "cog": 0,
+   "cog": 318.3,
    "heading": 511,
-   "updated": "2026-12-18 15:34:32.178746714 +0000 UTC"
-  },
-  {
-   "mmsi": 366951000,
-   "name": "USCGC ELM",
-   "lat": 46.20754,
-   "lon": -123.76909,
-   "type_code": 55,
-   "type": "Law enforcement",
-   "updated": "2026-12-18 15:34:55.054023219 +0000 UTC"
+   "updated": "2026-12-18 16:05:04.808604095 +0000 UTC"
   }
  ]
 }
