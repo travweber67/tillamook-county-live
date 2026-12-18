@@ -1,39 +1,26 @@
 {
- "fetched_at": "2026-12-18T14:03:57Z",
+ "fetched_at": "2026-12-18T14:33:58Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16864,
-   "lon": -123.91397,
-   "sog_kn": 0,
-   "cog": 4,
+   "mmsi": 367008550,
+   "lat": 46.20446,
+   "lon": -123.76284,
+   "sog_kn": 0.1,
+   "cog": 179.8,
    "heading": 511,
-   "updated": "2026-12-18 14:04:57.41420528 +0000 UTC",
-   "type_code": 30,
-   "type": "Fishing"
+   "updated": "2026-12-18 14:34:40.741203644 +0000 UTC"
   },
   {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16871,
-   "lon": -123.91403,
-   "sog_kn": 0,
-   "cog": 324.5,
-   "heading": 98,
-   "updated": "2026-12-18 14:04:41.916912957 +0000 UTC"
-  },
-  {
-   "mmsi": 366608000,
-   "name": "SEAWARD EXPLORER",
-   "lat": 46.18893,
-   "lon": -123.86059,
-   "type_code": 0,
-   "type": "Vessel",
-   "destination": "ASTORIA,0R",
-   "updated": "2026-12-18 14:04:50.144574686 +0000 UTC"
+   "mmsi": 564576000,
+   "name": "CAROLYN",
+   "lat": 46.35935,
+   "lon": -124.35609,
+   "sog_kn": 6.2,
+   "cog": 259.1,
+   "heading": 255,
+   "updated": "2026-12-18 14:34:53.117475562 +0000 UTC"
   }
  ]
 }
