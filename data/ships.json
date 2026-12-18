@@ -1,36 +1,57 @@
 {
- "fetched_at": "2026-12-18T18:34:00Z",
+ "fetched_at": "2026-12-18T19:04:01Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368449610,
-   "lat": 46.30386,
-   "lon": -124.04113,
+   "mmsi": 366979360,
+   "name": "ARTHUR FOSS",
+   "lat": 46.20059,
+   "lon": -123.7584,
+   "type_code": 31,
+   "type": "Towing",
+   "destination": "SEATTLE",
+   "updated": "2026-12-18 19:04:53.31659716 +0000 UTC"
+  },
+  {
+   "mmsi": 367355270,
+   "name": "CALAMARI",
+   "lat": 46.16792,
+   "lon": -123.91431,
    "sog_kn": 0,
-   "cog": 15,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-18 18:34:51.982213574 +0000 UTC"
+   "updated": "2026-12-18 19:04:55.655193392 +0000 UTC"
   },
   {
    "mmsi": 367331730,
    "name": "COLUMBIA",
-   "lat": 46.1684,
-   "lon": -123.91836,
+   "lat": 46.16841,
+   "lon": -123.91837,
    "sog_kn": 0,
    "cog": 29.1,
-   "heading": 351,
-   "updated": "2026-12-18 18:34:34.892608761 +0000 UTC"
+   "heading": 350,
+   "updated": "2026-12-18 19:04:54.613591091 +0000 UTC"
   },
   {
-   "mmsi": 367343270,
-   "name": "QUEST",
-   "lat": 46.18847,
-   "lon": -123.89095,
-   "sog_kn": 9.4,
-   "cog": 262.4,
-   "heading": 261,
-   "updated": "2026-12-18 18:34:27.790749561 +0000 UTC"
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.1672,
+   "lon": -123.91712,
+   "sog_kn": 0,
+   "cog": 164.3,
+   "heading": 511,
+   "updated": "2026-12-18 19:04:35.679655632 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19993,
+   "lon": -123.76047,
+   "sog_kn": 0,
+   "cog": 162.8,
+   "heading": 511,
+   "updated": "2026-12-18 19:04:51.539037127 +0000 UTC"
   }
  ]
 }
