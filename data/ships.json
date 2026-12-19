@@ -1,66 +1,54 @@
 {
- "fetched_at": "2026-12-19T07:35:31Z",
+ "fetched_at": "2026-12-19T08:05:31Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
+  {
+   "mmsi": 367680750,
+   "lat": 46.16895,
+   "lon": -123.91378,
+   "sog_kn": 0,
+   "cog": 103.4,
+   "heading": 511,
+   "updated": "2026-12-19 08:05:59.101001884 +0000 UTC"
+  },
   {
    "mmsi": 368188830,
    "name": "ANITA D",
-   "lat": 46.16855,
-   "lon": -123.91398,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-19 07:36:04.869623778 +0000 UTC"
+   "lat": 46.16858,
+   "lon": -123.91402,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-19 08:05:58.807186313 +0000 UTC"
   },
   {
    "mmsi": 369493291,
    "name": "CG47217",
-   "lat": 46.28137,
+   "lat": 46.28136,
    "lon": -124.04694,
    "type_code": 51,
    "type": "Search & rescue",
-   "updated": "2026-12-19 07:35:53.312513456 +0000 UTC"
+   "updated": "2026-12-19 08:06:15.343190468 +0000 UTC"
   },
   {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16872,
-   "lon": -123.91403,
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.1684,
+   "lon": -123.91838,
    "sog_kn": 0,
-   "cog": 177.4,
-   "heading": 98,
-   "updated": "2026-12-19 07:36:02.281352 +0000 UTC"
+   "cog": 29.1,
+   "heading": 350,
+   "updated": "2026-12-19 08:06:05.643287229 +0000 UTC"
   },
   {
-   "mmsi": 538011810,
-   "name": "NEW ERA",
-   "lat": 46.20438,
-   "lon": -123.81137,
-   "sog_kn": 0.1,
-   "cog": 161.5,
-   "heading": 75,
-   "updated": "2026-12-19 07:35:56.29442319 +0000 UTC"
-  },
-  {
-   "mmsi": 367740820,
-   "name": "RELIEF",
-   "lat": 46.18997,
-   "lon": -123.85418,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "destination": "ASTORIA NARBOR OPS",
-   "updated": "2026-12-19 07:35:46.465046413 +0000 UTC"
-  },
-  {
-   "mmsi": 367023320,
-   "name": "SWIFT",
-   "lat": 46.19032,
-   "lon": -123.82953,
-   "sog_kn": 0.2,
-   "cog": 23.3,
-   "heading": 115,
-   "updated": "2026-12-19 07:35:54.443359128 +0000 UTC"
+   "mmsi": 367050280,
+   "name": "ROCKY B",
+   "lat": 46.16715,
+   "lon": -123.91728,
+   "sog_kn": 0,
+   "cog": 110.3,
+   "heading": 511,
+   "updated": "2026-12-19 08:06:19.97743315 +0000 UTC"
   }
  ]
 }
