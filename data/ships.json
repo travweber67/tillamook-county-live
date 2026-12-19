@@ -1,103 +1,37 @@
 {
- "fetched_at": "2026-12-19T05:05:28Z",
+ "fetched_at": "2026-12-19T05:35:29Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367182290,
-   "lat": 46.30516,
-   "lon": -124.04029,
+   "mmsi": 369493007,
+   "name": "CG47207",
+   "lat": 46.28155,
+   "lon": -124.04667,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "destination": "COLUMBIA RIVER",
+   "updated": "2026-12-19 05:36:14.186410948 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30464,
+   "lon": -124.04025,
    "sog_kn": 0,
-   "cog": 97,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-19 05:06:05.96832482 +0000 UTC"
+   "updated": "2026-12-19 05:35:44.740878427 +0000 UTC"
   },
   {
-   "mmsi": 367680750,
-   "lat": 46.16898,
-   "lon": -123.91378,
-   "sog_kn": 0,
-   "cog": 103.4,
-   "heading": 511,
-   "updated": "2026-12-19 05:06:02.400764684 +0000 UTC"
-  },
-  {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16856,
-   "lon": -123.91398,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-19 05:05:57.832505577 +0000 UTC"
-  },
-  {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16839,
-   "lon": -123.91835,
-   "sog_kn": 0,
-   "cog": 29.1,
-   "heading": 350,
-   "updated": "2026-12-19 05:06:15.519745462 +0000 UTC"
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19048,
-   "lon": -123.82971,
-   "sog_kn": 0,
-   "cog": 56,
-   "heading": 168,
-   "updated": "2026-12-19 05:06:10.686977666 +0000 UTC"
-  },
-  {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16721,
-   "lon": -123.91708,
-   "sog_kn": 0,
-   "cog": 4.1,
-   "heading": 511,
-   "updated": "2026-12-19 05:05:57.303053355 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.2003,
-   "lon": -123.76133,
-   "sog_kn": 0,
-   "cog": 236.4,
-   "heading": 341,
-   "updated": "2026-12-19 05:05:55.223927145 +0000 UTC"
-  },
-  {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16779,
-   "lon": -123.91439,
-   "sog_kn": 0,
-   "cog": 253.8,
-   "heading": 511,
-   "updated": "2026-12-19 05:06:01.501078287 +0000 UTC"
-  },
-  {
-   "mmsi": 367531260,
-   "name": "SOUTHEAST",
-   "lat": 46.16872,
-   "lon": -123.91392,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-19 05:06:12.941430002 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16844,
-   "lon": -123.914,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-19 05:05:53.354689797 +0000 UTC"
+   "mmsi": 356972000,
+   "name": "PEARL IVY",
+   "lat": 46.24182,
+   "lon": -124.82587,
+   "sog_kn": 11.2,
+   "cog": 93.3,
+   "heading": 94,
+   "updated": "2026-12-19 05:35:51.429893954 +0000 UTC"
   }
  ]
 }
