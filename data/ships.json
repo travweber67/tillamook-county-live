@@ -1,45 +1,36 @@
 {
- "fetched_at": "2026-12-19T12:35:39Z",
+ "fetched_at": "2026-12-19T13:05:40Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367050280,
-   "lat": 46.16718,
-   "lon": -123.9173,
-   "sog_kn": 0,
-   "cog": 179.2,
-   "heading": 511,
-   "updated": "2026-12-19 12:36:22.393861679 +0000 UTC"
-  },
-  {
-   "mmsi": 367182290,
-   "lat": 46.30517,
-   "lon": -124.04029,
-   "sog_kn": 0,
-   "cog": 97,
-   "heading": 511,
-   "updated": "2026-12-19 12:36:04.89450016 +0000 UTC"
-  },
-  {
-   "mmsi": 241211000,
-   "name": "FIGALIA PRUDENCE",
-   "lat": 46.20744,
-   "lon": -123.79807,
-   "sog_kn": 0.3,
-   "cog": 74.8,
-   "heading": 353,
-   "updated": "2026-12-19 12:36:06.602168865 +0000 UTC"
-  },
-  {
-   "mmsi": 368505520,
-   "name": "NIP N TUCK",
-   "lat": 46.18842,
-   "lon": -123.86224,
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16853,
+   "lon": -123.91402,
    "type_code": 30,
    "type": "Fishing",
-   "destination": "ASTORIA,OR",
-   "updated": "2026-12-19 12:36:21.187162532 +0000 UTC"
+   "updated": "2026-12-19 13:05:57.739360806 +0000 UTC"
+  },
+  {
+   "mmsi": 441307000,
+   "name": "BOYANG TAURUS",
+   "lat": 46.2179,
+   "lon": -123.77705,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "KALAMA,WASHINGTON",
+   "updated": "2026-12-19 13:06:20.863966317 +0000 UTC"
+  },
+  {
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16871,
+   "lon": -123.91402,
+   "sog_kn": 0,
+   "cog": 200.1,
+   "heading": 97,
+   "updated": "2026-12-19 13:06:22.068441766 +0000 UTC"
   }
  ]
 }
