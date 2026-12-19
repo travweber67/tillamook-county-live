@@ -1,26 +1,16 @@
 {
- "fetched_at": "2026-12-19T04:05:27Z",
+ "fetched_at": "2026-12-19T04:35:27Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368343780,
-   "lat": 46.16809,
-   "lon": -123.91929,
+   "mmsi": 367531260,
+   "lat": 46.16872,
+   "lon": -123.91391,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 268,
-   "updated": "2026-12-19 04:05:53.24869921 +0000 UTC"
-  },
-  {
-   "mmsi": 369493007,
-   "name": "CG47207",
-   "lat": 46.28155,
-   "lon": -124.04666,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "destination": "COLUMBIA RIVER",
-   "updated": "2026-12-19 04:06:12.244596794 +0000 UTC"
+   "heading": 511,
+   "updated": "2026-12-19 04:36:11.287155124 +0000 UTC"
   },
   {
    "mmsi": 369493291,
@@ -30,27 +20,36 @@
    "sog_kn": 0,
    "cog": 121.7,
    "heading": 511,
-   "updated": "2026-12-19 04:05:47.895215895 +0000 UTC"
+   "updated": "2026-12-19 04:35:45.958449182 +0000 UTC"
   },
   {
    "mmsi": 367331730,
    "name": "COLUMBIA",
-   "lat": 46.16843,
-   "lon": -123.91838,
+   "lat": 46.1684,
+   "lon": -123.91837,
    "sog_kn": 0,
    "cog": 29.1,
    "heading": 350,
-   "updated": "2026-12-19 04:06:16.34566919 +0000 UTC"
+   "updated": "2026-12-19 04:36:05.22513296 +0000 UTC"
   },
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16722,
-   "lon": -123.9171,
-   "sog_kn": 0,
-   "cog": 0.2,
-   "heading": 511,
-   "updated": "2026-12-19 04:06:06.737738722 +0000 UTC"
+   "mmsi": 356972000,
+   "name": "PEARL IVY",
+   "lat": 46.24797,
+   "lon": -125.09896,
+   "sog_kn": 11.6,
+   "cog": 91.3,
+   "heading": 91,
+   "updated": "2026-12-19 04:35:52.841411921 +0000 UTC"
+  },
+  {
+   "mmsi": 367343270,
+   "name": "QUEST",
+   "lat": 46.16719,
+   "lon": -123.9181,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-19 04:35:59.741941898 +0000 UTC"
   }
  ]
 }
