@@ -1,37 +1,49 @@
 {
- "fetched_at": "2026-12-19T05:35:29Z",
+ "fetched_at": "2026-12-19T06:05:29Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 369493007,
-   "name": "CG47207",
-   "lat": 46.28155,
-   "lon": -124.04667,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "destination": "COLUMBIA RIVER",
-   "updated": "2026-12-19 05:36:14.186410948 +0000 UTC"
+   "mmsi": 241211000,
+   "name": "FIGALIA PRUDENCE",
+   "lat": 46.21828,
+   "lon": -123.95994,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "USA KALAMA",
+   "updated": "2026-12-19 06:06:08.142892097 +0000 UTC"
   },
   {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30464,
-   "lon": -124.04025,
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16873,
+   "lon": -123.91404,
    "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-19 05:35:44.740878427 +0000 UTC"
+   "cog": 310.5,
+   "heading": 99,
+   "updated": "2026-12-19 06:06:01.093757683 +0000 UTC"
   },
   {
    "mmsi": 356972000,
    "name": "PEARL IVY",
-   "lat": 46.24182,
-   "lon": -124.82587,
-   "sog_kn": 11.2,
-   "cog": 93.3,
-   "heading": 94,
-   "updated": "2026-12-19 05:35:51.429893954 +0000 UTC"
+   "lat": 46.23794,
+   "lon": -124.69054,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US VAN",
+   "updated": "2026-12-19 06:06:14.982784496 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.1685,
+   "lon": -123.91407,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-19 06:05:57.683148539 +0000 UTC",
+   "type_code": 30,
+   "type": "Fishing"
   }
  ]
 }
