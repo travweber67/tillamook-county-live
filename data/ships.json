@@ -1,47 +1,45 @@
 {
- "fetched_at": "2026-12-19T12:05:38Z",
+ "fetched_at": "2026-12-19T12:35:39Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999892,
-   "lat": 46.28123,
-   "lon": -124.04624,
+   "mmsi": 367050280,
+   "lat": 46.16718,
+   "lon": -123.9173,
    "sog_kn": 0,
-   "cog": 160.4,
+   "cog": 179.2,
    "heading": 511,
-   "updated": "2026-12-19 12:05:49.56444239 +0000 UTC"
+   "updated": "2026-12-19 12:36:22.393861679 +0000 UTC"
   },
   {
-   "mmsi": 367531260,
-   "lat": 46.16869,
-   "lon": -123.91388,
+   "mmsi": 367182290,
+   "lat": 46.30517,
+   "lon": -124.04029,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 97,
    "heading": 511,
-   "updated": "2026-12-19 12:06:11.124987918 +0000 UTC"
+   "updated": "2026-12-19 12:36:04.89450016 +0000 UTC"
   },
   {
-   "mmsi": 367384460,
-   "name": "MAVERICK",
-   "lat": 46.16708,
-   "lon": -123.91832,
-   "sog_kn": 0,
-   "cog": 179.5,
-   "heading": 511,
-   "updated": "2026-12-19 12:05:51.939616017 +0000 UTC"
+   "mmsi": 241211000,
+   "name": "FIGALIA PRUDENCE",
+   "lat": 46.20744,
+   "lon": -123.79807,
+   "sog_kn": 0.3,
+   "cog": 74.8,
+   "heading": 353,
+   "updated": "2026-12-19 12:36:06.602168865 +0000 UTC"
   },
   {
-   "mmsi": 367343270,
-   "name": "QUEST",
-   "lat": 46.16719,
-   "lon": -123.91811,
-   "sog_kn": 0,
-   "cog": 331.2,
-   "heading": 358,
-   "updated": "2026-12-19 12:06:00.029709185 +0000 UTC",
+   "mmsi": 368505520,
+   "name": "NIP N TUCK",
+   "lat": 46.18842,
+   "lon": -123.86224,
    "type_code": 30,
-   "type": "Fishing"
+   "type": "Fishing",
+   "destination": "ASTORIA,OR",
+   "updated": "2026-12-19 12:36:21.187162532 +0000 UTC"
   }
  ]
 }
