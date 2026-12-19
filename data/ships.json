@@ -1,49 +1,124 @@
 {
- "fetched_at": "2026-12-19T06:05:29Z",
+ "fetched_at": "2026-12-19T06:35:30Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 12 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 241211000,
-   "name": "FIGALIA PRUDENCE",
-   "lat": 46.21828,
-   "lon": -123.95994,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "USA KALAMA",
-   "updated": "2026-12-19 06:06:08.142892097 +0000 UTC"
-  },
-  {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16873,
-   "lon": -123.91404,
+   "mmsi": 366999892,
+   "lat": 46.28119,
+   "lon": -124.04619,
    "sog_kn": 0,
-   "cog": 310.5,
-   "heading": 99,
-   "updated": "2026-12-19 06:06:01.093757683 +0000 UTC"
+   "cog": 160.4,
+   "heading": 511,
+   "updated": "2026-12-19 06:35:48.843983088 +0000 UTC"
   },
   {
-   "mmsi": 356972000,
-   "name": "PEARL IVY",
-   "lat": 46.23794,
-   "lon": -124.69054,
+   "mmsi": 367182290,
+   "lat": 46.30516,
+   "lon": -124.0403,
+   "sog_kn": 0,
+   "cog": 97,
+   "heading": 511,
+   "updated": "2026-12-19 06:36:07.571182063 +0000 UTC"
+  },
+  {
+   "mmsi": 367680750,
+   "lat": 46.16899,
+   "lon": -123.91378,
+   "sog_kn": 0,
+   "cog": 103.4,
+   "heading": 511,
+   "updated": "2026-12-19 06:36:01.62797831 +0000 UTC"
+  },
+  {
+   "mmsi": 374407000,
+   "name": "CEPHEUS OCEAN",
+   "lat": 46.21209,
+   "lon": -123.78972,
    "type_code": 70,
    "type": "Cargo ship",
-   "destination": "US VAN",
-   "updated": "2026-12-19 06:06:14.982784496 +0000 UTC"
+   "destination": "US LOG",
+   "updated": "2026-12-19 06:36:01.216005221 +0000 UTC"
   },
   {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.1685,
-   "lon": -123.91407,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16865,
+   "lon": -123.91394,
+   "sog_kn": 0,
+   "cog": 171.1,
+   "heading": 511,
+   "updated": "2026-12-19 06:35:48.151606608 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16724,
+   "lon": -123.91709,
+   "sog_kn": 0,
+   "cog": 164.7,
+   "heading": 511,
+   "updated": "2026-12-19 06:35:56.127386333 +0000 UTC"
+  },
+  {
+   "mmsi": 538011810,
+   "name": "NEW ERA",
+   "lat": 46.20429,
+   "lon": -123.81072,
+   "sog_kn": 0,
+   "cog": 191.8,
+   "heading": 74,
+   "updated": "2026-12-19 06:35:57.816496777 +0000 UTC"
+  },
+  {
+   "mmsi": 368505520,
+   "name": "NIP N TUCK",
+   "lat": 46.18842,
+   "lon": -123.86223,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "ASTORIA,OR",
+   "updated": "2026-12-19 06:36:02.721036844 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.20031,
+   "lon": -123.76133,
+   "sog_kn": 0,
+   "cog": 321.1,
+   "heading": 341,
+   "updated": "2026-12-19 06:35:55.364396949 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.1678,
+   "lon": -123.91442,
+   "sog_kn": 0,
+   "cog": 286.6,
+   "heading": 511,
+   "updated": "2026-12-19 06:35:51.216669828 +0000 UTC"
+  },
+  {
+   "mmsi": 367740820,
+   "name": "RELIEF",
+   "lat": 46.18996,
+   "lon": -123.85419,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "destination": "ASTORIA NARBOR OPS",
+   "updated": "2026-12-19 06:36:05.782262986 +0000 UTC"
+  },
+  {
+   "mmsi": 368343780,
+   "name": "WESTERN SURF",
+   "lat": 46.16807,
+   "lon": -123.91928,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-19 06:05:57.683148539 +0000 UTC",
-   "type_code": 30,
-   "type": "Fishing"
+   "heading": 266,
+   "updated": "2026-12-19 06:35:53.593152817 +0000 UTC"
   }
  ]
 }
