@@ -1,6 +1,47 @@
 {
- "fetched_at": "2026-12-19T11:35:38Z",
+ "fetched_at": "2026-12-19T12:05:38Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 0 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": []
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 366999892,
+   "lat": 46.28123,
+   "lon": -124.04624,
+   "sog_kn": 0,
+   "cog": 160.4,
+   "heading": 511,
+   "updated": "2026-12-19 12:05:49.56444239 +0000 UTC"
+  },
+  {
+   "mmsi": 367531260,
+   "lat": 46.16869,
+   "lon": -123.91388,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-19 12:06:11.124987918 +0000 UTC"
+  },
+  {
+   "mmsi": 367384460,
+   "name": "MAVERICK",
+   "lat": 46.16708,
+   "lon": -123.91832,
+   "sog_kn": 0,
+   "cog": 179.5,
+   "heading": 511,
+   "updated": "2026-12-19 12:05:51.939616017 +0000 UTC"
+  },
+  {
+   "mmsi": 367343270,
+   "name": "QUEST",
+   "lat": 46.16719,
+   "lon": -123.91811,
+   "sog_kn": 0,
+   "cog": 331.2,
+   "heading": 358,
+   "updated": "2026-12-19 12:06:00.029709185 +0000 UTC",
+   "type_code": 30,
+   "type": "Fishing"
+  }
+ ]
 }
