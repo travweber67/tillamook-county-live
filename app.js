@@ -10070,6 +10070,36 @@ const PHOTO_FORM_URL = ''; // TCL v1: photo submissions ride the email route onl
   apply();
 })();
 
+/* ---------- tcl-v113: founding seats weave through Today on phones ----------
+   Travis (2026-12-19): the four reopened founding seats stacked
+   together on mobile. Same pattern as Columbia County Live sponsor
+   cards and the partner-tier mover above: seat 1 keeps the panel,
+   seats 2-4 relocate to natural breaks (before Support, before
+   Coast, before Schools) at <=899px; desktop row unchanged. */
+(function () {
+  var grid = document.getElementById("founding-seats-grid");
+  var support = document.getElementById("support-card");
+  var coast = document.getElementById("coast-card");
+  var schools = document.getElementById("schools-card");
+  if (!grid || !support || !coast || !schools || !window.matchMedia) return;
+  var cells = grid.querySelectorAll(":scope > .founding-cell");
+  if (cells.length < 4) return;
+  var seat2 = cells[1], seat3 = cells[2], seat4 = cells[3];
+  var mq = window.matchMedia("(max-width: 899px)");
+  function weave() {
+    support.parentNode.insertBefore(seat2, support);
+    coast.parentNode.insertBefore(seat3, coast);
+    schools.parentNode.insertBefore(seat4, schools);
+  }
+  function restore() {
+    grid.appendChild(seat2); grid.appendChild(seat3); grid.appendChild(seat4);
+  }
+  function apply() { if (mq.matches) { weave(); } else { restore(); } }
+  if (mq.addEventListener) { mq.addEventListener("change", apply); }
+  else if (mq.addListener) { mq.addListener(apply); }
+  apply();
+})();
+
 /* ---------- your commute: typical drive times (v9, 2026-11-05) ----------
    Travis's last pre-ship addition: one card at the top of Travel —
    right above the roads card and its My Route strip — answering
