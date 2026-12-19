@@ -1,36 +1,36 @@
 {
- "fetched_at": "2026-12-19T13:05:40Z",
+ "fetched_at": "2026-12-19T13:35:41Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16853,
-   "lon": -123.91402,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-19 13:05:57.739360806 +0000 UTC"
-  },
-  {
-   "mmsi": 441307000,
-   "name": "BOYANG TAURUS",
-   "lat": 46.2179,
-   "lon": -123.77705,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "KALAMA,WASHINGTON",
-   "updated": "2026-12-19 13:06:20.863966317 +0000 UTC"
-  },
-  {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16871,
-   "lon": -123.91402,
+   "mmsi": 367531260,
+   "lat": 46.16873,
+   "lon": -123.91393,
    "sog_kn": 0,
-   "cog": 200.1,
-   "heading": 97,
-   "updated": "2026-12-19 13:06:22.068441766 +0000 UTC"
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-19 13:36:11.178216908 +0000 UTC"
+  },
+  {
+   "mmsi": 368063170,
+   "name": "ERNIE G",
+   "lat": 46.2002,
+   "lon": -123.76159,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-19 13:36:15.334462002 +0000 UTC"
+  },
+  {
+   "mmsi": 241211000,
+   "name": "FIGALIA PRUDENCE",
+   "lat": 46.2102,
+   "lon": -123.79552,
+   "sog_kn": 0,
+   "cog": 344.9,
+   "heading": 258,
+   "updated": "2026-12-19 13:36:01.813110924 +0000 UTC"
   }
  ]
 }
