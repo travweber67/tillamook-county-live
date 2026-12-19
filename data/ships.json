@@ -1,40 +1,56 @@
 {
- "fetched_at": "2026-12-18T22:04:04Z",
+ "fetched_at": "2026-12-19T04:05:27Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368063210,
-   "name": "AKVAVIT",
-   "lat": 46.18729,
-   "lon": -123.86452,
+   "mmsi": 368343780,
+   "lat": 46.16809,
+   "lon": -123.91929,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-18 22:04:28.818087255 +0000 UTC"
+   "heading": 268,
+   "updated": "2026-12-19 04:05:53.24869921 +0000 UTC"
   },
   {
-   "mmsi": 369970121,
-   "name": "ELTON",
-   "lat": 46.1905,
-   "lon": -123.85701,
+   "mmsi": 369493007,
+   "name": "CG47207",
+   "lat": 46.28155,
+   "lon": -124.04666,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "destination": "COLUMBIA RIVER",
+   "updated": "2026-12-19 04:06:12.244596794 +0000 UTC"
+  },
+  {
+   "mmsi": 369493291,
+   "name": "CG47217",
+   "lat": 46.28135,
+   "lon": -124.04696,
    "sog_kn": 0,
-   "cog": 283,
+   "cog": 121.7,
    "heading": 511,
-   "updated": "2026-12-18 22:04:27.805461004 +0000 UTC"
+   "updated": "2026-12-19 04:05:47.895215895 +0000 UTC"
   },
   {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.202,
-   "lon": -123.93894,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "WARRENTON,OREGON",
-   "updated": "2026-12-18 22:04:38.841230732 +0000 UTC",
-   "sog_kn": 5.8,
-   "cog": 126.8,
-   "heading": 127
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16843,
+   "lon": -123.91838,
+   "sog_kn": 0,
+   "cog": 29.1,
+   "heading": 350,
+   "updated": "2026-12-19 04:06:16.34566919 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16722,
+   "lon": -123.9171,
+   "sog_kn": 0,
+   "cog": 0.2,
+   "heading": 511,
+   "updated": "2026-12-19 04:06:06.737738722 +0000 UTC"
   }
  ]
 }
