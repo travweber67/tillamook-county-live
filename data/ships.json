@@ -1,35 +1,76 @@
 {
- "fetched_at": "2026-12-20T20:06:08Z",
+ "fetched_at": "2026-12-20T20:36:09Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368396890,
-   "lat": 46.16799,
-   "lon": -123.92025,
+   "mmsi": 366999934,
+   "name": "47241",
+   "lat": 46.28127,
+   "lon": -124.04681,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-20 20:36:34.678962362 +0000 UTC"
+  },
+  {
+   "mmsi": 366999922,
+   "name": "CG47284",
+   "lat": 46.28139,
+   "lon": -124.04671,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 309.3,
    "heading": 511,
-   "updated": "2026-12-20 20:06:37.991790966 +0000 UTC"
+   "updated": "2026-12-20 20:36:46.073326124 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16837,
+   "lon": -123.91839,
+   "sog_kn": 0,
+   "cog": 218.2,
+   "heading": 350,
+   "updated": "2026-12-20 20:36:29.670814401 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16723,
+   "lon": -123.9179,
+   "sog_kn": 0,
+   "cog": 88.8,
+   "heading": 177,
+   "updated": "2026-12-20 20:36:48.212021287 +0000 UTC"
   },
   {
    "mmsi": 367450580,
    "name": "GRUMPY J",
-   "lat": 46.16869,
+   "lat": 46.16871,
    "lon": -123.91404,
    "sog_kn": 0,
-   "cog": 208.6,
+   "cog": 246.1,
    "heading": 97,
-   "updated": "2026-12-20 20:06:51.519339821 +0000 UTC"
+   "updated": "2026-12-20 20:36:31.373694777 +0000 UTC"
   },
   {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30461,
-   "lon": -124.04024,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-20 20:06:32.581142547 +0000 UTC"
+   "mmsi": 538011180,
+   "name": "PACIFIC GINKGO",
+   "lat": 46.2557,
+   "lon": -124.07089,
+   "sog_kn": 6.3,
+   "cog": 81.7,
+   "heading": 80,
+   "updated": "2026-12-20 20:36:33.453251622 +0000 UTC"
+  },
+  {
+   "mmsi": 368502980,
+   "name": "TUULI C",
+   "lat": 46.18911,
+   "lon": -123.85961,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "US^0TDK>1059",
+   "updated": "2026-12-20 20:36:34.976328827 +0000 UTC"
   }
  ]
 }
