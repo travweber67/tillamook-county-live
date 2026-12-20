@@ -1,66 +1,64 @@
 {
- "fetched_at": "2026-12-20T16:36:06Z",
+ "fetched_at": "2026-12-20T17:06:06Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367725050,
-   "lat": 46.16803,
-   "lon": -123.91426,
-   "sog_kn": 0,
-   "cog": 194.3,
-   "heading": 511,
-   "updated": "2026-12-20 16:36:30.808700096 +0000 UTC"
-  },
-  {
-   "mmsi": 367762190,
-   "name": "BRANKO STORM",
-   "lat": 46.27034,
-   "lon": -123.94717,
+   "mmsi": 368396890,
+   "lat": 46.16798,
+   "lon": -123.92024,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-20 16:36:25.600016958 +0000 UTC"
+   "heading": 256,
+   "updated": "2026-12-20 17:06:37.974411083 +0000 UTC"
   },
   {
-   "mmsi": 366999922,
-   "name": "CG47284",
-   "lat": 46.28139,
-   "lon": -124.04671,
-   "sog_kn": 0,
-   "cog": 309.3,
-   "heading": 511,
-   "updated": "2026-12-20 16:36:47.534721688 +0000 UTC"
+   "mmsi": 366999934,
+   "name": "47241",
+   "lat": 46.28128,
+   "lon": -124.04681,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-20 17:06:58.155111557 +0000 UTC"
   },
   {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19998,
-   "lon": -123.76047,
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16856,
+   "lon": -123.91401,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-20 17:06:35.942257694 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.20029,
+   "lon": -123.76134,
    "sog_kn": 0.1,
-   "cog": 347.7,
+   "cog": 202.8,
+   "heading": 340,
+   "updated": "2026-12-20 17:07:03.479805873 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16775,
+   "lon": -123.91442,
+   "sog_kn": 0,
+   "cog": 247.5,
    "heading": 511,
-   "updated": "2026-12-20 16:36:50.293141855 +0000 UTC"
+   "updated": "2026-12-20 17:06:41.51520996 +0000 UTC"
   },
   {
    "mmsi": 367740820,
    "name": "RELIEF",
-   "lat": 46.18993,
-   "lon": -123.8542,
+   "lat": 46.18995,
+   "lon": -123.85418,
    "type_code": 50,
    "type": "Pilot vessel",
    "destination": "ASTORIA NARBOR OPS",
-   "updated": "2026-12-20 16:36:33.372678833 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16849,
-   "lon": -123.91403,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-20 16:36:35.852834581 +0000 UTC"
+   "updated": "2026-12-20 17:06:37.77414102 +0000 UTC"
   }
  ]
 }
