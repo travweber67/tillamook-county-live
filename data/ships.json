@@ -1,57 +1,35 @@
 {
- "fetched_at": "2026-12-20T19:36:08Z",
+ "fetched_at": "2026-12-20T20:06:08Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999934,
-   "name": "47241",
-   "lat": 46.28128,
-   "lon": -124.04681,
+   "mmsi": 368396890,
+   "lat": 46.16799,
+   "lon": -123.92025,
    "sog_kn": 0,
-   "cog": 17.5,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-20 19:37:05.480414716 +0000 UTC"
+   "updated": "2026-12-20 20:06:37.991790966 +0000 UTC"
   },
   {
-   "mmsi": 369493007,
-   "name": "CG47207",
-   "lat": 46.28155,
-   "lon": -124.04667,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "destination": "COLUMBIA RIVER",
-   "updated": "2026-12-20 19:36:43.584965975 +0000 UTC"
-  },
-  {
-   "mmsi": 538012245,
-   "name": "DYNASTY",
-   "lat": 46.23577,
-   "lon": -123.72896,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US LOG",
-   "updated": "2026-12-20 19:36:50.54514646 +0000 UTC"
-  },
-  {
-   "mmsi": 538011180,
-   "name": "PACIFIC GINKGO",
-   "lat": 46.21498,
-   "lon": -124.26659,
-   "sog_kn": 7.7,
-   "cog": 54,
-   "heading": 59,
-   "updated": "2026-12-20 19:36:48.907631701 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18812,
-   "lon": -123.86172,
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16869,
+   "lon": -123.91404,
    "sog_kn": 0,
-   "cog": 330.5,
-   "heading": 306,
-   "updated": "2026-12-20 19:36:59.11027995 +0000 UTC"
+   "cog": 208.6,
+   "heading": 97,
+   "updated": "2026-12-20 20:06:51.519339821 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30461,
+   "lon": -124.04024,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-20 20:06:32.581142547 +0000 UTC"
   }
  ]
 }
