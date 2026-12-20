@@ -1,45 +1,84 @@
 {
- "fetched_at": "2026-12-20T07:36:00Z",
+ "fetched_at": "2026-12-20T08:06:00Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367762190,
-   "lat": 46.27032,
-   "lon": -123.94716,
-   "sog_kn": 0.1,
-   "cog": 360,
+   "mmsi": 367364340,
+   "lat": 46.01502,
+   "lon": -124.53636,
+   "sog_kn": 6.8,
+   "cog": 190.3,
    "heading": 511,
-   "updated": "2026-12-20 07:36:26.277447331 +0000 UTC"
+   "updated": "2026-12-20 08:06:21.452171648 +0000 UTC"
   },
   {
-   "mmsi": 368396890,
-   "lat": 46.16801,
-   "lon": -123.92023,
+   "mmsi": 367603130,
+   "lat": 46.16724,
+   "lon": -123.9163,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-20 07:36:37.140883941 +0000 UTC"
+   "updated": "2026-12-20 08:06:22.679728171 +0000 UTC"
   },
   {
-   "mmsi": 563077500,
-   "name": "AOM SVEVA",
-   "lat": 46.21239,
-   "lon": -123.79351,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US PDX",
-   "updated": "2026-12-20 07:36:33.2585597 +0000 UTC"
+   "mmsi": 367725050,
+   "lat": 46.16804,
+   "lon": -123.91428,
+   "sog_kn": 0,
+   "cog": 216.3,
+   "heading": 511,
+   "updated": "2026-12-20 08:06:33.351364972 +0000 UTC"
   },
   {
-   "mmsi": 367740820,
-   "name": "RELIEF",
-   "lat": 46.18997,
-   "lon": -123.85418,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "destination": "ASTORIA NARBOR OPS",
-   "updated": "2026-12-20 07:36:44.147377025 +0000 UTC"
+   "mmsi": 369493007,
+   "name": "CG47207",
+   "lat": 46.28155,
+   "lon": -124.04668,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "destination": "COLUMBIA RIVER",
+   "updated": "2026-12-20 08:06:42.411908682 +0000 UTC"
+  },
+  {
+   "mmsi": 366999922,
+   "name": "CG47284",
+   "lat": 46.28139,
+   "lon": -124.04671,
+   "sog_kn": 0,
+   "cog": 309.3,
+   "heading": 511,
+   "updated": "2026-12-20 08:06:43.642903771 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16722,
+   "lon": -123.91708,
+   "sog_kn": 0,
+   "cog": 179,
+   "heading": 511,
+   "updated": "2026-12-20 08:06:15.167606505 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16778,
+   "lon": -123.91444,
+   "sog_kn": 0,
+   "cog": 234.2,
+   "heading": 511,
+   "updated": "2026-12-20 08:06:40.60015278 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.1881,
+   "lon": -123.8617,
+   "sog_kn": 0,
+   "cog": 215,
+   "heading": 305,
+   "updated": "2026-12-20 08:06:29.101099701 +0000 UTC"
   }
  ]
 }
