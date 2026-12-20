@@ -1,45 +1,66 @@
 {
- "fetched_at": "2026-12-20T16:06:05Z",
+ "fetched_at": "2026-12-20T16:36:06Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999934,
-   "name": "47241",
-   "lat": 46.28129,
-   "lon": -124.04679,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-20 16:06:46.866665709 +0000 UTC"
+   "mmsi": 367725050,
+   "lat": 46.16803,
+   "lon": -123.91426,
+   "sog_kn": 0,
+   "cog": 194.3,
+   "heading": 511,
+   "updated": "2026-12-20 16:36:30.808700096 +0000 UTC"
   },
   {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.1684,
-   "lon": -123.91837,
+   "mmsi": 367762190,
+   "name": "BRANKO STORM",
+   "lat": 46.27034,
+   "lon": -123.94717,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-20 16:36:25.600016958 +0000 UTC"
+  },
+  {
+   "mmsi": 366999922,
+   "name": "CG47284",
+   "lat": 46.28139,
+   "lon": -124.04671,
+   "sog_kn": 0,
+   "cog": 309.3,
+   "heading": 511,
+   "updated": "2026-12-20 16:36:47.534721688 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19998,
+   "lon": -123.76047,
+   "sog_kn": 0.1,
+   "cog": 347.7,
+   "heading": 511,
+   "updated": "2026-12-20 16:36:50.293141855 +0000 UTC"
+  },
+  {
+   "mmsi": 367740820,
+   "name": "RELIEF",
+   "lat": 46.18993,
+   "lon": -123.8542,
    "type_code": 50,
    "type": "Pilot vessel",
-   "updated": "2026-12-20 16:06:25.437863622 +0000 UTC"
+   "destination": "ASTORIA NARBOR OPS",
+   "updated": "2026-12-20 16:36:33.372678833 +0000 UTC"
   },
   {
-   "mmsi": 368410780,
-   "name": "GAMBLER",
-   "lat": 46.19148,
-   "lon": -123.92473,
-   "sog_kn": 0.1,
-   "cog": 327.1,
-   "heading": 294,
-   "updated": "2026-12-20 16:06:30.448848083 +0000 UTC"
-  },
-  {
-   "mmsi": 367128220,
-   "name": "KATHY H",
-   "lat": 46.22328,
-   "lon": -123.96479,
-   "sog_kn": 9.1,
-   "cog": 148.7,
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16849,
+   "lon": -123.91403,
+   "sog_kn": 0,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-20 16:06:40.689657122 +0000 UTC"
+   "updated": "2026-12-20 16:36:35.852834581 +0000 UTC"
   }
  ]
 }
