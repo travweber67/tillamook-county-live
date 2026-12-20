@@ -1,12 +1,26 @@
 {
- "fetched_at": "2026-12-20T21:06:09Z",
+ "fetched_at": "2026-12-20T21:36:10Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "0 incidents in the county scope; 40 active statewide."
+   "note": "1 incidents in the county scope; 48 active statewide."
   }
  ],
- "incidents": [],
- "odot_active_statewide": 40
+ "incidents": [
+  {
+   "title": "Obstruction \u2014 High-Water",
+   "desc": "High water is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
+   "impact": "No to Minimum Delay",
+   "place": "US101, Lincoln City",
+   "route": "US101",
+   "milepost": 113.97,
+   "lat": 44.97977,
+   "lon": -124.00992,
+   "start": "2026-12-20T13:13:32.473-08:00",
+   "updated": "2026-12-20T13:33:29-08:00",
+   "source": "ODOT TripCheck"
+  }
+ ],
+ "odot_active_statewide": 48
 }
