@@ -4901,3 +4901,9 @@ body.tcl-rd #tab-news-card .nwsx-gcard.nwsx-exclusive{
 /* Watchdog Dec 13, 2026: fundraising label + sponsor logos never blank */
 .nwsx-label,.nws-label{display:inline-block;font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#7a3c00;background:#ffe3c2;border:1px solid #e85d04;border-radius:999px;padding:2px 9px;margin:0 0 6px}
 .founding-panel .otl-logo-box img{opacity:1!important;visibility:visible!important;transform:translateZ(0)}
+
+/* Supporter Wall teaser (Travis Dec 19 2026): marbled orange/white */
+.wall-teaser{margin:14px 0;border-radius:18px;padding:24px 18px;text-align:center;border:1px solid #f0c48f;background-color:#fff8f0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='300'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.008 0.02' numOctaves='4' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0.96 0 0 0 0 0.45 0 0 0 0 0.05 0 0 0 0.55 -0.18'/%3E%3C/filter%3E%3Crect width='420' height='300' filter='url(%23m)'/%3E%3C/svg%3E"),linear-gradient(135deg,#ffffff 0%,#fff1de 38%,#ffd9ae 62%,#ffffff 100%);background-size:420px 300px,cover;box-shadow:0 8px 22px rgba(217,119,6,.16)}
+.wall-teaser .wt-name{font-family:Georgia,serif;font-style:italic;font-size:1.9rem;color:#7c2d12}
+.wall-teaser p{color:#5b3a1e;line-height:1.55;margin:.5rem auto;max-width:520px}
+.wall-teaser a{color:#c2410c;font-weight:700}
