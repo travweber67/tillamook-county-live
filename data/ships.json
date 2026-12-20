@@ -1,30 +1,47 @@
 {
- "fetched_at": "2026-12-20T23:06:10Z",
+ "fetched_at": "2026-12-20T23:36:11Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 538009278,
-   "name": "AKTI",
-   "lat": 46.2693,
-   "lon": -124.2677,
-   "sog_kn": 10,
-   "cog": 169.5,
-   "heading": 159,
-   "updated": "2026-12-20 23:06:50.699565202 +0000 UTC",
+   "mmsi": 563077500,
+   "name": "AOM SVEVA",
+   "lat": 46.21198,
+   "lon": -123.79332,
    "type_code": 70,
    "type": "Cargo ship",
-   "destination": "USAST"
+   "destination": "US PDX",
+   "updated": "2026-12-20 23:36:55.785702074 +0000 UTC"
   },
   {
-   "mmsi": 368505520,
-   "name": "NIP N TUCK",
-   "lat": 46.18842,
-   "lon": -123.86226,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "ASTORIA,OR",
-   "updated": "2026-12-20 23:06:59.986814183 +0000 UTC"
+   "mmsi": 366979360,
+   "name": "ARTHUR FOSS",
+   "lat": 46.20059,
+   "lon": -123.7584,
+   "type_code": 31,
+   "type": "Towing",
+   "destination": "SEATTLE",
+   "updated": "2026-12-20 23:36:44.277823359 +0000 UTC"
+  },
+  {
+   "mmsi": 367384460,
+   "name": "MAVERICK",
+   "lat": 46.16711,
+   "lon": -123.9183,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-20 23:36:51.790379105 +0000 UTC"
+  },
+  {
+   "mmsi": 367740820,
+   "name": "RELIEF",
+   "lat": 46.18997,
+   "lon": -123.85416,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "destination": "ASTORIA NARBOR OPS",
+   "updated": "2026-12-20 23:36:47.212776722 +0000 UTC"
   }
  ]
 }
