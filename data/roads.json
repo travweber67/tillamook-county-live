@@ -1,13 +1,26 @@
 {
- "fetched_at": "2026-12-20T22:06:10Z",
+ "fetched_at": "2026-12-20T22:36:10Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "1 incidents in the county scope; 47 active statewide."
+   "note": "2 incidents in the county scope; 47 active statewide."
   }
  ],
  "incidents": [
+  {
+   "title": "Obstruction \u2014 High-Water",
+   "desc": "High water is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
+   "impact": "No to Minimum Delay",
+   "place": "US101, Rockaway Beach",
+   "route": "US101",
+   "milepost": 50.56,
+   "lat": 45.61622,
+   "lon": -123.94345,
+   "start": "2026-12-20T14:22:44.06-08:00",
+   "updated": "2026-12-20T14:26:21-08:00",
+   "source": "ODOT TripCheck"
+  },
   {
    "title": "Obstruction \u2014 High-Water",
    "desc": "High water is causing minimal delay to traffic. Use caution. No to Minimum Delay.",

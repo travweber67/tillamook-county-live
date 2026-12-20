@@ -1,36 +1,35 @@
 {
- "fetched_at": "2026-12-20T22:06:10Z",
+ "fetched_at": "2026-12-20T22:36:10Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368396890,
-   "lat": 46.16798,
-   "lon": -123.92023,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-20 22:06:36.524883314 +0000 UTC"
-  },
-  {
    "mmsi": 367688470,
-   "name": "CUTTING EDGE",
-   "lat": 46.3042,
-   "lon": -124.03598,
+   "lat": 46.30417,
+   "lon": -124.03595,
    "sog_kn": 0,
    "cog": 128.9,
    "heading": 511,
-   "updated": "2026-12-20 22:06:59.418693145 +0000 UTC"
+   "updated": "2026-12-20 22:36:54.178129331 +0000 UTC"
   },
   {
-   "mmsi": 538011180,
-   "name": "PACIFIC GINKGO",
-   "lat": 46.19252,
-   "lon": -123.85983,
-   "sog_kn": 5.4,
-   "cog": 80.9,
-   "heading": 80,
-   "updated": "2026-12-20 22:06:33.453351897 +0000 UTC"
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.20836,
+   "lon": -123.94306,
+   "sog_kn": 33.2,
+   "cog": 308.1,
+   "heading": 308,
+   "updated": "2026-12-20 22:36:53.363686987 +0000 UTC"
+  },
+  {
+   "mmsi": 367343270,
+   "name": "QUEST",
+   "lat": 46.16717,
+   "lon": -123.9181,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-20 22:36:53.469812611 +0000 UTC"
   }
  ]
 }
