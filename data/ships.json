@@ -1,6 +1,45 @@
 {
- "fetched_at": "2026-12-20T15:36:05Z",
+ "fetched_at": "2026-12-20T16:06:05Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 0 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": []
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 366999934,
+   "name": "47241",
+   "lat": 46.28129,
+   "lon": -124.04679,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-20 16:06:46.866665709 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.1684,
+   "lon": -123.91837,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-12-20 16:06:25.437863622 +0000 UTC"
+  },
+  {
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.19148,
+   "lon": -123.92473,
+   "sog_kn": 0.1,
+   "cog": 327.1,
+   "heading": 294,
+   "updated": "2026-12-20 16:06:30.448848083 +0000 UTC"
+  },
+  {
+   "mmsi": 367128220,
+   "name": "KATHY H",
+   "lat": 46.22328,
+   "lon": -123.96479,
+   "sog_kn": 9.1,
+   "cog": 148.7,
+   "heading": 511,
+   "updated": "2026-12-20 16:06:40.689657122 +0000 UTC"
+  }
+ ]
 }
