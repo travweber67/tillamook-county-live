@@ -1,35 +1,30 @@
 {
- "fetched_at": "2026-12-20T22:36:10Z",
+ "fetched_at": "2026-12-20T23:06:10Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367688470,
-   "lat": 46.30417,
-   "lon": -124.03595,
-   "sog_kn": 0,
-   "cog": 128.9,
-   "heading": 511,
-   "updated": "2026-12-20 22:36:54.178129331 +0000 UTC"
+   "mmsi": 538009278,
+   "name": "AKTI",
+   "lat": 46.2693,
+   "lon": -124.2677,
+   "sog_kn": 10,
+   "cog": 169.5,
+   "heading": 159,
+   "updated": "2026-12-20 23:06:50.699565202 +0000 UTC",
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "USAST"
   },
   {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.20836,
-   "lon": -123.94306,
-   "sog_kn": 33.2,
-   "cog": 308.1,
-   "heading": 308,
-   "updated": "2026-12-20 22:36:53.363686987 +0000 UTC"
-  },
-  {
-   "mmsi": 367343270,
-   "name": "QUEST",
-   "lat": 46.16717,
-   "lon": -123.9181,
+   "mmsi": 368505520,
+   "name": "NIP N TUCK",
+   "lat": 46.18842,
+   "lon": -123.86226,
    "type_code": 30,
    "type": "Fishing",
-   "updated": "2026-12-20 22:36:53.469812611 +0000 UTC"
+   "destination": "ASTORIA,OR",
+   "updated": "2026-12-20 23:06:59.986814183 +0000 UTC"
   }
  ]
 }
