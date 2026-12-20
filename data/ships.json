@@ -1,70 +1,45 @@
 {
- "fetched_at": "2026-12-20T07:06:00Z",
+ "fetched_at": "2026-12-20T07:36:00Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367605150,
-   "name": "ASTORIA",
-   "lat": 46.16839,
-   "lon": -123.91861,
-   "sog_kn": 0,
-   "cog": 352.6,
-   "heading": 350,
-   "updated": "2026-12-20 07:07:07.351842204 +0000 UTC"
+   "mmsi": 367762190,
+   "lat": 46.27032,
+   "lon": -123.94716,
+   "sog_kn": 0.1,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-20 07:36:26.277447331 +0000 UTC"
   },
   {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16839,
-   "lon": -123.91839,
+   "mmsi": 368396890,
+   "lat": 46.16801,
+   "lon": -123.92023,
    "sog_kn": 0,
-   "cog": 29.1,
-   "heading": 351,
-   "updated": "2026-12-20 07:07:05.220869105 +0000 UTC"
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-20 07:36:37.140883941 +0000 UTC"
   },
   {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19049,
-   "lon": -123.8297,
-   "sog_kn": 0,
-   "cog": 61.4,
-   "heading": 169,
-   "updated": "2026-12-20 07:07:16.839208371 +0000 UTC"
+   "mmsi": 563077500,
+   "name": "AOM SVEVA",
+   "lat": 46.21239,
+   "lon": -123.79351,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US PDX",
+   "updated": "2026-12-20 07:36:33.2585597 +0000 UTC"
   },
   {
-   "mmsi": 368410780,
-   "name": "GAMBLER",
-   "lat": 46.1915,
-   "lon": -123.92473,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "XX XXX>US^0U4W",
-   "updated": "2026-12-20 07:07:19.385307597 +0000 UTC",
-   "sog_kn": 0,
-   "cog": 3.9,
-   "heading": 294
-  },
-  {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.91792,
-   "sog_kn": 0,
-   "cog": 192.3,
-   "heading": 177,
-   "updated": "2026-12-20 07:07:08.888771472 +0000 UTC"
-  },
-  {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16872,
-   "lon": -123.91403,
-   "sog_kn": 0,
-   "cog": 338.3,
-   "heading": 97,
-   "updated": "2026-12-20 07:07:02.411667178 +0000 UTC"
+   "mmsi": 367740820,
+   "name": "RELIEF",
+   "lat": 46.18997,
+   "lon": -123.85418,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "destination": "ASTORIA NARBOR OPS",
+   "updated": "2026-12-20 07:36:44.147377025 +0000 UTC"
   }
  ]
 }
