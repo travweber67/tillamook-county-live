@@ -1,74 +1,134 @@
 {
- "fetched_at": "2026-12-21T17:36:25Z",
+ "fetched_at": "2026-12-21T18:06:26Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 13 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999934,
-   "name": "47241",
-   "lat": 46.28128,
-   "lon": -124.04681,
+   "mmsi": 366999892,
+   "lat": 46.28118,
+   "lon": -124.04631,
    "type_code": 51,
    "type": "Search & rescue",
-   "updated": "2026-12-21 17:36:52.781238387 +0000 UTC"
+   "updated": "2026-12-21 18:06:58.125917187 +0000 UTC"
+  },
+  {
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16853,
+   "lon": -123.91403,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-21 18:06:45.62477166 +0000 UTC"
   },
   {
    "mmsi": 366954430,
    "name": "CAPT RYAN",
-   "lat": 46.16723,
+   "lat": 46.16725,
    "lon": -123.91596,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 311,
    "heading": 511,
-   "updated": "2026-12-21 17:36:49.398867628 +0000 UTC"
+   "updated": "2026-12-21 18:06:51.296286789 +0000 UTC"
   },
   {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16841,
-   "lon": -123.91837,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-21 17:37:01.54105212 +0000 UTC"
-  },
-  {
-   "mmsi": 367688470,
-   "name": "CUTTING EDGE",
-   "lat": 46.30425,
-   "lon": -124.03596,
-   "sog_kn": 0,
-   "cog": 128.9,
+   "mmsi": 366999922,
+   "name": "CG47284",
+   "lat": 46.2431,
+   "lon": -124.05663,
+   "sog_kn": 9.8,
+   "cog": 98,
    "heading": 511,
-   "updated": "2026-12-21 17:36:53.142828182 +0000 UTC"
+   "updated": "2026-12-21 18:07:04.232564604 +0000 UTC"
   },
   {
-   "mmsi": 368410780,
-   "name": "GAMBLER",
-   "lat": 46.1915,
-   "lon": -123.92473,
+   "mmsi": 636019820,
+   "name": "FEDERAL OAK",
+   "lat": 46.22568,
+   "lon": -124.12768,
+   "sog_kn": 12,
+   "cog": 54.3,
+   "heading": 44,
+   "updated": "2026-12-21 18:06:52.109979102 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
    "sog_kn": 0,
-   "cog": 302.5,
-   "heading": 292,
-   "updated": "2026-12-21 17:37:10.671646585 +0000 UTC"
+   "cog": 287.9,
+   "heading": 177,
+   "updated": "2026-12-21 18:06:59.35685302 +0000 UTC"
+  },
+  {
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16871,
+   "lon": -123.91404,
+   "sog_kn": 0,
+   "cog": 304,
+   "heading": 100,
+   "updated": "2026-12-21 18:07:01.844645266 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30462,
+   "lon": -124.0403,
+   "sog_kn": 0,
+   "cog": 336.4,
+   "heading": 511,
+   "updated": "2026-12-21 18:07:15.203866708 +0000 UTC"
+  },
+  {
+   "mmsi": 368505520,
+   "name": "NIP N TUCK",
+   "lat": 46.18842,
+   "lon": -123.86224,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "ASTORIA,OR",
+   "updated": "2026-12-21 18:07:04.800331857 +0000 UTC"
   },
   {
    "mmsi": 367343270,
    "name": "QUEST",
-   "lat": 46.16719,
-   "lon": -123.91811,
+   "lat": 46.1672,
+   "lon": -123.91809,
    "type_code": 30,
    "type": "Fishing",
-   "updated": "2026-12-21 17:36:44.719841547 +0000 UTC"
+   "updated": "2026-12-21 18:07:11.317415002 +0000 UTC"
   },
   {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16848,
-   "lon": -123.91405,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-21 17:37:06.369830432 +0000 UTC"
+   "mmsi": 367740820,
+   "name": "RELIEF",
+   "lat": 46.18992,
+   "lon": -123.85417,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "destination": "ASTORIA NARBOR OPS",
+   "updated": "2026-12-21 18:07:08.960989018 +0000 UTC"
+  },
+  {
+   "mmsi": 368502980,
+   "name": "TUULI C",
+   "lat": 46.18913,
+   "lon": -123.85957,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "US^0TDK>1059",
+   "updated": "2026-12-21 18:07:15.353516816 +0000 UTC"
+  },
+  {
+   "mmsi": 477050400,
+   "name": "WEN DE",
+   "lat": 46.20603,
+   "lon": -123.94169,
+   "sog_kn": 11.6,
+   "cog": 134,
+   "heading": 133,
+   "updated": "2026-12-21 18:06:51.147193173 +0000 UTC"
   }
  ]
 }
