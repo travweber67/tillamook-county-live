@@ -1,67 +1,47 @@
 {
- "fetched_at": "2026-12-21T12:06:21Z",
+ "fetched_at": "2026-12-21T12:36:21Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367605150,
-   "name": "ASTORIA",
-   "lat": 46.16838,
-   "lon": -123.91865,
+   "mmsi": 366999934,
+   "name": "47241",
+   "lat": 46.28129,
+   "lon": -124.04682,
    "sog_kn": 0,
-   "cog": 352.6,
-   "heading": 349,
-   "updated": "2026-12-21 12:07:09.896722491 +0000 UTC"
-  },
-  {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16859,
-   "lon": -123.91399,
-   "sog_kn": 0,
-   "cog": 174.5,
+   "cog": 17.5,
    "heading": 511,
-   "updated": "2026-12-21 12:06:55.214056689 +0000 UTC"
+   "updated": "2026-12-21 12:37:03.151584648 +0000 UTC"
   },
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16718,
-   "lon": -123.91708,
+   "mmsi": 366979360,
+   "name": "ARTHUR FOSS",
+   "lat": 46.2006,
+   "lon": -123.75839,
+   "type_code": 31,
+   "type": "Towing",
+   "destination": "SEATTLE",
+   "updated": "2026-12-21 12:36:59.849728281 +0000 UTC"
+  },
+  {
+   "mmsi": 368502980,
+   "name": "TUULI C",
+   "lat": 46.18912,
+   "lon": -123.85958,
+   "sog_kn": 0.2,
+   "cog": 249.9,
+   "heading": 138,
+   "updated": "2026-12-21 12:37:08.417763048 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16846,
+   "lon": -123.91405,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-21 12:07:05.851896781 +0000 UTC"
-  },
-  {
-   "mmsi": 303436000,
-   "name": "MELISSA C",
-   "lat": 46.18906,
-   "lon": -123.85924,
-   "sog_kn": 0,
-   "cog": 108.5,
-   "heading": 137,
-   "updated": "2026-12-21 12:07:04.20579462 +0000 UTC"
-  },
-  {
-   "mmsi": 368505520,
-   "name": "NIP N TUCK",
-   "lat": 46.18842,
-   "lon": -123.86225,
-   "sog_kn": 0,
-   "cog": 20.9,
-   "heading": 511,
-   "updated": "2026-12-21 12:07:10.602040468 +0000 UTC"
-  },
-  {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16781,
-   "lon": -123.91443,
-   "sog_kn": 0,
-   "cog": 178.4,
-   "heading": 511,
-   "updated": "2026-12-21 12:07:01.232134085 +0000 UTC"
+   "updated": "2026-12-21 12:36:47.344934998 +0000 UTC"
   }
  ]
 }

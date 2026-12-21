@@ -1,17 +1,17 @@
 {
- "fetched_at": "2026-12-21T12:06:21Z",
+ "fetched_at": "2026-12-21T12:36:21Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
  "aircraft": [
   {
-   "hex": "ae117c",
-   "callsign": "RCH230",
-   "type": "C17",
-   "alt_ft": 31000,
-   "gs_kn": 472.1,
-   "track": 168.76,
-   "lat": 45.142171,
-   "lon": -123.626002
+   "hex": "a2b196",
+   "callsign": "UAL216",
+   "type": "B38M",
+   "alt_ft": 35000,
+   "gs_kn": 476.3,
+   "track": 171.43,
+   "lat": 45.618484,
+   "lon": -123.855241
   }
  ]
 }
