@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-21T06:06:16Z",
+ "fetched_at": "2026-12-21T06:36:16Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "11 incidents in the county scope; 87 active statewide."
+   "note": "12 incidents in the county scope; 97 active statewide."
   }
  ],
  "incidents": [
@@ -32,19 +32,6 @@
    "lon": -123.83372,
    "start": "2026-12-20T15:38:40.263-08:00",
    "updated": "2026-12-20T17:14:04-08:00",
-   "source": "ODOT TripCheck"
-  },
-  {
-   "title": "Obstruction \u2014 Hazardous Tree Or Vegetation",
-   "desc": "Hazardous tree or vegetation. Prepare to slow. Estimated delay under 20 minutes.",
-   "impact": "Estimated delay under 20 minutes",
-   "place": "ORE6, 19 miles East of Tillamook",
-   "route": "OR6",
-   "milepost": 19.0,
-   "lat": 45.55841,
-   "lon": -123.59904,
-   "start": "2026-12-20T21:15:54.177-08:00",
-   "updated": "2026-12-20T21:17:07-08:00",
    "source": "ODOT TripCheck"
   },
   {
@@ -100,16 +87,42 @@
    "source": "ODOT TripCheck"
   },
   {
-   "title": "Obstruction \u2014 Hazardous Tree Or Vegetation",
-   "desc": "Hazardous tree or vegetation. Prepare to slow. Estimated delay under 20 minutes.",
+   "title": "Vehicle Incident \u2014 Crash",
+   "desc": "A crash has occurred. Prepare to slow or move over for worker safety. Estimated delay under 20 minutes.",
    "impact": "Estimated delay under 20 minutes",
+   "place": "US101, 2 miles South of Neskowin",
+   "route": "US101",
+   "milepost": 99.02,
+   "lat": 45.08801,
+   "lon": -123.9687,
+   "start": "2026-12-20T22:03:40.893-08:00",
+   "updated": "2026-12-20T22:06:22-08:00",
+   "source": "ODOT TripCheck"
+  },
+  {
+   "title": "Obstruction \u2014 Hazardous Tree Or Vegetation",
+   "desc": "Hazardous tree or vegetation. Prepare to slow. Estimated delay of 20 minutes - 2 hours.",
+   "impact": "Estimated delay of 20 minutes - 2 hours",
    "place": "US101, 4 miles South of Neskowin",
    "route": "US101",
    "milepost": 101.0,
    "lat": 45.06932,
    "lon": -123.94709,
-   "start": "2026-12-20T21:32:11.687-08:00",
-   "updated": "2026-12-20T21:34:01-08:00",
+   "start": "2026-12-20T22:26:52.25-08:00",
+   "updated": "2026-12-20T22:28:14-08:00",
+   "source": "ODOT TripCheck"
+  },
+  {
+   "title": "Obstruction \u2014 Hazardous Tree Or Vegetation",
+   "desc": "Hazardous tree or vegetation. Prepare to slow. Estimated delay of 20 minutes - 2 hours.",
+   "impact": "Estimated delay of 20 minutes - 2 hours",
+   "place": "US101, 4 miles South of Neskowin",
+   "route": "US101",
+   "milepost": 101.0,
+   "lat": 45.06932,
+   "lon": -123.94709,
+   "start": "2026-12-20T22:26:52.25-08:00",
+   "updated": "2026-12-20T22:28:14-08:00",
    "source": "ODOT TripCheck"
   },
   {
@@ -152,5 +165,5 @@
    "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 87
+ "odot_active_statewide": 97
 }

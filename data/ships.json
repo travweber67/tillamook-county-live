@@ -1,57 +1,104 @@
 {
- "fetched_at": "2026-12-21T06:06:16Z",
+ "fetched_at": "2026-12-21T06:36:16Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 10 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16854,
-   "lon": -123.91401,
+   "mmsi": 367688470,
+   "lat": 46.3042,
+   "lon": -124.03593,
    "sog_kn": 0,
-   "cog": 356.1,
+   "cog": 128.9,
    "heading": 511,
-   "updated": "2026-12-21 06:06:36.090942271 +0000 UTC"
+   "updated": "2026-12-21 06:36:54.316674115 +0000 UTC"
+  },
+  {
+   "mmsi": 367725050,
+   "lat": 46.16802,
+   "lon": -123.91427,
+   "sog_kn": 0,
+   "cog": 150.7,
+   "heading": 511,
+   "updated": "2026-12-21 06:36:31.460098557 +0000 UTC"
   },
   {
    "mmsi": 368396890,
-   "name": "ARROW NO. 2",
    "lat": 46.168,
    "lon": -123.92024,
    "sog_kn": 0,
    "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-21 06:06:36.092239153 +0000 UTC"
+   "heading": 256,
+   "updated": "2026-12-21 06:36:37.785353311 +0000 UTC"
   },
   {
-   "mmsi": 367740820,
-   "name": "RELIEF",
-   "lat": 46.18994,
-   "lon": -123.85418,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "destination": "ASTORIA NARBOR OPS",
-   "updated": "2026-12-21 06:06:45.686626033 +0000 UTC"
-  },
-  {
-   "mmsi": 368502980,
-   "name": "TUULI C",
-   "lat": 46.18913,
-   "lon": -123.85957,
-   "sog_kn": 0.1,
-   "cog": 245.7,
-   "heading": 138,
-   "updated": "2026-12-21 06:06:47.374375512 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16845,
-   "lon": -123.91405,
+   "mmsi": 366999922,
+   "name": "CG47284",
+   "lat": 46.28138,
+   "lon": -124.04671,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 309.3,
    "heading": 511,
-   "updated": "2026-12-21 06:06:57.279087819 +0000 UTC"
+   "updated": "2026-12-21 06:36:45.936914498 +0000 UTC"
+  },
+  {
+   "mmsi": 367529030,
+   "name": "CONNOR FOSS",
+   "lat": 46.21218,
+   "lon": -123.78689,
+   "sog_kn": 1.2,
+   "cog": 356.1,
+   "heading": 277,
+   "updated": "2026-12-21 06:36:37.253626272 +0000 UTC"
+  },
+  {
+   "mmsi": 538012245,
+   "name": "DYNASTY",
+   "lat": 46.23551,
+   "lon": -123.72232,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US LOG",
+   "updated": "2026-12-21 06:37:02.156882208 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16721,
+   "lon": -123.91705,
+   "sog_kn": 0,
+   "cog": 350.1,
+   "heading": 511,
+   "updated": "2026-12-21 06:36:56.075976382 +0000 UTC"
+  },
+  {
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.1687,
+   "lon": -123.91402,
+   "sog_kn": 0,
+   "cog": 309.2,
+   "heading": 97,
+   "updated": "2026-12-21 06:37:01.400956796 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16779,
+   "lon": -123.91439,
+   "sog_kn": 0,
+   "cog": 314.2,
+   "heading": 511,
+   "updated": "2026-12-21 06:36:50.57043212 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18813,
+   "lon": -123.86172,
+   "sog_kn": 0,
+   "cog": 195.9,
+   "heading": 307,
+   "updated": "2026-12-21 06:36:38.549140815 +0000 UTC"
   }
  ]
 }
