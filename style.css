@@ -4944,3 +4944,16 @@ html[data-theme="dark"] body.tcl-rd .sc-edge{
 .school-pill.school-winter{background:#e3f0fb;color:#155a94;border:1px solid #b9d9f2}
 html[data-theme="dark"] .school-pill.school-winter{background:rgba(47,143,214,.25);color:#a8d8f8;border-color:rgba(47,143,214,.45)}
 .school-link{font-weight:700;color:var(--accent-2);text-decoration:underline;text-underline-offset:3px}
+/* Dec 21 2026 (Travis): arrows outside cards at rail edges. */
+body.tcl-rd .sc-wrap{margin:0 44px}
+body.tcl-rd .sc-edge{display:block;width:40px;height:84px;top:50%;transform:translateY(-50%)}
+body.tcl-rd .sc-edge-l{left:-44px}
+body.tcl-rd .sc-edge-r{right:-44px}
+@media (min-width:900px){body.tcl-rd .sc-wrap{margin:0 54px}body.tcl-rd .sc-edge-l{left:-54px}body.tcl-rd .sc-edge-r{right:-54px}}
+body.tcl-rd #tab-news-card .sc-edge{width:40px;height:84px;border-radius:0}
+.nws-badge{display:inline-block;border-radius:999px;padding:2px 9px;margin:0 0 5px;font-size:.62rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.nws-badge-original{background:#dff2e2;color:#1d5c2e;border:1px solid #9fd3ab}
+.nws-badge-exclusive{background:linear-gradient(135deg,#ffd9a8,#ffb066);color:#42250a;border:1px solid #e85d04;font-size:.7rem;padding:4px 12px}
+.nwsx-obadge{display:inline-block;border-radius:999px;padding:2px 9px;margin:0 0 5px;font-size:.6rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:#dff2e2;color:#1d5c2e;border:1px solid #9fd3ab}
+.nwsx-gmedia .nwsx-obadge{position:absolute;top:8px;left:8px;z-index:3}
+.event-note{display:block;color:var(--muted);font-size:.82rem;margin:2px 0 4px}

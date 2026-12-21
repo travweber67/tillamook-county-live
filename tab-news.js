@@ -141,7 +141,9 @@
   function isOwn(s) { return !!s && s.source === OWN_SOURCE; }
   /* Dec 16, 2026: an own-source story flagged exclusive:false runs as a
      regular story with no Exclusive badge or exclusive card styling. */
-  function isExclusive(s) { return isOwn(s) && s.exclusive !== false; }
+  function isExclusive(s) { return isOwn(s) && s.exclusive === true; }
+  function originalBadgeHTML() { return '<span class="nwsx-obadge"><span class="nwsx-xlong">' + esc(OWN_SOURCE) + ' Original Reporting</span><span class="nwsx-xshort">' + OWN_SHORT + ' Original</span></span>'; }
+  function anyBadgeHTML(s) { return isExclusive(s) ? badgeHTML() : (isOwn(s) ? originalBadgeHTML() : ''); }
   function badgeHTML() {
     return '<span class="nwsx-xbadge"><span class="nwsx-xlong">' + esc(OWN_SOURCE) + ' Exclusive</span><span class="nwsx-xshort">' + OWN_SHORT + ' Exclusive</span></span>';
   }
@@ -231,11 +233,11 @@
     if (dek.length > 320) dek = dek.slice(0, dek.lastIndexOf(' ', 320)) + '\u2026';
     return '<article class="card nwsx-feature' + (isExclusive(s) ? ' nwsx-exclusive' : '') + (onHome ? ' nwsx-feature-home' : '') + '">'
       + (s.img ? '<div class="nwsx-feature-media"><img src="' + esc(s.img) + '" alt="" loading="lazy" decoding="async">'
-        + (isExclusive(s) ? badgeHTML() : '')
+        + anyBadgeHTML(s)
         + '</div>'
         + (s.img_credit ? '<p class="news-photo-credit nwsx-feature-credit">' + esc(s.img_credit) + '</p>' : '') : '')
       + '<div class="nwsx-feature-body">'
-      + (!s.img && isExclusive(s) ? badgeHTML() : '')
+      + (!s.img ? anyBadgeHTML(s) : '')
       + '<h3 class="nwsx-feature-title">' + esc(s.title) + '</h3>'
       + (dek ? '<p class="nwsx-feature-dek">' + esc(dek) + '</p>' : '')
       + '<p class="nwsx-feature-meta">' + esc(s.byline || (s.source ? 'By ' + s.source : '')) + (s.date ? ' &middot; ' + esc(longDate(s.date)) : '') + '</p>'
@@ -341,7 +343,7 @@
       var sp = splitStory(s);
       return '<article class="nws-card nwsx-topcard' + (isExclusive(s) ? ' nwsx-exclusive' : '') + '" data-top-idx="' + i + '" tabindex="0" role="button" aria-label="Read: ' + esc(s.title) + '">'
         + (s.img ? '<img class="nws-img" src="' + esc(s.img) + '" alt="" loading="lazy" decoding="async">' : '')
-        + '<span class="nws-body">' + (isExclusive(s) ? badgeHTML() : '') + '<span class="nws-when">' + esc(whenLabel(s.date)) + (s.source ? ' · ' + esc(s.source) : '') + '</span>'
+        + '<span class="nws-body">' + anyBadgeHTML(s) + '<span class="nws-when">' + esc(whenLabel(s.date)) + (s.source ? ' · ' + esc(s.source) : '') + '</span>'
         + labelHtml(s) + '<span class="nws-title nwsx-clamp3">' + esc(s.title) + '</span>'
         + (sp.deck ? '<span class="nwsx-sum">' + esc(sp.deck) + '</span>' : '')
         + shareBtnHtml(s)
@@ -359,7 +361,7 @@
       return '<article class="nwsx-gcard' + (s.img ? '' : ' nwsx-gcard-text') + (isExclusive(s) ? ' nwsx-exclusive' : '') + '" data-gidx="' + i + '">'
         + (s.img ? '<div class="nwsx-gmedia"><img class="nwsx-gimg" src="' + esc(s.img) + '" alt="" loading="lazy" decoding="async">'
           + (s.img_credit ? '<p class="news-photo-credit nwsx-gcredit">' + esc(s.img_credit) + '</p>' : '')
-          + (isExclusive(s) ? badgeHTML() : '') + '</div>' : '')
+          + anyBadgeHTML(s) + '</div>' : '')
         + '<div class="nwsx-gbody">'
         + (isExclusive(s) && !s.img ? badgeHTML() : '')
         + '<p class="nwsx-meta">' + esc(whenLabel(s.date)) + (s.source ? ' · ' + esc(s.source) : '') + '</p>'

@@ -3350,6 +3350,7 @@ function cevKindBar() {
     + ' <span class="cev-kind-dot kind-muni" aria-hidden="true"></span> City &amp; County</p>';
 }
 function renderEvents() {
+  if (typeof evsEnrichAll === 'function') evsEnrichAll();
   const body = $('events-body');
   if (!eventsCache) return;
   const snap = eventsCache;
@@ -10614,15 +10615,14 @@ function evsImgFor(ev, used) {
   if (ev.img) chains.push([ev.img]);
   for (const [re, imgs] of EVS_BY_TITLE) if (re.test(hay)) { chains.push(imgs); break; }
   for (const [re, imgs] of EVS_CATS) if (re.test(hay)) chains.push(imgs);
-  const mo = ev.date ? parseInt(ev.date.slice(5, 7), 10) : 0;
-  if (mo === 11 || mo === 12) chains.push(EVS_SEASONAL);
-  chains.push(EVS_GENERIC);
+  /* Dec 21 2026 (Travis): no seasonal/generic county pool. */
+  chains.push(['img/icons/icon-events.png']);
   for (const chain of chains) for (const src of chain) {
     if (!used.has(src)) { used.add(src); return src; }
   }
   /* Everything in every chain is already showing: reuse the
      least-specific pool (a repeat beats a broken card). */
-  return EVS_GENERIC[0];
+  return 'img/icons/icon-events.png';
 }
 /* Series date line (Travis, Dec 4, 2026): "Dec 5\u201320 \u00b7 Sat & Sun,
    11 AM" \u2014 the range, the day pattern when the series does not run
@@ -10691,6 +10691,24 @@ function evsOpenEvent(key) {
     }
   }, 450);
 }
+
+/* EVENT INFO (Travis, Dec 21 2026): verified descriptions/venues for
+   county calendar entries; closures/cancellations calendar-only. */
+const EVS_INFO = [
+  [/community update/i, {note:'Weekly Board of Commissioners community update with county departments, health partners and city updates. Join virtually or on KTIL-FM 95.9.', location:'Tillamook County, virtual and KTIL-FM 95.9', img:'img/events/ev-meeting-table.jpg'}],
+  [/board of commissioners' meeting/i, {note:'Regular Wednesday Board of Commissioners meeting, public comment welcome.', location:'Tillamook County Courthouse, Room 106, 201 Laurel Ave, Tillamook', img:'img/card-courthouse.jpg'}],
+  [/board briefing/i, {note:'Weekly commissioner updates briefing.', location:'Tillamook County Courthouse, Room 106, 201 Laurel Ave, Tillamook', img:'img/card-courthouse.jpg'}],
+  [/christmas eve\/christmas day/i, {note:'County offices closed for Christmas Eve and Christmas Day, including the library, Public Works, Community Development, Surveyor, and Health and Human Services.', location:'Tillamook County offices'}],
+  [/new year'?s day/i, {note:'County offices closed for New Year\u2019s Day, including the library and county departments.', location:'Tillamook County offices'}]
+];
+function evsEnrich(ev){ if(!ev||ev._enriched) return ev; ev._enriched=1;
+  for(const [re,info] of EVS_INFO){ if(re.test(ev.title||'')){
+    if(!ev.note&&info.note)ev.note=info.note;
+    if(!ev.location&&info.location)ev.location=info.location;
+    if(!ev.img&&info.img){ev.img=info.img;ev.img_origin='subject-photo';}
+    break; } } return ev; }
+function evsEnrichAll(){ if(typeof eventsCache!=='undefined'&&eventsCache&&eventsCache.events) eventsCache.events.forEach(evsEnrich); }
+function evsIsNonEvent(ev){ return /closed|closure|cancel|no meeting|furlough/i.test(ev.title||''); }
 function buildEventScroller() {
   const sec = document.getElementById('ev-scroll');
   const track = document.getElementById('ev-scroll-track');
@@ -10705,7 +10723,9 @@ function buildEventScroller() {
        OFF the Today scroller — this section leads with community
        events. They still render on the calendar / Events view on
        their correct dates; nothing is removed from the data. */
-    if (evKindOf(ev) === 'muni') return;
+    evsEnrich(ev);
+    if (evsIsNonEvent(ev)) return;
+    if (evKindOf(ev) === 'muni' && !/community update|board of commissioners/i.test(ev.title||'')) return;
     const k = evcalKeyOf(ev);
     if (seen.has(k)) return;
     seen.add(k);
@@ -10856,7 +10876,7 @@ function newsCardHtml(s, i) {
   if (sum.length > 220) sum = sum.slice(0, sum.lastIndexOf(' ', 220)) + '\u2026';
   return '<a class="nws-card" href="#news-card" data-news-idx="' + i + '">'
     + (s.img ? '<img class="nws-img" src="' + esc(s.img) + '" alt="" loading="lazy" decoding="async">' : '')
-    + '<span class="nws-body"><span class="nws-when">' + esc(newsWhen(s)) + '</span>'
+    + '<span class="nws-body">' + (s.source === 'Tillamook County Live' ? (s.exclusive === true ? '<span class="nws-badge nws-badge-exclusive">Tillamook County Live Exclusive</span>' : '<span class="nws-badge nws-badge-original">Tillamook County Live Original Reporting</span>') : '') + '<span class="nws-when">' + esc(newsWhen(s)) + '</span>'
     + newsLabelHtml(s) + '<span class="nws-title">' + esc(s.title || '') + '</span>'
     + (sum ? '<span class="nws-sum">' + esc(sum) + '</span>' : '')
     + (s.source ? '<span class="nws-loc">' + esc(s.source) + '</span>' : '')
@@ -11068,7 +11088,6 @@ function buildNewsScroller() {
     const seen = {}; const merged = [];
     [data, extra].forEach((d, di) => {
       ((d && d.stories) || []).forEach(s => {
-        if (di === 1 && !(newsIsOwnStory(s) && newsAgeDays(s) <= 10)) return;
         const key = (s.title || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
         if (!key) return;
         if (key in seen) {
@@ -11079,8 +11098,8 @@ function buildNewsScroller() {
         seen[key] = merged.length; merged.push(s);
       });
     });
-    const fresh = merged.filter(s => newsIsOwnStory(s) || newsAgeDays(s) <= 4);
-    const stories = newsOwnFirst(newsDedupeClusters(rankNewsStories(fresh)));
+    merged.sort((a, b) => (a.rank || 99) - (b.rank || 99));
+    const stories = newsDedupeClusters(merged);
     newsStoriesCache = stories;
     renderNewsList();
     const upd = document.getElementById('news-updated');
