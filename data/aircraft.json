@@ -1,87 +1,37 @@
 {
- "fetched_at": "2026-12-21T23:06:29Z",
+ "fetched_at": "2026-12-21T23:36:29Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
  "aircraft": [
   {
-   "hex": "ae1471",
-   "callsign": "RCH1820",
-   "type": "C17",
-   "alt_ft": 35975,
-   "gs_kn": 415.0,
-   "track": 348.74,
-   "lat": 44.858688,
-   "lon": -123.546818
+   "hex": "a26faf",
+   "callsign": "N256VM",
+   "type": "S22T",
+   "alt_ft": 8975,
+   "gs_kn": 182.5,
+   "track": 184.4,
+   "lat": 45.033005,
+   "lon": -124.009487
   },
   {
-   "hex": "a1c9a0",
-   "callsign": "N214NX",
-   "type": "PC12",
-   "alt_ft": 6975,
-   "gs_kn": 224.4,
-   "track": 195.77,
-   "lat": 45.249527,
-   "lon": -123.1587
+   "hex": "ad4f2a",
+   "callsign": "CFS7686",
+   "type": "C208",
+   "alt_ft": 5625,
+   "gs_kn": 169.7,
+   "track": 5.07,
+   "lat": 44.981565,
+   "lon": -123.322002
   },
   {
-   "hex": "ac0bde",
-   "callsign": "SWA296",
-   "type": "B38M",
-   "alt_ft": 35000,
-   "gs_kn": 502.4,
-   "track": 175.78,
-   "lat": 45.991516,
-   "lon": -123.099472
-  },
-  {
-   "hex": "a7687b",
-   "callsign": "ASA258",
-   "type": "B738",
-   "alt_ft": 37000,
-   "gs_kn": 480.2,
-   "track": 175.94,
-   "lat": 45.61165,
-   "lon": -123.060127
-  },
-  {
-   "hex": "a0c538",
-   "callsign": "N149MF",
-   "type": "BE9L",
-   "alt_ft": null,
-   "gs_kn": 0.1,
-   "track": null,
-   "lat": 45.534618,
-   "lon": -122.945285
-  },
-  {
-   "hex": "a73d45",
-   "callsign": "ASA236",
-   "type": "B738",
-   "alt_ft": 8800,
-   "gs_kn": 245.3,
-   "track": 254.15,
-   "lat": 45.665085,
-   "lon": -122.856222
-  },
-  {
-   "hex": "a60f84",
-   "callsign": "AMF1918",
-   "type": "B190",
-   "alt_ft": 5925,
-   "gs_kn": 203.2,
-   "track": 182.54,
-   "lat": 45.50593,
-   "lon": -122.839943
-  },
-  {
-   "hex": "a4cc00",
-   "callsign": "SKW3404",
-   "type": "E75L",
-   "alt_ft": 15175,
-   "gs_kn": 328.9,
-   "track": 148.68,
-   "lat": 45.438675,
-   "lon": -122.80511
+   "hex": "ad3986",
+   "callsign": "N951MW",
+   "type": "SLG2",
+   "alt_ft": 1250,
+   "gs_kn": 85.0,
+   "track": 188.8,
+   "lat": 45.473282,
+   "lon": -123.106515
   }
  ]
 }
