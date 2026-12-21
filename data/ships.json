@@ -1,66 +1,47 @@
 {
- "fetched_at": "2026-12-21T19:36:26Z",
+ "fetched_at": "2026-12-21T20:06:27Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19247,
-   "lon": -123.82156,
-   "sog_kn": 11.1,
-   "cog": 246.1,
-   "heading": 248,
-   "updated": "2026-12-21 19:36:54.703253193 +0000 UTC"
+   "mmsi": 538012687,
+   "name": "GRAND RACE",
+   "lat": 46.32174,
+   "lon": -124.39587,
+   "sog_kn": 2,
+   "cog": 122.6,
+   "heading": 218,
+   "updated": "2026-12-21 20:06:46.819129962 +0000 UTC"
   },
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.16861,
-   "lon": -123.91398,
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.1681,
+   "lon": -123.91427,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 131.7,
    "heading": 511,
-   "updated": "2026-12-21 19:36:44.546187592 +0000 UTC"
+   "updated": "2026-12-21 20:07:08.780808011 +0000 UTC"
   },
   {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16776,
-   "lon": -123.91437,
-   "sog_kn": 0,
-   "cog": 149.8,
-   "heading": 511,
-   "updated": "2026-12-21 19:36:44.099205012 +0000 UTC"
-  },
-  {
-   "mmsi": 367343270,
-   "name": "QUEST",
-   "lat": 46.1672,
-   "lon": -123.9181,
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19993,
+   "lon": -123.76048,
    "type_code": 30,
    "type": "Fishing",
-   "updated": "2026-12-21 19:36:57.3399041 +0000 UTC"
+   "destination": "ASTORIA JAUN",
+   "updated": "2026-12-21 20:07:09.125069807 +0000 UTC"
   },
   {
-   "mmsi": 368502980,
-   "name": "TUULI C",
-   "lat": 46.18913,
-   "lon": -123.86036,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "US^0TDK>1059",
-   "updated": "2026-12-21 19:36:50.138041575 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16845,
-   "lon": -123.91405,
-   "sog_kn": 0,
-   "cog": 360,
+   "mmsi": 338123766,
+   "name": "PATRIOT",
+   "lat": 46.27441,
+   "lon": -123.94771,
+   "sog_kn": 0.7,
+   "cog": 225.9,
    "heading": 511,
-   "updated": "2026-12-21 19:36:56.040810946 +0000 UTC"
+   "updated": "2026-12-21 20:06:58.007814728 +0000 UTC"
   }
  ]
 }
