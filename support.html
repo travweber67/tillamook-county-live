@@ -18,7 +18,7 @@ const SUPPORT_LINKS = {
   monthlyCustom: "https://buy.stripe.com/4gMeVf77Y14YaX33fxdwc0t"
 };
 </script>
-<link rel="stylesheet" href="style.css?v=119">
+<link rel="stylesheet" href="style.css?v=120">
 <style>
   :root{
     --bg:#f1ecdc; --panel:#fbf8ee; --border:#d9d1b6; --text:#1e2b1f;
@@ -138,17 +138,17 @@ const SUPPORT_LINKS = {
       <span class="photo-cap">Twin Rocks, Rockaway Beach</span>
       <div class="head-text">
         <h2>Powered by readers like you</h2>
-        <p>Tillamook County Live is free for everyone — and it stays that way because neighbors chip in a few dollars to keep it running.</p>
+        <p>Tillamook County Live is free for everyone, and it stays that way because neighbors chip in a few dollars to keep it running.</p>
       </div>
     </div>
     <div class="support-body">
       <div class="from-travis">
-        <p>I'm Travis Weber. I run Tillamook County Live from St. Helens, covering the coast every day — tides, roads, events, and the news in between. If it's been useful to you, your support is what keeps it free for the whole coast.</p>
-        <p class="sig">— Travis Weber</p>
+        <p>I'm Travis Weber. I run Tillamook County Live from St. Helens, covering the coast every day, tides, roads, events, and the news in between. If it's been useful to you, your support is what keeps it free for the whole coast.</p>
+        <p class="sig">Travis Weber</p>
       </div>
 
       <p>There's no paywall and there never will be. If the events calendar, the tide and surf info, or a heads-up about what's happening up and down the coast has been worth something to you, this is how you can help keep it going:</p>
-      <p class="scale-line">Read up and down the coast every day — free for everyone.</p>
+      <p class="scale-line">Read up and down the coast every day, free for everyone.</p>
 
       <div class="freq-toggle" role="tablist" aria-label="How often">
         <button id="freq-monthly" class="active" type="button">Monthly Supporter</button>
@@ -173,10 +173,10 @@ const SUPPORT_LINKS = {
         <div class="custom-wrap"><span>$</span><input id="custom-amt" type="number" min="1" max="10000" step="1" inputmode="numeric" placeholder="Any amount"></div>
       </div>
 
-      <button class="go-btn" id="go-btn" type="button">Become a Monthly Supporter — $5/month</button>
+      <button class="go-btn" id="go-btn" type="button">Become a Monthly Supporter: $5/month</button>
       <div class="secure-line">Secure payment by Stripe · Apple Pay &amp; cards welcome</div>
 
-      <p class="disclosure">Tillamook County Live is run by Nomad Development Group, a for-profit business — not a charity. Your support helps keep the site free for everyone, and it isn't tax-deductible. Sent it by mistake? Email us within 30 days for a full refund.</p>
+      <p class="disclosure">Tillamook County Live is run by Nomad Development Group, a for-profit business, not a charity. Your support helps keep the site free for everyone, and it isn't tax-deductible. Sent it by mistake? Email us within 30 days for a full refund.</p>
 
       <p style="margin-top:1.1rem"><strong>What your support pays for:</strong></p>
       <ul class="pays-for">
@@ -231,7 +231,7 @@ const SUPPORT_LINKS = {
     var a = currentAmount();
     var label = "$" + (a % 1 === 0 ? a.toFixed(0) : a.toFixed(2));
     goBtn.textContent = freq === "monthly"
-      ? "Become a Monthly Supporter — " + label + "/month. Renews automatically; cancel anytime in two clicks, no questions asked."
+      ? "Become a Monthly Supporter, " + label + "/month. Renews automatically; cancel anytime in two clicks, no questions asked."
       : "Support with " + label;
   }
   function pick(link){
