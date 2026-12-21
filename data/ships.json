@@ -1,47 +1,67 @@
 {
- "fetched_at": "2026-12-20T23:36:11Z",
+ "fetched_at": "2026-12-21T00:06:11Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 563077500,
-   "name": "AOM SVEVA",
-   "lat": 46.21198,
-   "lon": -123.79332,
+   "mmsi": 538009278,
+   "name": "AKTI",
+   "lat": 46.2279,
+   "lon": -124.12394,
+   "sog_kn": 8.9,
+   "cog": 55.7,
+   "heading": 53,
+   "updated": "2026-12-21 00:06:54.300583796 +0000 UTC"
+  },
+  {
+   "mmsi": 441307000,
+   "name": "BOYANG TAURUS",
+   "lat": 46.21613,
+   "lon": -123.78325,
    "type_code": 70,
    "type": "Cargo ship",
-   "destination": "US PDX",
-   "updated": "2026-12-20 23:36:55.785702074 +0000 UTC"
+   "destination": "KALAMA,WASHINGTON",
+   "updated": "2026-12-21 00:06:42.699595544 +0000 UTC"
   },
   {
-   "mmsi": 366979360,
-   "name": "ARTHUR FOSS",
-   "lat": 46.20059,
-   "lon": -123.7584,
-   "type_code": 31,
-   "type": "Towing",
-   "destination": "SEATTLE",
-   "updated": "2026-12-20 23:36:44.277823359 +0000 UTC"
-  },
-  {
-   "mmsi": 367384460,
-   "name": "MAVERICK",
-   "lat": 46.16711,
-   "lon": -123.9183,
+   "mmsi": 366999922,
+   "name": "CG47284",
+   "lat": 46.28138,
+   "lon": -124.04671,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 309.3,
    "heading": 511,
-   "updated": "2026-12-20 23:36:51.790379105 +0000 UTC"
+   "updated": "2026-12-21 00:06:45.788999551 +0000 UTC"
   },
   {
-   "mmsi": 367740820,
-   "name": "RELIEF",
-   "lat": 46.18997,
-   "lon": -123.85416,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "destination": "ASTORIA NARBOR OPS",
-   "updated": "2026-12-20 23:36:47.212776722 +0000 UTC"
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.91792,
+   "sog_kn": 0,
+   "cog": 111,
+   "heading": 177,
+   "updated": "2026-12-21 00:06:48.579563315 +0000 UTC"
+  },
+  {
+   "mmsi": 538012687,
+   "name": "GRAND RACE",
+   "lat": 46.24179,
+   "lon": -124.91695,
+   "sog_kn": 2.3,
+   "cog": 42.2,
+   "heading": 25,
+   "updated": "2026-12-21 00:06:57.773751332 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18811,
+   "lon": -123.8617,
+   "sog_kn": 0,
+   "cog": 280.9,
+   "heading": 308,
+   "updated": "2026-12-21 00:06:50.412443129 +0000 UTC"
   }
  ]
 }
