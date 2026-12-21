@@ -1,46 +1,67 @@
 {
- "fetched_at": "2026-12-21T11:36:20Z",
+ "fetched_at": "2026-12-21T12:06:21Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367439830,
-   "lat": 46.1688,
-   "lon": -123.91388,
+   "mmsi": 367605150,
+   "name": "ASTORIA",
+   "lat": 46.16838,
+   "lon": -123.91865,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-21 11:37:05.997285175 +0000 UTC"
+   "cog": 352.6,
+   "heading": 349,
+   "updated": "2026-12-21 12:07:09.896722491 +0000 UTC"
   },
   {
    "mmsi": 367327250,
    "name": "ENDEAVOR",
-   "lat": 46.1686,
-   "lon": -123.91401,
+   "lat": 46.16859,
+   "lon": -123.91399,
    "sog_kn": 0,
-   "cog": 184.6,
+   "cog": 174.5,
    "heading": 511,
-   "updated": "2026-12-21 11:36:44.396783731 +0000 UTC"
+   "updated": "2026-12-21 12:06:55.214056689 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16718,
+   "lon": -123.91708,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-21 12:07:05.851896781 +0000 UTC"
+  },
+  {
+   "mmsi": 303436000,
+   "name": "MELISSA C",
+   "lat": 46.18906,
+   "lon": -123.85924,
+   "sog_kn": 0,
+   "cog": 108.5,
+   "heading": 137,
+   "updated": "2026-12-21 12:07:04.20579462 +0000 UTC"
+  },
+  {
+   "mmsi": 368505520,
+   "name": "NIP N TUCK",
+   "lat": 46.18842,
+   "lon": -123.86225,
+   "sog_kn": 0,
+   "cog": 20.9,
+   "heading": 511,
+   "updated": "2026-12-21 12:07:10.602040468 +0000 UTC"
   },
   {
    "mmsi": 367046890,
    "name": "PACIFIC FUTURE",
-   "lat": 46.1678,
-   "lon": -123.91445,
+   "lat": 46.16781,
+   "lon": -123.91443,
    "sog_kn": 0,
-   "cog": 201.6,
+   "cog": 178.4,
    "heading": 511,
-   "updated": "2026-12-21 11:36:50.706094926 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18811,
-   "lon": -123.86172,
-   "sog_kn": 0,
-   "cog": 308.4,
-   "heading": 308,
-   "updated": "2026-12-21 11:36:58.123854841 +0000 UTC"
+   "updated": "2026-12-21 12:07:01.232134085 +0000 UTC"
   }
  ]
 }
