@@ -1,37 +1,55 @@
 {
- "fetched_at": "2026-12-21T09:06:18Z",
+ "fetched_at": "2026-12-21T09:36:18Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16777,
-   "lon": -123.91444,
+   "mmsi": 366979360,
+   "name": "ARTHUR FOSS",
+   "lat": 46.20059,
+   "lon": -123.75838,
+   "type_code": 31,
+   "type": "Towing",
+   "destination": "SEATTLE",
+   "updated": "2026-12-21 09:37:04.590945076 +0000 UTC"
+  },
+  {
+   "mmsi": 538012245,
+   "name": "DYNASTY",
+   "lat": 46.23456,
+   "lon": -123.72513,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US LOG",
+   "updated": "2026-12-21 09:36:45.312381939 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30464,
+   "lon": -124.04028,
    "sog_kn": 0,
-   "cog": 320.7,
+   "cog": 336.2,
    "heading": 511,
-   "updated": "2026-12-21 09:07:02.202591798 +0000 UTC"
+   "updated": "2026-12-21 09:36:45.570947331 +0000 UTC"
   },
   {
-   "mmsi": 367740820,
-   "name": "RELIEF",
-   "lat": 46.18996,
-   "lon": -123.85417,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "destination": "ASTORIA NARBOR OPS",
-   "updated": "2026-12-21 09:07:02.435393134 +0000 UTC"
+   "mmsi": 367384460,
+   "name": "MAVERICK",
+   "lat": 46.1671,
+   "lon": -123.91832,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-21 09:36:52.301815105 +0000 UTC"
   },
   {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18812,
-   "lon": -123.8617,
-   "sog_kn": 0,
-   "cog": 339.3,
-   "heading": 308,
-   "updated": "2026-12-21 09:06:57.689225338 +0000 UTC"
+   "mmsi": 367343270,
+   "name": "QUEST",
+   "lat": 46.16718,
+   "lon": -123.9181,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-21 09:36:35.742920917 +0000 UTC"
   }
  ]
 }
