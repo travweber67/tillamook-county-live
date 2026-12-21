@@ -1,37 +1,47 @@
 {
- "fetched_at": "2026-12-21T16:06:24Z",
+ "fetched_at": "2026-12-21T16:36:25Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367605150,
-   "name": "ASTORIA",
-   "lat": 46.16842,
-   "lon": -123.91862,
+   "mmsi": 366999934,
+   "name": "47241",
+   "lat": 46.28128,
+   "lon": -124.04681,
    "sog_kn": 0,
-   "cog": 352.6,
-   "heading": 349,
-   "updated": "2026-12-21 16:07:08.693888294 +0000 UTC"
-  },
-  {
-   "mmsi": 366999922,
-   "name": "CG47284",
-   "lat": 46.28139,
-   "lon": -124.04671,
-   "sog_kn": 0,
-   "cog": 309.3,
+   "cog": 17.5,
    "heading": 511,
-   "updated": "2026-12-21 16:06:45.752458784 +0000 UTC"
+   "updated": "2026-12-21 16:37:03.920355361 +0000 UTC"
   },
   {
-   "mmsi": 636019820,
-   "name": "FEDERAL OAK",
-   "lat": 46.02042,
-   "lon": -124.21373,
-   "sog_kn": 3.7,
-   "cog": 40.7,
-   "heading": 350,
-   "updated": "2026-12-21 16:06:54.69343647 +0000 UTC"
+   "mmsi": 368126190,
+   "name": "GERONIMO",
+   "lat": 46.03279,
+   "lon": -124.68748,
+   "sog_kn": 3,
+   "cog": 333.1,
+   "heading": 325,
+   "updated": "2026-12-21 16:37:01.487905304 +0000 UTC"
+  },
+  {
+   "mmsi": 303436000,
+   "name": "MELISSA C",
+   "lat": 46.18909,
+   "lon": -123.85926,
+   "sog_kn": 0,
+   "cog": 293.3,
+   "heading": 137,
+   "updated": "2026-12-21 16:37:06.308028231 +0000 UTC"
+  },
+  {
+   "mmsi": 477050400,
+   "name": "WEN DE",
+   "lat": 46.17981,
+   "lon": -124.27456,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "KALAMA",
+   "updated": "2026-12-21 16:36:58.8358976 +0000 UTC"
   }
  ]
 }
