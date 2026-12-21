@@ -1,37 +1,66 @@
 {
- "fetched_at": "2026-12-21T01:36:13Z",
+ "fetched_at": "2026-12-21T02:06:13Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 538009278,
-   "name": "AKTI",
-   "lat": 46.19575,
-   "lon": -123.82362,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "USAST",
-   "updated": "2026-12-21 01:36:50.595248183 +0000 UTC"
+   "mmsi": 367617080,
+   "lat": 46.16946,
+   "lon": -123.91356,
+   "sog_kn": 0.1,
+   "cog": 247.6,
+   "heading": 511,
+   "updated": "2026-12-21 02:06:57.047154596 +0000 UTC"
   },
   {
-   "mmsi": 366979360,
-   "name": "ARTHUR FOSS",
-   "lat": 46.20058,
-   "lon": -123.7584,
-   "type_code": 31,
-   "type": "Towing",
-   "destination": "SEATTLE",
-   "updated": "2026-12-21 01:36:38.811499077 +0000 UTC"
+   "mmsi": 369493007,
+   "name": "CG47207",
+   "lat": 46.28154,
+   "lon": -124.04667,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "destination": "COLUMBIA RIVER",
+   "updated": "2026-12-21 02:06:44.89024003 +0000 UTC"
   },
   {
-   "mmsi": 303436000,
-   "name": "MELISSA C",
-   "lat": 46.18908,
-   "lon": -123.85926,
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.24501,
+   "lon": -124.08774,
+   "sog_kn": 22.5,
+   "cog": 232.8,
+   "heading": 224,
+   "updated": "2026-12-21 02:06:55.440951667 +0000 UTC"
+  },
+  {
+   "mmsi": 538012687,
+   "name": "GRAND RACE",
+   "lat": 46.31073,
+   "lon": -124.80954,
+   "sog_kn": 5,
+   "cog": 14.8,
+   "heading": 4,
+   "updated": "2026-12-21 02:06:41.349269676 +0000 UTC"
+  },
+  {
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16871,
+   "lon": -123.91403,
    "sog_kn": 0,
-   "cog": 108.5,
+   "cog": 226.2,
+   "heading": 97,
+   "updated": "2026-12-21 02:07:01.187591326 +0000 UTC"
+  },
+  {
+   "mmsi": 368502980,
+   "name": "TUULI C",
+   "lat": 46.18912,
+   "lon": -123.8596,
+   "sog_kn": 0,
+   "cog": 84.4,
    "heading": 138,
-   "updated": "2026-12-21 01:37:02.750089221 +0000 UTC"
+   "updated": "2026-12-21 02:06:37.084776945 +0000 UTC"
   }
  ]
 }
