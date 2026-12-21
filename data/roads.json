@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-21T07:06:17Z",
+ "fetched_at": "2026-12-21T07:36:17Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "13 incidents in the county scope; 113 active statewide."
+   "note": "12 incidents in the county scope; 114 active statewide."
   }
  ],
  "incidents": [
@@ -71,19 +71,6 @@
    "lon": -123.94345,
    "start": "2026-12-20T14:22:44.06-08:00",
    "updated": "2026-12-20T14:26:21-08:00",
-   "source": "ODOT TripCheck"
-  },
-  {
-   "title": "Obstruction \u2014 Hazardous Tree Or Vegetation",
-   "desc": "Hazardous tree or vegetation. Prepare to slow. Estimated delay of 20 minutes - 2 hours.",
-   "impact": "Estimated delay of 20 minutes - 2 hours",
-   "place": "US101, 1 mile South of Cloverdale",
-   "route": "US101",
-   "milepost": 87.99,
-   "lat": 45.20022,
-   "lon": -123.89404,
-   "start": "2026-12-20T19:35:18.417-08:00",
-   "updated": "2026-12-20T20:03:25-08:00",
    "source": "ODOT TripCheck"
   },
   {
@@ -178,5 +165,5 @@
    "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 113
+ "odot_active_statewide": 114
 }
