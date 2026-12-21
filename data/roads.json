@@ -1,6 +1,117 @@
 {
- "fetched_at": "2026-12-21T04:36:15Z",
- "status": "error",
- "note": "TripCheck incident feed returned HTTP 0.",
- "incidents": []
+ "fetched_at": "2026-12-21T05:06:15Z",
+ "sources": [
+  {
+   "name": "ODOT TripCheck incidents (keyless feed)",
+   "status": "ok",
+   "note": "8 incidents in the county scope; 99 active statewide."
+  }
+ ],
+ "incidents": [
+  {
+   "title": "Obstruction \u2014 Downed Power Lines",
+   "desc": "Downed power lines. Use an alternate route. Estimated delay of 2 hours or greater.",
+   "impact": "Estimated delay of 2 hours or greater",
+   "place": "ORE131, 2 miles West of Tillamook",
+   "route": "OR131",
+   "milepost": 7.02,
+   "lat": 45.45138,
+   "lon": -123.87842,
+   "start": "2026-12-20T19:06:43.18-08:00",
+   "updated": "2026-12-20T20:42:54-08:00",
+   "source": "ODOT TripCheck"
+  },
+  {
+   "title": "Miscellaneous \u2014 Closure",
+   "desc": "The highway is closed. Follow detour. Closure with Detour.",
+   "impact": "Closure with Detour",
+   "place": "ORE6, 1 mile East of Tillamook",
+   "route": "OR6",
+   "milepost": 0.5,
+   "lat": 45.45692,
+   "lon": -123.83372,
+   "start": "2026-12-20T15:38:40.263-08:00",
+   "updated": "2026-12-20T17:14:04-08:00",
+   "source": "ODOT TripCheck"
+  },
+  {
+   "title": "Weather Event \u2014 Flood Warning",
+   "desc": "Flood warning. Use caution. Informational Only.",
+   "impact": "Informational Only",
+   "place": "US101, 2 miles South of Seaside",
+   "route": "US101",
+   "milepost": 22.5,
+   "lat": 45.97471,
+   "lon": -123.92742,
+   "start": "2026-12-20T18:11:52.367-08:00",
+   "updated": "2026-12-20T18:12:27-08:00",
+   "source": "ODOT TripCheck"
+  },
+  {
+   "title": "Weather Event \u2014 Flood Warning",
+   "desc": "Flood warning. Use caution. Informational Only.",
+   "impact": "Informational Only",
+   "place": "US101, 2 miles South of Seaside",
+   "route": "US101",
+   "milepost": 22.5,
+   "lat": 45.97471,
+   "lon": -123.92742,
+   "start": "2026-12-20T18:11:52.367-08:00",
+   "updated": "2026-12-20T18:12:27-08:00",
+   "source": "ODOT TripCheck"
+  },
+  {
+   "title": "Obstruction \u2014 High-Water",
+   "desc": "High water is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
+   "impact": "No to Minimum Delay",
+   "place": "US101, Rockaway Beach",
+   "route": "US101",
+   "milepost": 50.56,
+   "lat": 45.61622,
+   "lon": -123.94345,
+   "start": "2026-12-20T14:22:44.06-08:00",
+   "updated": "2026-12-20T14:26:21-08:00",
+   "source": "ODOT TripCheck"
+  },
+  {
+   "title": "Obstruction \u2014 Hazardous Tree Or Vegetation",
+   "desc": "Hazardous tree or vegetation. Prepare to slow. Estimated delay under 20 minutes.",
+   "impact": "Estimated delay under 20 minutes",
+   "place": "US101, 1 mile South of Cloverdale",
+   "route": "US101",
+   "milepost": 87.99,
+   "lat": 45.20022,
+   "lon": -123.89404,
+   "start": "2026-12-20T19:35:18.417-08:00",
+   "updated": "2026-12-20T20:03:25-08:00",
+   "source": "ODOT TripCheck"
+  },
+  {
+   "title": "Obstruction \u2014 High-Water",
+   "desc": "High water is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
+   "impact": "No to Minimum Delay",
+   "place": "US101, Lincoln City",
+   "route": "US101",
+   "milepost": 111.8,
+   "lat": 45.00148,
+   "lon": -123.98708,
+   "start": "2026-12-20T15:51:04.723-08:00",
+   "updated": "2026-12-20T16:02:59-08:00",
+   "source": "ODOT TripCheck"
+  },
+  {
+   "title": "Obstruction \u2014 High-Water",
+   "desc": "High water is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
+   "impact": "No to Minimum Delay",
+   "place": "US101, Lincoln City",
+   "route": "US101",
+   "milepost": 113.97,
+   "lat": 44.97977,
+   "lon": -124.00992,
+   "start": "2026-12-20T13:13:32.473-08:00",
+   "updated": "2026-12-20T13:33:29-08:00",
+   "source": "ODOT TripCheck"
+  }
+ ],
+ "odot_active_statewide": 99
 }
