@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-21T08:36:18Z",
+ "fetched_at": "2026-12-21T09:06:18Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "12 incidents in the county scope; 110 active statewide."
+   "note": "9 incidents in the county scope; 120 active statewide."
   }
  ],
  "incidents": [
@@ -32,45 +32,6 @@
    "lon": -123.83372,
    "start": "2026-12-20T15:38:40.263-08:00",
    "updated": "2026-12-20T17:14:04-08:00",
-   "source": "ODOT TripCheck"
-  },
-  {
-   "title": "Weather Event \u2014 Flood Warning",
-   "desc": "Flood warning. Use caution. Informational Only.",
-   "impact": "Informational Only",
-   "place": "US101, 2 miles South of Seaside",
-   "route": "US101",
-   "milepost": 22.5,
-   "lat": 45.97471,
-   "lon": -123.92742,
-   "start": "2026-12-20T18:11:52.367-08:00",
-   "updated": "2026-12-20T18:12:27-08:00",
-   "source": "ODOT TripCheck"
-  },
-  {
-   "title": "Weather Event \u2014 Flood Warning",
-   "desc": "Flood warning. Use caution. Informational Only.",
-   "impact": "Informational Only",
-   "place": "US101, 2 miles South of Seaside",
-   "route": "US101",
-   "milepost": 22.5,
-   "lat": 45.97471,
-   "lon": -123.92742,
-   "start": "2026-12-20T18:11:52.367-08:00",
-   "updated": "2026-12-20T18:12:27-08:00",
-   "source": "ODOT TripCheck"
-  },
-  {
-   "title": "Obstruction \u2014 High-Water",
-   "desc": "High water is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
-   "impact": "No to Minimum Delay",
-   "place": "US101, Rockaway Beach",
-   "route": "US101",
-   "milepost": 50.56,
-   "lat": 45.61622,
-   "lon": -123.94345,
-   "start": "2026-12-20T14:22:44.06-08:00",
-   "updated": "2026-12-20T14:26:21-08:00",
    "source": "ODOT TripCheck"
   },
   {
@@ -165,5 +126,5 @@
    "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 110
+ "odot_active_statewide": 120
 }

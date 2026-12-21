@@ -1,66 +1,37 @@
 {
- "fetched_at": "2026-12-21T08:36:18Z",
+ "fetched_at": "2026-12-21T09:06:18Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367688470,
-   "lat": 46.3043,
-   "lon": -124.03588,
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16777,
+   "lon": -123.91444,
    "sog_kn": 0,
-   "cog": 128.9,
+   "cog": 320.7,
    "heading": 511,
-   "updated": "2026-12-21 08:36:53.888204306 +0000 UTC"
+   "updated": "2026-12-21 09:07:02.202591798 +0000 UTC"
   },
   {
-   "mmsi": 369493007,
-   "name": "CG47207",
-   "lat": 46.28155,
-   "lon": -124.04668,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "destination": "COLUMBIA RIVER",
-   "updated": "2026-12-21 08:36:46.167058331 +0000 UTC"
+   "mmsi": 367740820,
+   "name": "RELIEF",
+   "lat": 46.18996,
+   "lon": -123.85417,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "destination": "ASTORIA NARBOR OPS",
+   "updated": "2026-12-21 09:07:02.435393134 +0000 UTC"
   },
   {
-   "mmsi": 366999922,
-   "name": "CG47284",
-   "lat": 46.28139,
-   "lon": -124.04671,
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18812,
+   "lon": -123.8617,
    "sog_kn": 0,
-   "cog": 309.3,
-   "heading": 511,
-   "updated": "2026-12-21 08:36:46.790938974 +0000 UTC"
-  },
-  {
-   "mmsi": 538012245,
-   "name": "DYNASTY",
-   "lat": 46.23419,
-   "lon": -123.72364,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US LOG",
-   "updated": "2026-12-21 08:36:45.598688418 +0000 UTC"
-  },
-  {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16724,
-   "lon": -123.91709,
-   "sog_kn": 0,
-   "cog": 7.7,
-   "heading": 511,
-   "updated": "2026-12-21 08:36:36.358723834 +0000 UTC"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30463,
-   "lon": -124.04026,
-   "sog_kn": 0,
-   "cog": 15,
-   "heading": 511,
-   "updated": "2026-12-21 08:36:45.895738902 +0000 UTC"
+   "cog": 339.3,
+   "heading": 308,
+   "updated": "2026-12-21 09:06:57.689225338 +0000 UTC"
   }
  ]
 }
