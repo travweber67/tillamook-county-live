@@ -1,17 +1,6 @@
 {
- "fetched_at": "2026-12-21T14:06:23Z",
+ "fetched_at": "2026-12-21T14:36:23Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
- "aircraft": [
-  {
-   "hex": "a443e8",
-   "callsign": "DAL1270",
-   "type": "A320",
-   "alt_ft": 8900,
-   "gs_kn": 245.3,
-   "track": 254.15,
-   "lat": 45.66568,
-   "lon": -122.828488
-  }
- ]
+ "aircraft": []
 }

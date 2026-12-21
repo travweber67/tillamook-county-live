@@ -1,17 +1,25 @@
 {
- "fetched_at": "2026-12-21T14:06:23Z",
+ "fetched_at": "2026-12-21T14:36:23Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 2 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16839,
-   "lon": -123.91835,
+   "mmsi": 367008550,
+   "lat": 46.20446,
+   "lon": -123.76285,
+   "sog_kn": 0.1,
+   "cog": 357.3,
+   "heading": 511,
+   "updated": "2026-12-21 14:36:50.4384648 +0000 UTC"
+  },
+  {
+   "mmsi": 367617080,
+   "lat": 46.16946,
+   "lon": -123.91358,
    "sog_kn": 0,
-   "cog": 301.5,
-   "heading": 351,
-   "updated": "2026-12-21 14:06:47.587475084 +0000 UTC"
+   "cog": 247.6,
+   "heading": 511,
+   "updated": "2026-12-21 14:36:55.974185464 +0000 UTC"
   },
   {
    "mmsi": 368410780,
@@ -21,7 +29,47 @@
    "type_code": 52,
    "type": "Tug",
    "destination": "XX XXX>US^0U4W",
-   "updated": "2026-12-21 14:06:59.999938609 +0000 UTC"
+   "updated": "2026-12-21 14:36:57.87980342 +0000 UTC"
+  },
+  {
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16871,
+   "lon": -123.91403,
+   "sog_kn": 0,
+   "cog": 286.8,
+   "heading": 97,
+   "updated": "2026-12-21 14:37:11.629004925 +0000 UTC"
+  },
+  {
+   "mmsi": 367439830,
+   "name": "KELTIE",
+   "lat": 46.16883,
+   "lon": -123.9139,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-21 14:37:04.47131424 +0000 UTC"
+  },
+  {
+   "mmsi": 368505520,
+   "name": "NIP N TUCK",
+   "lat": 46.18843,
+   "lon": -123.86224,
+   "sog_kn": 0,
+   "cog": 352.8,
+   "heading": 511,
+   "updated": "2026-12-21 14:37:06.037963394 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16781,
+   "lon": -123.9144,
+   "sog_kn": 0,
+   "cog": 292.4,
+   "heading": 511,
+   "updated": "2026-12-21 14:36:51.785192847 +0000 UTC"
   }
  ]
 }
