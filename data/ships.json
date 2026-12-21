@@ -1,56 +1,55 @@
 {
- "fetched_at": "2026-12-21T22:36:29Z",
+ "fetched_at": "2026-12-21T23:06:29Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
+   "mmsi": 366999892,
+   "lat": 46.2813,
+   "lon": -124.0462,
+   "sog_kn": 0,
+   "cog": 157.3,
+   "heading": 511,
+   "updated": "2026-12-21 23:07:06.036087487 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16841,
+   "lon": -123.91839,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-12-21 23:07:07.771574815 +0000 UTC"
+  },
+  {
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16863,
+   "lon": -123.91399,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-21 23:06:45.58732186 +0000 UTC"
+  },
+  {
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.16869,
+   "lon": -123.91403,
+   "sog_kn": 0,
+   "cog": 235.6,
+   "heading": 98,
+   "updated": "2026-12-21 23:06:52.938310006 +0000 UTC"
+  },
+  {
    "mmsi": 249871000,
-   "lat": 46.22332,
-   "lon": -124.48477,
-   "sog_kn": 10.6,
-   "cog": 123.4,
-   "heading": 121,
-   "updated": "2026-12-21 22:36:55.199266968 +0000 UTC"
-  },
-  {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16856,
-   "lon": -123.914,
-   "sog_kn": 0,
-   "cog": 12.9,
-   "heading": 511,
-   "updated": "2026-12-21 22:36:55.497959553 +0000 UTC"
-  },
-  {
-   "mmsi": 367605150,
-   "name": "ASTORIA",
-   "lat": 46.16846,
-   "lon": -123.91863,
-   "sog_kn": 0,
-   "cog": 352.6,
-   "heading": 349,
-   "updated": "2026-12-21 22:37:13.614112832 +0000 UTC"
-  },
-  {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16772,
-   "lon": -123.91437,
-   "sog_kn": 0,
-   "cog": 197.1,
-   "heading": 511,
-   "updated": "2026-12-21 22:37:02.046545752 +0000 UTC"
-  },
-  {
-   "mmsi": 368502980,
-   "name": "TUULI C",
-   "lat": 46.18862,
-   "lon": -123.8601,
-   "sog_kn": 0,
-   "cog": 341.3,
-   "heading": 306,
-   "updated": "2026-12-21 22:36:51.884060065 +0000 UTC"
+   "name": "HEMUS",
+   "lat": 46.18696,
+   "lon": -124.41302,
+   "sog_kn": 3.8,
+   "cog": 128.8,
+   "heading": 146,
+   "updated": "2026-12-21 23:06:59.619257457 +0000 UTC"
   }
  ]
 }
