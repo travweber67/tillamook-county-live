@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-21T16:36:25Z",
+ "fetched_at": "2026-12-21T17:06:25Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "3 incidents in the county scope; 92 active statewide."
+   "note": "1 incidents in the county scope; 88 active statewide."
   }
  ],
  "incidents": [
@@ -20,33 +20,7 @@
    "start": "2026-12-20T15:38:40.263-08:00",
    "updated": "2026-12-21T04:42:14-08:00",
    "source": "ODOT TripCheck"
-  },
-  {
-   "title": "Obstruction \u2014 Downed Power Lines",
-   "desc": "Downed power lines are causing minimal delay to traffics. Use caution. No to Minimum Delay.",
-   "impact": "No to Minimum Delay",
-   "place": "US101, 4 miles North of Lincoln City",
-   "route": "US101",
-   "milepost": 111.05,
-   "lat": 45.00959,
-   "lon": -123.97788,
-   "start": "2026-12-20T21:15:33.493-08:00",
-   "updated": "2026-12-20T21:16:08-08:00",
-   "source": "ODOT TripCheck"
-  },
-  {
-   "title": "Obstruction \u2014 High-Water",
-   "desc": "High water is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
-   "impact": "No to Minimum Delay",
-   "place": "US101, Lincoln City",
-   "route": "US101",
-   "milepost": 113.97,
-   "lat": 44.97977,
-   "lon": -124.00992,
-   "start": "2026-12-20T13:13:32.473-08:00",
-   "updated": "2026-12-21T04:21:25-08:00",
-   "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 92
+ "odot_active_statewide": 88
 }
