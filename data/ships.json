@@ -1,47 +1,67 @@
 {
- "fetched_at": "2026-12-21T12:36:21Z",
+ "fetched_at": "2026-12-21T13:06:22Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999934,
-   "name": "47241",
-   "lat": 46.28129,
-   "lon": -124.04682,
-   "sog_kn": 0,
-   "cog": 17.5,
+   "mmsi": 369493007,
+   "name": "CG47207",
+   "lat": 46.28155,
+   "lon": -124.04668,
+   "sog_kn": 0.2,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-21 12:37:03.151584648 +0000 UTC"
+   "updated": "2026-12-21 13:07:00.67444704 +0000 UTC"
   },
   {
-   "mmsi": 366979360,
-   "name": "ARTHUR FOSS",
-   "lat": 46.2006,
-   "lon": -123.75839,
-   "type_code": 31,
-   "type": "Towing",
-   "destination": "SEATTLE",
-   "updated": "2026-12-21 12:36:59.849728281 +0000 UTC"
+   "mmsi": 367688470,
+   "name": "CUTTING EDGE",
+   "lat": 46.30419,
+   "lon": -124.03591,
+   "sog_kn": 0,
+   "cog": 128.9,
+   "heading": 511,
+   "updated": "2026-12-21 13:06:55.331873796 +0000 UTC"
+  },
+  {
+   "mmsi": 636019820,
+   "name": "FEDERAL OAK",
+   "lat": 46.1933,
+   "lon": -124.29339,
+   "sog_kn": 4.8,
+   "cog": 153.5,
+   "heading": 179,
+   "updated": "2026-12-21 13:07:04.47446601 +0000 UTC"
+  },
+  {
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.1915,
+   "lon": -123.92473,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "XX XXX>US^0U4W",
+   "updated": "2026-12-21 13:07:01.238122297 +0000 UTC"
+  },
+  {
+   "mmsi": 368126190,
+   "name": "GERONIMO",
+   "lat": 45.89151,
+   "lon": -124.64014,
+   "sog_kn": 2.8,
+   "cog": 13.9,
+   "heading": 341,
+   "updated": "2026-12-21 13:06:40.935273458 +0000 UTC"
   },
   {
    "mmsi": 368502980,
    "name": "TUULI C",
    "lat": 46.18912,
-   "lon": -123.85958,
-   "sog_kn": 0.2,
-   "cog": 249.9,
-   "heading": 138,
-   "updated": "2026-12-21 12:37:08.417763048 +0000 UTC"
-  },
-  {
-   "mmsi": 367170860,
-   "name": "WRANGLER",
-   "lat": 46.16846,
-   "lon": -123.91405,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-21 12:36:47.344934998 +0000 UTC"
+   "lon": -123.85957,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "US^0TDK>1059",
+   "updated": "2026-12-21 13:07:04.58937477 +0000 UTC"
   }
  ]
 }
