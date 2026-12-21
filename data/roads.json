@@ -1,26 +1,13 @@
 {
- "fetched_at": "2026-12-21T09:36:18Z",
+ "fetched_at": "2026-12-21T10:06:19Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "6 incidents in the county scope; 113 active statewide."
+   "note": "5 incidents in the county scope; 113 active statewide."
   }
  ],
  "incidents": [
-  {
-   "title": "Obstruction \u2014 Downed Power Lines",
-   "desc": "Downed power lines. Use an alternate route. Estimated delay of 2 hours or greater.",
-   "impact": "Estimated delay of 2 hours or greater",
-   "place": "ORE131, 2 miles West of Tillamook",
-   "route": "OR131",
-   "milepost": 7.02,
-   "lat": 45.45138,
-   "lon": -123.87842,
-   "start": "2026-12-20T19:06:43.18-08:00",
-   "updated": "2026-12-20T20:42:54-08:00",
-   "source": "ODOT TripCheck"
-  },
   {
    "title": "Miscellaneous \u2014 Closure",
    "desc": "The highway is closed. Follow detour. Closure with Detour.",
