@@ -1,75 +1,56 @@
 {
- "fetched_at": "2026-12-21T07:36:17Z",
+ "fetched_at": "2026-12-21T08:06:17Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367617080,
-   "lat": 46.16947,
-   "lon": -123.91353,
+   "mmsi": 367439830,
+   "lat": 46.16881,
+   "lon": -123.91387,
    "sog_kn": 0,
-   "cog": 247.6,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-21 07:36:56.838064534 +0000 UTC"
+   "updated": "2026-12-21 08:07:04.015612489 +0000 UTC"
   },
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16854,
-   "lon": -123.914,
+   "mmsi": 366999934,
+   "name": "47241",
+   "lat": 46.28128,
+   "lon": -124.04681,
    "sog_kn": 0,
-   "cog": 355,
+   "cog": 17.5,
    "heading": 511,
-   "updated": "2026-12-21 07:36:54.628785564 +0000 UTC"
+   "updated": "2026-12-21 08:07:06.610395415 +0000 UTC"
   },
   {
-   "mmsi": 369493007,
-   "name": "CG47207",
-   "lat": 46.28154,
-   "lon": -124.04666,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "destination": "COLUMBIA RIVER",
-   "updated": "2026-12-21 07:36:44.989422803 +0000 UTC"
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.1915,
+   "lon": -123.92473,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "XX XXX>US^0U4W",
+   "updated": "2026-12-21 08:06:58.970573871 +0000 UTC"
   },
   {
    "mmsi": 367156340,
    "name": "GRANADA",
    "lat": 46.16725,
    "lon": -123.9179,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "WARRENTON,OREGON",
-   "updated": "2026-12-21 07:36:46.837801541 +0000 UTC"
-  },
-  {
-   "mmsi": 367384460,
-   "name": "MAVERICK",
-   "lat": 46.1671,
-   "lon": -123.91831,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-21 07:36:55.210225171 +0000 UTC"
-  },
-  {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.1678,
-   "lon": -123.9144,
    "sog_kn": 0,
-   "cog": 175.5,
-   "heading": 511,
-   "updated": "2026-12-21 07:36:50.839915919 +0000 UTC"
+   "cog": 47.9,
+   "heading": 177,
+   "updated": "2026-12-21 08:06:39.025796325 +0000 UTC"
   },
   {
    "mmsi": 368502980,
    "name": "TUULI C",
-   "lat": 46.18913,
+   "lat": 46.18912,
    "lon": -123.85958,
    "sog_kn": 0.1,
-   "cog": 140.2,
+   "cog": 143.9,
    "heading": 138,
-   "updated": "2026-12-21 07:36:57.449443983 +0000 UTC"
+   "updated": "2026-12-21 08:06:37.351403704 +0000 UTC"
   }
  ]
 }
