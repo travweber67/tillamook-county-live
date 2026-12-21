@@ -10695,7 +10695,7 @@ function evsOpenEvent(key) {
 /* EVENT INFO (Travis, Dec 21 2026): verified descriptions/venues for
    county calendar entries; closures/cancellations calendar-only. */
 const EVS_INFO = [
-  [/community update/i, {note:'Weekly Board of Commissioners community update with county departments, health partners and city updates. Join virtually or on KTIL-FM 95.9.', location:'Tillamook County, virtual and KTIL-FM 95.9', img:'img/events/ev-meeting-table.jpg'}],
+  [/community update/i, {note:'Weekly Board of Commissioners community update with county departments, health partners and city updates. Join virtually or on KTIL-FM 95.9.', location:'Tillamook County, virtual and KTIL-FM 95.9', img:'img/events/ev-community-update.jpg'}],
   [/board of commissioners' meeting/i, {note:'Regular Wednesday Board of Commissioners meeting, public comment welcome.', location:'Tillamook County Courthouse, Room 106, 201 Laurel Ave, Tillamook', img:'img/card-courthouse.jpg'}],
   [/board briefing/i, {note:'Weekly commissioner updates briefing.', location:'Tillamook County Courthouse, Room 106, 201 Laurel Ave, Tillamook', img:'img/card-courthouse.jpg'}],
   [/christmas eve\/christmas day/i, {note:'County offices closed for Christmas Eve and Christmas Day, including the library, Public Works, Community Development, Surveyor, and Health and Human Services.', location:'Tillamook County offices'}],
