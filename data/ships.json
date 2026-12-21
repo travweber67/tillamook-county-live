@@ -1,75 +1,46 @@
 {
- "fetched_at": "2026-12-21T14:36:23Z",
+ "fetched_at": "2026-12-21T15:06:23Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367008550,
-   "lat": 46.20446,
-   "lon": -123.76285,
+   "mmsi": 369493007,
+   "name": "CG47207",
+   "lat": 46.28155,
+   "lon": -124.04668,
    "sog_kn": 0.1,
-   "cog": 357.3,
-   "heading": 511,
-   "updated": "2026-12-21 14:36:50.4384648 +0000 UTC"
-  },
-  {
-   "mmsi": 367617080,
-   "lat": 46.16946,
-   "lon": -123.91358,
-   "sog_kn": 0,
-   "cog": 247.6,
-   "heading": 511,
-   "updated": "2026-12-21 14:36:55.974185464 +0000 UTC"
-  },
-  {
-   "mmsi": 368410780,
-   "name": "GAMBLER",
-   "lat": 46.1915,
-   "lon": -123.92473,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "XX XXX>US^0U4W",
-   "updated": "2026-12-21 14:36:57.87980342 +0000 UTC"
-  },
-  {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16871,
-   "lon": -123.91403,
-   "sog_kn": 0,
-   "cog": 286.8,
-   "heading": 97,
-   "updated": "2026-12-21 14:37:11.629004925 +0000 UTC"
-  },
-  {
-   "mmsi": 367439830,
-   "name": "KELTIE",
-   "lat": 46.16883,
-   "lon": -123.9139,
-   "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-21 14:37:04.47131424 +0000 UTC"
+   "updated": "2026-12-21 15:07:02.784961008 +0000 UTC"
   },
   {
-   "mmsi": 368505520,
-   "name": "NIP N TUCK",
-   "lat": 46.18843,
-   "lon": -123.86224,
-   "sog_kn": 0,
-   "cog": 352.8,
-   "heading": 511,
-   "updated": "2026-12-21 14:37:06.037963394 +0000 UTC"
+   "mmsi": 368126190,
+   "name": "GERONIMO",
+   "lat": 45.97397,
+   "lon": -124.66538,
+   "type_code": 32,
+   "type": "Towing",
+   "destination": "PDX CHEVRON",
+   "updated": "2026-12-21 15:07:03.041629879 +0000 UTC"
   },
   {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16781,
-   "lon": -123.9144,
-   "sog_kn": 0,
-   "cog": 292.4,
+   "mmsi": 367161930,
+   "name": "PACIFIC CONQUEST",
+   "lat": 46.1689,
+   "lon": -123.9138,
+   "sog_kn": 0.1,
+   "cog": 327.2,
    "heading": 511,
-   "updated": "2026-12-21 14:36:51.785192847 +0000 UTC"
+   "updated": "2026-12-21 15:06:59.140970511 +0000 UTC"
+  },
+  {
+   "mmsi": 367343270,
+   "name": "QUEST",
+   "lat": 46.16719,
+   "lon": -123.9181,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-21 15:06:45.095891748 +0000 UTC"
   }
  ]
 }
