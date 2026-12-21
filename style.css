@@ -4957,3 +4957,8 @@ body.tcl-rd #tab-news-card .sc-edge{width:40px;height:84px;border-radius:0}
 .nwsx-obadge{display:inline-block;border-radius:999px;padding:2px 9px;margin:0 0 5px;font-size:.6rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:#dff2e2;color:#1d5c2e;border:1px solid #9fd3ab}
 .nwsx-gmedia .nwsx-obadge{position:absolute;top:8px;left:8px;z-index:3}
 .event-note{display:block;color:var(--muted);font-size:.82rem;margin:2px 0 4px}
+/* Dec 21 verifier fix: bare chevrons fully outside cards, both widths */
+body.tcl-rd .sc-wrap{margin:0 48px !important}
+body.tcl-rd .sc-edge{width:44px !important;height:84px !important;border-radius:0 !important;background:none !important;border:none !important;box-shadow:none !important;backdrop-filter:none !important;font-size:2.4rem !important}
+body.tcl-rd .sc-edge-l{left:-48px !important}
+body.tcl-rd .sc-edge-r{right:-48px !important}
