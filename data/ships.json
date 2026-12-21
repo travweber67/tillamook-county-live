@@ -1,43 +1,66 @@
 {
- "fetched_at": "2026-12-21T04:06:14Z",
+ "fetched_at": "2026-12-21T04:36:15Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999892,
-   "lat": 46.28117,
-   "lon": -124.04623,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-21 04:07:00.015391774 +0000 UTC"
-  },
-  {
-   "mmsi": 368396890,
-   "lat": 46.16798,
-   "lon": -123.92023,
-   "sog_kn": 0,
+   "mmsi": 367701130,
+   "lat": 46.27064,
+   "lon": -123.94648,
+   "sog_kn": 0.1,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-21 04:06:38.075804333 +0000 UTC"
+   "updated": "2026-12-21 04:37:27.633556448 +0000 UTC"
   },
   {
-   "mmsi": 441307000,
-   "name": "BOYANG TAURUS",
-   "lat": 46.21703,
-   "lon": -123.77603,
+   "mmsi": 303284000,
+   "name": "DISCOVERY",
+   "lat": 46.1974,
+   "lon": -123.76311,
    "type_code": 70,
    "type": "Cargo ship",
-   "destination": "KALAMA,WASHINGTON",
-   "updated": "2026-12-21 04:06:37.964581999 +0000 UTC"
+   "destination": "USAST",
+   "updated": "2026-12-21 04:37:20.427979962 +0000 UTC"
   },
   {
-   "mmsi": 367384460,
-   "name": "MAVERICK",
-   "lat": 46.16709,
-   "lon": -123.91832,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-21 04:06:55.065750236 +0000 UTC"
+   "mmsi": 538012245,
+   "name": "DYNASTY",
+   "lat": 46.23497,
+   "lon": -123.72259,
+   "sog_kn": 0.3,
+   "cog": 22.1,
+   "heading": 295,
+   "updated": "2026-12-21 04:37:21.772705121 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30462,
+   "lon": -124.04025,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-21 04:37:35.063548725 +0000 UTC"
+  },
+  {
+   "mmsi": 368502980,
+   "name": "TUULI C",
+   "lat": 46.18913,
+   "lon": -123.85958,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "US^0TDK>1059",
+   "updated": "2026-12-21 04:37:25.72267395 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18812,
+   "lon": -123.86173,
+   "sog_kn": 0,
+   "cog": 340.2,
+   "heading": 308,
+   "updated": "2026-12-21 04:37:18.809034104 +0000 UTC"
   }
  ]
 }
