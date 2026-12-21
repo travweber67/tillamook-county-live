@@ -11086,7 +11086,7 @@ function buildNewsScroller() {
        Highway 6 story lived only there, so Today never showed it).
        Gathered items older than 4 days leave the feed. */
     const seen = {}; const merged = [];
-    [data, extra].forEach((d, di) => {
+    [extra, data].forEach((d, di) => { /* extra first: ranked record wins dedupe */
       ((d && d.stories) || []).forEach(s => {
         const key = (s.title || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
         if (!key) return;

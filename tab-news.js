@@ -329,9 +329,15 @@
     var upd = document.getElementById('tab-news-updated');
     if (upd && stories.length) upd.textContent = 'Updated ' + whenLabel(stories[0].date);
     var featured = pickFeatured(stories);
-    var pool = featured ? stories.filter(function (s) { return s !== featured; }) : stories.slice();
-    var top = pool.slice(0, TOP_N);
-    var rest = pool.slice(TOP_N);
+    /* Travis Dec 21: ALL stories in the news scroller, ranked by
+       importance (first three biggest descending), same as home.
+       Featured card still leads above it. */
+    var pool = stories.slice();
+    var top = pool;
+    var rest = [];
+    var sub = document.querySelector('#tab-news-card .nwsx-sub');
+    if (sub) sub.style.display = 'none';
+    grid.style.display = 'none';
 
     var fslot = document.getElementById('tab-news-feature');
     if (fslot && featured) { fslot.innerHTML = featureHtml(featured, false); wireFeature(fslot, featured); }
@@ -474,6 +480,7 @@
     var slugMap = {};
     var featMap = {};
     var exclMap = {};
+    var rankMap = {};
     var merged = [];
     [res[0], res[1]].forEach(function (d) {
       ((d && d.stories) || []).forEach(function (s) {
@@ -482,6 +489,7 @@
         if (s.slug) slugMap[key] = s.slug;
         if (s.featured) featMap[key] = true;
         if (s.exclusive === false) exclMap[key] = true;
+        if (s.rank) rankMap[key] = s.rank;
         if (key in seen) { /* index 0 is falsy: first story duplicated otherwise */
           var prev = merged[seen[key]];
           if ((s.summary || '').length > (prev.summary || '').length) merged[seen[key]] = s;
@@ -496,6 +504,7 @@
       if (!s.slug && slugMap[key]) s.slug = slugMap[key];
       if (featMap[key]) s.featured = true;
       if (exclMap[key]) s.exclusive = false;
+      if (rankMap[key]) s.rank = rankMap[key];
       if (!s.slug) s.slug = slugify(s.title);
     });
     merged.sort(function (a, b) {
@@ -508,6 +517,8 @@
     stories = dedupeClusters(merged).filter(function (s) {
       return isOwn(s) || ageDays(s) <= 4;
     });
+    /* Travis Dec 21: ranked by importance, rank 1 = biggest. */
+    stories.sort(function (a, b) { return (a.rank || 99) - (b.rank || 99); });
     if (!stories.length) {
       track.innerHTML = '<p class="loading">No stories right now.</p>';
       grid.innerHTML = '';
