@@ -10575,6 +10575,7 @@ function emWireCoords() {
    events. Pool art is licensed real photography; if no real photo
    fits, fall through to the real county photos. */
 const EVS_BY_TITLE = [
+  [/food pantry|food bank|holiday food/i, ['img/events/ev-food-pantry.jpg']],
   [/gingerbread/i, ['img/events/ev-gingerbread-party.jpg']],
   [/christmas tree lighting|tree lighting|lighting of the tree/i, ['img/events/ev-gingerbread-party.jpg', 'img/bg/bg-day-5.jpg']],
   [/santa|reindeer/i, ['img/events/ev-gingerbread-party.jpg']],
