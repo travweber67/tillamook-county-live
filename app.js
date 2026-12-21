@@ -8922,6 +8922,7 @@ const SCHOOL_TXT = {
     dormant: '✅ No closure or delay report is posted for today, this board is standing by for the next storm morning. Regular school days need no report.',
     winter: 'Schools are on winter break, no classes Dec. 21 to Jan. 1. This board returns when classes do.',
     winterStamp: 'Winter break, no classes Dec. 21 to Jan. 1',
+    winterStatus: 'Winter break',
     reportFor: 'Storm report for ',
     updated: ' · checked against the districts’ own postings',
     standingBy: 'Standing by, no storm report posted',
@@ -8929,6 +8930,9 @@ const SCHOOL_TXT = {
   },
   es: {
     dormant: '✅ Hoy no hay ningún reporte de cierre o retraso publicado, este tablero está en espera hasta la próxima mañana de tormenta. Los días normales de clases no necesitan reporte.',
+    winter: 'Las escuelas están en vacaciones de invierno, sin clases del 21 de diciembre al 1 de enero. Este tablero vuelve cuando vuelvan las clases.',
+    winterStamp: 'Vacaciones de invierno, sin clases del 21 de dic. al 1 de ene.',
+    winterStatus: 'Vacaciones de invierno',
     reportFor: 'Reporte de tormenta para el ',
     updated: ' · verificado contra las publicaciones de los propios distritos',
     standingBy: 'En espera, sin reporte de tormenta',
@@ -8958,11 +8962,14 @@ function renderSchools() {
   }
   html += '<ul class="schools-list">' + districts.map(d => {
     const st = SCHOOL_STATUS[d.status] || SCHOOL_STATUS.no_report;
+    const isWinter = winter && d.status === 'closed';
+    const stLabel = isWinter ? L.winterStatus : (langCur === 'es' ? st.es : st.en);
+    const stCls = isWinter ? 'school-winter' : st.cls;
     return '<li class="school-row"><span class="school-main">'
       + '<span class="school-name">' + esc(d.name) + '</span>'
-      + ((d.sub || d.note) ? '<span class="school-sub">' + esc(d.sub || d.note) + '</span>' : '')
+      + ((d.sub || (d.note && !isWinter)) ? '<span class="school-sub">' + esc(d.sub || d.note) + '</span>' : '')
       + '</span>'
-      + '<span class="school-pill ' + st.cls + '">' + esc(langCur === 'es' ? st.es : st.en) + '</span>'
+      + '<span class="school-pill ' + stCls + '">' + esc(stLabel) + '</span>'
       + (d.url ? '<a class="school-link" href="' + esc(d.url) + '" target="_blank" rel="noopener">'
           + esc(d.link_label ? (langCur === 'es' ? L.site : d.link_label + ' →') : L.site) + '</a>' : '')
       + '</li>';

@@ -4935,3 +4935,12 @@ body.tcl-rd .sc-edge:hover{background:rgba(255,255,255,.95);color:#e85d04}
 html[data-theme="dark"] body.tcl-rd .sc-edge{
   background:rgba(38,40,45,.82);color:#ffb066;border-color:rgba(255,255,255,.22);
 }
+
+/* Dec 21 school card layout fix: rows wrap cleanly at every width,
+   winter break reads calm (not alarm red), district link is clear. */
+.school-row{flex-wrap:wrap}
+.school-main{min-width:170px}
+.school-note{flex-basis:100%}
+.school-pill.school-winter{background:#e3f0fb;color:#155a94;border:1px solid #b9d9f2}
+html[data-theme="dark"] .school-pill.school-winter{background:rgba(47,143,214,.25);color:#a8d8f8;border-color:rgba(47,143,214,.45)}
+.school-link{font-weight:700;color:var(--accent-2);text-decoration:underline;text-underline-offset:3px}
