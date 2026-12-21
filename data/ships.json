@@ -1,36 +1,43 @@
 {
- "fetched_at": "2026-12-21T03:36:14Z",
+ "fetched_at": "2026-12-21T04:06:14Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367688470,
-   "lat": 46.30424,
-   "lon": -124.03595,
-   "sog_kn": 0,
-   "cog": 128.9,
-   "heading": 511,
-   "updated": "2026-12-21 03:36:54.263373369 +0000 UTC"
+   "mmsi": 366999892,
+   "lat": 46.28117,
+   "lon": -124.04623,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-21 04:07:00.015391774 +0000 UTC"
   },
   {
-   "mmsi": 366999934,
-   "name": "47241",
-   "lat": 46.28128,
-   "lon": -124.04681,
+   "mmsi": 368396890,
+   "lat": 46.16798,
+   "lon": -123.92023,
    "sog_kn": 0,
-   "cog": 17.5,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-21 03:37:03.89998477 +0000 UTC"
+   "updated": "2026-12-21 04:06:38.075804333 +0000 UTC"
   },
   {
-   "mmsi": 366999922,
-   "name": "CG47284",
-   "lat": 46.28138,
-   "lon": -124.04672,
-   "sog_kn": 0,
-   "cog": 309.3,
-   "heading": 511,
-   "updated": "2026-12-21 03:36:44.629437651 +0000 UTC"
+   "mmsi": 441307000,
+   "name": "BOYANG TAURUS",
+   "lat": 46.21703,
+   "lon": -123.77603,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "KALAMA,WASHINGTON",
+   "updated": "2026-12-21 04:06:37.964581999 +0000 UTC"
+  },
+  {
+   "mmsi": 367384460,
+   "name": "MAVERICK",
+   "lat": 46.16709,
+   "lon": -123.91832,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-21 04:06:55.065750236 +0000 UTC"
   }
  ]
 }
