@@ -1,93 +1,36 @@
 {
- "fetched_at": "2026-12-21T03:06:13Z",
+ "fetched_at": "2026-12-21T03:36:14Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999892,
-   "lat": 46.28122,
-   "lon": -124.04627,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-21 03:07:00.972829834 +0000 UTC"
-  },
-  {
-   "mmsi": 367439830,
-   "lat": 46.16881,
-   "lon": -123.91389,
+   "mmsi": 367688470,
+   "lat": 46.30424,
+   "lon": -124.03595,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 128.9,
    "heading": 511,
-   "updated": "2026-12-21 03:07:03.4744533 +0000 UTC"
+   "updated": "2026-12-21 03:36:54.263373369 +0000 UTC"
   },
   {
    "mmsi": 366999934,
    "name": "47241",
    "lat": 46.28128,
-   "lon": -124.04682,
+   "lon": -124.04681,
    "sog_kn": 0,
    "cog": 17.5,
    "heading": 511,
-   "updated": "2026-12-21 03:07:03.908850168 +0000 UTC"
+   "updated": "2026-12-21 03:37:03.89998477 +0000 UTC"
   },
   {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16838,
-   "lon": -123.91839,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-21 03:06:35.501910051 +0000 UTC"
-  },
-  {
-   "mmsi": 367156340,
-   "name": "GRANADA",
-   "lat": 46.16725,
-   "lon": -123.9179,
+   "mmsi": 366999922,
+   "name": "CG47284",
+   "lat": 46.28138,
+   "lon": -124.04672,
    "sog_kn": 0,
-   "cog": 130.3,
-   "heading": 177,
-   "updated": "2026-12-21 03:06:49.271251768 +0000 UTC"
-  },
-  {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.1687,
-   "lon": -123.91403,
-   "sog_kn": 0,
-   "cog": 11.4,
-   "heading": 97,
-   "updated": "2026-12-21 03:07:01.716064115 +0000 UTC"
-  },
-  {
-   "mmsi": 367037240,
-   "name": "IRON LADY",
-   "lat": 46.1681,
-   "lon": -123.91421,
-   "sog_kn": 0,
-   "cog": 0,
+   "cog": 309.3,
    "heading": 511,
-   "updated": "2026-12-21 03:06:47.861241236 +0000 UTC"
-  },
-  {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16778,
-   "lon": -123.91447,
-   "sog_kn": 0,
-   "cog": 303.8,
-   "heading": 511,
-   "updated": "2026-12-21 03:07:01.694052851 +0000 UTC"
-  },
-  {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.18812,
-   "lon": -123.8617,
-   "sog_kn": 0,
-   "cog": 303.5,
-   "heading": 309,
-   "updated": "2026-12-21 03:07:00.633762023 +0000 UTC"
+   "updated": "2026-12-21 03:36:44.629437651 +0000 UTC"
   }
  ]
 }
