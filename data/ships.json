@@ -1,65 +1,46 @@
 {
- "fetched_at": "2026-12-21T11:06:20Z",
+ "fetched_at": "2026-12-21T11:36:20Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367688470,
-   "lat": 46.30423,
-   "lon": -124.0359,
+   "mmsi": 367439830,
+   "lat": 46.1688,
+   "lon": -123.91388,
    "sog_kn": 0,
-   "cog": 128.9,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-21 11:06:55.670821474 +0000 UTC"
+   "updated": "2026-12-21 11:37:05.997285175 +0000 UTC"
   },
   {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19049,
-   "lon": -123.8297,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.1686,
+   "lon": -123.91401,
    "sog_kn": 0,
-   "cog": 69.9,
-   "heading": 168,
-   "updated": "2026-12-21 11:07:06.205088723 +0000 UTC"
-  },
-  {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16717,
-   "lon": -123.91712,
-   "sog_kn": 0,
-   "cog": 172.5,
+   "cog": 184.6,
    "heading": 511,
-   "updated": "2026-12-21 11:06:56.61003008 +0000 UTC"
+   "updated": "2026-12-21 11:36:44.396783731 +0000 UTC"
   },
   {
-   "mmsi": 368410780,
-   "name": "GAMBLER",
-   "lat": 46.1915,
-   "lon": -123.92473,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "XX XXX>US^0U4W",
-   "updated": "2026-12-21 11:07:00.659422626 +0000 UTC"
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.1678,
+   "lon": -123.91445,
+   "sog_kn": 0,
+   "cog": 201.6,
+   "heading": 511,
+   "updated": "2026-12-21 11:36:50.706094926 +0000 UTC"
   },
   {
-   "mmsi": 367384460,
-   "name": "MAVERICK",
-   "lat": 46.16708,
-   "lon": -123.91834,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-21 11:06:52.947630475 +0000 UTC"
-  },
-  {
-   "mmsi": 368505520,
-   "name": "NIP N TUCK",
-   "lat": 46.18842,
-   "lon": -123.86224,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "ASTORIA,OR",
-   "updated": "2026-12-21 11:07:03.408636392 +0000 UTC"
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18811,
+   "lon": -123.86172,
+   "sog_kn": 0,
+   "cog": 308.4,
+   "heading": 308,
+   "updated": "2026-12-21 11:36:58.123854841 +0000 UTC"
   }
  ]
 }
