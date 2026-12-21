@@ -1,13 +1,26 @@
 {
- "fetched_at": "2026-12-21T01:06:12Z",
+ "fetched_at": "2026-12-21T01:36:13Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "4 incidents in the county scope; 69 active statewide."
+   "note": "5 incidents in the county scope; 76 active statewide."
   }
  ],
  "incidents": [
+  {
+   "title": "Miscellaneous \u2014 Closure",
+   "desc": "The highway is closed. Follow detour. Closure with Detour.",
+   "impact": "Closure with Detour",
+   "place": "ORE6, 1 mile East of Tillamook",
+   "route": "OR6",
+   "milepost": 0.5,
+   "lat": 45.45692,
+   "lon": -123.83372,
+   "start": "2026-12-20T15:38:40.263-08:00",
+   "updated": "2026-12-20T17:14:04-08:00",
+   "source": "ODOT TripCheck"
+  },
   {
    "title": "Vehicle Incident \u2014 Disabled Vehicle - Hazard",
    "desc": "A disabled vehicle is creating a hazard. Prepare to slow or move over for worker safety. Estimated delay under 20 minutes.",
@@ -61,5 +74,5 @@
    "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 69
+ "odot_active_statewide": 76
 }

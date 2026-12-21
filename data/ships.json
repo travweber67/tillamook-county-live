@@ -1,66 +1,37 @@
 {
- "fetched_at": "2026-12-21T01:06:12Z",
+ "fetched_at": "2026-12-21T01:36:13Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
-  {
-   "mmsi": 367688470,
-   "lat": 46.30418,
-   "lon": -124.03608,
-   "sog_kn": 0,
-   "cog": 128.9,
-   "heading": 511,
-   "updated": "2026-12-21 01:06:52.333910093 +0000 UTC"
-  },
   {
    "mmsi": 538009278,
    "name": "AKTI",
-   "lat": 46.19783,
-   "lon": -123.93067,
+   "lat": 46.19575,
+   "lon": -123.82362,
    "type_code": 70,
    "type": "Cargo ship",
    "destination": "USAST",
-   "updated": "2026-12-21 01:06:52.841506524 +0000 UTC"
+   "updated": "2026-12-21 01:36:50.595248183 +0000 UTC"
   },
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16722,
-   "lon": -123.91708,
+   "mmsi": 366979360,
+   "name": "ARTHUR FOSS",
+   "lat": 46.20058,
+   "lon": -123.7584,
+   "type_code": 31,
+   "type": "Towing",
+   "destination": "SEATTLE",
+   "updated": "2026-12-21 01:36:38.811499077 +0000 UTC"
+  },
+  {
+   "mmsi": 303436000,
+   "name": "MELISSA C",
+   "lat": 46.18908,
+   "lon": -123.85926,
    "sog_kn": 0,
-   "cog": 185.1,
-   "heading": 511,
-   "updated": "2026-12-21 01:06:46.925207184 +0000 UTC"
-  },
-  {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16872,
-   "lon": -123.91402,
-   "sog_kn": 0,
-   "cog": 244.6,
-   "heading": 97,
-   "updated": "2026-12-21 01:07:01.856956381 +0000 UTC"
-  },
-  {
-   "mmsi": 368505520,
-   "name": "NIP N TUCK",
-   "lat": 46.18845,
-   "lon": -123.86223,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "ASTORIA,OR",
-   "updated": "2026-12-21 01:06:57.604288047 +0000 UTC"
-  },
-  {
-   "mmsi": 367617080,
-   "name": "PACIFIC WIND",
-   "lat": 46.16949,
-   "lon": -123.91358,
-   "sog_kn": 0,
-   "cog": 247.6,
-   "heading": 511,
-   "updated": "2026-12-21 01:06:56.529019473 +0000 UTC"
+   "cog": 108.5,
+   "heading": 138,
+   "updated": "2026-12-21 01:37:02.750089221 +0000 UTC"
   }
  ]
 }
