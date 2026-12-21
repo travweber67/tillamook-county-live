@@ -1,17 +1,6 @@
 {
- "fetched_at": "2026-12-21T05:36:15Z",
+ "fetched_at": "2026-12-21T06:06:16Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
- "aircraft": [
-  {
-   "hex": "a06bb6",
-   "callsign": "N126TS",
-   "type": "PC12",
-   "alt_ft": 8550,
-   "gs_kn": 186.7,
-   "track": 355.08,
-   "lat": 45.629433,
-   "lon": -123.012543
-  }
- ]
+ "aircraft": []
 }

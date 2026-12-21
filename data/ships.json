@@ -1,47 +1,57 @@
 {
- "fetched_at": "2026-12-21T05:36:15Z",
+ "fetched_at": "2026-12-21T06:06:16Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366979360,
-   "name": "ARTHUR FOSS",
-   "lat": 46.20059,
-   "lon": -123.75838,
-   "type_code": 31,
-   "type": "Towing",
-   "destination": "SEATTLE",
-   "updated": "2026-12-21 05:37:02.727115774 +0000 UTC"
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16854,
+   "lon": -123.91401,
+   "sog_kn": 0,
+   "cog": 356.1,
+   "heading": 511,
+   "updated": "2026-12-21 06:06:36.090942271 +0000 UTC"
   },
   {
-   "mmsi": 369493007,
-   "name": "CG47207",
-   "lat": 46.28155,
-   "lon": -124.04668,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "destination": "COLUMBIA RIVER",
-   "updated": "2026-12-21 05:36:44.818342265 +0000 UTC"
-  },
-  {
-   "mmsi": 538012586,
-   "name": "PALANCA TOKYO",
-   "lat": 46.10979,
-   "lon": -124.53878,
-   "sog_kn": 2.7,
-   "cog": 275.9,
-   "heading": 283,
-   "updated": "2026-12-21 05:36:56.780763504 +0000 UTC"
+   "mmsi": 368396890,
+   "name": "ARROW NO. 2",
+   "lat": 46.168,
+   "lon": -123.92024,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-21 06:06:36.092239153 +0000 UTC"
   },
   {
    "mmsi": 367740820,
    "name": "RELIEF",
-   "lat": 46.18997,
-   "lon": -123.85417,
+   "lat": 46.18994,
+   "lon": -123.85418,
    "type_code": 50,
    "type": "Pilot vessel",
    "destination": "ASTORIA NARBOR OPS",
-   "updated": "2026-12-21 05:36:40.35173357 +0000 UTC"
+   "updated": "2026-12-21 06:06:45.686626033 +0000 UTC"
+  },
+  {
+   "mmsi": 368502980,
+   "name": "TUULI C",
+   "lat": 46.18913,
+   "lon": -123.85957,
+   "sog_kn": 0.1,
+   "cog": 245.7,
+   "heading": 138,
+   "updated": "2026-12-21 06:06:47.374375512 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16845,
+   "lon": -123.91405,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-21 06:06:57.279087819 +0000 UTC"
   }
  ]
 }
