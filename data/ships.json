@@ -1,76 +1,56 @@
 {
- "fetched_at": "2026-12-21T22:06:29Z",
+ "fetched_at": "2026-12-21T22:36:29Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 303324000,
-   "lat": 46.16831,
-   "lon": -123.91415,
+   "mmsi": 249871000,
+   "lat": 46.22332,
+   "lon": -124.48477,
+   "sog_kn": 10.6,
+   "cog": 123.4,
+   "heading": 121,
+   "updated": "2026-12-21 22:36:55.199266968 +0000 UTC"
+  },
+  {
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16856,
+   "lon": -123.914,
    "sog_kn": 0,
-   "cog": 137.5,
+   "cog": 12.9,
    "heading": 511,
-   "updated": "2026-12-21 22:07:08.797832167 +0000 UTC"
+   "updated": "2026-12-21 22:36:55.497959553 +0000 UTC"
   },
   {
    "mmsi": 367605150,
    "name": "ASTORIA",
-   "lat": 46.16841,
-   "lon": -123.91864,
+   "lat": 46.16846,
+   "lon": -123.91863,
    "sog_kn": 0,
    "cog": 352.6,
-   "heading": 350,
-   "updated": "2026-12-21 22:07:17.550073784 +0000 UTC"
+   "heading": 349,
+   "updated": "2026-12-21 22:37:13.614112832 +0000 UTC"
   },
   {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.19048,
-   "lon": -123.8297,
-   "sog_kn": 0.1,
-   "cog": 265.8,
-   "heading": 168,
-   "updated": "2026-12-21 22:07:09.626898019 +0000 UTC"
-  },
-  {
-   "mmsi": 538012687,
-   "name": "GRAND RACE",
-   "lat": 46.25295,
-   "lon": -124.37465,
-   "sog_kn": 1.7,
-   "cog": 164,
-   "heading": 12,
-   "updated": "2026-12-21 22:07:01.442264145 +0000 UTC"
-  },
-  {
-   "mmsi": 303436000,
-   "name": "MELISSA C",
-   "lat": 46.18908,
-   "lon": -123.85925,
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16772,
+   "lon": -123.91437,
    "sog_kn": 0,
-   "cog": 305.1,
-   "heading": 137,
-   "updated": "2026-12-21 22:07:11.329027814 +0000 UTC"
-  },
-  {
-   "mmsi": 367516350,
-   "name": "MISS MOLLY",
-   "lat": 46.19972,
-   "lon": -123.83016,
-   "sog_kn": 10.1,
-   "cog": 55.6,
+   "cog": 197.1,
    "heading": 511,
-   "updated": "2026-12-21 22:06:47.88948937 +0000 UTC"
+   "updated": "2026-12-21 22:37:02.046545752 +0000 UTC"
   },
   {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19996,
-   "lon": -123.76049,
+   "mmsi": 368502980,
+   "name": "TUULI C",
+   "lat": 46.18862,
+   "lon": -123.8601,
    "sog_kn": 0,
-   "cog": 30.8,
-   "heading": 511,
-   "updated": "2026-12-21 22:07:00.155885871 +0000 UTC"
+   "cog": 341.3,
+   "heading": 306,
+   "updated": "2026-12-21 22:36:51.884060065 +0000 UTC"
   }
  ]
 }
