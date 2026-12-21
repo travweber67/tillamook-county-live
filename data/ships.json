@@ -1,47 +1,85 @@
 {
- "fetched_at": "2026-12-21T20:06:27Z",
+ "fetched_at": "2026-12-21T20:36:27Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 538012687,
-   "name": "GRAND RACE",
-   "lat": 46.32174,
-   "lon": -124.39587,
-   "sog_kn": 2,
-   "cog": 122.6,
-   "heading": 218,
-   "updated": "2026-12-21 20:06:46.819129962 +0000 UTC"
+   "mmsi": 366970430,
+   "lat": 46.195,
+   "lon": -123.84774,
+   "sog_kn": 22.8,
+   "cog": 228.3,
+   "heading": 511,
+   "updated": "2026-12-21 20:37:08.461957338 +0000 UTC"
   },
   {
-   "mmsi": 367037240,
-   "name": "IRON LADY",
-   "lat": 46.1681,
-   "lon": -123.91427,
+   "mmsi": 368468580,
+   "lat": 46.18912,
+   "lon": -123.85609,
    "sog_kn": 0,
-   "cog": 131.7,
-   "heading": 511,
-   "updated": "2026-12-21 20:07:08.780808011 +0000 UTC"
+   "cog": 360,
+   "heading": 258,
+   "updated": "2026-12-21 20:36:56.733867413 +0000 UTC"
   },
   {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19993,
-   "lon": -123.76048,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "ASTORIA JAUN",
-   "updated": "2026-12-21 20:07:09.125069807 +0000 UTC"
+   "mmsi": 366999934,
+   "name": "47241",
+   "lat": 46.28128,
+   "lon": -124.04681,
+   "sog_kn": 0,
+   "cog": 17.5,
+   "heading": 511,
+   "updated": "2026-12-21 20:37:06.157264792 +0000 UTC"
   },
   {
-   "mmsi": 338123766,
-   "name": "PATRIOT",
-   "lat": 46.27441,
-   "lon": -123.94771,
-   "sog_kn": 0.7,
-   "cog": 225.9,
+   "mmsi": 367605150,
+   "name": "ASTORIA",
+   "lat": 46.16841,
+   "lon": -123.91866,
+   "sog_kn": 0,
+   "cog": 352.6,
+   "heading": 350,
+   "updated": "2026-12-21 20:37:12.382307619 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16723,
+   "lon": -123.91714,
+   "sog_kn": 0,
+   "cog": 0.1,
    "heading": 511,
-   "updated": "2026-12-21 20:06:58.007814728 +0000 UTC"
+   "updated": "2026-12-21 20:37:06.45611508 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16774,
+   "lon": -123.9144,
+   "sog_kn": 0,
+   "cog": 288.3,
+   "heading": 511,
+   "updated": "2026-12-21 20:36:52.773979709 +0000 UTC"
+  },
+  {
+   "mmsi": 368502980,
+   "name": "TUULI C",
+   "lat": 46.1886,
+   "lon": -123.8601,
+   "sog_kn": 0.1,
+   "cog": 341.3,
+   "heading": 305,
+   "updated": "2026-12-21 20:36:53.488793374 +0000 UTC"
+  },
+  {
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18812,
+   "lon": -123.86173,
+   "sog_kn": 0,
+   "cog": 334.8,
+   "heading": 307,
+   "updated": "2026-12-21 20:36:59.142287537 +0000 UTC"
   }
  ]
 }
