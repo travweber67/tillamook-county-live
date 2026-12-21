@@ -1,37 +1,74 @@
 {
- "fetched_at": "2026-12-21T17:06:25Z",
+ "fetched_at": "2026-12-21T17:36:25Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368126190,
-   "name": "GERONIMO",
-   "lat": 46.0545,
-   "lon": -124.69909,
-   "sog_kn": 3.2,
-   "cog": 329.9,
-   "heading": 330,
-   "updated": "2026-12-21 17:06:55.910872505 +0000 UTC"
+   "mmsi": 366999934,
+   "name": "47241",
+   "lat": 46.28128,
+   "lon": -124.04681,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-21 17:36:52.781238387 +0000 UTC"
   },
   {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.16869,
-   "lon": -123.91404,
+   "mmsi": 366954430,
+   "name": "CAPT RYAN",
+   "lat": 46.16723,
+   "lon": -123.91596,
    "sog_kn": 0,
-   "cog": 225.1,
-   "heading": 99,
-   "updated": "2026-12-21 17:07:02.400995567 +0000 UTC"
-  },
-  {
-   "mmsi": 368505520,
-   "name": "NIP N TUCK",
-   "lat": 46.18841,
-   "lon": -123.86223,
-   "sog_kn": 0,
-   "cog": 206.5,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-21 17:07:09.954551686 +0000 UTC"
+   "updated": "2026-12-21 17:36:49.398867628 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16841,
+   "lon": -123.91837,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-12-21 17:37:01.54105212 +0000 UTC"
+  },
+  {
+   "mmsi": 367688470,
+   "name": "CUTTING EDGE",
+   "lat": 46.30425,
+   "lon": -124.03596,
+   "sog_kn": 0,
+   "cog": 128.9,
+   "heading": 511,
+   "updated": "2026-12-21 17:36:53.142828182 +0000 UTC"
+  },
+  {
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.1915,
+   "lon": -123.92473,
+   "sog_kn": 0,
+   "cog": 302.5,
+   "heading": 292,
+   "updated": "2026-12-21 17:37:10.671646585 +0000 UTC"
+  },
+  {
+   "mmsi": 367343270,
+   "name": "QUEST",
+   "lat": 46.16719,
+   "lon": -123.91811,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-21 17:36:44.719841547 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16848,
+   "lon": -123.91405,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-21 17:37:06.369830432 +0000 UTC"
   }
  ]
 }
