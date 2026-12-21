@@ -1,6 +1,23 @@
 {
  "stories": [
   {
+   "byline": "Original reporting by Tillamook County Live",
+   "date": "2026-12-21",
+   "dek": "King tides could push minor flooding into low spots near bays and coastal rivers at high tide this week.",
+   "exclusive": false,
+   "img": "img/news/barview-jetty.jpg",
+   "img_credit": "The Tillamook Bay jetties at Barview in a file photo. It does not show current flooding. Photo: M.O. Stevens, CC BY-SA 3.0, via Wikimedia Commons.",
+   "img_origin": "licensed",
+   "published_at": "2026-12-21T11:18:47-08:00",
+   "slug": "coastal-flood-advisory-tillamook-coast-through-thursday",
+   "source": "Tillamook County Live",
+   "summary": "TILLAMOOK COUNTY, Ore. A Coastal Flood Advisory is in effect for the Tillamook County coast until 4 p.m. Thursday, Dec. 24, according to the National Weather Service in Portland.\n\nThe weather service expects tidal overflow flooding at high tide, with minor flooding up to one foot above ground level in low-lying areas near bays, sloughs and the lower reaches of coastal rivers.\n\nAt Garibaldi, the total tide was forecast to reach 10.8 feet at 10 a.m. Monday. The weather service said tidal overflow flooding continues each day this week with the arrival of king tides.\n\nPeople in low coastal areas should stay alert for rising water at high tide and take action to protect life and property. Do not drive through flooded roads.\n\nTillamook County Live will update this story if the weather service changes the advisory.\n\nSource: National Weather Service Portland, Coastal Flood Advisory issued Dec. 20, 2026, in effect until 4 p.m. PST Thursday, Dec. 24, 2026.",
+   "tier": "regular",
+   "title": "Coastal flood advisory runs through Thursday on the Tillamook coast",
+   "url": "https://tillamookcountylive.com/stories/coastal-flood-advisory-tillamook-coast-through-thursday/",
+   "rank": 3
+  },
+  {
    "date": "2026-12-16",
    "slug": "the-fix-is-priced-so-why-is-highway-6-still-crumbling",
    "source": "Tillamook County Live",
@@ -126,7 +143,7 @@
    "title": "Crabbing Reopens Coastwide, Including Nestucca Bay; Razor Clams Still Closed",
    "url": "https://myodfw.com/news/recreational-crabbing-reopens-coastwide",
    "exclusive": false,
-   "rank": 3
+   "rank": 4
   },
   {
    "date": "2026-12-01",
@@ -139,7 +156,7 @@
    "tier": "high",
    "title": "New King Tide Warning Signs at Barview Jetty",
    "url": "https://facebook.com/groups/685665618118328/permalink/29954145254176976/",
-   "rank": 4,
+   "rank": 5,
    "exclusive": false
   },
   {
@@ -153,7 +170,7 @@
    "tier": "high",
    "title": "Green Coast Market Adding a Second Store in Nehalem",
    "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid021Q3fPDLvoHePTjnN4RxkqdoMwxVfmoi9wapZpNZVpyDGH4UtttnCH6RchpuSffo4l&id=61567082338492",
-   "rank": 5,
+   "rank": 6,
    "exclusive": false
   },
   {
@@ -167,7 +184,7 @@
    "tier": "high",
    "title": "Search Continues Near Otis for Two People Missing Since Wednesday",
    "url": "https://www.facebook.com/katunews/posts/pfbid024YY63sWL6wGfL87zS6zZFv2rA4XT5FvkwcPLzXiazUgck7q8UPZuAxZw3NcKCzLcl",
-   "rank": 6,
+   "rank": 7,
    "exclusive": false
   },
   {
@@ -181,7 +198,7 @@
    "tier": "high",
    "title": "A King Tide Wave Nearly Took a Man and His Dog at Cannon Beach",
    "url": "https://www.statesmanjournal.com/story/news/local/oregon/2026/11/24/video-shows-man-dog-nearly-swept-away-king-tides-oregon-coast/92948161007/",
-   "rank": 7,
+   "rank": 8,
    "exclusive": false
   },
   {
@@ -195,7 +212,7 @@
    "tier": "high",
    "title": "Before the Flood Warning Even Starts, Rockaway Beach Has a Sandbag Crew",
    "url": "https://facebook.com/groups/685665618118328/permalink/29853574700900699/",
-   "rank": 8,
+   "rank": 9,
    "exclusive": false
   },
   {
@@ -209,7 +226,7 @@
    "tier": "high",
    "title": "Thanksgiving Dinner Can Wait. The Tide Peaks at 1:02.",
    "url": "https://livingoregoncoast.com/blog/where-to-watch-this-winters-king-tides-in-netarts-and-oceanside",
-   "rank": 9,
+   "rank": 10,
    "exclusive": false
   },
   {
@@ -223,9 +240,9 @@
    "tier": "high",
    "title": "Somebody in Pacific City Has a Holiday Dinner to Give Away",
    "url": "https://facebook.com/groups/483819849022590/permalink/2438871136850775/",
-   "rank": 10,
+   "rank": 11,
    "exclusive": false
   }
  ],
- "updated_at": "2026-12-18T00:47:06Z"
+ "updated_at": "2026-12-21T11:18:47-08:00"
 }
