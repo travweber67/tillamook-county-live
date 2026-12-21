@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-21T15:06:23Z",
+ "fetched_at": "2026-12-21T15:36:24Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "3 incidents in the county scope; 108 active statewide."
+   "note": "5 incidents in the county scope; 109 active statewide."
   }
  ],
  "incidents": [
@@ -19,6 +19,32 @@
    "lon": -123.83372,
    "start": "2026-12-20T15:38:40.263-08:00",
    "updated": "2026-12-21T04:42:14-08:00",
+   "source": "ODOT TripCheck"
+  },
+  {
+   "title": "Obstruction \u2014 Hazardous Tree Or Vegetation",
+   "desc": "Hazardous tree or vegetation is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
+   "impact": "No to Minimum Delay",
+   "place": "US101, 4 miles North of Nehalem",
+   "route": "US101",
+   "milepost": 41.0,
+   "lat": 45.74124,
+   "lon": -123.95281,
+   "start": "2026-12-21T07:20:37.433-08:00",
+   "updated": "2026-12-21T07:22:58-08:00",
+   "source": "ODOT TripCheck"
+  },
+  {
+   "title": "Obstruction \u2014 Hazardous Tree Or Vegetation",
+   "desc": "Hazardous tree or vegetation is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
+   "impact": "No to Minimum Delay",
+   "place": "US101, 4 miles North of Nehalem",
+   "route": "US101",
+   "milepost": 41.0,
+   "lat": 45.74124,
+   "lon": -123.95281,
+   "start": "2026-12-21T07:20:37.433-08:00",
+   "updated": "2026-12-21T07:22:58-08:00",
    "source": "ODOT TripCheck"
   },
   {
@@ -48,5 +74,5 @@
    "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 108
+ "odot_active_statewide": 109
 }

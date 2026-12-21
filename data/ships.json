@@ -1,46 +1,62 @@
 {
- "fetched_at": "2026-12-21T15:06:23Z",
+ "fetched_at": "2026-12-21T15:36:24Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 369493007,
-   "name": "CG47207",
-   "lat": 46.28155,
-   "lon": -124.04668,
-   "sog_kn": 0.1,
+   "mmsi": 303324000,
+   "lat": 46.1683,
+   "lon": -123.91414,
+   "sog_kn": 0,
+   "cog": 137.5,
+   "heading": 511,
+   "updated": "2026-12-21 15:37:05.640635692 +0000 UTC"
+  },
+  {
+   "mmsi": 366999892,
+   "lat": 46.25418,
+   "lon": -124.08055,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-21 15:37:00.603626538 +0000 UTC"
+  },
+  {
+   "mmsi": 367161930,
+   "lat": 46.16892,
+   "lon": -123.91387,
+   "sog_kn": 0.3,
+   "cog": 325,
+   "heading": 511,
+   "updated": "2026-12-21 15:37:00.149290781 +0000 UTC"
+  },
+  {
+   "mmsi": 367439830,
+   "lat": 46.16879,
+   "lon": -123.91391,
+   "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-21 15:07:02.784961008 +0000 UTC"
+   "updated": "2026-12-21 15:37:03.897065352 +0000 UTC"
   },
   {
    "mmsi": 368126190,
    "name": "GERONIMO",
-   "lat": 45.97397,
-   "lon": -124.66538,
-   "type_code": 32,
-   "type": "Towing",
-   "destination": "PDX CHEVRON",
-   "updated": "2026-12-21 15:07:03.041629879 +0000 UTC"
+   "lat": 45.99421,
+   "lon": -124.67291,
+   "sog_kn": 3.4,
+   "cog": 344.1,
+   "heading": 330,
+   "updated": "2026-12-21 15:36:45.452880097 +0000 UTC"
   },
   {
-   "mmsi": 367161930,
-   "name": "PACIFIC CONQUEST",
-   "lat": 46.1689,
-   "lon": -123.9138,
-   "sog_kn": 0.1,
-   "cog": 327.2,
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16847,
+   "lon": -123.91408,
+   "sog_kn": 0,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-21 15:06:59.140970511 +0000 UTC"
-  },
-  {
-   "mmsi": 367343270,
-   "name": "QUEST",
-   "lat": 46.16719,
-   "lon": -123.9181,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-21 15:06:45.095891748 +0000 UTC"
+   "updated": "2026-12-21 15:36:47.47964753 +0000 UTC"
   }
  ]
 }
