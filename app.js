@@ -11115,15 +11115,8 @@ function scEdgeUpdate(vp) {
   if (!vp || !vp.closest) return;
   const wrap = vp.closest('.sc-wrap');
   if (!wrap) return;
-  const desktop = window.matchMedia && window.matchMedia('(min-width:900px)').matches;
   const can = vp.scrollWidth > vp.clientWidth + 4;
-  wrap.querySelectorAll('.sc-edge').forEach(b => {
-    const dir = parseInt(b.getAttribute('data-dir'), 10) || 1;
-    let show = desktop && can;
-    if (show && dir < 0) show = vp.scrollLeft > 4;
-    if (show && dir > 0) show = vp.scrollLeft + vp.clientWidth < vp.scrollWidth - 4;
-    b.hidden = !show;
-  });
+  wrap.querySelectorAll('.sc-edge').forEach(b => { b.hidden = !can; });
 }
 function scEdgeUpdateAll() {
   document.querySelectorAll('.ev-scroll-viewport,.news-scroll-viewport').forEach(scEdgeUpdate);

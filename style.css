@@ -4907,3 +4907,31 @@ body.tcl-rd #tab-news-card .nwsx-gcard.nwsx-exclusive{
 .wall-teaser .wt-name{font-family:Georgia,serif;font-style:italic;font-size:1.9rem;color:#7c2d12}
 .wall-teaser p{color:#5b3a1e;line-height:1.55;margin:.5rem auto;max-width:520px}
 .wall-teaser a{color:#c2410c;font-weight:700}
+
+/* Dec 21, 2026 (Travis): scroller arrows = small frosted circles at
+   the left/right edges, vertically centered, phones + desktop.
+   Overrides the v31 desktop gutter glyphs and phone hiding for the
+   events + news rails (tab-news already wore this treatment). */
+body.tcl-rd .sc-wrap{margin:0}
+body.tcl-rd .sc-edge{
+  position:absolute;top:50%;transform:translateY(-50%);z-index:6;
+  width:38px;height:38px;border-radius:50%;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  background:rgba(255,253,248,.82);border:1px solid rgba(122,60,0,.35);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  color:#7a3c00;font-size:1.35rem;font-weight:800;line-height:1;
+  box-shadow:0 6px 16px rgba(23,26,30,.28);text-shadow:none;
+}
+body.tcl-rd .sc-edge[hidden]{display:none !important}
+body.tcl-rd .sc-edge-l{left:6px}
+body.tcl-rd .sc-edge-r{right:6px}
+body.tcl-rd .sc-edge:hover{background:rgba(255,255,255,.95);color:#e85d04}
+@media (max-width:899px){
+  body.tcl-rd .sc-edge{display:flex !important;width:34px;height:34px;font-size:1.3rem}
+  body.tcl-rd .sc-edge[hidden]{display:none !important}
+  body.tcl-rd .sc-edge-l{left:2px}
+  body.tcl-rd .sc-edge-r{right:2px}
+}
+html[data-theme="dark"] body.tcl-rd .sc-edge{
+  background:rgba(38,40,45,.82);color:#ffb066;border-color:rgba(255,255,255,.22);
+}
