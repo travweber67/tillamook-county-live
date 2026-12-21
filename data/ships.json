@@ -1,73 +1,37 @@
 {
- "fetched_at": "2026-12-21T10:06:19Z",
+ "fetched_at": "2026-12-21T10:36:19Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 303324000,
-   "lat": 46.1683,
-   "lon": -123.91415,
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.1915,
+   "lon": -123.92473,
+   "sog_kn": 0.1,
+   "cog": 186,
+   "heading": 292,
+   "updated": "2026-12-21 10:36:39.238779441 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16723,
+   "lon": -123.9179,
    "sog_kn": 0,
-   "cog": 137.5,
+   "cog": 212.8,
+   "heading": 177,
+   "updated": "2026-12-21 10:36:48.545224547 +0000 UTC"
+  },
+  {
+   "mmsi": 367439830,
+   "name": "KELTIE",
+   "lat": 46.16881,
+   "lon": -123.91388,
+   "sog_kn": 0,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-21 10:07:06.341504665 +0000 UTC"
-  },
-  {
-   "mmsi": 366999892,
-   "lat": 46.28116,
-   "lon": -124.04627,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-21 10:06:49.773766232 +0000 UTC"
-  },
-  {
-   "mmsi": 367688470,
-   "lat": 46.30418,
-   "lon": -124.03589,
-   "sog_kn": 0,
-   "cog": 128.9,
-   "heading": 511,
-   "updated": "2026-12-21 10:06:54.334662964 +0000 UTC"
-  },
-  {
-   "mmsi": 366999922,
-   "name": "CG47284",
-   "lat": 46.28139,
-   "lon": -124.04672,
-   "sog_kn": 0,
-   "cog": 309.3,
-   "heading": 511,
-   "updated": "2026-12-21 10:06:44.69606698 +0000 UTC"
-  },
-  {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16721,
-   "lon": -123.91709,
-   "sog_kn": 0,
-   "cog": 176.3,
-   "heading": 511,
-   "updated": "2026-12-21 10:07:09.572481915 +0000 UTC"
-  },
-  {
-   "mmsi": 303436000,
-   "name": "MELISSA C",
-   "lat": 46.18906,
-   "lon": -123.85927,
-   "sog_kn": 0,
-   "cog": 108.5,
-   "heading": 136,
-   "updated": "2026-12-21 10:07:07.641128309 +0000 UTC"
-  },
-  {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16776,
-   "lon": -123.91443,
-   "sog_kn": 0,
-   "cog": 181.3,
-   "heading": 511,
-   "updated": "2026-12-21 10:07:10.739605493 +0000 UTC"
+   "updated": "2026-12-21 10:37:03.187986526 +0000 UTC"
   }
  ]
 }
