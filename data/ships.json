@@ -1,6 +1,86 @@
 {
- "fetched_at": "2026-12-22T09:06:39Z",
+ "fetched_at": "2026-12-22T09:36:40Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 0 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
- "ships": []
+ "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "ships": [
+  {
+   "mmsi": 367629990,
+   "lat": 45.97101,
+   "lon": -124.09353,
+   "sog_kn": 4.9,
+   "cog": 174.3,
+   "heading": 511,
+   "updated": "2026-12-22 09:37:15.779116617 +0000 UTC"
+  },
+  {
+   "mmsi": 367605150,
+   "name": "ASTORIA",
+   "lat": 46.1684,
+   "lon": -123.91863,
+   "sog_kn": 0,
+   "cog": 352.6,
+   "heading": 349,
+   "updated": "2026-12-22 09:37:18.76416817 +0000 UTC"
+  },
+  {
+   "mmsi": 368505520,
+   "name": "NIP N TUCK",
+   "lat": 46.18843,
+   "lon": -123.86229,
+   "sog_kn": 0,
+   "cog": 348.6,
+   "heading": 511,
+   "updated": "2026-12-22 09:37:10.891796006 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19996,
+   "lon": -123.76051,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "ASTORIA JAUN",
+   "updated": "2026-12-22 09:37:19.766437504 +0000 UTC"
+  },
+  {
+   "mmsi": 367161930,
+   "name": "PACIFIC CONQUEST",
+   "lat": 46.16896,
+   "lon": -123.91391,
+   "sog_kn": 0.4,
+   "cog": 313.8,
+   "heading": 511,
+   "updated": "2026-12-22 09:37:13.651386409 +0000 UTC"
+  },
+  {
+   "mmsi": 371185000,
+   "name": "PLUTO LEADER",
+   "lat": 45.86457,
+   "lon": -124.32669,
+   "sog_kn": 10.3,
+   "cog": 10.8,
+   "heading": 7,
+   "updated": "2026-12-22 09:37:21.899838741 +0000 UTC"
+  },
+  {
+   "mmsi": 368502980,
+   "name": "TUULI C",
+   "lat": 46.18913,
+   "lon": -123.85963,
+   "sog_kn": 0,
+   "cog": 102.3,
+   "heading": 139,
+   "updated": "2026-12-22 09:36:57.625483069 +0000 UTC"
+  },
+  {
+   "mmsi": 477050400,
+   "name": "WEN DE",
+   "lat": 46.20904,
+   "lon": -123.80152,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "KALAMA",
+   "updated": "2026-12-22 09:37:01.729013898 +0000 UTC"
+  }
+ ]
 }
