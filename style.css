@@ -5123,3 +5123,10 @@ body.tcl-rd :is(.evs-img,.cev-photo)[src$="/file-baseball.jpg"]{object-position:
 @media (max-width:480px){
   .tabbar .tab-btn{font-size:10px !important;letter-spacing:-.02em;padding-left:1px;padding-right:1px}
 }
+
+/* Dec 22 2026 QC round 2: body.tcl-rd tabbar rule outranked the
+   solid-ground fix above; restate it at matching specificity. */
+@media (max-width:899px){
+  body.tcl-rd .tabbar{background:rgba(247,242,226,.98) !important;border-top:1px solid var(--border) !important}
+  html[data-theme="dark"] body.tcl-rd .tabbar{background:rgba(16,27,20,.98) !important}
+}
