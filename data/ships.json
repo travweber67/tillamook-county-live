@@ -1,75 +1,115 @@
 {
- "fetched_at": "2026-12-22T18:36:46Z",
+ "fetched_at": "2026-12-22T19:06:47Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 11 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368327020,
-   "lat": 46.27075,
-   "lon": -123.94664,
-   "sog_kn": 0.4,
-   "cog": 311.8,
+   "mmsi": 303324000,
+   "lat": 46.16829,
+   "lon": -123.91415,
+   "sog_kn": 0,
+   "cog": 137.5,
    "heading": 511,
-   "updated": "2026-12-22 18:37:15.007288173 +0000 UTC"
+   "updated": "2026-12-22 19:07:07.037219366 +0000 UTC"
   },
   {
-   "mmsi": 367605150,
-   "name": "ASTORIA",
-   "lat": 46.16844,
-   "lon": -123.91868,
-   "sog_kn": 0,
-   "cog": 352.6,
-   "heading": 349,
-   "updated": "2026-12-22 18:37:22.363978996 +0000 UTC"
-  },
-  {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16839,
-   "lon": -123.91838,
-   "sog_kn": 0,
-   "cog": 301.5,
-   "heading": 351,
-   "updated": "2026-12-22 18:37:07.416809824 +0000 UTC"
+   "mmsi": 367161930,
+   "lat": 46.16891,
+   "lon": -123.91381,
+   "sog_kn": 0.1,
+   "cog": 144.8,
+   "heading": 511,
+   "updated": "2026-12-22 19:07:09.941701999 +0000 UTC"
   },
   {
    "mmsi": 477057500,
    "name": "ITG UMING 1",
-   "lat": 46.2043,
-   "lon": -124.16074,
+   "lat": 46.25739,
+   "lon": -124.05332,
    "type_code": 70,
    "type": "Cargo ship",
    "destination": "LONGVIEW",
-   "updated": "2026-12-22 18:37:14.993964194 +0000 UTC"
+   "updated": "2026-12-22 19:07:15.19711523 +0000 UTC"
   },
   {
-   "mmsi": 367648110,
-   "name": "JEANNIE IRENE",
-   "lat": 46.2654,
-   "lon": -124.03199,
-   "sog_kn": 8.6,
-   "cog": 251.6,
+   "mmsi": 368500930,
+   "name": "JAXX",
+   "lat": 46.25761,
+   "lon": -123.98756,
+   "sog_kn": 1,
+   "cog": 51.6,
+   "heading": 27,
+   "updated": "2026-12-22 19:07:16.288781398 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30462,
+   "lon": -124.04029,
+   "sog_kn": 0,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-22 18:37:12.659585336 +0000 UTC"
+   "updated": "2026-12-22 19:07:15.755951736 +0000 UTC"
+  },
+  {
+   "mmsi": 368505520,
+   "name": "NIP N TUCK",
+   "lat": 46.18842,
+   "lon": -123.86225,
+   "sog_kn": 0,
+   "cog": 92.1,
+   "heading": 511,
+   "updated": "2026-12-22 19:07:19.561455977 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25628,
+   "lon": -123.98517,
+   "sog_kn": 0.4,
+   "cog": 199.8,
+   "heading": 112,
+   "updated": "2026-12-22 19:07:23.344483364 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16774,
+   "lon": -123.91444,
+   "sog_kn": 0,
+   "cog": 306.2,
+   "heading": 511,
+   "updated": "2026-12-22 19:07:11.187838849 +0000 UTC"
   },
   {
    "mmsi": 356972000,
    "name": "PEARL IVY",
-   "lat": 46.21068,
-   "lon": -124.2398,
-   "sog_kn": 10.8,
-   "cog": 264.3,
+   "lat": 46.2104,
+   "lon": -124.35761,
+   "sog_kn": 10.1,
+   "cog": 269.4,
    "heading": 265,
-   "updated": "2026-12-22 18:37:22.825111814 +0000 UTC"
+   "updated": "2026-12-22 19:07:02.774432252 +0000 UTC"
   },
   {
-   "mmsi": 367343270,
-   "name": "QUEST",
-   "lat": 46.16744,
-   "lon": -123.91519,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-22 18:37:14.150949395 +0000 UTC"
+   "mmsi": 367788590,
+   "name": "PROTECTOR",
+   "lat": 46.18863,
+   "lon": -123.85524,
+   "sog_kn": 0.1,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-22 19:06:59.300198278 +0000 UTC"
+  },
+  {
+   "mmsi": 367047250,
+   "name": "VOYAGER",
+   "lat": 46.25788,
+   "lon": -123.98708,
+   "sog_kn": 0,
+   "cog": 283.4,
+   "heading": 511,
+   "updated": "2026-12-22 19:07:19.728878909 +0000 UTC"
   }
  ]
 }
