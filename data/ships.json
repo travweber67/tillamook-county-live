@@ -1,55 +1,65 @@
 {
- "fetched_at": "2026-12-22T21:06:48Z",
+ "fetched_at": "2026-12-22T21:36:48Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367662190,
-   "lat": 46.16716,
-   "lon": -123.9184,
-   "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-22 21:07:32.552307939 +0000 UTC"
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16854,
+   "lon": -123.91402,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-22 21:37:27.092228277 +0000 UTC"
   },
   {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16837,
-   "lon": -123.91836,
+   "mmsi": 367605150,
+   "name": "ASTORIA",
+   "lat": 46.16835,
+   "lon": -123.91853,
    "sog_kn": 0,
-   "cog": 301.5,
-   "heading": 351,
-   "updated": "2026-12-22 21:07:18.15122737 +0000 UTC"
+   "cog": 352.6,
+   "heading": 349,
+   "updated": "2026-12-22 21:37:22.841917169 +0000 UTC"
   },
   {
    "mmsi": 367175590,
    "name": "FV  CHANDALAR",
-   "lat": 46.16724,
-   "lon": -123.91709,
+   "lat": 46.16721,
+   "lon": -123.91708,
+   "sog_kn": 0,
+   "cog": 0.3,
+   "heading": 511,
+   "updated": "2026-12-22 21:37:15.793401988 +0000 UTC"
+  },
+  {
+   "mmsi": 368505520,
+   "name": "NIP N TUCK",
+   "lat": 46.18844,
+   "lon": -123.86226,
+   "sog_kn": 0,
+   "cog": 328.2,
+   "heading": 511,
+   "updated": "2026-12-22 21:37:15.495068465 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19995,
+   "lon": -123.76049,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-22 21:37:00.630688512 +0000 UTC"
+  },
+  {
+   "mmsi": 367343270,
+   "name": "QUEST",
+   "lat": 46.16718,
+   "lon": -123.91811,
    "type_code": 30,
    "type": "Fishing",
-   "updated": "2026-12-22 21:07:24.222408515 +0000 UTC"
-  },
-  {
-   "mmsi": 477057500,
-   "name": "ITG UMING 1",
-   "lat": 46.21621,
-   "lon": -123.78351,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "LONGVIEW",
-   "updated": "2026-12-22 21:07:14.835895484 +0000 UTC"
-  },
-  {
-   "mmsi": 367503980,
-   "name": "OCEAN FREEDOM",
-   "lat": 46.20816,
-   "lon": -123.79329,
-   "sog_kn": 4.6,
-   "cog": 218.7,
-   "heading": 209,
-   "updated": "2026-12-22 21:07:33.893899068 +0000 UTC"
+   "updated": "2026-12-22 21:37:20.825516812 +0000 UTC"
   }
  ]
 }
