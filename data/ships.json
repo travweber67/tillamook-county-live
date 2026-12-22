@@ -1,66 +1,66 @@
 {
- "fetched_at": "2026-12-22T22:36:49Z",
+ "fetched_at": "2026-12-22T23:06:49Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368017810,
-   "lat": 46.16722,
-   "lon": -123.91833,
+   "mmsi": 367605150,
+   "name": "ASTORIA",
+   "lat": 46.16837,
+   "lon": -123.91862,
    "sog_kn": 0,
-   "cog": 360,
-   "heading": 511,
-   "updated": "2026-12-22 22:37:27.22826125 +0000 UTC"
+   "cog": 352.6,
+   "heading": 349,
+   "updated": "2026-12-22 23:07:21.996337093 +0000 UTC"
   },
   {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16841,
-   "lon": -123.91837,
+   "mmsi": 338570000,
+   "name": "BAYPORT",
+   "lat": 46.1991,
+   "lon": -123.8078,
+   "sog_kn": 0.1,
+   "cog": 155.7,
+   "heading": 63,
+   "updated": "2026-12-22 23:07:40.422678588 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16721,
+   "lon": -123.91713,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-22 23:07:28.440400274 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
    "sog_kn": 0,
-   "cog": 301.5,
-   "heading": 351,
-   "updated": "2026-12-22 22:37:07.079427948 +0000 UTC"
+   "cog": 337.3,
+   "heading": 176,
+   "updated": "2026-12-22 23:07:19.103371223 +0000 UTC"
   },
   {
-   "mmsi": 477057500,
-   "name": "ITG UMING 1",
-   "lat": 46.21581,
-   "lon": -123.78332,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "LONGVIEW",
-   "updated": "2026-12-22 22:37:15.354741839 +0000 UTC"
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.25661,
+   "lon": -123.98787,
+   "sog_kn": 1.2,
+   "cog": 72.5,
+   "heading": 95,
+   "updated": "2026-12-22 23:07:34.828396783 +0000 UTC"
   },
   {
-   "mmsi": 367594860,
-   "name": "OPTIMUS",
-   "lat": 46.18908,
-   "lon": -124.29546,
-   "sog_kn": 6.7,
-   "cog": 190.1,
-   "heading": 180,
-   "updated": "2026-12-22 22:37:23.376260613 +0000 UTC"
-  },
-  {
-   "mmsi": 367023320,
-   "name": "SWIFT",
-   "lat": 46.19033,
-   "lon": -123.8295,
-   "sog_kn": 0.1,
-   "cog": 346.7,
-   "heading": 115,
-   "updated": "2026-12-22 22:37:27.706199951 +0000 UTC"
-  },
-  {
-   "mmsi": 367047250,
-   "name": "VOYAGER",
-   "lat": 46.25861,
-   "lon": -123.9867,
-   "sog_kn": 0.1,
-   "cog": 221.1,
-   "heading": 511,
-   "updated": "2026-12-22 22:37:08.469788043 +0000 UTC"
+   "mmsi": 367740820,
+   "name": "RELIEF",
+   "lat": 46.18994,
+   "lon": -123.85418,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "destination": "ASTORIA NARBOR OPS",
+   "updated": "2026-12-22 23:07:13.244061518 +0000 UTC"
   }
  ]
 }
