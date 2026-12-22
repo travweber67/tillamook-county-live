@@ -5102,3 +5102,5 @@ body.tcl-rd :is(.evs-img,.cev-photo)[src$="/ev-paint-days-snowman.jpg"]{object-p
 /* Dec 21 night round 2: ticker inset so first tile is not flush/clipped. */
 .strip-viewport{padding-left:14px;scroll-padding-left:14px;box-sizing:border-box}
 .strip-track{padding-left:0}
+
+.strip-viewport{padding-left:14px !important}
