@@ -1,65 +1,75 @@
 {
- "fetched_at": "2026-12-22T18:06:46Z",
+ "fetched_at": "2026-12-22T18:36:46Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368017810,
-   "lat": 46.16723,
-   "lon": -123.91833,
-   "sog_kn": 0,
-   "cog": 360,
+   "mmsi": 368327020,
+   "lat": 46.27075,
+   "lon": -123.94664,
+   "sog_kn": 0.4,
+   "cog": 311.8,
    "heading": 511,
-   "updated": "2026-12-22 18:07:27.565511475 +0000 UTC"
+   "updated": "2026-12-22 18:37:15.007288173 +0000 UTC"
   },
   {
-   "mmsi": 538012245,
-   "name": "DYNASTY",
-   "lat": 46.23805,
-   "lon": -123.72443,
+   "mmsi": 367605150,
+   "name": "ASTORIA",
+   "lat": 46.16844,
+   "lon": -123.91868,
+   "sog_kn": 0,
+   "cog": 352.6,
+   "heading": 349,
+   "updated": "2026-12-22 18:37:22.363978996 +0000 UTC"
+  },
+  {
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16839,
+   "lon": -123.91838,
+   "sog_kn": 0,
+   "cog": 301.5,
+   "heading": 351,
+   "updated": "2026-12-22 18:37:07.416809824 +0000 UTC"
+  },
+  {
+   "mmsi": 477057500,
+   "name": "ITG UMING 1",
+   "lat": 46.2043,
+   "lon": -124.16074,
    "type_code": 70,
    "type": "Cargo ship",
-   "destination": "US LOG",
-   "updated": "2026-12-22 18:07:21.118158415 +0000 UTC"
+   "destination": "LONGVIEW",
+   "updated": "2026-12-22 18:37:14.993964194 +0000 UTC"
   },
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16722,
-   "lon": -123.91712,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-22 18:07:26.411807273 +0000 UTC"
-  },
-  {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30462,
-   "lon": -124.0403,
-   "sog_kn": 0,
-   "cog": 0,
+   "mmsi": 367648110,
+   "name": "JEANNIE IRENE",
+   "lat": 46.2654,
+   "lon": -124.03199,
+   "sog_kn": 8.6,
+   "cog": 251.6,
    "heading": 511,
-   "updated": "2026-12-22 18:07:15.084622602 +0000 UTC"
-  },
-  {
-   "mmsi": 538011810,
-   "name": "NEW ERA",
-   "lat": 46.20618,
-   "lon": -123.80448,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US VAN",
-   "updated": "2026-12-22 18:07:13.708806854 +0000 UTC"
+   "updated": "2026-12-22 18:37:12.659585336 +0000 UTC"
   },
   {
    "mmsi": 356972000,
    "name": "PEARL IVY",
-   "lat": 46.23053,
-   "lon": -124.11764,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "MX ESE",
-   "updated": "2026-12-22 18:07:20.701887931 +0000 UTC"
+   "lat": 46.21068,
+   "lon": -124.2398,
+   "sog_kn": 10.8,
+   "cog": 264.3,
+   "heading": 265,
+   "updated": "2026-12-22 18:37:22.825111814 +0000 UTC"
+  },
+  {
+   "mmsi": 367343270,
+   "name": "QUEST",
+   "lat": 46.16744,
+   "lon": -123.91519,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-22 18:37:14.150949395 +0000 UTC"
   }
  ]
 }
