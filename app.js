@@ -10088,12 +10088,14 @@ const PHOTO_FORM_URL = ''; // TCL v1: photo submissions ride the email route onl
     before(presenting, schools);
     before(merch, briefing);
     before(guide, signpost);
+    foundingGrid.style.display = "none";
   }
   function restore() {
     partnerGrid.appendChild(county);
     partnerGrid.appendChild(presenting);
     partnerGrid.appendChild(guide);
     foundingGrid.parentNode.insertBefore(head, foundingGrid);
+    foundingGrid.style.display = "";
     foundingGrid.appendChild(seat1);
     before(merch, submit);
     before(support, frontpage);
