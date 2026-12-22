@@ -467,7 +467,8 @@ async function loadAlerts() {
         const base = (((f.properties || {}).event) || '').replace(/\s+(advisory|warning|watch|statement)\s*$/i, '').trim();
         if (base && !evTypes.includes(base)) evTypes.push(base);
       });
-      setPill('sticky-weather', evTypes.length ? 'Weather / ' + evTypes.join(' and ') : (anyWarning ? 'Weather warning' : 'Weather bad'), anyWarning ? 'bad' : 'warn');
+      const topEv = (feats.find(f => /warning/i.test((f.properties || {}).event || '')) || feats[0]).properties.event;
+      setPill('sticky-weather', topEv || (evTypes.length ? evTypes.join(' and ') : 'Weather advisory'), anyWarning ? 'bad' : 'warn');
       body.innerHTML = feats.map(f => {
         const p = f.properties || {};
         const sev = /warning/i.test(p.event || '') ? ' severe' : '';
@@ -483,7 +484,7 @@ async function loadAlerts() {
   } catch (e) {
     body.innerHTML = '<p class="fallback">⚠️ Couldn\'t load alerts just now. Check the '
       + '<a href="https://www.weather.gov/pqr/" target="_blank" rel="noopener">National Weather Service</a> directly, and treat any severe weather as in effect until you confirm otherwise.</p>';
-    setPill('sticky-weather', 'Weather bad', 'warn');
+    setPill('sticky-weather', 'Weather alerts unavailable', 'warn');
   }
 }
 
