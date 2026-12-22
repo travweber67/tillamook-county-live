@@ -1,16 +1,74 @@
 {
- "fetched_at": "2026-12-22T14:36:43Z",
+ "fetched_at": "2026-12-22T15:06:44Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 1 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 303324000,
-   "lat": 46.1683,
-   "lon": -123.91414,
+   "mmsi": 368063210,
+   "lat": 46.1873,
+   "lon": -123.86455,
    "sog_kn": 0,
-   "cog": 137.5,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-22 14:37:06.449081132 +0000 UTC"
+   "updated": "2026-12-22 15:07:29.172395633 +0000 UTC"
+  },
+  {
+   "mmsi": 366999934,
+   "name": "47241",
+   "lat": 46.28127,
+   "lon": -124.04682,
+   "type_code": 51,
+   "type": "Search & rescue",
+   "updated": "2026-12-22 15:07:34.134600539 +0000 UTC"
+  },
+  {
+   "mmsi": 367605150,
+   "name": "ASTORIA",
+   "lat": 46.16838,
+   "lon": -123.91858,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-12-22 15:07:31.4911905 +0000 UTC"
+  },
+  {
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.20665,
+   "lon": -123.79218,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "XX XXX>US^0U4W",
+   "updated": "2026-12-22 15:07:41.182353381 +0000 UTC"
+  },
+  {
+   "mmsi": 477057500,
+   "name": "ITG UMING 1",
+   "lat": 46.31237,
+   "lon": -124.6793,
+   "sog_kn": 7.3,
+   "cog": 110.1,
+   "heading": 113,
+   "updated": "2026-12-22 15:07:42.657467186 +0000 UTC"
+  },
+  {
+   "mmsi": 367167180,
+   "name": "PERSEVERANCE",
+   "lat": 46.16813,
+   "lon": -123.75339,
+   "sog_kn": 0,
+   "cog": 297.4,
+   "heading": 201,
+   "updated": "2026-12-22 15:07:55.332056566 +0000 UTC"
+  },
+  {
+   "mmsi": 368502980,
+   "name": "TUULI C",
+   "lat": 46.24127,
+   "lon": -123.99439,
+   "sog_kn": 8,
+   "cog": 312.8,
+   "heading": 311,
+   "updated": "2026-12-22 15:07:40.746116372 +0000 UTC"
   }
  ]
 }
