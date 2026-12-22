@@ -1,26 +1,35 @@
 {
- "fetched_at": "2026-12-22T10:06:40Z",
+ "fetched_at": "2026-12-22T10:36:40Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
    "mmsi": 367662190,
-   "lat": 46.16718,
-   "lon": -123.91841,
+   "lat": 46.16714,
+   "lon": -123.9184,
    "sog_kn": 0,
    "cog": 328.8,
    "heading": 511,
-   "updated": "2026-12-22 10:07:19.063625524 +0000 UTC"
+   "updated": "2026-12-22 10:37:17.201054066 +0000 UTC"
   },
   {
    "mmsi": 368188830,
    "name": "ANITA D",
    "lat": 46.16855,
-   "lon": -123.91402,
+   "lon": -123.91403,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-22 10:37:05.34730196 +0000 UTC"
+  },
+  {
+   "mmsi": 368017810,
+   "name": "FV CHARLEY",
+   "lat": 46.16722,
+   "lon": -123.91834,
    "sog_kn": 0,
-   "cog": 173.7,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-22 10:07:15.752896779 +0000 UTC"
+   "updated": "2026-12-22 10:37:26.713395248 +0000 UTC"
   },
   {
    "mmsi": 368410780,
@@ -30,16 +39,37 @@
    "type_code": 52,
    "type": "Tug",
    "destination": "XX XXX>US^0U4W",
-   "updated": "2026-12-22 10:06:58.957308485 +0000 UTC"
+   "updated": "2026-12-22 10:37:00.006916429 +0000 UTC"
   },
   {
-   "mmsi": 367343270,
-   "name": "QUEST",
-   "lat": 46.1672,
-   "lon": -123.91809,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-22 10:07:06.073437497 +0000 UTC"
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.21351,
+   "lon": -124.41772,
+   "sog_kn": 7.1,
+   "cog": 268.3,
+   "heading": 259,
+   "updated": "2026-12-22 10:37:02.259580913 +0000 UTC"
+  },
+  {
+   "mmsi": 371185000,
+   "name": "PLUTO LEADER",
+   "lat": 46.03254,
+   "lon": -124.27861,
+   "sog_kn": 10.1,
+   "cog": 12.7,
+   "heading": 10,
+   "updated": "2026-12-22 10:37:22.47602984 +0000 UTC"
+  },
+  {
+   "mmsi": 303324000,
+   "name": "TAASINGE",
+   "lat": 46.1683,
+   "lon": -123.91415,
+   "sog_kn": 0,
+   "cog": 137.5,
+   "heading": 511,
+   "updated": "2026-12-22 10:37:10.021275534 +0000 UTC"
   }
  ]
 }
