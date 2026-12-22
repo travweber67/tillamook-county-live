@@ -1,75 +1,57 @@
 {
- "fetched_at": "2026-12-22T13:06:42Z",
+ "fetched_at": "2026-12-22T13:36:42Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 7 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999892,
-   "lat": 46.28118,
-   "lon": -124.04637,
+   "mmsi": 338616000,
+   "name": "DUBLIN SEA",
+   "lat": 46.36059,
+   "lon": -124.46937,
+   "type_code": 57,
+   "type": "Vessel",
+   "destination": "US PDX",
+   "updated": "2026-12-22 13:37:12.747653314 +0000 UTC"
+  },
+  {
+   "mmsi": 368063170,
+   "name": "ERNIE G",
+   "lat": 46.20151,
+   "lon": -123.76317,
    "sog_kn": 0,
-   "cog": 169.9,
+   "cog": 190.1,
    "heading": 511,
-   "updated": "2026-12-22 13:07:03.642943636 +0000 UTC"
+   "updated": "2026-12-22 13:37:24.726869951 +0000 UTC"
   },
   {
-   "mmsi": 366999934,
-   "name": "47241",
-   "lat": 46.28127,
-   "lon": -124.04681,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-22 13:06:59.360847547 +0000 UTC"
+   "mmsi": 367450580,
+   "name": "GRUMPY J",
+   "lat": 46.1988,
+   "lon": -124.49624,
+   "sog_kn": 7.6,
+   "cog": 305.1,
+   "heading": 293,
+   "updated": "2026-12-22 13:37:13.326397372 +0000 UTC"
   },
   {
-   "mmsi": 367629990,
-   "name": "APACHE",
-   "lat": 45.63768,
-   "lon": -124.02237,
-   "sog_kn": 4.9,
-   "cog": 162.1,
-   "heading": 511,
-   "updated": "2026-12-22 13:07:12.857809607 +0000 UTC"
+   "mmsi": 366934290,
+   "name": "SANDRA FOSS",
+   "lat": 46.25664,
+   "lon": -124.05233,
+   "sog_kn": 6.9,
+   "cog": 263.8,
+   "heading": 265,
+   "updated": "2026-12-22 13:37:09.84030639 +0000 UTC"
   },
   {
-   "mmsi": 368410780,
-   "name": "GAMBLER",
-   "lat": 46.1915,
-   "lon": -123.92473,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "XX XXX>US^0U4W",
-   "updated": "2026-12-22 13:06:59.483810692 +0000 UTC"
-  },
-  {
-   "mmsi": 368505520,
-   "name": "NIP N TUCK",
-   "lat": 46.18843,
-   "lon": -123.86225,
-   "sog_kn": 0,
-   "cog": 309.7,
-   "heading": 511,
-   "updated": "2026-12-22 13:07:13.927597021 +0000 UTC"
-  },
-  {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16776,
-   "lon": -123.91447,
-   "sog_kn": 0,
-   "cog": 11,
-   "heading": 511,
-   "updated": "2026-12-22 13:07:01.50177048 +0000 UTC"
-  },
-  {
-   "mmsi": 371185000,
-   "name": "PLUTO LEADER",
-   "lat": 46.19068,
-   "lon": -123.89476,
+   "mmsi": 477050400,
+   "name": "WEN DE",
+   "lat": 46.20896,
+   "lon": -123.80142,
    "type_code": 70,
    "type": "Cargo ship",
-   "destination": "US VAN",
-   "updated": "2026-12-22 13:07:22.803307182 +0000 UTC"
+   "destination": "KALAMA",
+   "updated": "2026-12-22 13:37:25.725865586 +0000 UTC"
   }
  ]
 }
