@@ -3590,7 +3590,7 @@ async function loadGlance() {
     const cSnap = await getCommunityEventsSnap();
     const today = todayStrPT();
     const base = (snap.events || []).map(ev => ev ? Object.assign({}, ev, { kind: 'muni' }) : ev);
-    const evs = mergeCommunityInto(mergeFbInto(base, fbSnap), cSnap).filter(ev => !evEnded(ev,today) && !evsIsNonEvent(ev) && evKindOf(ev) !== 'muni').slice().sort((a, b) =>
+    const evs = mergeCommunityInto(mergeFbInto(base, fbSnap), cSnap).filter(ev => !evEnded(ev,today) && !evsIsNonEvent(ev) && (evKindOf(ev) !== 'muni' || /community update|board of commissioners/i.test(ev.title||''))).slice().sort((a, b) =>
       a.date === b.date ? parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time)
                         : (a.date < b.date ? -1 : 1));
     const el = $('glance-events-val');
@@ -8479,7 +8479,7 @@ const HERO_VIEWS = {
      bg-day-6, unused by the other views). It has NO tab of its own —
      cclShowView lights the Events & News pill as its umbrella. */
   news: { img: 'img/bg/bg-day-6.jpg', name: 'Local News',
-    tag: 'Good news around the county, stories from the county\u2019s own newsrooms.',
+    tag: 'News around the county, stories from the county\u2019s own newsrooms.',
     esName: 'Noticias locales', esTag: 'Buenas noticias del condado: historias de las propias redacciones del condado.' }
 };
 let heroViewCur = 'today';
@@ -10779,9 +10779,9 @@ function buildEventScroller() {
     picks.push(merged);
   }
   picks.sort((a, b) =>
-    (evsTier(a) - evsTier(b))
-    || (a.date < b.date ? -1 : a.date > b.date ? 1 : 0)
-    || (parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time)));
+    (a.date < b.date ? -1 : a.date > b.date ? 1 : 0)
+    || (parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time))
+    || (evsTier(a) - evsTier(b)));
   if (!picks.length) { sec.hidden = true; return; }
   const used = new Set();
   track.innerHTML = picks.map(ev => evsCardHtml(ev, used)).join('');

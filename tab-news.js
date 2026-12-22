@@ -327,7 +327,7 @@
   var stories = [];
   function render() {
     var upd = document.getElementById('tab-news-updated');
-    if (upd && stories.length) upd.textContent = 'Updated ' + whenLabel(stories[0].date);
+    if (upd && stories.length) upd.textContent = 'Updated ' + whenLabel(stories.map(function(s){return s.date||'';}).sort().pop());
     var featured = pickFeatured(stories);
     /* Travis Dec 21: ALL stories in the news scroller, ranked by
        importance (first three biggest descending), same as home.
