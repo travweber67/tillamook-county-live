@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-22T16:36:45Z",
+ "fetched_at": "2026-12-22T17:06:45Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "3 incidents in the county scope; 74 active statewide."
+   "note": "2 incidents in the county scope; 77 active statewide."
   }
  ],
  "incidents": [
@@ -23,30 +23,17 @@
   },
   {
    "title": "Vehicle Incident \u2014 Disabled Vehicle - Hazard",
-   "desc": "A disabled vehicle is creating a hazard, causing minimal delay to traffic. Use caution. No to Minimum Delay.",
-   "impact": "No to Minimum Delay",
-   "place": "ORE6, Tillamook - Washington County Line",
+   "desc": "A disabled vehicle is creating a hazard. Prepare to slow or move over for worker safety. Estimated delay under 20 minutes.",
+   "impact": "Estimated delay under 20 minutes",
+   "place": "ORE6, 5 miles West of Glenwood",
    "route": "OR6",
-   "milepost": 32.5,
-   "lat": 45.61932,
-   "lon": -123.38256,
-   "start": "2026-12-22T08:19:05.35-08:00",
-   "updated": "2026-12-22T08:19:29-08:00",
-   "source": "ODOT TripCheck"
-  },
-  {
-   "title": "Vehicle Incident \u2014 Disabled Vehicle - Hazard",
-   "desc": "A disabled vehicle is creating a hazard, causing minimal delay to traffic. Use caution. No to Minimum Delay.",
-   "impact": "No to Minimum Delay",
-   "place": "US101, 8 miles North of Cloverdale",
-   "route": "US101",
-   "milepost": 79.06,
-   "lat": 45.29415,
-   "lon": -123.82198,
-   "start": "2026-12-22T08:07:36.357-08:00",
-   "updated": "2026-12-22T08:13:30-08:00",
+   "milepost": 34.0,
+   "lat": 45.63273,
+   "lon": -123.36209,
+   "start": "2026-12-22T08:32:38.417-08:00",
+   "updated": "2026-12-22T08:43:17-08:00",
    "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 74
+ "odot_active_statewide": 77
 }

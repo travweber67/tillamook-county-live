@@ -1,64 +1,96 @@
 {
- "fetched_at": "2026-12-22T16:36:45Z",
+ "fetched_at": "2026-12-22T17:06:45Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999892,
-   "lat": 46.28114,
-   "lon": -124.0463,
-   "sog_kn": 0.1,
-   "cog": 0.3,
+   "mmsi": 367397450,
+   "name": "CAROL M",
+   "lat": 46.1672,
+   "lon": -123.9172,
+   "sog_kn": 0,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-22 16:37:05.333577824 +0000 UTC"
+   "updated": "2026-12-22 17:07:08.343869023 +0000 UTC"
   },
   {
-   "mmsi": 369493291,
-   "name": "CG47217",
-   "lat": 46.28136,
-   "lon": -124.04694,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-22 16:37:08.155071369 +0000 UTC"
-  },
-  {
-   "mmsi": 367037240,
-   "name": "IRON LADY",
-   "lat": 46.16816,
-   "lon": -123.91425,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16862,
+   "lon": -123.91397,
    "sog_kn": 0,
    "cog": 0,
    "heading": 511,
-   "updated": "2026-12-22 16:37:07.638487419 +0000 UTC"
+   "updated": "2026-12-22 17:07:14.545819122 +0000 UTC"
   },
   {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30465,
-   "lon": -124.04027,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-22 16:37:07.870917771 +0000 UTC"
-  },
-  {
-   "mmsi": 367764250,
-   "name": "PJ BRIX",
-   "lat": 46.20538,
-   "lon": -123.94115,
-   "sog_kn": 7.6,
-   "cog": 130,
-   "heading": 135,
-   "updated": "2026-12-22 16:37:23.158155765 +0000 UTC"
-  },
-  {
-   "mmsi": 367343270,
-   "name": "QUEST",
-   "lat": 46.16743,
-   "lon": -123.91519,
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16721,
+   "lon": -123.9171,
    "type_code": 30,
    "type": "Fishing",
-   "updated": "2026-12-22 16:37:12.320703123 +0000 UTC"
+   "updated": "2026-12-22 17:07:23.676149734 +0000 UTC"
+  },
+  {
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16723,
+   "lon": -123.9179,
+   "sog_kn": 0,
+   "cog": 261.8,
+   "heading": 177,
+   "updated": "2026-12-22 17:06:58.865953746 +0000 UTC"
+  },
+  {
+   "mmsi": 366999010,
+   "name": "ISLAND VOYAGER",
+   "lat": 46.17827,
+   "lon": -123.75172,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-22 17:07:14.395648593 +0000 UTC"
+  },
+  {
+   "mmsi": 477057500,
+   "name": "ITG UMING 1",
+   "lat": 46.24098,
+   "lon": -124.38686,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "LONGVIEW",
+   "updated": "2026-12-22 17:07:14.693490214 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16776,
+   "lon": -123.91438,
+   "sog_kn": 0,
+   "cog": 257.8,
+   "heading": 511,
+   "updated": "2026-12-22 17:07:01.564570667 +0000 UTC"
+  },
+  {
+   "mmsi": 368502980,
+   "name": "TUULI C",
+   "lat": 46.11699,
+   "lon": -124.20169,
+   "type_code": 52,
+   "type": "Tug",
+   "destination": "US^0UAA>0UZ3",
+   "updated": "2026-12-22 17:07:05.843678123 +0000 UTC"
+  },
+  {
+   "mmsi": 367047250,
+   "name": "VOYAGER",
+   "lat": 46.21811,
+   "lon": -123.95408,
+   "sog_kn": 5.9,
+   "cog": 316.1,
+   "heading": 511,
+   "updated": "2026-12-22 17:07:18.299919189 +0000 UTC"
   }
  ]
 }
