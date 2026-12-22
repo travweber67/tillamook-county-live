@@ -10685,6 +10685,17 @@ function evsOpenEvent(key) {
 
 /* EVENT INFO (Travis, Dec 21 2026): verified descriptions/venues for
    county calendar entries; closures/cancellations calendar-only. */
+/* Travis-approved event pictures Dec 21 2026: exact date+title only,
+   so a licensed subject photo can never wander onto another event.
+   Organizer originals without permission remain held off-site. */
+const EVS_APPROVED_IMGS = {
+  "2026-12-22|community update": ["img/events/ev-community-update-mic.jpg", "Photo: Dennis Hill via Wikimedia Commons, CC BY 2.0"],
+  "2026-12-29|community update": ["img/events/ev-community-update-mic.jpg", "Photo: Dennis Hill via Wikimedia Commons, CC BY 2.0"],
+  "2026-12-25|christmas mass": ["img/events/ev-christmas-mass-nativity.jpg", "Photo: Visitor7 via Wikimedia Commons, CC BY-SA 3.0, cropped"],
+  "2026-12-27|paint days at kelley’s place: snowman": ["img/events/ev-paint-days-snowman.jpg", "Photo: Tino Rossini via Wikimedia Commons, CC BY 2.0, cropped"],
+  "2026-12-31|new year's eve upper room worship night": ["img/events/ev-upper-room-worship.jpg", "Photo: Honza Groh via Wikimedia Commons, CC BY 3.0"],
+  "2027-01-23|ocean breeze chamber music benefit concert": ["img/events/ev-ocean-breeze-chamber.jpg", "Photo: Sarahginny via Wikimedia Commons, public domain"]
+};
 const EVS_INFO = [
   [/community update/i, {note:'Weekly Board of Commissioners community update with county departments, health partners and city updates. Join virtually or on KTIL-FM 95.9.', location:'Tillamook County, virtual and KTIL-FM 95.9', img:'img/events/ev-community-update.jpg'}],
   [/board of commissioners' meeting/i, {note:'Regular Wednesday Board of Commissioners meeting, public comment welcome.', location:'Tillamook County Courthouse, Room 106, 201 Laurel Ave, Tillamook', img:'img/card-courthouse.jpg'}],
@@ -10693,6 +10704,8 @@ const EVS_INFO = [
   [/new year'?s day/i, {note:'County offices closed for New Year\u2019s Day, including the library and county departments.', location:'Tillamook County offices'}]
 ];
 function evsEnrich(ev){ if(!ev||ev._enriched) return ev; ev._enriched=1;
+  const approved=EVS_APPROVED_IMGS[(ev.date||'')+'|'+(ev.title||'').toLowerCase()];
+  if(approved){ev.img=approved[0];ev.img_credit=approved[1];ev.img_origin='subject-photo';}
   for(const [re,info] of EVS_INFO){ if(re.test(ev.title||'')){
     if(!ev.note&&info.note)ev.note=info.note;
     if(!ev.location&&info.location)ev.location=info.location;
