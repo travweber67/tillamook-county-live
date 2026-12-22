@@ -10038,75 +10038,65 @@ const PHOTO_FORM_URL = ''; // TCL v1: photo submissions ride the email route onl
    through Today on the same .in-flow styling; the clustered panel
    is gone, its eyebrow + foot note float above Spot 1. */
 
-/* ---------- tcl-v12: founding spots 2-4 weave through Today on phones ----------
-   Mirrors Columbia County Live's v90 phone mover, extended to four
-   spots. Travis (2026-11-18): on desktop the four founding spots sit
-   in ONE row across the top in the .founding-cells grid; on a phone
-   that grid would stack all four at the top, a wall of sponsor cards
-   before any content. So at the grid's own breakpoint (899px, where
-   its four columns become one), spot 1 keeps the grid and spots 2, 3
-   and 4 move down the view to the natural breaks the pre-grid build
-   used: spot 2 just before the County Watch house cell (after the
-   commute / before-you-go cluster), spot 3 just before the nonprofit
-   house cell (after Tonight & Tomorrow), spot 4 just before the
-   end-of-Today signpost (after the County Briefing). Wider than
-   899px nothing moves: the cells stay in the grid, in order, and the
-   desktop bar is exactly as designed. The move is structural — the
-   nodes themselves relocate, so every link and button rides along;
-   nothing is copied or rebuilt. Tillamook's cells wear their
-   .in-flow glass in both homes, so this mover only relocates and
-   does not toggle classes. */
+/* ---------- tcl-v132: sponsor/support cards spaced evenly on phones ----------
+   Travis (2026-12-21): Today was littered with sponsor logo/support
+   cards clustered at the top (Community Partner directly above
+   Founding Seat 1, both $59 logo cards; seat+support and
+   tier+house-cell adjacencies further down). One phone mover now
+   spaces every sponsor/support card evenly through Today, no two
+   adjacent: Community Partner at the partner panel, founding head +
+   seat 1 after events, Support after Your Town, County Partner
+   before Before You Go, seat 2 before Tonight & Tomorrow,
+   Presenting before Schools, seat 3 before the news scroller,
+   merch before the Briefing, Presenting+Guide before the signpost,
+   seat 4 after it. Desktop: every card restored to its panel/grid
+   home, unchanged. */
 (function () {
-  var grid = document.querySelector('.founding-cells');
-  var watch = document.getElementById('founding-cell-watch');
-  var nonprofit = document.getElementById('founding-cell-nonprofit');
-  var signpost = document.getElementById('today-signpost');
-  if (!grid || !watch || !nonprofit || !signpost || !window.matchMedia) return;
-  var cells = grid.querySelectorAll(':scope > .founding-cell');
-  if (cells.length < 4) return;
-  var spot2 = cells[1];
-  var spot3 = cells[2];
-  var spot4 = cells[3];
-  var mq = window.matchMedia('(max-width: 899px)');
-  function weave() {
-    watch.parentNode.insertBefore(spot2, watch);
-    nonprofit.parentNode.insertBefore(spot3, nonprofit);
-    signpost.parentNode.insertBefore(spot4, signpost);
-  }
-  function restore() {
-    grid.appendChild(spot2);
-    grid.appendChild(spot3);
-    grid.appendChild(spot4);
-  }
-  function apply() { if (mq.matches) { weave(); } else { restore(); } }
-  if (mq.addEventListener) { mq.addEventListener('change', apply); }
-  else if (mq.addListener) { mq.addListener(apply); }
-  apply();
-})();
-
-/* ---------- tcl-v113: founding seats weave through Today on phones ----------
-   Travis (2026-12-19): the four reopened founding seats stacked
-   together on mobile. Same pattern as Columbia County Live sponsor
-   cards and the partner-tier mover above: seat 1 keeps the panel,
-   seats 2-4 relocate to natural breaks (before Support, before
-   Coast, before Schools) at <=899px; desktop row unchanged. */
-(function () {
-  var grid = document.getElementById("founding-seats-grid");
+  var partnerGrid = document.querySelector(".founding-cells");
+  var foundingGrid = document.getElementById("founding-seats-grid");
+  var head = document.getElementById("founding-seats");
+  var merch = document.getElementById("merch-card-today");
   var support = document.getElementById("support-card");
+  var home = document.getElementById("home-card");
   var coast = document.getElementById("coast-card");
+  var go = document.getElementById("go-card");
+  var plan = document.getElementById("plan-card");
   var schools = document.getElementById("schools-card");
-  if (!grid || !support || !coast || !schools || !window.matchMedia) return;
-  var cells = grid.querySelectorAll(":scope > .founding-cell");
-  if (cells.length < 4) return;
-  var seat2 = cells[1], seat3 = cells[2], seat4 = cells[3];
+  var news = document.getElementById("news-scroll");
+  var briefing = document.getElementById("briefing-card");
+  var signpost = document.getElementById("today-signpost");
+  var submit = document.getElementById("event-submit-link");
+  var frontpage = document.getElementById("frontpage");
+  if (!partnerGrid || !foundingGrid || !head || !merch || !support || !home ||
+      !coast || !go || !plan || !schools || !news || !briefing || !signpost ||
+      !submit || !frontpage || !window.matchMedia) return;
+  var tiers = partnerGrid.querySelectorAll(":scope > .founding-cell");
+  var seats = foundingGrid.querySelectorAll(":scope > .founding-cell");
+  if (tiers.length < 4 || seats.length < 4) return;
+  var county = tiers[1], presenting = tiers[2], guide = tiers[3];
+  var seat1 = seats[0], seat2 = seats[1], seat3 = seats[2], seat4 = seats[3];
   var mq = window.matchMedia("(max-width: 899px)");
+  function before(node, anchor) { anchor.parentNode.insertBefore(node, anchor); }
   function weave() {
-    support.parentNode.insertBefore(seat2, support);
-    coast.parentNode.insertBefore(seat3, coast);
-    schools.parentNode.insertBefore(seat4, schools);
+    before(head, home); before(seat1, home);
+    before(support, coast);
+    before(county, go);
+    before(seat2, plan);
+    before(presenting, schools);
+    before(seat3, news);
+    before(merch, briefing);
+    before(guide, signpost);
+    signpost.parentNode.insertBefore(seat4, signpost.nextSibling);
   }
   function restore() {
-    grid.appendChild(seat2); grid.appendChild(seat3); grid.appendChild(seat4);
+    partnerGrid.appendChild(county);
+    partnerGrid.appendChild(presenting);
+    partnerGrid.appendChild(guide);
+    foundingGrid.parentNode.insertBefore(head, foundingGrid);
+    foundingGrid.appendChild(seat1); foundingGrid.appendChild(seat2);
+    foundingGrid.appendChild(seat3); foundingGrid.appendChild(seat4);
+    before(merch, submit);
+    before(support, frontpage);
   }
   function apply() { if (mq.matches) { weave(); } else { restore(); } }
   if (mq.addEventListener) { mq.addEventListener("change", apply); }
