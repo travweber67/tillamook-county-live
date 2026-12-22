@@ -1213,7 +1213,7 @@ function renderRoads(roads, camerasSnap) {
   bh += '</div>';
   bEl.innerHTML = bh;
   setPill('sticky-bridge',
-    'Roads ' + (or6.length || (roads.incidents || []).length ? 'not clear' : 'clear'),
+    'OR-6 & roads ' + (or6.length || (roads.incidents || []).length ? 'not clear' : 'clear'),
     (or6.length || (roads.incidents || []).length) ? 'warn' : 'ok');
   // ODOT incidents — scoped by the fetcher to the ones ODOT locates in
   // the county area (build batch 2026-11-04, research ADD 2 / R1: the
@@ -11180,3 +11180,25 @@ setTimeout(() => {
   buildNewsScroller();
   scEdgeUpdateAll();
 }, 1200);
+
+/* Newsletter signup card (Travis, Dec 21 2026): Today after merch,
+   bottom of every other view. Simple button to Beehiiv subscribe. */
+(function () {
+  var county = /tillamook/i.test(document.title) ? 'Tillamook' : 'Columbia';
+  function card() {
+    var el = document.createElement('article');
+    el.className = 'card newsletter-card';
+    el.setAttribute('aria-label', county + ' County Live Weekly newsletter signup');
+    el.innerHTML = '<div class="card-head"><h2>' + county + ' County Live Weekly, free in your email</h2></div>'
+      + '<p class="card-note">One email a week: the Editor\u2019s Pick story, what you need to know, more local picks, and your full week of events in one calendar. Free, no paywall, unsubscribe anytime.</p>'
+      + '<p><a class="share-btn primary" data-goatcounter-click="newsletter-signup" href="https://countyliveweekly.beehiiv.com/subscribe" target="_blank" rel="noopener">Sign up free \u2192</a></p>';
+    return el;
+  }
+  document.querySelectorAll('section.view').forEach(function (view) {
+    if (view.id === 'view-today') {
+      var merch = view.querySelector('#merch-card-today');
+      if (merch && merch.parentNode) { merch.parentNode.insertBefore(card(), merch.nextSibling); return; }
+    }
+    view.appendChild(card());
+  });
+})();
