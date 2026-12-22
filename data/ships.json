@@ -1,57 +1,36 @@
 {
- "fetched_at": "2026-12-22T01:36:31Z",
+ "fetched_at": "2026-12-22T02:06:31Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367331730,
-   "name": "COLUMBIA",
-   "lat": 46.16838,
-   "lon": -123.91841,
+   "mmsi": 366999892,
+   "lat": 46.28113,
+   "lon": -124.04639,
    "sog_kn": 0,
-   "cog": 301.5,
-   "heading": 350,
-   "updated": "2026-12-22 01:36:59.267905341 +0000 UTC"
+   "cog": 354.5,
+   "heading": 511,
+   "updated": "2026-12-22 02:07:03.139703391 +0000 UTC"
   },
   {
-   "mmsi": 538012245,
-   "name": "DYNASTY",
-   "lat": 46.23532,
-   "lon": -123.72826,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US LOG",
-   "updated": "2026-12-22 01:36:44.401245019 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19988,
-   "lon": -123.76048,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16856,
+   "lon": -123.91401,
    "sog_kn": 0.1,
-   "cog": 197.1,
+   "cog": 200.8,
    "heading": 511,
-   "updated": "2026-12-22 01:36:51.505071532 +0000 UTC"
+   "updated": "2026-12-22 02:07:14.702435001 +0000 UTC"
   },
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.20029,
-   "lon": -123.76132,
+   "mmsi": 368502980,
+   "name": "TUULI C",
+   "lat": 46.18914,
+   "lon": -123.85962,
    "sog_kn": 0,
-   "cog": 321.5,
-   "heading": 341,
-   "updated": "2026-12-22 01:37:02.453404451 +0000 UTC"
-  },
-  {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.1678,
-   "lon": -123.91441,
-   "sog_kn": 0,
-   "cog": 297.3,
-   "heading": 511,
-   "updated": "2026-12-22 01:37:12.277017283 +0000 UTC"
+   "cog": 156.8,
+   "heading": 139,
+   "updated": "2026-12-22 02:06:52.143194566 +0000 UTC"
   }
  ]
 }
