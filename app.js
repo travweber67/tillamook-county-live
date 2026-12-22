@@ -10312,7 +10312,8 @@ const PHOTO_FORM_URL = ''; // TCL v1: photo submissions ride the email route onl
     });
   }
   function build() {
-    if (map || typeof L === 'undefined') return;
+    if (map) return;
+    if (typeof L === 'undefined') { el.style.display = 'none'; var h = document.querySelector('.dir-map-hint'); if (h) h.style.display = 'none'; return; }
     map = L.map('dir-map', { scrollWheelZoom: false });
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
       attribution: '&copy; OpenStreetMap contributors', maxZoom: 18
@@ -10353,7 +10354,7 @@ const PHOTO_FORM_URL = ''; // TCL v1: photo submissions ride the email route onl
     var prevShow = cclShowView;
     cclShowView = function (name) {
       prevShow(name);
-      if (name === 'more') {
+      if (name === 'travel' || name === 'more') {
         setTimeout(function () {
           build();
           if (map) { try { map.invalidateSize(); } catch (e) {} }
@@ -10361,7 +10362,7 @@ const PHOTO_FORM_URL = ''; // TCL v1: photo submissions ride the email route onl
       }
     };
   }
-  if (typeof cclViewCur !== 'undefined' && cclViewCur === 'more') {
+  if (typeof cclViewCur !== 'undefined' && (cclViewCur === 'travel' || cclViewCur === 'more')) {
     setTimeout(build, 400);
   }
 })();
