@@ -1,36 +1,67 @@
 {
- "fetched_at": "2026-12-22T02:06:31Z",
+ "fetched_at": "2026-12-22T03:06:32Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366999892,
-   "lat": 46.28113,
-   "lon": -124.04639,
+   "mmsi": 368188830,
+   "name": "ANITA D",
+   "lat": 46.16854,
+   "lon": -123.91402,
    "sog_kn": 0,
-   "cog": 354.5,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-22 02:07:03.139703391 +0000 UTC"
+   "updated": "2026-12-22 03:07:08.201218591 +0000 UTC"
+  },
+  {
+   "mmsi": 367629990,
+   "name": "APACHE",
+   "lat": 46.18784,
+   "lon": -123.85848,
+   "sog_kn": 0,
+   "cog": 304.2,
+   "heading": 511,
+   "updated": "2026-12-22 03:07:17.540059242 +0000 UTC"
   },
   {
    "mmsi": 367327250,
    "name": "ENDEAVOR",
-   "lat": 46.16856,
-   "lon": -123.91401,
-   "sog_kn": 0.1,
-   "cog": 200.8,
+   "lat": 46.1686,
+   "lon": -123.91395,
+   "sog_kn": 0,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-22 02:07:14.702435001 +0000 UTC"
+   "updated": "2026-12-22 03:07:14.434476147 +0000 UTC"
   },
   {
-   "mmsi": 368502980,
-   "name": "TUULI C",
-   "lat": 46.18914,
-   "lon": -123.85962,
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16723,
+   "lon": -123.9171,
    "sog_kn": 0,
-   "cog": 156.8,
-   "heading": 139,
-   "updated": "2026-12-22 02:06:52.143194566 +0000 UTC"
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-22 03:06:56.293508149 +0000 UTC"
+  },
+  {
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19993,
+   "lon": -123.76044,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-22 03:07:10.598954342 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.1678,
+   "lon": -123.91442,
+   "sog_kn": 0,
+   "cog": 313.2,
+   "heading": 511,
+   "updated": "2026-12-22 03:07:01.055613932 +0000 UTC"
   }
  ]
 }
