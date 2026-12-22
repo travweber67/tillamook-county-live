@@ -4978,3 +4978,6 @@ body.tcl-rd .sc-edge-r{right:-48px !important}
     mask-image:linear-gradient(90deg,transparent,#000 8px,#000 calc(100% - 8px),transparent);
   }
 }
+
+/* Dec 21 2026 count fix: one founding card, not four identical seats */
+@media (min-width:900px){#founding-seats-grid{grid-template-columns:minmax(0,420px)}}

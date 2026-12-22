@@ -10038,7 +10038,7 @@ const PHOTO_FORM_URL = ''; // TCL v1: photo submissions ride the email route onl
    through Today on the same .in-flow styling; the clustered panel
    is gone, its eyebrow + foot note float above Spot 1. */
 
-/* ---------- tcl-v132: sponsor/support cards spaced evenly on phones ----------
+/* ---------- tcl-v133: sponsor count cut + spaced evenly on phones ----------
    Travis (2026-12-21): Today was littered with sponsor logo/support
    cards clustered at the top (Community Partner directly above
    Founding Seat 1, both $59 logo cards; seat+support and
@@ -10048,9 +10048,13 @@ const PHOTO_FORM_URL = ''; // TCL v1: photo submissions ride the email route onl
    seat 1 after events, Support after Your Town, County Partner
    before Before You Go, seat 2 before Tonight & Tomorrow,
    Presenting before Schools, seat 3 before the news scroller,
-   merch before the Briefing, Presenting+Guide before the signpost,
-   seat 4 after it. Desktop: every card restored to its panel/grid
-   home, unchanged. */
+   merch before the Briefing, Presenting+Guide before the signpost.
+   Count fix (Travis 2026-12-21): the four identical open founding
+   seat cards collapsed to ONE founding card (4 seats open stated
+   on it) — Today carried 8 sponsor logo cards (4 tiers + 4 seats)
+   after the Dec 19 founding reopening stacked seats on tiers with
+   no count cap. Now 5 logo cards. Desktop: every card restored to
+   its panel/grid home. */
 (function () {
   var partnerGrid = document.querySelector(".founding-cells");
   var foundingGrid = document.getElementById("founding-seats-grid");
@@ -10072,29 +10076,25 @@ const PHOTO_FORM_URL = ''; // TCL v1: photo submissions ride the email route onl
       !submit || !frontpage || !window.matchMedia) return;
   var tiers = partnerGrid.querySelectorAll(":scope > .founding-cell");
   var seats = foundingGrid.querySelectorAll(":scope > .founding-cell");
-  if (tiers.length < 4 || seats.length < 4) return;
+  if (tiers.length < 4 || seats.length < 1) return;
   var county = tiers[1], presenting = tiers[2], guide = tiers[3];
-  var seat1 = seats[0], seat2 = seats[1], seat3 = seats[2], seat4 = seats[3];
+  var seat1 = seats[0];
   var mq = window.matchMedia("(max-width: 899px)");
   function before(node, anchor) { anchor.parentNode.insertBefore(node, anchor); }
   function weave() {
     before(head, home); before(seat1, home);
     before(support, coast);
     before(county, go);
-    before(seat2, plan);
     before(presenting, schools);
-    before(seat3, news);
     before(merch, briefing);
     before(guide, signpost);
-    signpost.parentNode.insertBefore(seat4, signpost.nextSibling);
   }
   function restore() {
     partnerGrid.appendChild(county);
     partnerGrid.appendChild(presenting);
     partnerGrid.appendChild(guide);
     foundingGrid.parentNode.insertBefore(head, foundingGrid);
-    foundingGrid.appendChild(seat1); foundingGrid.appendChild(seat2);
-    foundingGrid.appendChild(seat3); foundingGrid.appendChild(seat4);
+    foundingGrid.appendChild(seat1);
     before(merch, submit);
     before(support, frontpage);
   }
