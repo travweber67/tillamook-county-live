@@ -9923,7 +9923,10 @@ const PHOTO_FORM_URL = ''; // TCL v1: photo submissions ride the email route onl
       btn.classList.add('active');
       btn.setAttribute('aria-pressed', 'true');
       cur = btn.getAttribute('data-dirfilter') || 'all';
+      var chipTop = wrap.getBoundingClientRect().top;
       renderDir();
+      /* Keep the category chips where the reader tapped them: filtering shrinks the list below, which used to yank the page and lose their place (Travis, Dec 21 2026). */
+      window.scrollBy(0, wrap.getBoundingClientRect().top - chipTop);
     });
   });
 
