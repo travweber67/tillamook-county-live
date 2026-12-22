@@ -2,6 +2,23 @@
  "stories": [
   {
    "byline": "Original reporting by Tillamook County Live",
+   "date": "2026-12-22",
+   "dek": "Boats south of Cape Falcon can set pots Dec. 28. The north coast stays delayed until at least Jan. 15.",
+   "exclusive": false,
+   "img": "img/news/dungeness-crab-closeup.jpg",
+   "img_credit": "File photo: a Dungeness crab in close-up. The photo does not show Garibaldi or the Tillamook coast. Photo: Bildflut, CC0 1.0, via Wikimedia Commons.",
+   "img_origin": "licensed",
+   "published_at": "2026-12-22T07:19:16-08:00",
+   "slug": "commercial-crab-season-opens-dec-31-garibaldi-tillamook-coast",
+   "source": "Tillamook County Live",
+   "summary": "GARIBALDI, Ore. - Oregon commercial Dungeness crab season opens Thursday, Dec. 31, from Cape Falcon south to the California border, the Oregon Department of Fish and Wildlife announced Dec. 18.\n\nThat opening line matters for Tillamook County. Cape Falcon sits north of Garibaldi, so the Garibaldi fleet and the rest of the Tillamook coast are in the area that opens Dec. 31. Waters from Cape Falcon north to the Oregon and Washington border stay closed, with the north coast delayed until at least Jan. 15, 2027.\n\nThe fleet in the opening area can begin the presoak period, setting baited crab pots in the water, at 8 a.m. Monday, Dec. 28. Hold inspections are Dec. 30. Harvesting, pulling gear, starts at 9 a.m. Dec. 31.\n\nODFW said the north coast delay lines Oregon up with Washington and lowers the risk of a recall if later testing found domoic acid above the regulatory threshold. Washington is testing crab from Leadbetter Point to the mouth of the Columbia River after increased domoic acid risk along the southern Washington coast.\n\nFor local tables, the plain meaning is timing. This opening does not put new Oregon commercial crab on the dock before Dec. 31.\n\nRecreational crabbing is a separate fishery. ODFW said recreational crabbing remains open in bays, estuaries and the ocean coastwide, including the Columbia River, and recent domoic acid results did not exceed the closure threshold for any Oregon crab harvest areas. Before heading out, call the Shellfish Safety Hotline at 1-800-448-2474 or check the Oregon Department of Agriculture shellfish page. ODFW also recommends removing and discarding the guts before cooking crab.\n\nNew rules also start with this season. Fishermen must mark surface lines with yellow and black line or solid yellow and black marks between buoys. Electronic vessel monitoring begins Feb. 1, 2027.\n\nSources: Oregon Department of Fish and Wildlife news release, Dec. 18, 2026 (https://myodfw.com/news/commercial-dungeness-crab-season-begins-dec-31-cape-falcon-california-border), and ODFW commercial crab season weekly updates, Dec. 18, 2026 update (https://www.dfw.state.or.us/MRP/shellfish/commercial/crab/season_weekly_updates.asp).",
+   "tier": "regular",
+   "title": "Commercial crab season opens Dec. 31 for Garibaldi and the Tillamook coast",
+   "url": "https://tillamookcountylive.com/stories/commercial-crab-season-opens-dec-31-garibaldi-tillamook-coast/",
+   "rank": 3
+  },
+  {
+   "byline": "Original reporting by Tillamook County Live",
    "date": "2026-12-21",
    "dek": "King tides could push minor flooding into low spots near bays and coastal rivers at high tide this week.",
    "exclusive": false,
@@ -15,7 +32,7 @@
    "tier": "regular",
    "title": "Coastal flood advisory runs through Thursday on the Tillamook coast",
    "url": "https://tillamookcountylive.com/stories/coastal-flood-advisory-tillamook-coast-through-thursday/",
-   "rank": 3
+   "rank": 4
   },
   {
    "date": "2026-12-16",
@@ -143,7 +160,7 @@
    "title": "Crabbing Reopens Coastwide, Including Nestucca Bay; Razor Clams Still Closed",
    "url": "https://myodfw.com/news/recreational-crabbing-reopens-coastwide",
    "exclusive": false,
-   "rank": 4
+   "rank": 5
   },
   {
    "date": "2026-12-01",
@@ -156,7 +173,7 @@
    "tier": "high",
    "title": "New King Tide Warning Signs at Barview Jetty",
    "url": "https://facebook.com/groups/685665618118328/permalink/29954145254176976/",
-   "rank": 5,
+   "rank": 6,
    "exclusive": false
   },
   {
@@ -170,7 +187,7 @@
    "tier": "high",
    "title": "Green Coast Market Adding a Second Store in Nehalem",
    "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid021Q3fPDLvoHePTjnN4RxkqdoMwxVfmoi9wapZpNZVpyDGH4UtttnCH6RchpuSffo4l&id=61567082338492",
-   "rank": 6,
+   "rank": 7,
    "exclusive": false
   },
   {
@@ -184,7 +201,7 @@
    "tier": "high",
    "title": "Search Continues Near Otis for Two People Missing Since Wednesday",
    "url": "https://www.facebook.com/katunews/posts/pfbid024YY63sWL6wGfL87zS6zZFv2rA4XT5FvkwcPLzXiazUgck7q8UPZuAxZw3NcKCzLcl",
-   "rank": 7,
+   "rank": 8,
    "exclusive": false
   },
   {
@@ -198,7 +215,7 @@
    "tier": "high",
    "title": "A King Tide Wave Nearly Took a Man and His Dog at Cannon Beach",
    "url": "https://www.statesmanjournal.com/story/news/local/oregon/2026/11/24/video-shows-man-dog-nearly-swept-away-king-tides-oregon-coast/92948161007/",
-   "rank": 8,
+   "rank": 9,
    "exclusive": false
   },
   {
@@ -212,7 +229,7 @@
    "tier": "high",
    "title": "Before the Flood Warning Even Starts, Rockaway Beach Has a Sandbag Crew",
    "url": "https://facebook.com/groups/685665618118328/permalink/29853574700900699/",
-   "rank": 9,
+   "rank": 10,
    "exclusive": false
   },
   {
@@ -226,7 +243,7 @@
    "tier": "high",
    "title": "Thanksgiving Dinner Can Wait. The Tide Peaks at 1:02.",
    "url": "https://livingoregoncoast.com/blog/where-to-watch-this-winters-king-tides-in-netarts-and-oceanside",
-   "rank": 10,
+   "rank": 11,
    "exclusive": false
   },
   {
@@ -240,9 +257,9 @@
    "tier": "high",
    "title": "Somebody in Pacific City Has a Holiday Dinner to Give Away",
    "url": "https://facebook.com/groups/483819849022590/permalink/2438871136850775/",
-   "rank": 11,
+   "rank": 12,
    "exclusive": false
   }
  ],
- "updated_at": "2026-12-21T11:18:47-08:00"
+ "updated_at": "2026-12-22T07:19:16-08:00"
 }
