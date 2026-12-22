@@ -5104,3 +5104,7 @@ body.tcl-rd :is(.evs-img,.cev-photo)[src$="/ev-paint-days-snowman.jpg"]{object-p
 .strip-track{padding-left:0}
 
 .strip-viewport{padding-left:14px !important}
+
+.cev-photo-credit a{color:inherit;text-decoration:underline}
+body.tcl-rd :is(.evs-img,.cev-photo)[src$="/file-baseball.jpg"]{object-position:right center}
+.nws-file-caption{display:block;font-size:.74rem;line-height:1.35;color:inherit}

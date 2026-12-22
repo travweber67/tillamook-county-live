@@ -3247,8 +3247,8 @@ function cevCard(ev, today) {
   if (ev.note) h += '<p class="cev-note">' + esc(ev.note) + '</p>';
   h += '</div>';
   if (ev.img) {
-    h += '<figure class="cev-media"><img class="cev-photo" src="' + esc(ev.img) + '" alt="' + esc(ev.title) + '" loading="lazy" decoding="async">';
-    if (ev.img_credit) h += '<figcaption class="cev-photo-credit">' + esc(ev.img_credit) + '</figcaption>';
+    h += '<figure class="cev-media"><img class="cev-photo" src="' + esc(ev.img) + '" alt="' + esc(ev.img_caption || ev.title) + '" loading="lazy" decoding="async">';
+    if (ev.img_credit) h += '<figcaption class="cev-photo-credit">' + eventPhotoCredit(ev) + '</figcaption>';
     h += '</figure>';
   }
   h += '<div class="cev-actions">';
@@ -3385,13 +3385,13 @@ function renderEvents() {
   let html = cevKindBar();
   if (shown.length) {
     let list = shown.filter(ev => !evEnded(ev, today));
-    if (cevDay) list = shown.filter(ev => ev.date === cevDay);
+    if (cevDay) list = kindFiltered.filter(ev => ev.date === cevDay);
     const collapsed = !cevDay && !cevOpen && list.length > CEV_FIRST;
     const visible = collapsed ? list.slice(0, CEV_FIRST) : list;
     html += '<div class="cev-wrap">';
-    html += '<div class="cev-mini">' + cevMiniMonth(shown) + '</div>';
+    html += '<div class="cev-mini">' + cevMiniMonth(kindFiltered) + '</div>';
     html += '<div class="cev-side">';
-    html += '<div class="cev-pills" aria-label="Pick a day">' + cevPills(shown) + '</div>';
+    html += '<div class="cev-pills" aria-label="Pick a day">' + cevPills(kindFiltered) + '</div>';
     html += '<div class="cev-list-head">' + (cevDay
       ? '<h3 class="cev-list-h">' + esc(cevLongDate(cevDay)) + '</h3>'
         + '<button type="button" class="cev-reset" data-cev-reset="1">‹ Coming up</button>'
@@ -10570,63 +10570,26 @@ function emWireCoords() {
    calendar itself — the scroller is a picture front door into it.
    ===================================================================== */
 
-/* ---------- events scroller pictures (CCL item 6 pattern) ----------
-   Every event gets ONE picture, handed out so no picture repeats
-   across the visible set: (1) the event's own photo when its data
-   carries one; (2) a per-event title match; (3) a category set;
-   (4) a seasonal set; (5) the county's real photos. REAL PHOTOS ONLY (Travis, 2026-12-18): no AI cartoons in news or
-   events. Pool art is licensed real photography; if no real photo
-   fits, fall through to the real county photos. */
-const EVS_BY_TITLE = [
-  [/food pantry|food bank|holiday food/i, ['img/events/ev-food-pantry.jpg']],
-  [/gingerbread/i, ['img/events/ev-gingerbread-party.jpg']],
-  [/christmas tree lighting|tree lighting|lighting of the tree/i, ['img/events/ev-festival-trees.jpg', 'img/events/ev-twinkling-trees.jpg']],
-  [/santa|reindeer/i, ['img/events/ev-santa.jpg', 'img/events/ev-meet-santa.jpg']],
-  [/christmas mass|mass\b|worship night/i, ['img/events/ev-worship-night.jpg']],
-  [/story ?time|storytime/i, ['img/events/ev-author-talk.jpg']],
-  [/beach cleanup|clean-?up day|solve/i, ['img/events/ev-beachcleanup.jpg']],
-  [/crab|crabbing/i, ['img/events/ev-crab.jpg']],
-  [/farmers market|saturday market|night market|holiday market|christmas market|winter market|craft fair|bazaar|boutique|makers market|vendor fair/i, ['img/events/ev-art-market.jpg']],
-  [/movie|film|cinema/i, ['img/events/ev-movie.jpg']],
-  [/concert|live music|music in the park|band night|open mic|symphony|choral|choir/i, ['img/events/ev-live-music.jpg']],
-  [/community update|town hall|public meeting|council meeting|commission|board meeting|open house|listening session/i, ['img/events/ev-meeting-table.jpg']]
+/* Match only the reviewed occurrences. Never rotate a different event's art into a card. */
+const eventCorrections = [
+  ["Christmas Mass", ["2026-12-25"], {"note": "St. Mary by the Sea Catholic Church hosts Christmas Mass on Friday, Dec. 25, in Rockaway Beach.", "location": "St. Mary by the Sea Catholic Church, 275 S Pacific St, Rockaway Beach, OR"}],
+  ["2027 Neah-Kah-Nie Baseball JBO Skills Evaluation", ["2027-01-24"], {"img": "img/events/file-baseball.jpg", "img_origin": "subject-photo", "img_caption": "Baseball and glove", "img_credit": "File photo · John · CC BY 2.0", "img_source": "https://commons.wikimedia.org/wiki/File:A_baseball_and_glove.jpg", "img_license": "https://creativecommons.org/licenses/by/2.0"}]
 ];
-const EVS_CATS = [
-  [/market|bazaar|boutique|craft|vendor|fair\b|book sale|yard sale|swap meet|fundraiser|auction|raffle/i, ['img/events/ev-art-market.jpg', 'img/card-courthouse.jpg']],
-  [/story|book|library|reading|author|poetry/i, ['img/events/ev-author-talk.jpg']],
-  [/movie|film|cinema/i, ['img/events/ev-movie.jpg', 'img/bg/bg-day-9.jpg']],
-  [/music|concert|band|dance|theatre|theater|play|comedy/i, ['img/events/ev-live-music.jpg', 'img/bg/bg-day-9.jpg']],
-  [/cleanup|clean up|volunteer|work party|trail work|planting/i, ['img/events/ev-beachcleanup.jpg', 'img/bg/bg-day-3.jpg']],
-  [/crab|fish|clamming|tide ?pool|boat|ramp|harbor|bay\b/i, ['img/events/ev-crab.jpg', 'img/card-dock.jpg', 'img/card-bay.jpg']],
-  [/meeting|update|council|commission|board|forum|class|workshop|seminar|training|lecture|talk/i, ['img/events/ev-meeting-table.jpg']],
-  [/christmas mass|mass\b|worship/i, ['img/events/ev-worship-night.jpg']],
-  [/school|kids|youth|family|children|teen/i, ['img/events/ev-author-talk.jpg', 'img/bg/bg-day-1.jpg']],
-  [/parade|festival|celebration|days\b|fair days|county fair/i, ['img/events/ev-live-music.jpg', 'img/events/ev-art-market.jpg']],
-  [/senior|lunch|breakfast|dinner|supper|meal|food|bake|pie|chowder|pancake/i, ['img/events/ev-dinner-show.jpg', 'img/events/ev-art-market.jpg']],
-  [/run|walk|race|ride|yoga|fitness|sports|game|tournament/i, ['img/events/ev-beachcleanup.jpg', 'img/bg/bg-day-4.jpg']],
-  [/art|paint|craft|knit|quilt|garden|flower/i, ['img/events/ev-art-market.jpg', 'img/bg/bg-day-6.jpg']]
-];
-const EVS_SEASONAL = ['img/events/ev-dinner-show.jpg', 'img/events/ev-gingerbread-party.jpg', 'img/events/ev-art-market.jpg'];
-const EVS_GENERIC = [
-  'img/hero-bridge.jpg', 'img/card-bay.jpg', 'img/card-dock.jpg',
-  'img/card-bridge-pano.jpg', 'img/card-courthouse.jpg',
-  'img/bg/bg-day-1.jpg', 'img/bg/bg-day-3.jpg', 'img/bg/bg-day-4.jpg',
-  'img/bg/bg-day-5.jpg', 'img/bg/bg-day-6.jpg', 'img/bg/bg-day-9.jpg'
-];
-function evsImgFor(ev, used) {
-  const hay = ((ev.title || '') + ' ' + (ev.note || '')).toLowerCase();
-  const chains = [];
-  if (ev.img) chains.push([ev.img]);
-  for (const [re, imgs] of EVS_BY_TITLE) if (re.test(hay)) { chains.push(imgs); break; }
-  for (const [re, imgs] of EVS_CATS) if (re.test(hay)) chains.push(imgs);
-  /* Dec 21 2026 (Travis): no seasonal/generic county pool. */
-  chains.push(['img/icons/icon-events.png']);
-  for (const chain of chains) for (const src of chain) {
-    if (!used.has(src)) { used.add(src); return src; }
-  }
-  /* Everything in every chain is already showing: reuse the
-     least-specific pool (a repeat beats a broken card). */
-  return 'img/icons/icon-events.png';
+function applyEventCorrections(ev) {
+  const entry = eventCorrections.find(([title, dates]) => title === ev.title && dates.includes(ev.date));
+  if (entry) Object.assign(ev, entry[2]);
+  return ev;
+}
+function eventCardReady(ev) {
+  return !!(String(ev.note || '').trim() && String(ev.location || '').trim() &&
+    ev.img && !/\/icons?\/|town-default|icon-events/i.test(ev.img));
+}
+function eventPhotoCredit(ev) {
+  if (!ev.img_source || !/^https:\/\/commons\.wikimedia\.org\//.test(ev.img_source)) return esc(ev.img_credit);
+  const terms = /^https:\/\/creativecommons\.org\//.test(ev.img_license || '')
+    ? ' · <a href="' + esc(ev.img_license) + '" target="_blank" rel="noopener">License</a>' : '';
+  return esc(ev.img_caption) + '. ' + esc(ev.img_credit) + ' · <a target="_blank" rel="noopener" href="' +
+    esc(ev.img_source) + '">Original</a>' + terms;
 }
 /* Series date line (Travis, Dec 4, 2026): "Dec 5\u201320 \u00b7 Sat & Sun,
    11 AM" \u2014 the range, the day pattern when the series does not run
@@ -10671,8 +10634,8 @@ function evsIsSpecial(ev) {
    featured. Unflagged events (county calendar, Facebook) ride in the
    free tier; the paid flag is set on hand-added entries. */
 function evsTier(ev) { return ev.featured ? 0 : (ev.paid ? 2 : 1); }
-function evsCardHtml(ev, used) {
-  const img = evsImgFor(ev, used);
+function evsCardHtml(ev) {
+  const img = ev.img;
   const key = esc(ev._openKey || evcalKeyOf(ev));
   return '<a class="evs-card" href="#events-card" data-evkey="' + key + '">'
     + '<img class="evs-img' + (img.includes('icon-events') ? ' evs-img-icon' : '') + '" src="' + esc(img) + '" alt="" loading="lazy" decoding="async">'
@@ -10684,7 +10647,13 @@ function evsCardHtml(ev, used) {
     + '<span class="evs-loc">' + esc(ev.location || ev.source || '') + '</span>' + (ev.img_credit ? '<span class="evs-credit">' + esc(ev.img_credit) + '</span>' : '') + '</span></a>';
 }
 function evsOpenEvent(key) {
-  if (typeof cevResetView === 'function') cevResetView();
+  const selected = evcalByKey[key];
+  if (selected) {
+    cevDay = selected.date;
+    cevKind = 'all';
+    cevOpen = false;
+    renderEvents();
+  } else cevResetView();
   cclRouteAnchor({ getAttribute: () => '#events-card', attrs: { href: '#events-card' } });
   setTimeout(() => {
     const card = document.querySelector('.cev-card[data-evkey="' + (window.CSS && CSS.escape ? CSS.escape(key) : key) + '"]');
@@ -10723,7 +10692,7 @@ function evsEnrich(ev){ if(!ev||ev._enriched) return ev; ev._enriched=1;
     if(!ev.note&&info.note)ev.note=info.note;
     if(!ev.location&&info.location)ev.location=info.location;
     if(!ev.img&&info.img){ev.img=info.img;ev.img_origin='subject-photo';}
-    break; } } return ev; }
+    break; } } return applyEventCorrections(ev); }
 function evsEnrichAll(){ if(typeof eventsCache!=='undefined'&&eventsCache&&eventsCache.events) eventsCache.events.forEach(evsEnrich); }
 function nowMinutesPT(){var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());var h=+p.find(x=>x.type==='hour').value%24,m=+p.find(x=>x.type==='minute').value;return h*60+m;}
 function evEnded(ev,today){if(ev.date<today)return true;if(ev.date>today)return false;var t=parseTimeToMinutes(ev.time);return t>0&&(t+180)<nowMinutesPT();}
@@ -10743,7 +10712,7 @@ function buildEventScroller() {
        events. They still render on the calendar / Events view on
        their correct dates; nothing is removed from the data. */
     evsEnrich(ev);
-    if (evsIsNonEvent(ev) || !ev.note || !ev.location) return;
+    if (evsIsNonEvent(ev) || !eventCardReady(ev)) return;
     if (evKindOf(ev) === 'muni' && !/community update|board of commissioners/i.test(ev.title||'')) return;
     const k = evcalKeyOf(ev);
     if (seen.has(k)) return;
@@ -10789,8 +10758,7 @@ function buildEventScroller() {
     || (parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time))
     || (evsTier(a) - evsTier(b)));
   if (!picks.length) { sec.hidden = true; return; }
-  const used = new Set();
-  track.innerHTML = picks.map(ev => evsCardHtml(ev, used)).join('');
+  track.innerHTML = picks.map(evsCardHtml).join('');
   track.querySelectorAll('.evs-card').forEach(card => {
     card.addEventListener('click', e => {
       e.preventDefault();
@@ -10890,7 +10858,16 @@ function newsWhen(s) {
   }
 
 function newsIsOwnStory(s) { return !!s && s.source === 'Tillamook County Live'; }
+const newsFileCaptions = {
+  "img/news/barview-jetty.jpg": "Barview jetties · file photo",
+  "img/news/nehalem-downtown.jpg": "Downtown Nehalem · file photo",
+  "img/news/cannon-beach-king-tide.jpg": "Rocky Creek · file photo from a different location",
+  "img/news/sandbag-home.jpg": "Sandbags · FEMA file photo from a different home",
+  "img/news/king-tide-cooks-chasm.jpg": "Cooks Chasm · file photo",
+  "img/news/holiday-dinner.jpg": "Illustrative holiday dinner"
+};
 function newsCardHtml(s, i) {
+  const caption = newsFileCaptions[s.img];
   var sum = s.dek || String(s.summary || '').split(/\n\s*\n/)[0] || '';
   if (sum.length > 220) sum = sum.slice(0, sum.lastIndexOf(' ', 220)) + '\u2026';
   return '<a class="nws-card" href="#news-card" data-news-idx="' + i + '">'
@@ -10899,6 +10876,7 @@ function newsCardHtml(s, i) {
     + newsLabelHtml(s) + '<span class="nws-title">' + esc(s.title || '') + '</span>'
     + (sum ? '<span class="nws-sum">' + esc(sum) + '</span>' : '')
     + (s.source ? '<span class="nws-loc">' + esc(s.source) + '</span>' : '')
+    + (caption ? '<span class="nws-file-caption">' + esc(caption) + '</span>' : '')
     + '</span></a>';
 }
 function newsIsOriginal(s) { return !!s && s.source === 'Tillamook County Live'; }
