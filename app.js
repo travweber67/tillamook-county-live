@@ -3542,7 +3542,42 @@ function todayStrPT() {
   return new Intl.DateTimeFormat('en-CA',
     { timeZone: 'America/Los_Angeles', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
 }
+/* Next-event tile loads FIRST and on its own (Dec 22 2026): it used
+   to sit last in loadGlance's sequential chain, so a slow roads/
+   alerts/river fetch left it stuck on Checking... */
+async function loadGlanceNextEvent() {
+// Next event tile — the SAME merged list the Today scroller uses
+// (Travis, 2026-11-21): the official calendars tagged municipal,
+// Facebook events and the hand-added community file merged in,
+// municipal entries filtered OUT. The tile used to build its own
+// list from the calendars + Facebook only and named a routine
+// 'Community Update' meeting while community events ran that day.
+// No featured tiering here — the soonest community event wins.
+try {
+  const snap = await getSnapshot('events.json');
+  const fbSnap = await getFbEventsSnap();
+  const cSnap = await getCommunityEventsSnap();
+  const today = todayStrPT();
+  const base = (snap.events || []).map(ev => ev ? Object.assign({}, ev, { kind: 'muni' }) : ev);
+  const evs = mergeCommunityInto(mergeFbInto(base, fbSnap), cSnap).filter(ev => evNextEligible(ev,today) && !evsIsNonEvent(ev) && (evKindOf(ev) !== 'muni' || /community update|board of commissioners/i.test(ev.title||''))).slice().sort((a, b) =>
+    a.date === b.date ? parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time)
+                      : (a.date < b.date ? -1 : 1));
+  const el = $('glance-events-val');
+  if (evs.length) {
+    const ev = evs[0];
+    const when = ev.date === today ? 'Today ' + (ev.time || '')
+      : fmtDay(new Date(ev.date + 'T12:00:00')) + ' ' + (ev.time || '');
+    el.textContent = ev.title;
+    el.title = ev.title;
+    el.closest('.glance-tile').querySelector('.glance-sub').textContent = when + (ev.source ? ' · ' + ev.source : '');
+  } else {
+    el.textContent = 'None scheduled';
+  }
+} catch (e) { const el2 = $('glance-events-val'); if (el2 && /Checking/.test(el2.textContent)) el2.textContent = 'See events below'; }
+}
+
 async function loadGlance() {
+  loadGlanceNextEvent();
   // Roads tile — from the roads snapshot's incident list
   try {
     const roads = await getSnapshot('roads.json');
@@ -3581,34 +3616,7 @@ async function loadGlance() {
       updateGlanceRiver();
     }
   } catch (e) { /* keep placeholder */ }
-  // Next event tile — the SAME merged list the Today scroller uses
-  // (Travis, 2026-11-21): the official calendars tagged municipal,
-  // Facebook events and the hand-added community file merged in,
-  // municipal entries filtered OUT. The tile used to build its own
-  // list from the calendars + Facebook only and named a routine
-  // 'Community Update' meeting while community events ran that day.
-  // No featured tiering here — the soonest community event wins.
-  try {
-    const snap = await getSnapshot('events.json');
-    const fbSnap = await getFbEventsSnap();
-    const cSnap = await getCommunityEventsSnap();
-    const today = todayStrPT();
-    const base = (snap.events || []).map(ev => ev ? Object.assign({}, ev, { kind: 'muni' }) : ev);
-    const evs = mergeCommunityInto(mergeFbInto(base, fbSnap), cSnap).filter(ev => !evEnded(ev,today) && !evsIsNonEvent(ev) && (evKindOf(ev) !== 'muni' || /community update|board of commissioners/i.test(ev.title||''))).slice().sort((a, b) =>
-      a.date === b.date ? parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time)
-                        : (a.date < b.date ? -1 : 1));
-    const el = $('glance-events-val');
-    if (evs.length) {
-      const ev = evs[0];
-      const when = ev.date === today ? 'Today ' + (ev.time || '')
-        : fmtDay(new Date(ev.date + 'T12:00:00')) + ' ' + (ev.time || '');
-      el.textContent = ev.title;
-      el.title = ev.title;
-      el.closest('.glance-tile').querySelector('.glance-sub').textContent = when + (ev.source ? ' · ' + ev.source : '');
-    } else {
-      el.textContent = 'None scheduled';
-    }
-  } catch (e) { /* keep placeholder */ }
+
 }
 
 /* ---------- share + home-screen install ---------- */
@@ -4368,7 +4376,7 @@ function homeGlancePass() {
   if (!homeTown || !eventsCache || !eventsCache.events) return;
   const today = todayStrPT();
   const mine = eventsCache.events
-    .filter(ev => !evEnded(ev,today) && !evsIsNonEvent(ev) && evKindOf(ev) !== 'muni' && (ev.source || '').indexOf(homeTown.name) !== -1)
+    .filter(ev => evNextEligible(ev,today) && !evsIsNonEvent(ev) && evKindOf(ev) !== 'muni' && (ev.source || '').indexOf(homeTown.name) !== -1)
     .sort((a, b) => a.date === b.date
       ? parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time)
       : (a.date < b.date ? -1 : 1));
@@ -10696,6 +10704,10 @@ function evsEnrich(ev){ if(!ev||ev._enriched) return ev; ev._enriched=1;
 function evsEnrichAll(){ if(typeof eventsCache!=='undefined'&&eventsCache&&eventsCache.events) eventsCache.events.forEach(evsEnrich); }
 function nowMinutesPT(){var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());var h=+p.find(x=>x.type==='hour').value%24,m=+p.find(x=>x.type==='minute').value;return h*60+m;}
 function evEnded(ev,today){if(ev.date<today)return true;if(ev.date>today)return false;var t=parseTimeToMinutes(ev.time);return t>0&&(t+180)<nowMinutesPT();}
+/* Next-event tile eligibility (Dec 22 2026): stricter than the
+   scroller's 3-hour grace — an event whose start time has passed
+   today is never the NEXT event. */
+function evNextEligible(ev,today){if(ev.date<today)return false;if(ev.date>today)return true;var t=parseTimeToMinutes(ev.time);return t===0||t>nowMinutesPT();}
 function evsIsNonEvent(ev){ return /closed|closure|cancel|no meeting|furlough|^Christmas Eve\/Christmas Day$|^New Year['’]s Day$/i.test(ev.title||''); }
 function buildEventScroller() {
   const sec = document.getElementById('ev-scroll');
@@ -11077,6 +11089,13 @@ function newsOwnFirst(list) {
 /* Freshness decay (Dec 21 night): hand rank leads 2 days, then newer
    stories pass it — stale exclusives must not bury today's originals. */
 function newsEffRank(s) {
+  /* Rank 90+ is the ended/expired marker (e.g. rank 96 on a Monday
+     event story): it must sink below decayed stories, never ride
+     freshness back near the top after its date passes (Dec 22 2026
+     Spice Kits defect). Exclusive keeps its hand rank until replaced,
+     matching tab-news.js. */
+  if (s && s.rank >= 90) return 120;
+  if (s && s.exclusive === true && newsIsOwnStory(s)) return s.rank || 50;
   var d = new Date(((s && (s.published_at || s.date)) || '') + (s && s.published_at ? '' : 'T12:00:00'));
   var age = isNaN(d.getTime()) ? 999 : (Date.now() - d.getTime()) / 86400000;
   return age <= 2 ? (s.rank || 50) : 99;
