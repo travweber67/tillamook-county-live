@@ -1,17 +1,6 @@
 {
- "fetched_at": "2026-12-22T08:06:38Z",
+ "fetched_at": "2026-12-22T08:36:39Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
- "aircraft": [
-  {
-   "hex": "a2c992",
-   "callsign": "SKW3954",
-   "type": "E75L",
-   "alt_ft": 27000,
-   "gs_kn": 473.3,
-   "track": 178.06,
-   "lat": 45.827419,
-   "lon": -123.15818
-  }
- ]
+ "aircraft": []
 }
