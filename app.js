@@ -11202,3 +11202,15 @@ setTimeout(() => {
     view.appendChild(card());
   });
 })();
+
+/* Back to top popup (Travis, Dec 21 2026): small button appears
+   after scrolling, sits above the bottom tab bar. */
+(function () {
+  var btn = document.createElement('button');
+  btn.type = 'button'; btn.id = 'back-to-top'; btn.textContent = '\u2191 Top';
+  btn.setAttribute('aria-label', 'Back to top');
+  btn.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+  document.body.appendChild(btn);
+  function onScroll() { btn.classList.toggle('show', window.scrollY > 600); }
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+})();
