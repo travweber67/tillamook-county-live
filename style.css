@@ -5088,3 +5088,5 @@ html[data-theme="dark"] .rail-card{
   body.tcl-rd .tabbar .tab-btn span[data-i18n]{white-space:normal;text-align:center;line-height:1.1}
 }
 body.tcl-rd :is(.evs-img,.cev-photo)[src$="/ev-paint-days-snowman.jpg"]{object-position:center top}
+
+.evs-credit{display:block;font-size:.62rem;opacity:.65;margin-top:2px}
