@@ -85,7 +85,11 @@ const BBOX = { s: 45.14, w: -124.06, n: 45.86, e: -123.24 };
 const inBox = (lat, lon) => lat != null && lon != null
   && lat >= BBOX.s && lat <= BBOX.n && lon >= BBOX.w && lon <= BBOX.e;
 
-const NWS_ALERTS_URL = 'https://api.weather.gov/alerts/active?zone=ORC057';
+/* County zone PLUS forecast zones covering Tillamook County
+   (ORZ102 coast, ORZ104/106 north + ORZ105/107 central Coast
+   Range): warnings are issued by forecast zone, county alone
+   can read clear during one (CCL Dec 21 lesson). */
+const NWS_ALERTS_URL = 'https://api.weather.gov/alerts/active?zone=ORC057,ORZ102,ORZ104,ORZ105,ORZ106,ORZ107';
 const USGS_IV_URL = 'https://waterservices.usgs.gov/nwis/iv/?format=json&sites='
   + GAUGES.map(g => g.site).join(',') + '&parameterCd=00065,00060&period=P2D';
 const ISS_URL = 'https://api.wheretheiss.at/v1/satellites/25544';
@@ -3554,7 +3558,7 @@ async function loadGlance() {
     const el = $('glance-alerts-val');
     if (!feats.length) { el.textContent = 'All clear'; el.className = 'glance-val ok'; }
     else {
-      const ev = (feats[0].properties || {}).event || 'Alert';
+      const ev = ((feats.find(f => /warning/i.test((f.properties || {}).event || '')) || feats[0]).properties || {}).event || 'Alert';
       el.textContent = feats.length + (feats.length === 1 ? ' alert' : ' alerts') + ' · ' + ev;
       el.className = 'glance-val ' + (/warning/i.test(ev) ? 'bad' : 'warn');
     }
@@ -9115,7 +9119,9 @@ langSet = function (lang) {
   var track = document.getElementById('strip-track'); if (!track) return;
   var items = Array.prototype.slice.call(track.querySelectorAll('.strip-item'));
   if (!items.length) return;
-  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  /* Dec 21 night: marquee retired — tiles sat clipped mid-item at
+     both viewport edges. Static snap-scroller, first tile inset. */
+  if (true) {
     section.classList.add('reduced');
     return;
   }
@@ -11089,6 +11095,20 @@ function newsOwnFirst(list) {
   if (!own.length) return list;
   return own.concat(list.filter(function (s) { return !newsIsOwnStory(s); }));
 }
+
+/* Freshness decay (Dec 21 night): hand rank leads 2 days, then newer
+   stories pass it — stale exclusives must not bury today's originals. */
+function newsEffRank(s) {
+  var d = new Date(((s && (s.published_at || s.date)) || '') + (s && s.published_at ? '' : 'T12:00:00'));
+  var age = isNaN(d.getTime()) ? 999 : (Date.now() - d.getTime()) / 86400000;
+  return age <= 2 ? (s.rank || 50) : 99;
+}
+function newsFreshSort(a, b) {
+  var r = newsEffRank(a) - newsEffRank(b);
+  if (r) return r;
+  var da = a.published_at || a.date || '', db = b.published_at || b.date || '';
+  return da < db ? 1 : (da > db ? -1 : 0);
+}
 function buildNewsScroller() {
   const sec = document.getElementById('news-scroll');
   const track = document.getElementById('news-scroll-track');
@@ -11111,7 +11131,7 @@ function buildNewsScroller() {
         seen[key] = merged.length; merged.push(s);
       });
     });
-    merged.sort((a, b) => (a.rank || 99) - (b.rank || 99));
+    merged.sort(newsFreshSort);
     const stories = newsDedupeClusters(merged);
     newsStoriesCache = stories;
     renderNewsList();

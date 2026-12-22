@@ -5090,3 +5090,16 @@ html[data-theme="dark"] .rail-card{
 body.tcl-rd :is(.evs-img,.cev-photo)[src$="/ev-paint-days-snowman.jpg"]{object-position:center top}
 
 .evs-credit{display:block;font-size:.62rem;opacity:.65;margin-top:2px}
+
+/* ===== Dec 21 night defect fixes ===== */
+/* Ticker: static snap-scroller, no tile clipped at the edges. */
+.strip-viewport{overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.strip-viewport::-webkit-scrollbar{display:none}
+.strip-track{animation:none;padding:2px 14px 6px}
+.strip-item.glance-tile{scroll-snap-align:start}
+/* Phone scroller arrows: visible tap targets, not desktop-only. */
+@media (max-width:899px){
+  body.tcl-rd .sc-edge{display:flex !important;width:34px;height:34px;font-size:1.35rem}
+  body.tcl-rd .sc-edge[hidden]{display:none !important}
+}
+.partner-invite-today{margin:18px 0}
