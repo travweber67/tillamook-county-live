@@ -10672,7 +10672,7 @@ function evsCardHtml(ev, used) {
   const img = evsImgFor(ev, used);
   const key = esc(ev._openKey || evcalKeyOf(ev));
   return '<a class="evs-card" href="#events-card" data-evkey="' + key + '">'
-    + '<img class="evs-img" src="' + esc(img) + '" alt="" loading="lazy" decoding="async">'
+    + '<img class="evs-img' + (img.includes('icon-events') ? ' evs-img-icon' : '') + '" src="' + esc(img) + '" alt="" loading="lazy" decoding="async">'
     + '<span class="evs-body"><span class="evs-when">' + esc(evsWhen(ev))
     + (ev.featured ? '<span class="evs-tag evs-tag-featured">Featured</span>'
        : evsIsSpecial(ev) ? '<span class="evs-tag">Special</span>' : '') + '</span>'

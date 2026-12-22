@@ -4962,3 +4962,6 @@ body.tcl-rd .sc-wrap{margin:0 48px !important}
 body.tcl-rd .sc-edge{width:44px !important;height:84px !important;border-radius:0 !important;background:none !important;border:none !important;box-shadow:none !important;backdrop-filter:none !important;font-size:2.4rem !important}
 body.tcl-rd .sc-edge-l{left:-48px !important}
 body.tcl-rd .sc-edge-r{right:-48px !important}
+
+.evs-img-icon{object-fit:contain!important;padding:42px;box-sizing:border-box;background:var(--surface-muted,#eef1f4)}
+.cev-photo[src*="icon-events"]{object-fit:contain;padding:28px;box-sizing:border-box;background:var(--surface-muted,#eef1f4)}
