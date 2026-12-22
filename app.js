@@ -3355,7 +3355,7 @@ function renderEvents() {
   const body = $('events-body');
   if (!eventsCache) return;
   const snap = eventsCache;
-  const evs = (snap.events || []).slice().sort((a, b) =>
+  const evs = (snap.events || []).filter(ev => ev.date >= todayStrPT()).sort((a, b) =>
     a.date === b.date ? parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time)
                       : (a.date < b.date ? -1 : 1));
   const inFilter = evs.filter(ev => eventMatchesFilter(ev, currentEventFilter));
@@ -3380,7 +3380,7 @@ function renderEvents() {
   (snap.events || []).forEach(ev => { evcalByKey[evcalKeyOf(ev)] = ev; });
   let html = cevKindBar();
   if (shown.length) {
-    let list = shown;
+    let list = shown.filter(ev => !evEnded(ev, today));
     if (cevDay) list = shown.filter(ev => ev.date === cevDay);
     const collapsed = !cevDay && !cevOpen && list.length > CEV_FIRST;
     const visible = collapsed ? list.slice(0, CEV_FIRST) : list;
@@ -3590,7 +3590,7 @@ async function loadGlance() {
     const cSnap = await getCommunityEventsSnap();
     const today = todayStrPT();
     const base = (snap.events || []).map(ev => ev ? Object.assign({}, ev, { kind: 'muni' }) : ev);
-    const evs = mergeCommunityInto(mergeFbInto(base, fbSnap), cSnap).filter(ev => !evEnded(ev,today) && evKindOf(ev) !== 'muni').slice().sort((a, b) =>
+    const evs = mergeCommunityInto(mergeFbInto(base, fbSnap), cSnap).filter(ev => !evEnded(ev,today) && !evsIsNonEvent(ev) && evKindOf(ev) !== 'muni').slice().sort((a, b) =>
       a.date === b.date ? parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time)
                         : (a.date < b.date ? -1 : 1));
     const el = $('glance-events-val');
@@ -4081,7 +4081,7 @@ function buildBriefing() {
   // Today's events — from the same snapshot the events card renders
   if (eventsCache && (eventsCache.events || []).length) {
     const today = todayStrPT();
-    const todays = eventsCache.events.filter(ev => ev.date === today)
+    const todays = eventsCache.events.filter(ev => ev.date === today && !evsIsNonEvent(ev) && !evEnded(ev, today))
       .slice().sort((a, b) => parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time));
     if (todays.length) {
       lines.push('📅 Today around the county (' + todays.length + (todays.length === 1 ? ' event' : ' events') + '):');
@@ -4364,7 +4364,7 @@ function homeGlancePass() {
   if (!homeTown || !eventsCache || !eventsCache.events) return;
   const today = todayStrPT();
   const mine = eventsCache.events
-    .filter(ev => !evEnded(ev,today) && evKindOf(ev) !== 'muni' && (ev.source || '').indexOf(homeTown.name) !== -1)
+    .filter(ev => !evEnded(ev,today) && !evsIsNonEvent(ev) && evKindOf(ev) !== 'muni' && (ev.source || '').indexOf(homeTown.name) !== -1)
     .sort((a, b) => a.date === b.date
       ? parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time)
       : (a.date < b.date ? -1 : 1));
@@ -4906,7 +4906,7 @@ function buildSpokenBriefing() {
   // Today's events — counted, soonest few named
   if (eventsCache && (eventsCache.events || []).length) {
     const today = todayStrPT();
-    const todays = eventsCache.events.filter(ev => ev.date === today)
+    const todays = eventsCache.events.filter(ev => ev.date === today && !evsIsNonEvent(ev) && !evEnded(ev, today))
       .slice().sort((a, b) => parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time));
     if (todays.length) {
       let line = 'Today around the county, ' + todays.length + (todays.length === 1 ? ' event' : ' events') + ': '
@@ -8391,7 +8391,7 @@ function buildPrintSheet() {
 
   // Today's events — the same snapshot the events card renders
   if (eventsCache && (eventsCache.events || []).length) {
-    const todays = eventsCache.events.filter(ev => ev.date === todayStrPT())
+    const todays = eventsCache.events.filter(ev => ev.date === todayStrPT() && !evsIsNonEvent(ev) && !evEnded(ev, ev.date))
       .slice().sort((a, b) => parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time));
     let inner = '';
     if (todays.length) {
@@ -10721,7 +10721,7 @@ function evsEnrich(ev){ if(!ev||ev._enriched) return ev; ev._enriched=1;
 function evsEnrichAll(){ if(typeof eventsCache!=='undefined'&&eventsCache&&eventsCache.events) eventsCache.events.forEach(evsEnrich); }
 function nowMinutesPT(){var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());var h=+p.find(x=>x.type==='hour').value%24,m=+p.find(x=>x.type==='minute').value;return h*60+m;}
 function evEnded(ev,today){if(ev.date<today)return true;if(ev.date>today)return false;var t=parseTimeToMinutes(ev.time);return t>0&&t<nowMinutesPT();}
-function evsIsNonEvent(ev){ return /closed|closure|cancel|no meeting|furlough/i.test(ev.title||''); }
+function evsIsNonEvent(ev){ return /closed|closure|cancel|no meeting|furlough|^Christmas Eve\/Christmas Day$|^New Year['’]s Day$/i.test(ev.title||''); }
 function buildEventScroller() {
   const sec = document.getElementById('ev-scroll');
   const track = document.getElementById('ev-scroll-track');
@@ -10737,7 +10737,7 @@ function buildEventScroller() {
        events. They still render on the calendar / Events view on
        their correct dates; nothing is removed from the data. */
     evsEnrich(ev);
-    if (evsIsNonEvent(ev)) return;
+    if (evsIsNonEvent(ev) || !ev.note || !ev.location) return;
     if (evKindOf(ev) === 'muni' && !/community update|board of commissioners/i.test(ev.title||'')) return;
     const k = evcalKeyOf(ev);
     if (seen.has(k)) return;
@@ -11105,7 +11105,7 @@ function buildNewsScroller() {
         if (!key) return;
         if (key in seen) {
           const prev = merged[seen[key]];
-          if ((s.summary || '').length > (prev.summary || '').length) merged[seen[key]] = s;
+          if (!prev.rank && (s.summary || '').length > (prev.summary || '').length) merged[seen[key]] = s;
           return;
         }
         seen[key] = merged.length; merged.push(s);
@@ -11185,7 +11185,7 @@ setTimeout(() => {
   scEdgeUpdateAll();
 }, 1200);
 
-/* Newsletter signup card (Travis, Dec 21 2026): Today after merch,
+/* Newsletter signup card: separate from the Today sponsor panels,
    bottom of every other view. Columbia routes to the live Beehiiv
    signup. Tillamook has no separate sending edition yet (Beehiiv Free
    holds one list and the Dec 21 issue was Columbia-only), so its card

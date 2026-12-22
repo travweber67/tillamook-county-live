@@ -5082,3 +5082,9 @@ html[data-theme="dark"] .rail-card{
 .hero-inner{padding-top:26px;padding-bottom:34px}
 .newsletter-logo{object-fit:contain;height:180px;padding:10px;box-sizing:border-box}
 @media (max-width:640px){.brand-mark img.brand-logo{width:96px!important}.hero-inner{padding-top:20px;padding-bottom:28px}}
+
+/* Preserve whole labels on small phones and keep the snowman's head visible. */
+@media (max-width:480px){
+  body.tcl-rd .tabbar .tab-btn span[data-i18n]{white-space:normal;text-align:center;line-height:1.1}
+}
+body.tcl-rd :is(.evs-img,.cev-photo)[src$="/ev-paint-days-snowman.jpg"]{object-position:center top}
