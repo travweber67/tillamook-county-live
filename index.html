@@ -34,7 +34,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 <link rel="alternate" type="application/rss+xml" title="Tillamook County Live, Stories" href="/feed.xml">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=2">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="style.css?v=150">
+<link rel="stylesheet" href="style.css?v=151">
 <link rel="stylesheet" href="merch.css?v=1">
 <link rel="icon" type="image/png" sizes="48x48" href="img/favicon-48.png?v=2">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png?v=2">
@@ -88,12 +88,9 @@ document.documentElement.setAttribute("data-theme",t);})();
         <!-- v5: the logo IS the menu button now — the lighthouse mark
              with a hamburger badge; it opens the slide-out drawer. -->
         <button class="brand-mark menu-btn" id="menu-btn" type="button" aria-haspopup="dialog" aria-controls="drawer" aria-expanded="false" aria-label="Open the menu, every view and section" title="Menu, every view and section">
-          <img src="img/icons/icon-logo-lighthouse.png" alt="" aria-hidden="true">
+          <img class="brand-logo" src="img/logo-tcl-transparent.png" alt="" aria-hidden="true">
           <span class="menu-badge" aria-hidden="true"><span></span><span></span><span></span></span>
         </button>
-        <div>
-          <div class="brand-name">Tillamook County <span class="live-word">Live</span></div>
-        </div>
       </div>
       <div class="hero-side">
         <div class="header-clock">
@@ -1457,7 +1454,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
 <aside class="drawer" id="drawer" hidden role="dialog" aria-modal="true" aria-label="Menu, every view and section on this page">
   <div class="drawer-head">
-    <span class="drawer-brand"><img src="img/icons/icon-logo-lighthouse.png" alt="" aria-hidden="true"><span>Tillamook County <span class="live-word">Live</span></span></span>
+    <span class="drawer-brand"><img class="drawer-logo" src="img/logo-tcl-transparent.png" alt="" aria-hidden="true"></span>
     <button class="drawer-close" id="drawer-close" type="button" aria-label="Close the menu">✕</button>
   </div>
   <nav class="drawer-nav" aria-label="Views and sections">
@@ -1654,7 +1651,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/satellite.js/5.0.0/satellite.min.js"></script>
-<script src="app.js?v=150"></script>
+<script src="app.js?v=151"></script>
 <script src="merch.js?v=1" defer></script>
 <script data-goatcounter="https://tillamookcountylive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <link rel="stylesheet" href="offline-map/offline-map.css">
