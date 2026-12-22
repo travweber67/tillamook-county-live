@@ -1,57 +1,37 @@
 {
- "fetched_at": "2026-12-22T13:36:42Z",
+ "fetched_at": "2026-12-22T14:06:43Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
    "mmsi": 338616000,
    "name": "DUBLIN SEA",
-   "lat": 46.36059,
-   "lon": -124.46937,
-   "type_code": 57,
-   "type": "Vessel",
-   "destination": "US PDX",
-   "updated": "2026-12-22 13:37:12.747653314 +0000 UTC"
+   "lat": 46.29235,
+   "lon": -124.38262,
+   "sog_kn": 10.7,
+   "cog": 140.4,
+   "heading": 137,
+   "updated": "2026-12-22 14:07:04.051014306 +0000 UTC"
   },
   {
-   "mmsi": 368063170,
-   "name": "ERNIE G",
-   "lat": 46.20151,
-   "lon": -123.76317,
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16862,
+   "lon": -123.91395,
    "sog_kn": 0,
-   "cog": 190.1,
+   "cog": 0,
    "heading": 511,
-   "updated": "2026-12-22 13:37:24.726869951 +0000 UTC"
+   "updated": "2026-12-22 14:07:04.349936154 +0000 UTC"
   },
   {
-   "mmsi": 367450580,
-   "name": "GRUMPY J",
-   "lat": 46.1988,
-   "lon": -124.49624,
-   "sog_kn": 7.6,
-   "cog": 305.1,
-   "heading": 293,
-   "updated": "2026-12-22 13:37:13.326397372 +0000 UTC"
-  },
-  {
-   "mmsi": 366934290,
-   "name": "SANDRA FOSS",
-   "lat": 46.25664,
-   "lon": -124.05233,
-   "sog_kn": 6.9,
-   "cog": 263.8,
-   "heading": 265,
-   "updated": "2026-12-22 13:37:09.84030639 +0000 UTC"
-  },
-  {
-   "mmsi": 477050400,
-   "name": "WEN DE",
-   "lat": 46.20896,
-   "lon": -123.80142,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "KALAMA",
-   "updated": "2026-12-22 13:37:25.725865586 +0000 UTC"
+   "mmsi": 367037240,
+   "name": "IRON LADY",
+   "lat": 46.16815,
+   "lon": -123.91427,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-22 14:07:18.417751359 +0000 UTC"
   }
  ]
 }
