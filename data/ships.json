@@ -1,65 +1,36 @@
 {
- "fetched_at": "2026-12-22T00:06:30Z",
+ "fetched_at": "2026-12-22T00:36:30Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 338123766,
-   "lat": 46.27454,
-   "lon": -123.94752,
-   "sog_kn": 0.7,
-   "cog": 59.4,
-   "heading": 511,
-   "updated": "2026-12-22 00:06:59.266971173 +0000 UTC"
-  },
-  {
-   "mmsi": 366999892,
+   "mmsi": 366999934,
+   "name": "47241",
    "lat": 46.28126,
-   "lon": -124.04634,
+   "lon": -124.04681,
    "sog_kn": 0,
-   "cog": 157.3,
+   "cog": 17.5,
    "heading": 511,
-   "updated": "2026-12-22 00:07:04.967746354 +0000 UTC"
+   "updated": "2026-12-22 00:37:02.790382331 +0000 UTC"
   },
   {
-   "mmsi": 249871000,
-   "name": "HEMUS",
-   "lat": 46.18049,
-   "lon": -124.41938,
-   "sog_kn": 4.8,
-   "cog": 83.4,
-   "heading": 73,
-   "updated": "2026-12-22 00:07:08.595899764 +0000 UTC"
+   "mmsi": 367384460,
+   "name": "MAVERICK",
+   "lat": 46.16709,
+   "lon": -123.91829,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-22 00:36:55.365099272 +0000 UTC"
   },
   {
-   "mmsi": 367544180,
-   "name": "JEANNE ARAIN",
-   "lat": 46.30462,
-   "lon": -124.04024,
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 46.16844,
+   "lon": -123.91407,
    "sog_kn": 0,
-   "cog": 190,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-22 00:07:15.960579082 +0000 UTC"
-  },
-  {
-   "mmsi": 303436000,
-   "name": "MELISSA C",
-   "lat": 46.18907,
-   "lon": -123.85927,
-   "sog_kn": 0,
-   "cog": 305.1,
-   "heading": 137,
-   "updated": "2026-12-22 00:07:07.362766187 +0000 UTC"
-  },
-  {
-   "mmsi": 368505520,
-   "name": "NIP N TUCK",
-   "lat": 46.18842,
-   "lon": -123.86224,
-   "sog_kn": 0,
-   "cog": 309.7,
-   "heading": 511,
-   "updated": "2026-12-22 00:07:12.357319541 +0000 UTC"
+   "updated": "2026-12-22 00:37:07.788865372 +0000 UTC"
   }
  ]
 }
