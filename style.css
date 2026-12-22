@@ -4982,3 +4982,8 @@ body.tcl-rd .sc-edge-r{right:-48px !important}
 /* Dec 21 2026 count fix: one founding card, not four identical seats */
 @media (min-width:900px){#founding-seats-grid{grid-template-columns:minmax(0,420px)}}
 @media (max-width:899px){body.tcl-rd #tab-news-card .sc-edge{display:none !important}}
+
+/* Watchdog Dec 21: ticker text not clipped, nav labels one line, content clears bottom nav */
+.strip-viewport .glance-val,.glance-val{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;line-height:1.15}
+@media (max-width:640px){.tabbar button,.bottom-nav button,nav.tabs button{font-size:11px!important;line-height:1.1!important;white-space:nowrap!important}}
+body{padding-bottom:96px}

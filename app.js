@@ -3589,7 +3589,7 @@ async function loadGlance() {
     const cSnap = await getCommunityEventsSnap();
     const today = todayStrPT();
     const base = (snap.events || []).map(ev => ev ? Object.assign({}, ev, { kind: 'muni' }) : ev);
-    const evs = mergeCommunityInto(mergeFbInto(base, fbSnap), cSnap).filter(ev => ev.date >= today && evKindOf(ev) !== 'muni').slice().sort((a, b) =>
+    const evs = mergeCommunityInto(mergeFbInto(base, fbSnap), cSnap).filter(ev => !evEnded(ev,today) && evKindOf(ev) !== 'muni').slice().sort((a, b) =>
       a.date === b.date ? parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time)
                         : (a.date < b.date ? -1 : 1));
     const el = $('glance-events-val');
@@ -4363,7 +4363,7 @@ function homeGlancePass() {
   if (!homeTown || !eventsCache || !eventsCache.events) return;
   const today = todayStrPT();
   const mine = eventsCache.events
-    .filter(ev => ev.date >= today && evKindOf(ev) !== 'muni' && (ev.source || '').indexOf(homeTown.name) !== -1)
+    .filter(ev => !evEnded(ev,today) && evKindOf(ev) !== 'muni' && (ev.source || '').indexOf(homeTown.name) !== -1)
     .sort((a, b) => a.date === b.date
       ? parseTimeToMinutes(a.time) - parseTimeToMinutes(b.time)
       : (a.date < b.date ? -1 : 1));
@@ -10699,6 +10699,8 @@ function evsEnrich(ev){ if(!ev||ev._enriched) return ev; ev._enriched=1;
     if(!ev.img&&info.img){ev.img=info.img;ev.img_origin='subject-photo';}
     break; } } return ev; }
 function evsEnrichAll(){ if(typeof eventsCache!=='undefined'&&eventsCache&&eventsCache.events) eventsCache.events.forEach(evsEnrich); }
+function nowMinutesPT(){var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());var h=+p.find(x=>x.type==='hour').value%24,m=+p.find(x=>x.type==='minute').value;return h*60+m;}
+function evEnded(ev,today){if(ev.date<today)return true;if(ev.date>today)return false;var t=parseTimeToMinutes(ev.time);return t>0&&t<nowMinutesPT();}
 function evsIsNonEvent(ev){ return /closed|closure|cancel|no meeting|furlough/i.test(ev.title||''); }
 function buildEventScroller() {
   const sec = document.getElementById('ev-scroll');
@@ -10708,7 +10710,7 @@ function buildEventScroller() {
   const seen = new Set();
   const upcoming = [];
   ((eventsCache && eventsCache.events) || []).forEach(ev => {
-    if (!ev.date || ev.date < today) return;
+    if (!ev.date || evEnded(ev,today)) return;
     /* Item C (Travis, 2026-11-21): routine municipal entries (the
        official CivicPlus city & county calendars, kind 'muni') stay
        OFF the Today scroller — this section leads with community
