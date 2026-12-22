@@ -1,56 +1,65 @@
 {
- "fetched_at": "2026-12-22T17:36:45Z",
+ "fetched_at": "2026-12-22T18:06:46Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367397450,
-   "lat": 46.1672,
-   "lon": -123.91718,
+   "mmsi": 368017810,
+   "lat": 46.16723,
+   "lon": -123.91833,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-22 17:37:08.099394944 +0000 UTC"
+   "updated": "2026-12-22 18:07:27.565511475 +0000 UTC"
   },
   {
-   "mmsi": 303436000,
-   "name": "MELISSA C",
-   "lat": 46.20663,
-   "lon": -123.94256,
-   "sog_kn": 8.9,
-   "cog": 312.6,
-   "heading": 311,
-   "updated": "2026-12-22 17:37:23.559225606 +0000 UTC"
+   "mmsi": 538012245,
+   "name": "DYNASTY",
+   "lat": 46.23805,
+   "lon": -123.72443,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US LOG",
+   "updated": "2026-12-22 18:07:21.118158415 +0000 UTC"
   },
   {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19996,
-   "lon": -123.76052,
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16722,
+   "lon": -123.91712,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-22 18:07:26.411807273 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30462,
+   "lon": -124.0403,
    "sog_kn": 0,
    "cog": 0,
    "heading": 511,
-   "updated": "2026-12-22 17:37:00.091148014 +0000 UTC"
+   "updated": "2026-12-22 18:07:15.084622602 +0000 UTC"
   },
   {
-   "mmsi": 366766530,
-   "name": "SALVAGE CHIEF",
-   "lat": 46.19639,
-   "lon": -123.79709,
-   "sog_kn": 0,
-   "cog": 336.5,
-   "heading": 511,
-   "updated": "2026-12-22 17:37:28.093557092 +0000 UTC"
+   "mmsi": 538011810,
+   "name": "NEW ERA",
+   "lat": 46.20618,
+   "lon": -123.80448,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US VAN",
+   "updated": "2026-12-22 18:07:13.708806854 +0000 UTC"
   },
   {
-   "mmsi": 368502980,
-   "name": "TUULI C",
-   "lat": 46.05501,
-   "lon": -124.21159,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "US^0UAA>0UZ3",
-   "updated": "2026-12-22 17:37:19.854406588 +0000 UTC"
+   "mmsi": 356972000,
+   "name": "PEARL IVY",
+   "lat": 46.23053,
+   "lon": -124.11764,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "MX ESE",
+   "updated": "2026-12-22 18:07:20.701887931 +0000 UTC"
   }
  ]
 }
