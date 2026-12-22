@@ -1,67 +1,56 @@
 {
- "fetched_at": "2026-12-22T03:06:32Z",
+ "fetched_at": "2026-12-22T03:36:33Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368188830,
-   "name": "ANITA D",
-   "lat": 46.16854,
-   "lon": -123.91402,
+   "mmsi": 367662190,
+   "lat": 46.16715,
+   "lon": -123.91838,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 328.8,
    "heading": 511,
-   "updated": "2026-12-22 03:07:08.201218591 +0000 UTC"
+   "updated": "2026-12-22 03:37:17.110227306 +0000 UTC"
   },
   {
-   "mmsi": 367629990,
-   "name": "APACHE",
-   "lat": 46.18784,
-   "lon": -123.85848,
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.16838,
+   "lon": -123.91837,
    "sog_kn": 0,
-   "cog": 304.2,
-   "heading": 511,
-   "updated": "2026-12-22 03:07:17.540059242 +0000 UTC"
+   "cog": 301.5,
+   "heading": 350,
+   "updated": "2026-12-22 03:37:18.1703822 +0000 UTC"
   },
   {
-   "mmsi": 367327250,
-   "name": "ENDEAVOR",
-   "lat": 46.1686,
-   "lon": -123.91395,
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-22 03:07:14.434476147 +0000 UTC"
+   "mmsi": 538012245,
+   "name": "DYNASTY",
+   "lat": 46.23672,
+   "lon": -123.72884,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "US LOG",
+   "updated": "2026-12-22 03:36:56.203731026 +0000 UTC"
   },
   {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16723,
-   "lon": -123.9171,
+   "mmsi": 368505520,
+   "name": "NIP N TUCK",
+   "lat": 46.18842,
+   "lon": -123.86225,
    "sog_kn": 0,
-   "cog": 0,
+   "cog": 326.3,
    "heading": 511,
-   "updated": "2026-12-22 03:06:56.293508149 +0000 UTC"
+   "updated": "2026-12-22 03:37:17.424456749 +0000 UTC"
   },
   {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19993,
-   "lon": -123.76044,
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.20029,
+   "lon": -123.76132,
    "sog_kn": 0,
-   "cog": 0,
-   "heading": 511,
-   "updated": "2026-12-22 03:07:10.598954342 +0000 UTC"
-  },
-  {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.1678,
-   "lon": -123.91442,
-   "sog_kn": 0,
-   "cog": 313.2,
-   "heading": 511,
-   "updated": "2026-12-22 03:07:01.055613932 +0000 UTC"
+   "cog": 37.2,
+   "heading": 341,
+   "updated": "2026-12-22 03:37:03.45156508 +0000 UTC"
   }
  ]
 }
