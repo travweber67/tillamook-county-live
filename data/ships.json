@@ -1,57 +1,67 @@
 {
- "fetched_at": "2026-12-22T15:36:44Z",
+ "fetched_at": "2026-12-22T16:06:44Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367605150,
-   "name": "ASTORIA",
-   "lat": 46.16841,
-   "lon": -123.9186,
+   "mmsi": 366999934,
+   "name": "47241",
+   "lat": 46.28128,
+   "lon": -124.04681,
    "sog_kn": 0,
-   "cog": 352.6,
-   "heading": 349,
-   "updated": "2026-12-22 15:37:18.590997682 +0000 UTC"
+   "cog": 17.5,
+   "heading": 511,
+   "updated": "2026-12-22 16:07:03.013357379 +0000 UTC"
   },
   {
-   "mmsi": 538012245,
-   "name": "DYNASTY",
-   "lat": 46.23777,
-   "lon": -123.72894,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "US LOG",
-   "updated": "2026-12-22 15:37:24.985133216 +0000 UTC"
+   "mmsi": 367327250,
+   "name": "ENDEAVOR",
+   "lat": 46.16865,
+   "lon": -123.91397,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-22 16:07:25.378719 +0000 UTC"
   },
   {
-   "mmsi": 368063170,
-   "name": "ERNIE G",
-   "lat": 46.23999,
-   "lon": -123.96605,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "ASTORIA",
-   "updated": "2026-12-22 15:37:17.012081525 +0000 UTC"
+   "mmsi": 477057500,
+   "name": "ITG UMING 1",
+   "lat": 46.27285,
+   "lon": -124.53027,
+   "sog_kn": 6.8,
+   "cog": 107.2,
+   "heading": 108,
+   "updated": "2026-12-22 16:07:03.161984611 +0000 UTC"
+  },
+  {
+   "mmsi": 368500930,
+   "name": "JAXX",
+   "lat": 46.25318,
+   "lon": -123.97655,
+   "sog_kn": 2.3,
+   "cog": 321.1,
+   "heading": 304,
+   "updated": "2026-12-22 16:07:27.011386874 +0000 UTC"
   },
   {
    "mmsi": 368505520,
    "name": "NIP N TUCK",
-   "lat": 46.18842,
-   "lon": -123.86225,
+   "lat": 46.18841,
+   "lon": -123.86226,
    "sog_kn": 0,
-   "cog": 223.2,
+   "cog": 173,
    "heading": 511,
-   "updated": "2026-12-22 15:37:17.372416164 +0000 UTC"
+   "updated": "2026-12-22 16:07:18.31942559 +0000 UTC"
   },
   {
-   "mmsi": 367514070,
-   "name": "WORK BOAT 1",
-   "lat": 46.26405,
-   "lon": -123.96022,
-   "sog_kn": 8.2,
-   "cog": 222.9,
-   "heading": 511,
-   "updated": "2026-12-22 15:37:22.041374822 +0000 UTC"
+   "mmsi": 366264360,
+   "name": "WESTERN   DAWN",
+   "lat": 46.18812,
+   "lon": -123.86172,
+   "sog_kn": 0,
+   "cog": 228.7,
+   "heading": 306,
+   "updated": "2026-12-22 16:07:08.432453218 +0000 UTC"
   }
  ]
 }
