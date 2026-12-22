@@ -27,7 +27,7 @@
  * build (never a forced reload). Install precaches the shell with
  * cache:'reload' — the previous version's files can't be filed under
  * this version's cache name out of the HTTP cache — and precaches the
- * versioned style.css?v=156 / app.js?v=156 URLs the page actually requests.
+ * versioned style.css?v=157 / app.js?v=157 URLs the page actually requests.
  * The cached index.html navigation fallback fires ONLY for the app
  * root and index.html; a failed navigation anywhere else falls back to
  * that page's own cached copy or fails honestly. The data cache is no
@@ -42,7 +42,7 @@
  * empty bar under the buttons), and the Travel map's OHV markers
  * are plain dots whose name + info live in the tap popup (the
  * always-on name chips ate the map). Shell stamps bump to
- * style.css?v=156 / app.js?v=156.
+ * style.css?v=157 / app.js?v=157.
  *
  * tcl-v5 (2026-11-15): the Travel map gains the ODF-designated OHV
  * trail network of the Tillamook State Forest as its own toggleable
@@ -72,7 +72,7 @@
  * themselves are NOT precached — they live in OPFS via the
  * in-app download. Live overlays stay online-only and the
  * offline view says so in EN and ES. Shell stamps bump to
- * style.css?v=156 / app.js?v=156.
+ * style.css?v=157 / app.js?v=157.
  *
  * tcl-v9 (2026-11-16): the Crabbing Index card joins Outdoors,
  * below Bay Tides (Travis directed 2026-11-16; built first as
@@ -84,7 +84,7 @@
  * reads, with ODFW's rules summarized on the card. No new
  * files and no new SHELL entries: the card is markup in
  * index.html, styles in style.css and logic in app.js.
- * Shell stamps bump to style.css?v=156 / app.js?v=156.
+ * Shell stamps bump to style.css?v=157 / app.js?v=157.
  *
  * tcl-v10 (2026-11-16): the founding sponsor spots land in the
  * repo (they existed only in the preview, as one clustered
@@ -97,23 +97,23 @@
  * Spot 4 after the County Briefing. All four open: $49/mo,
  * free 30-day pilot, founding closes January 31, 2027, claim
  * mailto per spot, EN/ES. No new files and no new SHELL
- * entries. Shell stamps bump to style.css?v=156 / app.js?v=156.
+ * entries. Shell stamps bump to style.css?v=157 / app.js?v=157.
  *
  * tcl-v11 (2026-11-16): always open on Today at the top (Travis's
  * call): saved-view restore removed, browser scroll restoration set
  * to manual, page scrolls to top on load; theme, language, pins,
  * town pick and other saved preferences untouched. Shell stamps bump
- * to style.css?v=156 / app.js?v=156.
+ * to style.css?v=157 / app.js?v=157.
  *
  * tcl-v12 (2026-11-18, Travis's call): the four founding spots sit
  * together under one head in a .founding-cells grid — 2x2 on desktop,
  * single column on phones, with spots 2-4 weaving down Today on
- * phones. Shell stamps bump to style.css?v=156 / app.js?v=156.
+ * phones. Shell stamps bump to style.css?v=157 / app.js?v=157.
  *
  * tcl-v13 (2026-11-20, launch day): the v11 startup rule and the
  * v12 founding grid are merged into one publish tree (the repo held
  * v11, the local tree held v12). Shell stamps bump to
- * style.css?v=156 / app.js?v=156.
+ * style.css?v=157 / app.js?v=157.
  */
 'use strict';
 
@@ -123,7 +123,7 @@
 // v105 = Highway 6 summit story published Dec 16, 2026 (Travis approved): regular story, exclusive:false opt-out honored in tab-news + story-page generator (no Exclusive badge), decluttered parcel/slope map embed, 6 document exhibits; cache-bust style/app ?v=105, tab-news ?v=9, SHELL stamps aligned
 // v106 = Dec 16 Watchdog QC FAIL fixes: Highway 6 featured front Today/top News (regular, no badge), title-only MP20 cluster (body mentions no longer dedupe featured away / front stale crab), Today merges recent own originals from news-extra, gathered feed stale >4d filtered, caps headlines normalized in story-page generator + event titles, phone nav pills no overlap, reader placeholder src; cache-bust style/app ?v=106, tab-news ?v=10
 // v107 = price switch Dec 17, 2026 (Travis approved): 4 founding $49 cards replaced with County Live Partners ladder (Community $59/$599, County $119/$1,199, Presenting $249/$2,499, Presenting+Guide $4,500/$399), mailto CTAs, featured event $19 on add strip, listings free thru Jan 31 2027 then included with Community; cache-bust style/app ?v=107
-var VERSION = 'tcl-v156'; // Dec 21 ranked all-stories scrollers: rank wins dedupe, news scroller carries every story rank-ordered // Dec 21 events/news scroller fix
+var VERSION = 'tcl-v157'; // Dec 21 ranked all-stories scrollers: rank wins dedupe, news scroller carries every story rank-ordered // Dec 21 events/news scroller fix
 // var VERSION = 'tcl-v122'; // v121 = Dec 21, 2026 (Travis): homepage scroller arrows are small frosted circles at both edges, vertically centered, visible on phones too (events + news); cache-bust style/app ?v=121, SHELL stamps aligned // v120 = Dec 21 editor copy fixes (Travis authorized): school winter-break board, sponsor tier slogans cut, em-dash sweep of visible copy; cache-bust style/app ?v=120 // v113 = founding seats weave through Today on phones (Travis Dec 19), app ?v=114 // v111 = Tillamook founding seats reopened Dec 19 2026 (Travis): 4 until filled, no date, $59 Community, badge/lock/never displaced; cache-bust style ?v=111 app ?v=112 // v110 = removed 38 aggregated records + 15 candidates, own originals only (Dec 17, 2026); cache-bust ?v=110 // // v104 = news merge index-0 dedupe fix (Watchdog Dec 13); cache-bust ?v=104 // // v103 = tab-news loads after its section (desktop parser-block fix, Watchdog Dec 13); cache-bust ?v=103 // // v102 = Watchdog Dec 13 QC fixes: exclusive featured-flag merge, caps headline normalization, story-cluster dedupe, fundraising label, sponsor-logo/empty-src/icon fixes; cache-bust ?v=102 // // v101 = Highway 6 TCSO helicopter photo added in-body credited (Dec 12, 2026); cache-bust ?v=101 // v100 = Highway 6 MP20 found-dead official update, Travis approved exact draft (Dec 12, 2026); cache-bust ?v=100 // v99 = MP20 sheriff photos replaced with downloaded TCSO originals (small 320x240 hero, 240x320 riverbank), captions credit TCSO (Dec 12, 2026); cache-bust ?v=99 // v98 = Highway 6 MP20 official TCSO update + sheriff photos (Dec 12, 2026); cache-bust ?v=98 // v97 = featured exclusive card front Today + top News (Travis Dec 12, 2026); cache-bust ?v=97 // v96 = Highway 6 MP20 search exclusive (Travis approved Dec 12, 2026); cache-bust ?v=96 // v94 = SHARE BUTTON POLISH (phase 1 follow-up): the scroller-card Share pill hugs its content (align-self:flex-start) instead of stretching across the card. Cache-bust style ?v=66 // v93 = PER-STORY PAGES (Travis approved, Dec 5, 2026): every story gets a pre-rendered page at /stories/<slug>/ (Patch-style article page, NewsArticle JSON-LD, full OG/Twitter head), generated from the news data by tools/generate_story_pages.py inside the fetcher cycle; share buttons now point at the story page and a ?s=<slug> link forwards to it; sitemap.xml covers the story pages, sitemap-news.xml + feed.xml (RSS) join it; index gains the RSS alternate link. Cache-bust tab-news ?v=4
 var STATIC_CACHE = VERSION + '-static';
 var DATA_CACHE = VERSION + '-data';
@@ -132,9 +132,9 @@ var LIB_CACHE = VERSION + '-lib';
 var SHELL = [
   './',
   'index.html',
-  'style.css?v=156',
-  'app.js?v=156',
-  'tab-news.js?v=16',
+  'style.css?v=157',
+  'app.js?v=157',
+  'tab-news.js?v=17',
   'offline-map/offline-map.css',
   'offline-map/offline-map.js',
   'offline-map/vendor/maplibre-gl.css',
