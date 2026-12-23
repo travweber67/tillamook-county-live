@@ -1,65 +1,55 @@
 {
- "fetched_at": "2026-12-23T07:06:53Z",
+ "fetched_at": "2026-12-23T07:36:53Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367788590,
-   "lat": 46.18863,
-   "lon": -123.85525,
+   "mmsi": 366970430,
+   "lat": 46.18971,
+   "lon": -123.85402,
+   "sog_kn": 0,
+   "cog": 49.4,
+   "heading": 511,
+   "updated": "2026-12-23 07:37:32.908054055 +0000 UTC"
+  },
+  {
+   "mmsi": 367662190,
+   "lat": 46.16715,
+   "lon": -123.91838,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-23 07:07:12.203387807 +0000 UTC"
+   "updated": "2026-12-23 07:37:31.190301688 +0000 UTC"
   },
   {
-   "mmsi": 367605150,
-   "name": "ASTORIA",
-   "lat": 46.1684,
-   "lon": -123.91859,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-23 07:07:32.425885652 +0000 UTC"
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.19152,
+   "lon": -123.92475,
+   "sog_kn": 0.1,
+   "cog": 227.4,
+   "heading": 293,
+   "updated": "2026-12-23 07:37:08.69827588 +0000 UTC"
   },
   {
-   "mmsi": 241211000,
-   "name": "FIGALIA PRUDENCE",
-   "lat": 46.19255,
-   "lon": -124.39221,
-   "sog_kn": 11.3,
-   "cog": 272,
-   "heading": 269,
-   "updated": "2026-12-23 07:07:23.961449202 +0000 UTC"
-  },
-  {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.16723,
-   "lon": -123.91708,
+   "mmsi": 368505520,
+   "name": "NIP N TUCK",
+   "lat": 46.18842,
+   "lon": -123.86227,
    "sog_kn": 0,
-   "cog": 352.5,
+   "cog": 96.3,
    "heading": 511,
-   "updated": "2026-12-23 07:07:06.604118526 +0000 UTC"
+   "updated": "2026-12-23 07:37:22.698193557 +0000 UTC"
   },
   {
-   "mmsi": 477057500,
-   "name": "ITG UMING 1",
-   "lat": 46.21785,
-   "lon": -123.778,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "LONGVIEW",
-   "updated": "2026-12-23 07:07:14.881285136 +0000 UTC"
-  },
-  {
-   "mmsi": 368449610,
-   "name": "LISA GAYLE",
-   "lat": 46.30388,
-   "lon": -124.04112,
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19994,
+   "lon": -123.76044,
    "sog_kn": 0,
-   "cog": 54.4,
+   "cog": 358.6,
    "heading": 511,
-   "updated": "2026-12-23 07:07:21.050919899 +0000 UTC"
+   "updated": "2026-12-23 07:37:11.80765973 +0000 UTC"
   }
  ]
 }
