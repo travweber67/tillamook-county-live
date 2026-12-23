@@ -1,69 +1,45 @@
 {
- "fetched_at": "2026-12-23T03:36:51Z",
+ "fetched_at": "2026-12-23T04:06:52Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367701130,
-   "lat": 46.27065,
-   "lon": -123.94647,
+   "mmsi": 367788590,
+   "lat": 46.18864,
+   "lon": -123.85524,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-23 03:37:53.092159982 +0000 UTC"
+   "updated": "2026-12-23 04:07:12.811817173 +0000 UTC"
   },
   {
    "mmsi": 367529030,
    "name": "CONNOR FOSS",
-   "lat": 46.19048,
-   "lon": -123.82973,
-   "sog_kn": 0,
-   "cog": 171.5,
-   "heading": 167,
-   "updated": "2026-12-23 03:38:01.196654335 +0000 UTC"
+   "lat": 46.21024,
+   "lon": -123.77781,
+   "sog_kn": 13.8,
+   "cog": 346.2,
+   "heading": 342,
+   "updated": "2026-12-23 04:07:21.75322058 +0000 UTC"
   },
   {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19995,
-   "lon": -123.76045,
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.1672,
+   "lon": -123.91705,
    "type_code": 30,
    "type": "Fishing",
-   "destination": "ASTORIA JAUN",
-   "updated": "2026-12-23 03:38:01.345233324 +0000 UTC",
-   "sog_kn": 0,
-   "cog": 0,
-   "heading": 511
+   "updated": "2026-12-23 04:07:25.423160434 +0000 UTC"
   },
   {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.20592,
-   "lon": -123.79133,
-   "sog_kn": 5.1,
-   "cog": 70,
-   "heading": 69,
-   "updated": "2026-12-23 03:38:03.447358009 +0000 UTC"
-  },
-  {
-   "mmsi": 367047250,
-   "name": "VOYAGER",
-   "lat": 46.21154,
-   "lon": -123.77012,
-   "type_code": 31,
-   "type": "Towing",
-   "destination": "PORTLAND",
-   "updated": "2026-12-23 03:38:02.440640829 +0000 UTC"
-  },
-  {
-   "mmsi": 338158000,
-   "name": "WEST VIRGINIA",
-   "lat": 46.07226,
-   "lon": -124.90003,
-   "sog_kn": 14.4,
-   "cog": 78.3,
-   "heading": 78,
-   "updated": "2026-12-23 03:37:57.419331007 +0000 UTC"
+   "mmsi": 368327020,
+   "name": "GRACEE B",
+   "lat": 46.27083,
+   "lon": -123.94661,
+   "sog_kn": 0.2,
+   "cog": 171.7,
+   "heading": 511,
+   "updated": "2026-12-23 04:07:14.700466474 +0000 UTC"
   }
  ]
 }
