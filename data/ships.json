@@ -1,45 +1,37 @@
 {
- "fetched_at": "2026-12-23T05:06:52Z",
+ "fetched_at": "2026-12-23T05:36:52Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 303324000,
-   "lat": 46.1683,
-   "lon": -123.91413,
-   "sog_kn": 0,
-   "cog": 137.5,
-   "heading": 511,
-   "updated": "2026-12-23 05:07:07.424907437 +0000 UTC"
-  },
-  {
-   "mmsi": 367788590,
-   "lat": 46.18864,
-   "lon": -123.85524,
+   "mmsi": 368017810,
+   "name": "FV CHARLEY",
+   "lat": 46.16722,
+   "lon": -123.91835,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-23 05:07:12.584145173 +0000 UTC"
+   "updated": "2026-12-23 05:37:29.326165834 +0000 UTC"
   },
   {
-   "mmsi": 477057500,
-   "name": "ITG UMING 1",
-   "lat": 46.21749,
-   "lon": -123.78299,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "LONGVIEW",
-   "updated": "2026-12-23 05:07:15.185394882 +0000 UTC"
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
+   "sog_kn": 0,
+   "cog": 330.6,
+   "heading": 177,
+   "updated": "2026-12-23 05:37:08.708651887 +0000 UTC"
   },
   {
-   "mmsi": 367047250,
-   "name": "VOYAGER",
-   "lat": 46.20032,
-   "lon": -123.76135,
-   "sog_kn": 0.1,
-   "cog": 167.3,
-   "heading": 511,
-   "updated": "2026-12-23 05:07:20.146112966 +0000 UTC"
+   "mmsi": 367638480,
+   "name": "OCEAN HUNTER",
+   "lat": 46.19994,
+   "lon": -123.76043,
+   "type_code": 30,
+   "type": "Fishing",
+   "destination": "ASTORIA JAUN",
+   "updated": "2026-12-23 05:37:11.408775952 +0000 UTC"
   }
  ]
 }
