@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-23T20:07:01Z",
+ "fetched_at": "2026-12-23T20:37:01Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "2 incidents in the county scope; 67 active statewide."
+   "note": "2 incidents in the county scope; 69 active statewide."
   }
  ],
  "incidents": [
@@ -23,17 +23,17 @@
   },
   {
    "title": "Vehicle Incident \u2014 Crash",
-   "desc": "A crash has occurred with minimal delay to traffic. Prepare to slow or move over for worker safety. No to Minimum Delay.",
-   "impact": "No to Minimum Delay",
-   "place": "US101, Intersection with Sunset Highway US26",
+   "desc": "A crash has occurred. Prepare to slow or move over for worker safety. Estimated delay under 20 minutes.",
+   "impact": "Estimated delay under 20 minutes",
+   "place": "US101, 3 miles North of Cloverdale",
    "route": "US101",
-   "milepost": 25.2,
-   "lat": 45.93873,
-   "lon": -123.92014,
-   "start": "2026-12-23T11:59:10.033-08:00",
-   "updated": "2026-12-23T12:04:01-08:00",
+   "milepost": 84.13,
+   "lat": 45.24078,
+   "lon": -123.86257,
+   "start": "2026-12-23T12:04:08.447-08:00",
+   "updated": "2026-12-23T12:25:12-08:00",
    "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 67
+ "odot_active_statewide": 69
 }
