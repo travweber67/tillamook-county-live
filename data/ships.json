@@ -1,86 +1,55 @@
 {
- "fetched_at": "2026-12-23T02:36:51Z",
+ "fetched_at": "2026-12-23T03:06:51Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 5 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
    "mmsi": 367397450,
    "lat": 46.1672,
-   "lon": -123.91723,
+   "lon": -123.91718,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-23 02:37:07.175081375 +0000 UTC"
+   "updated": "2026-12-23 03:07:11.354184172 +0000 UTC"
   },
   {
-   "mmsi": 367605150,
-   "name": "ASTORIA",
-   "lat": 46.16839,
-   "lon": -123.91861,
+   "mmsi": 368017810,
+   "lat": 46.1672,
+   "lon": -123.91834,
    "sog_kn": 0,
-   "cog": 352.6,
-   "heading": 348,
-   "updated": "2026-12-23 02:37:21.112306511 +0000 UTC"
-  },
-  {
-   "mmsi": 368410780,
-   "name": "GAMBLER",
-   "lat": 46.19152,
-   "lon": -123.92475,
-   "sog_kn": 0,
-   "cog": 158.7,
-   "heading": 291,
-   "updated": "2026-12-23 02:37:09.044677296 +0000 UTC"
-  },
-  {
-   "mmsi": 477057500,
-   "name": "ITG UMING 1",
-   "lat": 46.21622,
-   "lon": -123.78347,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "LONGVIEW",
-   "updated": "2026-12-23 02:37:14.624034863 +0000 UTC"
-  },
-  {
-   "mmsi": 368500930,
-   "name": "JAXX",
-   "lat": 46.19882,
-   "lon": -123.92746,
-   "sog_kn": 4.3,
-   "cog": 142.4,
-   "heading": 138,
-   "updated": "2026-12-23 02:37:26.410499262 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19994,
-   "lon": -123.76051,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "ASTORIA JAUN",
-   "updated": "2026-12-23 02:37:10.900934698 +0000 UTC"
-  },
-  {
-   "mmsi": 367046890,
-   "name": "PACIFIC FUTURE",
-   "lat": 46.16774,
-   "lon": -123.91443,
-   "sog_kn": 0,
-   "cog": 275.1,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-23 02:37:15.657302226 +0000 UTC"
+   "updated": "2026-12-23 03:07:27.752027231 +0000 UTC"
   },
   {
-   "mmsi": 366264360,
-   "name": "WESTERN   DAWN",
-   "lat": 46.1881,
-   "lon": -123.86172,
+   "mmsi": 367156340,
+   "name": "GRANADA",
+   "lat": 46.16725,
+   "lon": -123.9179,
    "sog_kn": 0,
-   "cog": 293.1,
-   "heading": 306,
-   "updated": "2026-12-23 02:37:18.257463944 +0000 UTC"
+   "cog": 181.4,
+   "heading": 177,
+   "updated": "2026-12-23 03:07:09.320783712 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.19397,
+   "lon": -123.85013,
+   "sog_kn": 102.3,
+   "cog": 360,
+   "heading": 78,
+   "updated": "2026-12-23 03:07:32.12841939 +0000 UTC"
+  },
+  {
+   "mmsi": 303324000,
+   "name": "TAASINGE",
+   "lat": 46.1683,
+   "lon": -123.91416,
+   "sog_kn": 0,
+   "cog": 137.5,
+   "heading": 511,
+   "updated": "2026-12-23 03:07:06.173595001 +0000 UTC"
   }
  ]
 }
