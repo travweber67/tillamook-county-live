@@ -1,17 +1,27 @@
 {
- "fetched_at": "2026-12-23T05:36:52Z",
+ "fetched_at": "2026-12-23T06:06:52Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 3 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 368017810,
-   "name": "FV CHARLEY",
-   "lat": 46.16722,
-   "lon": -123.91835,
+   "mmsi": 368155260,
+   "name": "FLASHER",
+   "lat": 46.27077,
+   "lon": -123.94779,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-23 05:37:29.326165834 +0000 UTC"
+   "updated": "2026-12-23 06:07:40.631138623 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16723,
+   "lon": -123.9171,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-23 06:07:46.448875368 +0000 UTC"
   },
   {
    "mmsi": 367156340,
@@ -19,19 +29,68 @@
    "lat": 46.16725,
    "lon": -123.9179,
    "sog_kn": 0,
-   "cog": 330.6,
+   "cog": 245.6,
    "heading": 177,
-   "updated": "2026-12-23 05:37:08.708651887 +0000 UTC"
+   "updated": "2026-12-23 06:07:50.345570301 +0000 UTC"
   },
   {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19994,
-   "lon": -123.76043,
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30464,
+   "lon": -124.04025,
+   "sog_kn": 0,
+   "cog": 0,
+   "heading": 511,
+   "updated": "2026-12-23 06:07:25.499155153 +0000 UTC"
+  },
+  {
+   "mmsi": 367384460,
+   "name": "MAVERICK",
+   "lat": 46.16709,
+   "lon": -123.9183,
    "type_code": 30,
    "type": "Fishing",
-   "destination": "ASTORIA JAUN",
-   "updated": "2026-12-23 05:37:11.408775952 +0000 UTC"
+   "updated": "2026-12-23 06:07:38.1904257 +0000 UTC"
+  },
+  {
+   "mmsi": 368505520,
+   "name": "NIP N TUCK",
+   "lat": 46.18845,
+   "lon": -123.86224,
+   "sog_kn": 0,
+   "cog": 325.9,
+   "heading": 511,
+   "updated": "2026-12-23 06:07:21.906938575 +0000 UTC"
+  },
+  {
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.20034,
+   "lon": -123.76126,
+   "sog_kn": 0,
+   "cog": 265.6,
+   "heading": 334,
+   "updated": "2026-12-23 06:07:36.176274775 +0000 UTC"
+  },
+  {
+   "mmsi": 367046890,
+   "name": "PACIFIC FUTURE",
+   "lat": 46.16775,
+   "lon": -123.91435,
+   "sog_kn": 0,
+   "cog": 259,
+   "heading": 511,
+   "updated": "2026-12-23 06:07:31.499600653 +0000 UTC"
+  },
+  {
+   "mmsi": 477050400,
+   "name": "WEN DE",
+   "lat": 46.21051,
+   "lon": -123.7962,
+   "sog_kn": 0,
+   "cog": 132.2,
+   "heading": 227,
+   "updated": "2026-12-23 06:07:42.164017794 +0000 UTC"
   }
  ]
 }
