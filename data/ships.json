@@ -1,96 +1,45 @@
 {
- "fetched_at": "2026-12-23T01:36:50Z",
+ "fetched_at": "2026-12-23T02:06:50Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 9 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367648110,
-   "lat": 46.304,
-   "lon": -124.03642,
-   "sog_kn": 0,
-   "cog": 133.9,
-   "heading": 511,
-   "updated": "2026-12-23 01:37:37.758919108 +0000 UTC"
-  },
-  {
-   "mmsi": 368063210,
-   "lat": 46.18729,
-   "lon": -123.86454,
+   "mmsi": 367662190,
+   "lat": 46.16715,
+   "lon": -123.91838,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-23 01:37:28.360811815 +0000 UTC"
+   "updated": "2026-12-23 02:07:33.513967339 +0000 UTC"
   },
   {
-   "mmsi": 367605150,
-   "name": "ASTORIA",
-   "lat": 46.1684,
-   "lon": -123.91859,
-   "type_code": 50,
-   "type": "Pilot vessel",
-   "updated": "2026-12-23 01:37:31.741059109 +0000 UTC"
-  },
-  {
-   "mmsi": 368500930,
-   "name": "JAXX",
-   "lat": 46.23238,
-   "lon": -123.97936,
-   "type_code": 52,
-   "type": "Tug",
-   "destination": "XX XXX>US^034M",
-   "updated": "2026-12-23 01:37:30.396094032 +0000 UTC",
-   "sog_kn": 2,
-   "cog": 128.2,
-   "heading": 123
-  },
-  {
-   "mmsi": 367384460,
-   "name": "MAVERICK",
-   "lat": 46.16706,
-   "lon": -123.91834,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-23 01:37:40.612920557 +0000 UTC"
-  },
-  {
-   "mmsi": 368505520,
-   "name": "NIP N TUCK",
-   "lat": 46.18841,
-   "lon": -123.86225,
+   "mmsi": 368063210,
+   "lat": 46.18731,
+   "lon": -123.86453,
    "sog_kn": 0,
-   "cog": 184.5,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-23 01:37:21.226750132 +0000 UTC"
+   "updated": "2026-12-23 02:07:28.1926193 +0000 UTC"
   },
   {
-   "mmsi": 367503980,
-   "name": "OCEAN FREEDOM",
-   "lat": 46.25638,
-   "lon": -124.02376,
-   "sog_kn": 14.7,
-   "cog": 294,
-   "heading": 294,
-   "updated": "2026-12-23 01:37:44.274690127 +0000 UTC"
+   "mmsi": 368486640,
+   "name": "OCEAN JOY",
+   "lat": 46.21271,
+   "lon": -123.94714,
+   "sog_kn": 3.9,
+   "cog": 134.5,
+   "heading": 130,
+   "updated": "2026-12-23 02:07:22.368447861 +0000 UTC"
   },
   {
-   "mmsi": 367023320,
-   "name": "SWIFT",
-   "lat": 46.19031,
-   "lon": -123.82952,
-   "sog_kn": 0.1,
-   "cog": 186.2,
-   "heading": 115,
-   "updated": "2026-12-23 01:37:26.553380711 +0000 UTC"
-  },
-  {
-   "mmsi": 477050400,
-   "name": "WEN DE",
-   "lat": 46.20899,
-   "lon": -123.80175,
-   "sog_kn": 0.2,
-   "cog": 322,
-   "heading": 72,
-   "updated": "2026-12-23 01:37:36.717722255 +0000 UTC"
+   "mmsi": 366766530,
+   "name": "SALVAGE CHIEF",
+   "lat": 46.19637,
+   "lon": -123.7971,
+   "sog_kn": 0,
+   "cog": 298.6,
+   "heading": 511,
+   "updated": "2026-12-23 02:07:30.002322591 +0000 UTC"
   }
  ]
 }
