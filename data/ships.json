@@ -1,45 +1,47 @@
 {
- "fetched_at": "2026-12-23T04:06:52Z",
+ "fetched_at": "2026-12-23T04:36:52Z",
  "status": "ok",
  "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 367788590,
-   "lat": 46.18864,
-   "lon": -123.85524,
+   "mmsi": 367331730,
+   "name": "COLUMBIA",
+   "lat": 46.1684,
+   "lon": -123.91836,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 301.5,
+   "heading": 350,
+   "updated": "2026-12-23 04:37:17.499082837 +0000 UTC"
+  },
+  {
+   "mmsi": 368410780,
+   "name": "GAMBLER",
+   "lat": 46.19152,
+   "lon": -123.92475,
+   "sog_kn": 0,
+   "cog": 242.1,
+   "heading": 291,
+   "updated": "2026-12-23 04:37:08.549941736 +0000 UTC"
+  },
+  {
+   "mmsi": 477057500,
+   "name": "ITG UMING 1",
+   "lat": 46.21678,
+   "lon": -123.78338,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "LONGVIEW",
+   "updated": "2026-12-23 04:37:16.188040301 +0000 UTC"
+  },
+  {
+   "mmsi": 367170860,
+   "name": "WRANGLER",
+   "lat": 45.49379,
+   "lon": -124.17931,
+   "sog_kn": 4.2,
+   "cog": 178,
    "heading": 511,
-   "updated": "2026-12-23 04:07:12.811817173 +0000 UTC"
-  },
-  {
-   "mmsi": 367529030,
-   "name": "CONNOR FOSS",
-   "lat": 46.21024,
-   "lon": -123.77781,
-   "sog_kn": 13.8,
-   "cog": 346.2,
-   "heading": 342,
-   "updated": "2026-12-23 04:07:21.75322058 +0000 UTC"
-  },
-  {
-   "mmsi": 367175590,
-   "name": "FV  CHANDALAR",
-   "lat": 46.1672,
-   "lon": -123.91705,
-   "type_code": 30,
-   "type": "Fishing",
-   "updated": "2026-12-23 04:07:25.423160434 +0000 UTC"
-  },
-  {
-   "mmsi": 368327020,
-   "name": "GRACEE B",
-   "lat": 46.27083,
-   "lon": -123.94661,
-   "sog_kn": 0.2,
-   "cog": 171.7,
-   "heading": 511,
-   "updated": "2026-12-23 04:07:14.700466474 +0000 UTC"
+   "updated": "2026-12-23 04:37:19.1294966 +0000 UTC"
   }
  ]
 }
