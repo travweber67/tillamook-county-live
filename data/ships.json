@@ -1,84 +1,62 @@
 {
- "fetched_at": "2026-12-22T23:36:50Z",
+ "fetched_at": "2026-12-23T00:06:50Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 8 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
   {
-   "mmsi": 366970430,
-   "lat": 46.18971,
-   "lon": -123.85401,
-   "sog_kn": 0,
-   "cog": 49.4,
-   "heading": 511,
-   "updated": "2026-12-22 23:37:32.551988304 +0000 UTC"
-  },
-  {
-   "mmsi": 367128220,
-   "lat": 46.16721,
-   "lon": -123.91695,
+   "mmsi": 367662190,
+   "lat": 46.16717,
+   "lon": -123.91839,
    "sog_kn": 0,
    "cog": 360,
    "heading": 511,
-   "updated": "2026-12-22 23:37:38.873180647 +0000 UTC"
+   "updated": "2026-12-23 00:07:32.803881085 +0000 UTC"
   },
   {
-   "mmsi": 369493291,
-   "name": "CG47217",
-   "lat": 46.28134,
-   "lon": -124.04694,
-   "type_code": 51,
-   "type": "Search & rescue",
-   "updated": "2026-12-22 23:37:31.208835711 +0000 UTC"
-  },
-  {
-   "mmsi": 477057500,
-   "name": "ITG UMING 1",
-   "lat": 46.21605,
-   "lon": -123.78341,
-   "type_code": 70,
-   "type": "Cargo ship",
-   "destination": "LONGVIEW",
-   "updated": "2026-12-22 23:37:15.363041172 +0000 UTC"
-  },
-  {
-   "mmsi": 368486640,
-   "name": "OCEAN JOY",
-   "lat": 46.25754,
-   "lon": -123.99304,
-   "sog_kn": 0.3,
-   "cog": 251.8,
-   "heading": 123,
-   "updated": "2026-12-22 23:37:19.168023474 +0000 UTC"
-  },
-  {
-   "mmsi": 367594860,
-   "name": "OPTIMUS",
-   "lat": 46.0756,
-   "lon": -124.28725,
-   "sog_kn": 7.5,
-   "cog": 170.1,
-   "heading": 186,
-   "updated": "2026-12-22 23:37:25.952989506 +0000 UTC"
-  },
-  {
-   "mmsi": 367023320,
-   "name": "SWIFT",
-   "lat": 46.19034,
-   "lon": -123.8295,
-   "sog_kn": 0.1,
-   "cog": 340.9,
-   "heading": 115,
-   "updated": "2026-12-22 23:37:27.870406007 +0000 UTC"
-  },
-  {
-   "mmsi": 367047250,
-   "name": "VOYAGER",
-   "lat": 46.25861,
-   "lon": -123.98671,
-   "sog_kn": 0.1,
-   "cog": 232.5,
+   "mmsi": 368063210,
+   "lat": 46.18732,
+   "lon": -123.86452,
+   "sog_kn": 0,
+   "cog": 360,
    "heading": 511,
-   "updated": "2026-12-22 23:37:38.05039538 +0000 UTC"
+   "updated": "2026-12-23 00:07:29.240938321 +0000 UTC"
+  },
+  {
+   "mmsi": 368155260,
+   "lat": 46.2588,
+   "lon": -123.98955,
+   "sog_kn": 2.2,
+   "cog": 302.5,
+   "heading": 511,
+   "updated": "2026-12-23 00:07:15.978574883 +0000 UTC"
+  },
+  {
+   "mmsi": 367605150,
+   "name": "ASTORIA",
+   "lat": 46.16842,
+   "lon": -123.91859,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-12-23 00:07:31.813394546 +0000 UTC"
+  },
+  {
+   "mmsi": 367175590,
+   "name": "FV  CHANDALAR",
+   "lat": 46.16722,
+   "lon": -123.91707,
+   "type_code": 30,
+   "type": "Fishing",
+   "updated": "2026-12-23 00:07:27.233151426 +0000 UTC"
+  },
+  {
+   "mmsi": 367544180,
+   "name": "JEANNE ARAIN",
+   "lat": 46.30464,
+   "lon": -124.04025,
+   "sog_kn": 0,
+   "cog": 249.7,
+   "heading": 511,
+   "updated": "2026-12-23 00:07:34.951052356 +0000 UTC"
   }
  ]
 }
