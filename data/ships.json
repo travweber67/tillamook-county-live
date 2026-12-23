@@ -1,47 +1,65 @@
 {
- "fetched_at": "2026-12-23T06:36:53Z",
+ "fetched_at": "2026-12-23T07:06:53Z",
  "status": "ok",
- "note": "Live AIS via AISStream (free tier): 4 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
+ "note": "Live AIS via AISStream (free tier): 6 vessels with positions in the north-coast box (Columbia mouth to Newport, ~100 NM offshore).",
  "ships": [
+  {
+   "mmsi": 367788590,
+   "lat": 46.18863,
+   "lon": -123.85525,
+   "sog_kn": 0,
+   "cog": 360,
+   "heading": 511,
+   "updated": "2026-12-23 07:07:12.203387807 +0000 UTC"
+  },
+  {
+   "mmsi": 367605150,
+   "name": "ASTORIA",
+   "lat": 46.1684,
+   "lon": -123.91859,
+   "type_code": 50,
+   "type": "Pilot vessel",
+   "updated": "2026-12-23 07:07:32.425885652 +0000 UTC"
+  },
+  {
+   "mmsi": 241211000,
+   "name": "FIGALIA PRUDENCE",
+   "lat": 46.19255,
+   "lon": -124.39221,
+   "sog_kn": 11.3,
+   "cog": 272,
+   "heading": 269,
+   "updated": "2026-12-23 07:07:23.961449202 +0000 UTC"
+  },
   {
    "mmsi": 367175590,
    "name": "FV  CHANDALAR",
    "lat": 46.16723,
-   "lon": -123.91709,
+   "lon": -123.91708,
    "sog_kn": 0,
-   "cog": 354.4,
+   "cog": 352.5,
    "heading": 511,
-   "updated": "2026-12-23 06:37:36.353534776 +0000 UTC"
+   "updated": "2026-12-23 07:07:06.604118526 +0000 UTC"
   },
   {
-   "mmsi": 367128220,
-   "name": "KATHY H",
-   "lat": 46.16722,
-   "lon": -123.91693,
+   "mmsi": 477057500,
+   "name": "ITG UMING 1",
+   "lat": 46.21785,
+   "lon": -123.778,
+   "type_code": 70,
+   "type": "Cargo ship",
+   "destination": "LONGVIEW",
+   "updated": "2026-12-23 07:07:14.881285136 +0000 UTC"
+  },
+  {
+   "mmsi": 368449610,
+   "name": "LISA GAYLE",
+   "lat": 46.30388,
+   "lon": -124.04112,
    "sog_kn": 0,
-   "cog": 360,
+   "cog": 54.4,
    "heading": 511,
-   "updated": "2026-12-23 06:37:36.353124785 +0000 UTC"
-  },
-  {
-   "mmsi": 367638480,
-   "name": "OCEAN HUNTER",
-   "lat": 46.19993,
-   "lon": -123.76044,
-   "type_code": 30,
-   "type": "Fishing",
-   "destination": "ASTORIA JAUN",
-   "updated": "2026-12-23 06:37:38.128497182 +0000 UTC"
-  },
-  {
-   "mmsi": 338158000,
-   "name": "WEST VIRGINIA",
-   "lat": 46.24748,
-   "lon": -124.09297,
-   "sog_kn": 15.1,
-   "cog": 44.5,
-   "heading": 46,
-   "updated": "2026-12-23 06:37:24.150903518 +0000 UTC"
+   "updated": "2026-12-23 07:07:21.050919899 +0000 UTC"
   }
  ]
 }
