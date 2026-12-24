@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-24T19:07:17Z",
+ "fetched_at": "2026-12-24T19:37:18Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "3 incidents in the county scope; 64 active statewide."
+   "note": "5 incidents in the county scope; 63 active statewide."
   }
  ],
  "incidents": [
@@ -19,6 +19,32 @@
    "lon": -123.83372,
    "start": "2026-12-20T15:38:40.263-08:00",
    "updated": "2026-12-23T11:05:17-08:00",
+   "source": "ODOT TripCheck"
+  },
+  {
+   "title": "Weather Event \u2014 Flood Warning",
+   "desc": "Flood warning. Use caution. Informational Only.",
+   "impact": "Informational Only",
+   "place": "US101, 2 miles South of Seaside",
+   "route": "US101",
+   "milepost": 22.5,
+   "lat": 45.97471,
+   "lon": -123.92742,
+   "start": "2026-12-24T11:24:55.32-08:00",
+   "updated": "2026-12-24T11:25:16-08:00",
+   "source": "ODOT TripCheck"
+  },
+  {
+   "title": "Weather Event \u2014 Flood Warning",
+   "desc": "Flood warning. Use caution. Informational Only.",
+   "impact": "Informational Only",
+   "place": "US101, 2 miles South of Seaside",
+   "route": "US101",
+   "milepost": 22.5,
+   "lat": 45.97471,
+   "lon": -123.92742,
+   "start": "2026-12-24T11:24:55.32-08:00",
+   "updated": "2026-12-24T11:25:16-08:00",
    "source": "ODOT TripCheck"
   },
   {
@@ -48,5 +74,5 @@
    "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 64
+ "odot_active_statewide": 63
 }
