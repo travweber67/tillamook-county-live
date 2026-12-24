@@ -5092,19 +5092,22 @@ body.tcl-rd :is(.evs-img,.cev-photo)[src$="/ev-paint-days-snowman.jpg"]{object-p
 
 .evs-credit{display:block;font-size:.62rem;opacity:.65;margin-top:2px}
 
-/* ===== Dec 21 night defect fixes ===== */
-/* Ticker: static snap-scroller, no tile clipped at the edges. */
-.strip-viewport{overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-.strip-viewport::-webkit-scrollbar{display:none}
-.strip-track{animation:none;padding:2px 14px 6px}
-.strip-item.glance-tile{scroll-snap-align:start}
+/* ===== Dec 24 (Travis approved): orange pill marquee restored =====
+   Slow auto scroll right-to-left, seamless loop (two identical
+   halves, translate3d to -50%), hover/focus pause. Reduced-motion
+   readers keep the Dec 21 static snap-scroller. */
+.strip-viewport{overflow:hidden;scroll-snap-type:none;padding-left:0 !important;box-sizing:border-box}
+.strip-track{animation:stripScroll 80s linear infinite;padding:2px 0 6px}
+.glance-strip:hover .strip-track,.glance-strip:focus-within .strip-track{animation-play-state:paused}
+.glance-strip.reduced .strip-viewport{overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-left:14px !important;scroll-padding-left:14px}
+.glance-strip.reduced .strip-viewport::-webkit-scrollbar{display:none}
+.glance-strip.reduced .strip-track{animation:none;padding-left:0}
+.glance-strip.reduced .strip-item.glance-tile{scroll-snap-align:start}
+@media (prefers-reduced-motion:reduce){
+  .strip-viewport{overflow-x:auto;scroll-snap-type:x proximity;padding-left:14px !important}
+  .strip-track{animation:none}
+}
 .partner-invite-today{margin:18px 0}
-
-/* Dec 21 night round 2: ticker inset so first tile is not flush/clipped. */
-.strip-viewport{padding-left:14px;scroll-padding-left:14px;box-sizing:border-box}
-.strip-track{padding-left:0}
-
-.strip-viewport{padding-left:14px !important}
 
 .cev-photo-credit a{color:inherit;text-decoration:underline}
 body.tcl-rd :is(.evs-img,.cev-photo)[src$="/file-baseball.jpg"]{object-position:right center}

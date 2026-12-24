@@ -9133,9 +9133,12 @@ langSet = function (lang) {
   var track = document.getElementById('strip-track'); if (!track) return;
   var items = Array.prototype.slice.call(track.querySelectorAll('.strip-item'));
   if (!items.length) return;
-  /* Dec 21 night: marquee retired — tiles sat clipped mid-item at
-     both viewport edges. Static snap-scroller, first tile inset. */
-  if (true) {
+  /* Dec 24 (Travis approved): orange pill marquee restored — slow
+     auto scroll right-to-left, seamless loop, hover/focus pause.
+     Only prefers-reduced-motion keeps the static snap-scroller. */
+  var reducedMotion = false;
+  try { reducedMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches); } catch (e) { /* assume motion ok */ }
+  if (reducedMotion) {
     section.classList.add('reduced');
     return;
   }
