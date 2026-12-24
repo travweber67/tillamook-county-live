@@ -3738,6 +3738,7 @@ body.tcl-rd .hero-status a{
   background:none;border:none;border-radius:0;padding:4px 2px;
   -webkit-backdrop-filter:none;backdrop-filter:none;
 }
+body.tcl-rd .hero-status a#sticky-bridge{flex:1.45 1 0}
 body.tcl-rd .hero-status a.warn,
 body.tcl-rd .hero-status a.bad{color:#ff3333;font-weight:750}
 /* tcl-v45 (2026-11-22, Travis): the spots now GRADE like the Coast

@@ -1217,9 +1217,15 @@ function renderRoads(roads, camerasSnap) {
   });
   bh += '</div>';
   bEl.innerHTML = bh;
+  // Travis Dec 23: name the highway that is not clear (Hwy 6, Hwy 101,
+  // or both), never a vague combined label.
+  const us101 = (roads.incidents || []).filter(i => /\b(?:US|ORE|OR)-?101\b/i.test((i.title || '') + ' ' + (i.route || '') + ' ' + (i.place || '')));
+  const blockedHwy = [];
+  if (or6.length) blockedHwy.push('6');
+  if (us101.length) blockedHwy.push('101');
   setPill('sticky-bridge',
-    'OR-6 & roads ' + (or6.length || (roads.incidents || []).length ? 'not clear' : 'clear'),
-    (or6.length || (roads.incidents || []).length) ? 'warn' : 'ok');
+    blockedHwy.length ? 'Hwy ' + blockedHwy.join(' + ') + ' not clear' : 'Hwy 6 + 101 clear',
+    blockedHwy.length ? 'warn' : 'ok');
   // ODOT incidents — scoped by the fetcher to the ones ODOT locates in
   // the county area (build batch 2026-11-04, research ADD 2 / R1: the
   // verdict and this list used to carry the whole statewide feed count).
