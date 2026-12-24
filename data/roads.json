@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-24T11:37:12Z",
+ "fetched_at": "2026-12-24T12:07:12Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "2 incidents in the county scope; 60 active statewide."
+   "note": "3 incidents in the county scope; 63 active statewide."
   }
  ],
  "incidents": [
@@ -22,6 +22,19 @@
    "source": "ODOT TripCheck"
   },
   {
+   "title": "Obstruction \u2014 Hazardous Tree Or Vegetation",
+   "desc": "Hazardous tree or vegetation. Prepare to slow. Estimated delay under 20 minutes.",
+   "impact": "Estimated delay under 20 minutes",
+   "place": "US101, 2 miles South of Cannon Beach",
+   "route": "US101",
+   "milepost": 32.38,
+   "lat": 45.84849,
+   "lon": -123.96053,
+   "start": "2026-12-24T03:44:41.68-08:00",
+   "updated": "2026-12-24T03:47:29-08:00",
+   "source": "ODOT TripCheck"
+  },
+  {
    "title": "Obstruction \u2014 High-Water",
    "desc": "High water. Prepare to slow. Estimated delay under 20 minutes.",
    "impact": "Estimated delay under 20 minutes",
@@ -35,5 +48,5 @@
    "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 60
+ "odot_active_statewide": 63
 }
