@@ -1,13 +1,26 @@
 {
- "fetched_at": "2026-12-24T09:37:09Z",
+ "fetched_at": "2026-12-24T10:07:10Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "1 incidents in the county scope; 61 active statewide."
+   "note": "2 incidents in the county scope; 62 active statewide."
   }
  ],
  "incidents": [
+  {
+   "title": "Obstruction \u2014 Hazardous Tree Or Vegetation",
+   "desc": "Hazardous tree or vegetation. Prepare to slow. Estimated delay under 20 minutes.",
+   "impact": "Estimated delay under 20 minutes",
+   "place": "ORE131, 2 miles West of Tillamook",
+   "route": "OR131",
+   "milepost": 7.0,
+   "lat": 45.45109,
+   "lon": -123.87835,
+   "start": "2026-12-24T01:52:36.037-08:00",
+   "updated": "2026-12-24T01:54:14-08:00",
+   "source": "ODOT TripCheck"
+  },
   {
    "title": "Obstruction \u2014 High-Water",
    "desc": "High water. Prepare to slow. Estimated delay under 20 minutes.",
@@ -22,5 +35,5 @@
    "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 61
+ "odot_active_statewide": 62
 }
