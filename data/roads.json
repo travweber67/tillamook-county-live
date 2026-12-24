@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-24T10:37:11Z",
+ "fetched_at": "2026-12-24T11:07:11Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "2 incidents in the county scope; 62 active statewide."
+   "note": "2 incidents in the county scope; 64 active statewide."
   }
  ],
  "incidents": [
@@ -22,8 +22,8 @@
    "source": "ODOT TripCheck"
   },
   {
-   "title": "Vehicle Incident \u2014 Disabled Vehicle - Hazard",
-   "desc": "A disabled vehicle is creating a hazard, causing minimal delay to traffic. Use caution. No to Minimum Delay.",
+   "title": "Vehicle Incident \u2014 Abandoned Vehicle - Hazard",
+   "desc": "An abandoned vehicle is creating a hazard with minimal delay to traffic. Prepare to slow or move over for worker safety. No to Minimum Delay.",
    "impact": "No to Minimum Delay",
    "place": "US101, Lincoln City",
    "route": "US101",
@@ -31,9 +31,9 @@
    "lat": 44.96599,
    "lon": -124.01776,
    "start": "2026-12-24T01:40:35.123-08:00",
-   "updated": "2026-12-24T02:32:53-08:00",
+   "updated": "2026-12-24T02:37:33-08:00",
    "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 62
+ "odot_active_statewide": 64
 }
