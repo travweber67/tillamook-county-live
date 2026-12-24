@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-24T16:37:16Z",
+ "fetched_at": "2026-12-24T17:07:16Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "2 incidents in the county scope; 57 active statewide."
+   "note": "1 incidents in the county scope; 56 active statewide."
   }
  ],
  "incidents": [
@@ -20,20 +20,7 @@
    "start": "2026-12-20T15:38:40.263-08:00",
    "updated": "2026-12-23T11:05:17-08:00",
    "source": "ODOT TripCheck"
-  },
-  {
-   "title": "Obstruction \u2014 High-Water",
-   "desc": "High water. Prepare to slow. Estimated delay under 20 minutes.",
-   "impact": "Estimated delay under 20 minutes",
-   "place": "US101, 4 miles North of Nehalem",
-   "route": "US101",
-   "milepost": 41.0,
-   "lat": 45.74124,
-   "lon": -123.95281,
-   "start": "2026-12-24T03:34:09.39-08:00",
-   "updated": "2026-12-24T03:34:26-08:00",
-   "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 57
+ "odot_active_statewide": 56
 }
