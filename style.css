@@ -5131,3 +5131,23 @@ body.tcl-rd :is(.evs-img,.cev-photo)[src$="/file-baseball.jpg"]{object-position:
   body.tcl-rd .tabbar{background:rgba(247,242,226,.98) !important;border-top:1px solid var(--border) !important}
   html[data-theme="dark"] body.tcl-rd .tabbar{background:rgba(16,27,20,.98) !important}
 }
+
+/* Fairview exclusive reader (Dec 24, 2026), ported from the approved
+   full-site preview. Lead dog photo rides as a data URI on the
+   featured card; contain keeps the full frame visible. */
+.nwsx-feature-media img[src^="data:"]{object-fit:contain;background:#fffcf6}
+.fairview-story{font-size:1rem;line-height:1.6}
+.fairview-story .fairview-dek{font-size:1.12rem;line-height:1.45;font-weight:600}
+.fairview-story h2{font-size:1.35rem;line-height:1.2;margin:1.5em 0 .5em}
+.fairview-story aside,.fairview-story figcaption{font-size:.85rem;line-height:1.45;opacity:.85}
+.fairview-story figure{margin:26px auto;max-width:560px}
+.fairview-story figure img{width:100%;height:auto;display:block;border-radius:8px}
+.fairview-story figcaption{margin-top:8px}
+.fairview-story blockquote{padding:14px 18px;border-left:4px solid #c64d19;background:rgba(198,77,25,.10);margin:22px 0;font-style:italic}
+.fairview-story section{background:#12383d;color:#fff;padding:22px;font-size:.95rem;line-height:1.4;border-radius:8px;margin:24px 0}
+.fairview-story section input{width:100%;accent-color:#ffad70;margin:20px 0}
+.fairview-story section output{font-weight:bold;color:#ffbc85}
+.fairview-story section div{display:flex;justify-content:space-between;gap:8px}
+.fairview-story section b{font-size:clamp(19px,4vw,27px);display:block}
+.fairview-story section small{display:block;margin-top:14px}
+@media(max-width:500px){.fairview-story section{padding:16px}.fairview-story section div{font-size:.85rem}}
