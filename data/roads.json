@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-24T21:37:19Z",
+ "fetched_at": "2026-12-24T22:07:19Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "5 incidents in the county scope; 79 active statewide."
+   "note": "6 incidents in the county scope; 68 active statewide."
   }
  ],
  "incidents": [
@@ -31,7 +31,7 @@
    "lat": 45.97471,
    "lon": -123.92742,
    "start": "2026-12-24T11:24:55.32-08:00",
-   "updated": "2026-12-24T12:10:30-08:00",
+   "updated": "2026-12-24T13:41:31-08:00",
    "source": "ODOT TripCheck"
   },
   {
@@ -44,7 +44,7 @@
    "lat": 45.97471,
    "lon": -123.92742,
    "start": "2026-12-24T11:24:55.32-08:00",
-   "updated": "2026-12-24T12:10:30-08:00",
+   "updated": "2026-12-24T13:41:31-08:00",
    "source": "ODOT TripCheck"
   },
   {
@@ -64,6 +64,19 @@
    "title": "Obstruction \u2014 High-Water",
    "desc": "High water is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
    "impact": "No to Minimum Delay",
+   "place": "US101, Intersection with Wilson River Highway ORE6",
+   "route": "US101",
+   "milepost": 65.64,
+   "lat": 45.45778,
+   "lon": -123.84394,
+   "start": "2026-12-24T13:02:48.55-08:00",
+   "updated": "2026-12-24T13:43:04-08:00",
+   "source": "ODOT TripCheck"
+  },
+  {
+   "title": "Obstruction \u2014 High-Water",
+   "desc": "High water is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
+   "impact": "No to Minimum Delay",
    "place": "US101, Lincoln City",
    "route": "US101",
    "milepost": 114.0,
@@ -74,5 +87,5 @@
    "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 79
+ "odot_active_statewide": 68
 }
