@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T20:37:38Z",
+ "fetched_at": "2026-12-25T21:07:39Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions",
  "places": [
   {
@@ -12,15 +12,9 @@
     "gust_mph": 25,
     "dir_deg": 170,
     "src": "buoy",
-    "t": 1798229400000
+    "t": 1798230000000
    },
    "wind_series": [
-    {
-     "t": 1798228800000,
-     "mph": 9,
-     "gust_mph": 17,
-     "dir_deg": 180
-    },
     {
      "t": 1798232400000,
      "mph": 10,
@@ -167,9 +161,9 @@
     },
     {
      "t": 1798318800000,
-     "mph": 27,
-     "gust_mph": 41,
-     "dir_deg": 231
+     "mph": 20,
+     "gust_mph": 29,
+     "dir_deg": 200
     },
     {
      "t": 1798322400000,
@@ -1460,48 +1454,51 @@
      "mph": 6,
      "gust_mph": 7,
      "dir_deg": 110
+    },
+    {
+     "t": 1799096400000,
+     "mph": 6,
+     "gust_mph": 6,
+     "dir_deg": 111
     }
    ],
    "wave_now": {
-    "ft": 13.8,
-    "dir_deg": 271,
-    "period_s": 17.0,
+    "ft": 13.5,
+    "dir_deg": 231,
+    "period_s": null,
     "src": "buoy",
-    "t": 1798228200000
+    "t": 1798230000000
    },
    "wave_series": [],
    "tides": [
     {
      "label": "Garibaldi",
-     "state": "rising",
-     "cur_ft": 10.1,
+     "state": "falling",
+     "cur_ft": 10.2,
      "next": {
-      "type": "H",
-      "v": 10.245,
-      "t": 1798232640000,
-      "king": true
+      "type": "L",
+      "v": -1.902,
+      "t": 1798256880000
      }
     },
     {
      "label": "Netarts",
-     "state": "rising",
+     "state": "falling",
      "cur_ft": 8.4,
      "next": {
-      "type": "H",
-      "v": 8.497,
-      "t": 1798232040000,
-      "king": true
+      "type": "L",
+      "v": -1.616,
+      "t": 1798259220000
      }
     },
     {
      "label": "Nehalem",
-     "state": "rising",
-     "cur_ft": 8.8,
+     "state": "falling",
+     "cur_ft": 8.9,
      "next": {
-      "type": "H",
-      "v": 8.931,
-      "t": 1798232040000,
-      "king": true
+      "type": "L",
+      "v": -1.426,
+      "t": 1798260300000
      }
     }
    ],
