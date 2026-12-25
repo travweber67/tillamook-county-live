@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T13:37:31Z",
+ "fetched_at": "2026-12-25T14:07:33Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions",
  "places": [
   {
@@ -12,15 +12,9 @@
     "gust_mph": 25,
     "dir_deg": 240,
     "src": "buoy",
-    "t": 1798204200000
+    "t": 1798206000000
    },
    "wind_series": [
-    {
-     "t": 1798203600000,
-     "mph": 10,
-     "gust_mph": 20,
-     "dir_deg": 230
-    },
     {
      "t": 1798207200000,
      "mph": 10,
@@ -167,141 +161,141 @@
     },
     {
      "t": 1798293600000,
-     "mph": 17,
-     "gust_mph": 31,
-     "dir_deg": 196
+     "mph": 21,
+     "gust_mph": 40,
+     "dir_deg": 170
     },
     {
      "t": 1798297200000,
-     "mph": 17,
-     "gust_mph": 32,
-     "dir_deg": 221
+     "mph": 16,
+     "gust_mph": 31,
+     "dir_deg": 165
     },
     {
      "t": 1798300800000,
-     "mph": 28,
-     "gust_mph": 39,
-     "dir_deg": 219
+     "mph": 18,
+     "gust_mph": 35,
+     "dir_deg": 177
     },
     {
      "t": 1798304400000,
-     "mph": 20,
-     "gust_mph": 32,
-     "dir_deg": 194
+     "mph": 23,
+     "gust_mph": 38,
+     "dir_deg": 181
     },
     {
      "t": 1798308000000,
-     "mph": 18,
-     "gust_mph": 30,
+     "mph": 21,
+     "gust_mph": 38,
      "dir_deg": 174
     },
     {
      "t": 1798311600000,
-     "mph": 19,
-     "gust_mph": 32,
-     "dir_deg": 173
+     "mph": 28,
+     "gust_mph": 49,
+     "dir_deg": 200
     },
     {
      "t": 1798315200000,
-     "mph": 29,
-     "gust_mph": 42,
-     "dir_deg": 222
+     "mph": 30,
+     "gust_mph": 44,
+     "dir_deg": 215
     },
     {
      "t": 1798318800000,
-     "mph": 21,
-     "gust_mph": 33,
-     "dir_deg": 201
+     "mph": 26,
+     "gust_mph": 40,
+     "dir_deg": 205
     },
     {
      "t": 1798322400000,
-     "mph": 23,
+     "mph": 24,
      "gust_mph": 37,
-     "dir_deg": 217
-    },
-    {
-     "t": 1798326000000,
-     "mph": 21,
-     "gust_mph": 37,
-     "dir_deg": 216
-    },
-    {
-     "t": 1798329600000,
-     "mph": 26,
-     "gust_mph": 38,
      "dir_deg": 212
     },
     {
+     "t": 1798326000000,
+     "mph": 25,
+     "gust_mph": 38,
+     "dir_deg": 190
+    },
+    {
+     "t": 1798329600000,
+     "mph": 29,
+     "gust_mph": 43,
+     "dir_deg": 203
+    },
+    {
      "t": 1798333200000,
-     "mph": 24,
-     "gust_mph": 36,
-     "dir_deg": 206
+     "mph": 29,
+     "gust_mph": 43,
+     "dir_deg": 200
     },
     {
      "t": 1798336800000,
-     "mph": 24,
-     "gust_mph": 37,
-     "dir_deg": 244
+     "mph": 23,
+     "gust_mph": 32,
+     "dir_deg": 220
     },
     {
      "t": 1798340400000,
-     "mph": 20,
-     "gust_mph": 33,
-     "dir_deg": 197
+     "mph": 22,
+     "gust_mph": 31,
+     "dir_deg": 229
     },
     {
      "t": 1798344000000,
-     "mph": 19,
-     "gust_mph": 30,
-     "dir_deg": 226
+     "mph": 17,
+     "gust_mph": 29,
+     "dir_deg": 242
     },
     {
      "t": 1798347600000,
-     "mph": 16,
-     "gust_mph": 27,
-     "dir_deg": 216
+     "mph": 18,
+     "gust_mph": 28,
+     "dir_deg": 227
     },
     {
      "t": 1798351200000,
-     "mph": 13,
-     "gust_mph": 19,
-     "dir_deg": 206
+     "mph": 21,
+     "gust_mph": 31,
+     "dir_deg": 234
     },
     {
      "t": 1798354800000,
-     "mph": 11,
-     "gust_mph": 22,
-     "dir_deg": 210
-    },
-    {
-     "t": 1798358400000,
-     "mph": 11,
-     "gust_mph": 23,
+     "mph": 21,
+     "gust_mph": 32,
      "dir_deg": 214
     },
     {
+     "t": 1798358400000,
+     "mph": 19,
+     "gust_mph": 29,
+     "dir_deg": 204
+    },
+    {
      "t": 1798362000000,
-     "mph": 11,
-     "gust_mph": 24,
-     "dir_deg": 208
+     "mph": 19,
+     "gust_mph": 31,
+     "dir_deg": 220
     },
     {
      "t": 1798365600000,
-     "mph": 10,
-     "gust_mph": 15,
-     "dir_deg": 196
+     "mph": 18,
+     "gust_mph": 27,
+     "dir_deg": 209
     },
     {
      "t": 1798369200000,
-     "mph": 9,
-     "gust_mph": 11,
-     "dir_deg": 174
+     "mph": 14,
+     "gust_mph": 21,
+     "dir_deg": 193
     },
     {
      "t": 1798372800000,
-     "mph": 7,
-     "gust_mph": 5,
-     "dir_deg": 150
+     "mph": 10,
+     "gust_mph": 12,
+     "dir_deg": 162
     },
     {
      "t": 1798376400000,
@@ -1460,21 +1454,27 @@
      "mph": 8,
      "gust_mph": 9,
      "dir_deg": 108
+    },
+    {
+     "t": 1799071200000,
+     "mph": 7,
+     "gust_mph": 8,
+     "dir_deg": 117
     }
    ],
    "wave_now": {
     "ft": 16.7,
-    "dir_deg": 282,
-    "period_s": 13.0,
+    "dir_deg": 251,
+    "period_s": 12.0,
     "src": "buoy",
-    "t": 1798203000000
+    "t": 1798204800000
    },
    "wave_series": [],
    "tides": [
     {
      "label": "Garibaldi",
      "state": "falling",
-     "cur_ft": 4.4,
+     "cur_ft": 3.9,
      "next": {
       "type": "L",
       "v": 3.548,
@@ -1484,7 +1484,7 @@
     {
      "label": "Netarts",
      "state": "falling",
-     "cur_ft": 3.6,
+     "cur_ft": 3.2,
      "next": {
       "type": "L",
       "v": 2.755,
@@ -1494,7 +1494,7 @@
     {
      "label": "Nehalem",
      "state": "falling",
-     "cur_ft": 3.6,
+     "cur_ft": 3.2,
      "next": {
       "type": "L",
       "v": 2.431,
