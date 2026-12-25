@@ -168,6 +168,10 @@
   /* Dec 16, 2026: an own-source story flagged exclusive:false runs as a
      regular story with no Exclusive badge or exclusive card styling. */
   function isExclusive(s) { return isOwn(s) && s.exclusive === true; }
+  /* Exclusive rule (Travis, Dec 25, 2026): an Exclusive always links
+     straight to its full story page with all the pictures — never
+     the inline reader summary. */
+  function storyPath(s) { return '/stories/' + encodeURIComponent(s.slug || slugify(s.title)) + '/'; }
   function originalBadgeHTML() { return '<span class="nwsx-obadge"><span class="nwsx-xlong">' + esc(OWN_SOURCE) + ' Original Reporting</span><span class="nwsx-xshort">' + OWN_SHORT + ' Original</span></span>'; }
   function anyBadgeHTML(s) { return isExclusive(s) ? badgeHTML() : (isOwn(s) ? originalBadgeHTML() : ''); }
   function badgeHTML() {
@@ -294,11 +298,21 @@
       + '<h3 class="nwsx-feature-title">' + esc(s.title) + '</h3>'
       + (dek ? '<p class="nwsx-feature-dek">' + esc(dek) + '</p>' : '')
       + '<p class="nwsx-feature-meta">' + esc(s.byline || (s.source ? 'By ' + s.source : '')) + (s.date ? ' &middot; ' + esc(longDate(s.date)) : '') + '</p>'
-      + '<button class="btn-gold nwsx-feature-btn" type="button" data-feature-open="' + (onHome ? 'home' : 'tab') + '">Read the story</button>' + shareBtnHtml(s)
+      + (isExclusive(s)
+          ? '<a class="btn-gold nwsx-feature-btn" href="' + esc(storyPath(s)) + '">Read the story</a>'
+          : '<button class="btn-gold nwsx-feature-btn" type="button" data-feature-open="' + (onHome ? 'home' : 'tab') + '">Read the story</button>') + shareBtnHtml(s)
       + '</div></article>';
   }
   function wireFeature(root, s) {
     if (!root) return;
+    if (isExclusive(s)) {
+      root.addEventListener('click', function (e) {
+        if (e.target.closest('[data-share-slug]')) return;
+        if (e.target.closest('a[href]')) return; /* Read link navigates natively */
+        location.assign(storyPath(s));
+      });
+      return;
+    }
     var btn = root.querySelector('[data-feature-open]');
     if (!btn) return;
     btn.addEventListener('click', function () {
@@ -411,7 +425,11 @@
         + '</span></article>';
     }).join('');
     track.querySelectorAll('.nwsx-topcard').forEach(function (card) {
-      var open = function () { openReader(top[parseInt(card.getAttribute('data-top-idx'), 10)]); };
+      var open = function () {
+        var s = top[parseInt(card.getAttribute('data-top-idx'), 10)];
+        if (isExclusive(s)) { location.assign(storyPath(s)); return; }
+        openReader(s);
+      };
       card.addEventListener('click', open);
       card.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
     });
@@ -428,10 +446,11 @@
         + '<p class="nwsx-meta">' + esc(whenLabel(s.date)) + (s.source ? ' · ' + esc(s.source) : '') + '</p>'
         + labelHtml(s) + '<h4 class="nwsx-gtitle">' + esc(s.title) + '</h4>'
         + (sp.deck ? '<p class="nwsx-deck">' + esc(sp.deck) + '</p>' : '')
-        + (more ? '<div class="nwsx-rest" hidden>' + sp.rest.map(function (p) { return '<p class="news-story-summary">' + esc(p) + '</p>'; }).join('')
+        + (more && !isExclusive(s) ? '<div class="nwsx-rest" hidden>' + sp.rest.map(function (p) { return '<p class="news-story-summary">' + esc(p) + '</p>'; }).join('')
           + '<p class="news-story-credit">' + esc(srcLine(s)) + '</p></div>' : '')
         + '<div class="nwsx-actions">'
-        + (more ? '<button class="nwsx-morebtn" type="button" data-more="' + i + '" aria-expanded="false">See more</button>' : '')
+        + (isExclusive(s) ? '<a class="nwsx-readlink" href="' + esc(storyPath(s)) + '">Read the story &rarr;</a>'
+            : (more ? '<button class="nwsx-morebtn" type="button" data-more="' + i + '" aria-expanded="false">See more</button>' : ''))
         + (isExternal(s) ? '<a class="nwsx-readlink" href="' + esc(s.url) + '" target="_blank" rel="noopener">Read at ' + esc(s.source) + ' &rarr;</a>' : '')
         + shareBtnHtml(s)
         + '</div></div></article>';
@@ -469,6 +488,7 @@
 
   function openReader(s) {
     if (!s) return;
+    if (isExclusive(s)) { location.assign(storyPath(s)); return; }
     var box = document.getElementById('tab-news-reader');
     if (!box) return;
     var img = document.getElementById('tab-news-reader-img');
@@ -540,6 +560,7 @@
     var slugMap = {};
     var featMap = {};
     var exclMap = {};
+    var exclTrueMap = {};
     var rankMap = {};
     var merged = [];
     [res[0], res[1]].forEach(function (d) {
@@ -549,6 +570,7 @@
         if (s.slug) slugMap[key] = s.slug;
         if (s.featured) featMap[key] = true;
         if (s.exclusive === false) exclMap[key] = true;
+        if (s.exclusive === true) exclTrueMap[key] = true;
         if (s.rank) rankMap[key] = s.rank;
         if (key in seen) { /* index 0 is falsy: first story duplicated otherwise */
           var prev = merged[seen[key]];
@@ -564,6 +586,7 @@
       if (!s.slug && slugMap[key]) s.slug = slugMap[key];
       if (featMap[key]) s.featured = true;
       if (exclMap[key]) s.exclusive = false;
+      else if (exclTrueMap[key]) s.exclusive = true;
       if (rankMap[key]) s.rank = rankMap[key];
       if (!s.slug) s.slug = slugify(s.title);
     });

@@ -10879,6 +10879,15 @@ function newsWhen(s) {
   }
 
 function newsIsOwnStory(s) { return !!s && s.source === 'Tillamook County Live'; }
+/* Exclusive rule (Travis, Dec 25, 2026): an Exclusive always links
+   straight to its full story page with all the pictures — never an
+   inline summary reader/expand without them. */
+function newsIsExclusive(s) { return !!s && s.exclusive === true && newsIsOwnStory(s); }
+function newsStoryHref(s) {
+  if (s && s.slug) return '/stories/' + encodeURIComponent(s.slug) + '/';
+  var m = String((s && s.url) || '').match(/\/stories\/([^\/]+)\//);
+  return m ? '/stories/' + m[1] + '/' : '';
+}
 const newsFileCaptions = {
   "img/news/barview-jetty.jpg": "Barview jetties · file photo",
   "img/news/nehalem-downtown.jpg": "Downtown Nehalem · file photo",
@@ -10891,7 +10900,8 @@ function newsCardHtml(s, i) {
   const caption = newsFileCaptions[s.img];
   var sum = s.dek || String(s.summary || '').split(/\n\s*\n/)[0] || '';
   if (sum.length > 220) sum = sum.slice(0, sum.lastIndexOf(' ', 220)) + '\u2026';
-  return '<a class="nws-card" href="#news-card" data-news-idx="' + i + '">'
+  var exclHref = newsIsExclusive(s) ? newsStoryHref(s) : '';
+  return '<a class="nws-card" href="' + (exclHref || '#news-card') + '" data-news-idx="' + i + '">'
     + (s.img ? '<img class="nws-img" src="' + esc(s.img) + '" alt="" loading="lazy" decoding="async">' : '')
     + '<span class="nws-body">' + (s.source === 'Tillamook County Live' ? (s.exclusive === true ? '<span class="nws-badge nws-badge-exclusive">Tillamook County Live Exclusive</span>' : '<span class="nws-badge nws-badge-original">Tillamook County Live Original Reporting</span>') : '') + '<span class="nws-when">' + esc(newsWhen(s)) + '</span>'
     + newsLabelHtml(s) + '<span class="nws-title">' + esc(s.title || '') + '</span>'
@@ -10917,6 +10927,15 @@ function renderNewsList() {
       ? '<p class="news-original"><span class="news-original-tag">' + (es ? 'Original de Tillamook County Live' : 'Tillamook County Live original') + '</span></p>'
       : '<p class="news-story-credit">' + (es ? 'Historia de ' : 'Story from ') + esc(st.source || '') + (es ? ', de medios locales.' : '.') + '</p>'
         + (st.url ? '<a class="news-readfull" href="' + esc(st.url) + '" target="_blank" rel="noopener">' + (es ? 'Leer la historia completa en ' : 'Read the full story at ') + esc(st.source || '') + ' \u2192</a>' : '');
+    if (newsIsExclusive(st) && newsStoryHref(st)) {
+      return '<div class="news-item" data-news-item="' + i + '">'
+        + '<a class="news-row" href="' + esc(newsStoryHref(st)) + '">'
+        + '<img class="news-row-img" src="' + esc(st.img || '') + '" alt="" loading="lazy" decoding="async">'
+        + '<span class="news-row-main"><span class="nws-when">' + esc(newsWhen(st)) + (st.source ? ' \u00b7 ' + esc(st.source) : '') + '</span>'
+        + '<span class="news-row-title">' + esc(st.title || '') + '</span></span>'
+        + '<span class="news-row-arrow" aria-hidden="true">\u203a</span></a>'
+        + '</div>';
+    }
     return '<div class="news-item" data-news-item="' + i + '">'
       + '<button class="news-row" type="button" data-news-idx="' + i + '" aria-expanded="false">'
       + '<img class="news-row-img" src="' + esc(st.img || '') + '" alt="" loading="lazy" decoding="async">'
@@ -10935,6 +10954,8 @@ function renderNewsList() {
   });
 }
 function toggleNewsItem(i) {
+  const excl = newsStoriesCache[i];
+  if (newsIsExclusive(excl) && newsStoryHref(excl)) { location.assign(newsStoryHref(excl)); return; }
   const list = document.getElementById('news-list');
   if (!list) return;
   const item = list.querySelector('[data-news-item="' + i + '"]');
@@ -10957,6 +10978,7 @@ function toggleNewsItem(i) {
 }
 function openNewsStory(i) {
   const st = newsStoriesCache[i];
+  if (newsIsExclusive(st) && newsStoryHref(st)) { location.assign(newsStoryHref(st)); return; }
   const box = document.getElementById('news-story');
   const list = document.getElementById('news-list');
   if (!st || !box) return;
@@ -11149,6 +11171,8 @@ function buildNewsScroller() {
     track.innerHTML = stories.map((st, i) => newsCardHtml(st, i)).join('');
     track.querySelectorAll('.nws-card').forEach(card => {
       card.addEventListener('click', e => {
+        const st = stories[parseInt(card.getAttribute('data-news-idx'), 10)];
+        if (newsIsExclusive(st) && newsStoryHref(st)) return; /* native link to full story */
         e.preventDefault();
         const idx = parseInt(card.getAttribute('data-news-idx'), 10);
         newsEnter('today');
