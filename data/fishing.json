@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-25T02:37:23Z",
+ "fetched_at": "2026-12-25T03:07:24Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions",
  "places": [
   {
@@ -8,19 +8,13 @@
    "sub": "Garibaldi and the open water \u2014 all three bays work off this coast",
    "status": "ok",
    "wind_now": {
-    "mph": 18,
-    "gust_mph": 22,
+    "mph": 16,
+    "gust_mph": 20,
     "dir_deg": 230,
     "src": "buoy",
-    "t": 1798163400000
+    "t": 1798166400000
    },
    "wind_series": [
-    {
-     "t": 1798164000000,
-     "mph": 8,
-     "gust_mph": 16,
-     "dir_deg": 210
-    },
     {
      "t": 1798167600000,
      "mph": 9,
@@ -167,9 +161,9 @@
     },
     {
      "t": 1798254000000,
-     "mph": 17,
-     "gust_mph": 31,
-     "dir_deg": 132
+     "mph": 14,
+     "gust_mph": 25,
+     "dir_deg": 120
     },
     {
      "t": 1798257600000,
@@ -1460,31 +1454,37 @@
      "mph": 8,
      "gust_mph": 13,
      "dir_deg": 115
+    },
+    {
+     "t": 1799031600000,
+     "mph": 7,
+     "gust_mph": 9,
+     "dir_deg": 101
     }
    ],
    "wave_now": {
-    "ft": 19.0,
-    "dir_deg": 198,
-    "period_s": 12.0,
+    "ft": 16.1,
+    "dir_deg": 215,
+    "period_s": 11.0,
     "src": "buoy",
-    "t": 1798163400000
+    "t": 1798165200000
    },
    "wave_series": [],
    "tides": [
     {
      "label": "Garibaldi",
-     "state": "falling",
-     "cur_ft": -1.7,
+     "state": "rising",
+     "cur_ft": -1.9,
      "next": {
-      "type": "L",
-      "v": -2.008,
-      "t": 1798167720000
+      "type": "H",
+      "v": 7.98,
+      "t": 1798192920000
      }
     },
     {
      "label": "Netarts",
      "state": "falling",
-     "cur_ft": -1.1,
+     "cur_ft": -1.5,
      "next": {
       "type": "L",
       "v": -1.712,
@@ -1494,7 +1494,7 @@
     {
      "label": "Nehalem",
      "state": "falling",
-     "cur_ft": -0.7,
+     "cur_ft": -1.2,
      "next": {
       "type": "L",
       "v": -1.511,
