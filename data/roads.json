@@ -1,65 +1,6 @@
 {
- "fetched_at": "2026-12-25T12:07:30Z",
- "sources": [
-  {
-   "name": "ODOT TripCheck incidents (keyless feed)",
-   "status": "ok",
-   "note": "4 incidents in the county scope; 57 active statewide."
-  }
- ],
- "incidents": [
-  {
-   "title": "Obstruction \u2014 High-Water",
-   "desc": "High water. Prepare to slow. Estimated delay under 20 minutes.",
-   "impact": "Estimated delay under 20 minutes",
-   "place": "ORE6, 1 mile East of Tillamook",
-   "route": "OR6",
-   "milepost": 0.5,
-   "lat": 45.45692,
-   "lon": -123.83372,
-   "start": "2026-12-20T15:38:40.263-08:00",
-   "updated": "2026-12-23T11:05:17-08:00",
-   "source": "ODOT TripCheck"
-  },
-  {
-   "title": "Obstruction \u2014 High-Water",
-   "desc": "High water is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
-   "impact": "No to Minimum Delay",
-   "place": "US101, Rockaway Beach",
-   "route": "US101",
-   "milepost": 50.2,
-   "lat": 45.62122,
-   "lon": -123.943,
-   "start": "2026-12-24T10:05:43.377-08:00",
-   "updated": "2026-12-24T10:05:53-08:00",
-   "source": "ODOT TripCheck"
-  },
-  {
-   "title": "Obstruction \u2014 High-Water",
-   "desc": "High water is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
-   "impact": "No to Minimum Delay",
-   "place": "US101, Intersection with Wilson River Highway ORE6",
-   "route": "US101",
-   "milepost": 65.64,
-   "lat": 45.45778,
-   "lon": -123.84394,
-   "start": "2026-12-24T13:02:48.55-08:00",
-   "updated": "2026-12-24T13:43:04-08:00",
-   "source": "ODOT TripCheck"
-  },
-  {
-   "title": "Obstruction \u2014 High-Water",
-   "desc": "High water is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
-   "impact": "No to Minimum Delay",
-   "place": "US101, Lincoln City",
-   "route": "US101",
-   "milepost": 114.0,
-   "lat": 44.97934,
-   "lon": -124.01033,
-   "start": "2026-12-24T10:53:41.807-08:00",
-   "updated": "2026-12-24T10:54:01-08:00",
-   "source": "ODOT TripCheck"
-  }
- ],
- "odot_active_statewide": 57
+ "fetched_at": "2026-12-25T12:37:31Z",
+ "status": "error",
+ "note": "TripCheck incident feed returned HTTP 0.",
+ "incidents": []
 }
