@@ -22,7 +22,9 @@ own `slug` field, else the slugMap transfer from the same-headline
 curated record, else the JS runtime slugify — so a page URL always
 matches the slug the site's own share buttons and ?s= links use. The
 stories/ directory is GENERATOR-OWNED: it is rebuilt wholesale each
-run, so pages for removed stories never linger as orphans.
+run, so pages for removed stories never linger as orphans. Sole
+exception: a page carrying the county-live:hand-rich-page marker
+is hand-built and preserved verbatim while its story exists.
 
 Output is deterministic for a given data set (no wall-clock timestamps),
 so the fetcher cycle only commits when the news data actually changed.
@@ -286,6 +288,11 @@ def absolutize(url, base_url):
         return ''
     if u.startswith('http://') or u.startswith('https://'):
         return u
+    if u.startswith('data:'):
+        # Inline image (hand-published rich stories ride data URIs until
+        # real img files land). Valid as an <img> src; og/twitter/JSON-LD
+        # callers must not use it (render_story swaps in default_image).
+        return u
     if u.startswith('/'):
         return base_url + u
     return base_url + '/' + u
@@ -539,7 +546,9 @@ def render_story(s, stories, cfg, today):
     base = cfg['base_url']
     page_url = '%s/stories/%s/' % (base, s['_slug'])
     own = (s.get('source') or '') == cfg['own_source']
-    img_abs = absolutize(s.get('img'), base) or cfg['default_image']
+    img_abs = absolutize(s.get('img'), base)
+    if not img_abs or img_abs.startswith('data:'):
+        img_abs = cfg['default_image']
     img_rel = (s.get('img') or '').strip()
     paras = paragraphs(s.get('summary'))
     dek = deck_of(s)
@@ -569,7 +578,7 @@ def render_story(s, stories, cfg, today):
     parts.append('<meta name="twitter:image" content="%s">' % esc(img_abs))
     if s.get('date'):
         parts.append('<meta property="article:published_time" content="%s">'
-                     % esc(iso_pub(s.get('date'))))
+                     % esc(s.get('published_at') or iso_pub(s.get('date'))))
     parts.append('<link rel="alternate" type="application/rss+xml" title="%s — Stories" href="/feed.xml">'
                  % esc(cfg['site_name']))
     parts.append('<script type="application/ld+json">%s</script>'
@@ -694,7 +703,8 @@ def render_news_sitemap(stories, cfg, today):
             '</news:publication><news:publication_date>%s</news:publication_date>'
             '<news:title>%s</news:title></news:news></url>' % (
                 cfg['base_url'], s['_slug'], xesc(cfg['site_name']),
-                iso_pub(s.get('date')), xesc(s.get('title') or '')))
+                s.get('published_at') or iso_pub(s.get('date')),
+                xesc(s.get('title') or '')))
     out.append('</urlset>')
     return '\n'.join(out) + '\n'
 
@@ -776,6 +786,23 @@ def main(argv=None):
         return 1
 
     stories_dir = os.path.join(args.site_dir, 'stories')
+    # Hand-rich pages (Dec 24, 2026, Fairview): a story page carrying
+    # the county-live:hand-rich-page marker is hand-built (chapters,
+    # figures, calculator) and is preserved verbatim across rebuilds
+    # while its story still exists in the data. Without this the
+    # fetcher cycle regenerated the rich Fairview page as plain
+    # summary paragraphs within an hour of publish. Removing the
+    # marker comment returns a page to generated plain form.
+    preserved = {}
+    if os.path.isdir(stories_dir):
+        for name in os.listdir(stories_dir):
+            page = os.path.join(stories_dir, name, 'index.html')
+            if not os.path.isfile(page):
+                continue
+            with open(page, encoding='utf-8', errors='ignore') as fh:
+                content = fh.read()
+            if 'county-live:hand-rich-page' in content:
+                preserved[name] = content
     if os.path.isdir(stories_dir):
         shutil.rmtree(stories_dir)
     os.makedirs(stories_dir)
@@ -785,7 +812,8 @@ def main(argv=None):
         os.makedirs(page_dir)
         with open(os.path.join(page_dir, 'index.html'), 'w',
                   encoding='utf-8') as fh:
-            fh.write(render_story(s, stories, cfg, today))
+            fh.write(preserved.get(s['_slug'])
+                     or render_story(s, stories, cfg, today))
 
     with open(os.path.join(stories_dir, 'index.html'), 'w',
               encoding='utf-8') as fh:
