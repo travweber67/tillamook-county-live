@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-25T05:07:25Z",
+ "fetched_at": "2026-12-25T05:37:26Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "4 incidents in the county scope; 70 active statewide."
+   "note": "5 incidents in the county scope; 70 active statewide."
   }
  ],
  "incidents": [
@@ -45,6 +45,19 @@
    "lon": -123.84394,
    "start": "2026-12-24T13:02:48.55-08:00",
    "updated": "2026-12-24T13:43:04-08:00",
+   "source": "ODOT TripCheck"
+  },
+  {
+   "title": "Obstruction \u2014 Hazardous Tree Or Vegetation",
+   "desc": "Hazardous tree or vegetation. Use an alternate route. Closure.",
+   "impact": "Closure",
+   "place": "US101, 3 miles South of Neskowin",
+   "route": "US101",
+   "milepost": 100.0,
+   "lat": 45.08033,
+   "lon": -123.95276,
+   "start": "2026-12-24T21:14:01.387-08:00",
+   "updated": "2026-12-24T21:15:42-08:00",
    "source": "ODOT TripCheck"
   },
   {
