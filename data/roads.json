@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-26T02:37:44Z",
+ "fetched_at": "2026-12-26T03:07:45Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "5 incidents in the county scope; 54 active statewide."
+   "note": "4 incidents in the county scope; 52 active statewide."
   }
  ],
  "incidents": [
@@ -19,19 +19,6 @@
    "lon": -123.83372,
    "start": "2026-12-20T15:38:40.263-08:00",
    "updated": "2026-12-23T11:05:17-08:00",
-   "source": "ODOT TripCheck"
-  },
-  {
-   "title": "Obstruction \u2014 Hazardous Debris",
-   "desc": "Hazardous debris on the road. Prepare to slow. Estimated delay under 20 minutes.",
-   "impact": "Estimated delay under 20 minutes",
-   "place": "ORE6, 19 miles West of Glenwood",
-   "route": "OR6",
-   "milepost": 20.0,
-   "lat": 45.56342,
-   "lon": -123.58262,
-   "start": "2026-12-25T17:48:39.303-08:00",
-   "updated": "2026-12-25T17:49:17-08:00",
    "source": "ODOT TripCheck"
   },
   {
@@ -74,5 +61,5 @@
    "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 54
+ "odot_active_statewide": 52
 }
