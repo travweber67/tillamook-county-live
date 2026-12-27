@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-27T17:38:23Z",
+ "fetched_at": "2026-12-27T18:08:23Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "5 incidents in the county scope; 56 active statewide."
+   "note": "4 incidents in the county scope; 53 active statewide."
   }
  ],
  "incidents": [
@@ -19,19 +19,6 @@
    "lon": -123.83372,
    "start": "2026-12-20T15:38:40.263-08:00",
    "updated": "2026-12-23T11:05:17-08:00",
-   "source": "ODOT TripCheck"
-  },
-  {
-   "title": "Other Agency \u2014 Agency Assist",
-   "desc": "Police activity is occurring in this area. Please use caution and watch for emergency personnel. Estimated delay under 20 minutes.",
-   "impact": "Estimated delay under 20 minutes",
-   "place": "US101, 3 miles South of Seaside",
-   "route": "US101",
-   "milepost": 24.0,
-   "lat": 45.95425,
-   "lon": -123.92635,
-   "start": "2026-12-27T08:40:51.31-08:00",
-   "updated": "2026-12-27T08:50:50-08:00",
    "source": "ODOT TripCheck"
   },
   {
@@ -74,5 +61,5 @@
    "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 56
+ "odot_active_statewide": 53
 }
