@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-28T04:38:35Z",
+ "fetched_at": "2026-12-28T05:08:34Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "4 incidents in the county scope; 52 active statewide."
+   "note": "5 incidents in the county scope; 54 active statewide."
   }
  ],
  "incidents": [
@@ -48,6 +48,19 @@
    "source": "ODOT TripCheck"
   },
   {
+   "title": "Vehicle Incident \u2014 Crash",
+   "desc": "A crash has occurred. Prepare to slow or move over for worker safety. Estimated delay under 20 minutes.",
+   "impact": "Estimated delay under 20 minutes",
+   "place": "US101, 4 miles South of Neskowin",
+   "route": "US101",
+   "milepost": 100.99,
+   "lat": 45.06946,
+   "lon": -123.94714,
+   "start": "2026-12-27T20:36:58.697-08:00",
+   "updated": "2026-12-27T20:38:55-08:00",
+   "source": "ODOT TripCheck"
+  },
+  {
    "title": "Obstruction \u2014 High-Water",
    "desc": "High water is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
    "impact": "No to Minimum Delay",
@@ -61,5 +74,5 @@
    "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 52
+ "odot_active_statewide": 54
 }
