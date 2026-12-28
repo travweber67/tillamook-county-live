@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T06:08:35Z",
+ "fetched_at": "2026-12-28T06:38:35Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
@@ -18,7 +18,7 @@
    "lat": 45.45692,
    "lon": -123.83372,
    "start": "2026-12-20T15:38:40.263-08:00",
-   "updated": "2026-12-23T11:05:17-08:00",
+   "updated": "2026-12-27T22:23:19-08:00",
    "source": "ODOT TripCheck"
   },
   {
