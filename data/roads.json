@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-28T05:38:41Z",
+ "fetched_at": "2026-12-28T06:08:35Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "5 incidents in the county scope; 53 active statewide."
+   "note": "3 incidents in the county scope; 52 active statewide."
   }
  ],
  "incidents": [
@@ -46,33 +46,7 @@
    "start": "2026-12-24T13:02:48.55-08:00",
    "updated": "2026-12-24T13:43:04-08:00",
    "source": "ODOT TripCheck"
-  },
-  {
-   "title": "Vehicle Incident \u2014 Crash",
-   "desc": "A crash has occurred. Prepare to slow or move over for worker safety. Estimated delay under 20 minutes.",
-   "impact": "Estimated delay under 20 minutes",
-   "place": "US101, 4 miles South of Neskowin",
-   "route": "US101",
-   "milepost": 100.99,
-   "lat": 45.06946,
-   "lon": -123.94714,
-   "start": "2026-12-27T20:36:58.697-08:00",
-   "updated": "2026-12-27T20:38:55-08:00",
-   "source": "ODOT TripCheck"
-  },
-  {
-   "title": "Obstruction \u2014 High-Water",
-   "desc": "High water is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
-   "impact": "No to Minimum Delay",
-   "place": "US101, Lincoln City",
-   "route": "US101",
-   "milepost": 114.0,
-   "lat": 44.97934,
-   "lon": -124.01033,
-   "start": "2026-12-24T10:53:41.807-08:00",
-   "updated": "2026-12-24T10:54:01-08:00",
-   "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 53
+ "odot_active_statewide": 52
 }
