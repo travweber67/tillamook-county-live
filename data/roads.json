@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-28T12:38:41Z",
+ "fetched_at": "2026-12-28T13:08:41Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "3 incidents in the county scope; 51 active statewide."
+   "note": "1 incidents in the county scope; 48 active statewide."
   }
  ],
  "incidents": [
@@ -20,33 +20,7 @@
    "start": "2026-12-20T15:38:40.263-08:00",
    "updated": "2026-12-27T22:23:19-08:00",
    "source": "ODOT TripCheck"
-  },
-  {
-   "title": "Obstruction \u2014 High-Water",
-   "desc": "High water is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
-   "impact": "No to Minimum Delay",
-   "place": "US101, Rockaway Beach",
-   "route": "US101",
-   "milepost": 50.2,
-   "lat": 45.62122,
-   "lon": -123.943,
-   "start": "2026-12-24T10:05:43.377-08:00",
-   "updated": "2026-12-24T10:05:53-08:00",
-   "source": "ODOT TripCheck"
-  },
-  {
-   "title": "Obstruction \u2014 High-Water",
-   "desc": "High water is causing minimal delay to traffic. Use caution. No to Minimum Delay.",
-   "impact": "No to Minimum Delay",
-   "place": "US101, Intersection with Wilson River Highway ORE6",
-   "route": "US101",
-   "milepost": 65.64,
-   "lat": 45.45778,
-   "lon": -123.84394,
-   "start": "2026-12-24T13:02:48.55-08:00",
-   "updated": "2026-12-24T13:43:04-08:00",
-   "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 51
+ "odot_active_statewide": 48
 }
