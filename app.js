@@ -10051,86 +10051,33 @@ const PHOTO_FORM_URL = ''; // TCL v1: photo submissions ride the email route onl
   };
 })();
 
-/* ---------- v55: founding house cells live in the flow ----------
-   The v6 phone mover is retired: the founding panel is now the three
-   sponsor spots themselves, and its two old house cells — County
-   Watch and the nonprofit notice — are static residents of Today's
-   flow at every width, sitting exactly where the mover used to carry
-   them on phones (County Watch just before Tonight & Tomorrow, the
-   nonprofit notice just before the County Briefing), carrying the
-   .in-flow styling permanently. Moved in the HTML, never duplicated,
-   ids and links unchanged.
-   tcl-v10 (2026-11-16): the spots themselves live in the flow now
-   too — FOUR of them (Travis's call for Tillamook), spread evenly
-   through Today on the same .in-flow styling; the clustered panel
-   is gone, its eyebrow + foot note float above Spot 1. */
-
-/* ---------- tcl-v133: sponsor count cut + spaced evenly on phones ----------
-   Travis (2026-12-21): Today was littered with sponsor logo/support
-   cards clustered at the top (Community Partner directly above
-   Founding Seat 1, both $59 logo cards; seat+support and
-   tier+house-cell adjacencies further down). One phone mover now
-   spaces every sponsor/support card evenly through Today, no two
-   adjacent: Community Partner at the partner panel, founding head +
-   seat 1 after events, Support after Your Town, County Partner
-   before Before You Go, seat 2 before Tonight & Tomorrow,
-   Presenting before Schools, seat 3 before the news scroller,
-   merch before the Briefing, Presenting+Guide before the signpost.
-   Count fix (Travis 2026-12-21): the four identical open founding
-   seat cards collapsed to ONE founding card (4 seats open stated
-   on it) — Today carried 8 sponsor logo cards (4 tiers + 4 seats)
-   after the Dec 19 founding reopening stacked seats on tiers with
-   no count cap. Now 5 logo cards. Desktop: every card restored to
-   its panel/grid home. */
-(function () {
-  var partnerGrid = document.querySelector(".founding-cells");
-  var foundingGrid = document.getElementById("founding-seats-grid");
-  var head = document.getElementById("founding-seats");
-  var merch = document.getElementById("merch-card-today");
-  var support = document.getElementById("support-card");
-  var home = document.getElementById("home-card");
-  var coast = document.getElementById("coast-card");
-  var go = document.getElementById("go-card");
-  var plan = document.getElementById("plan-card");
-  var schools = document.getElementById("schools-card");
-  var news = document.getElementById("news-scroll");
-  var briefing = document.getElementById("briefing-card");
-  var signpost = document.getElementById("today-signpost");
-  var submit = document.getElementById("event-submit-link");
-  var frontpage = document.getElementById("frontpage");
-  if (!partnerGrid || !foundingGrid || !head || !merch || !support || !home ||
-      !coast || !go || !plan || !schools || !news || !briefing || !signpost ||
-      !submit || !frontpage || !window.matchMedia) return;
-  var tiers = partnerGrid.querySelectorAll(":scope > .founding-cell");
-  var seats = foundingGrid.querySelectorAll(":scope > .founding-cell");
-  if (tiers.length < 4 || seats.length < 1) return;
-  var county = tiers[1], presenting = tiers[2], guide = tiers[3];
-  var seat1 = seats[0];
-  var mq = window.matchMedia("(max-width: 899px)");
-  function before(node, anchor) { anchor.parentNode.insertBefore(node, anchor); }
-  function weave() {
-    before(head, home); before(seat1, home);
-    before(support, coast);
-    before(county, go);
-    before(presenting, schools);
-    before(merch, briefing);
-    before(guide, signpost);
-    foundingGrid.style.display = "none";
+// On phones the HTML puts each sponsor between local content cards.
+// Keep a marker at each position so resizing never duplicates or rebuilds a card.
+(function arrangeSectionSponsors() {
+  const phone = window.matchMedia('(max-width: 760px)');
+  for (const view of document.querySelectorAll('#view-more, #view-travel, #view-outdoors')) {
+    const slots = Array.from(view.querySelectorAll(':scope > .section-sponsor'), card => {
+      const marker = document.createComment('mobile sponsor position');
+      card.before(marker);
+      return {card, marker};
+    });
+    if (!slots.length) continue;
+    const grid = document.createElement('div');
+    grid.className = 'section-partners';
+    function layout() {
+      if (phone.matches) {
+        if (!grid.isConnected) return;
+        for (const {card, marker} of slots) marker.after(card);
+        grid.remove();
+      } else if (!grid.isConnected) {
+        view.querySelector(':scope > :not(.rail-zone)').before(grid);
+        for (const {card} of slots) grid.appendChild(card);
+      }
+    }
+    layout();
+    if (phone.addEventListener) phone.addEventListener('change', layout);
+    else phone.addListener(layout);
   }
-  function restore() {
-    partnerGrid.appendChild(county);
-    partnerGrid.appendChild(presenting);
-    partnerGrid.appendChild(guide);
-    foundingGrid.parentNode.insertBefore(head, foundingGrid);
-    foundingGrid.style.display = "";
-    foundingGrid.appendChild(seat1);
-    before(merch, submit);
-    before(support, frontpage);
-  }
-  function apply() { if (mq.matches) { weave(); } else { restore(); } }
-  if (mq.addEventListener) { mq.addEventListener("change", apply); }
-  else if (mq.addListener) { mq.addListener(apply); }
-  apply();
 })();
 
 /* ---------- your commute: typical drive times (v9, 2026-11-05) ----------
@@ -11264,12 +11211,8 @@ setTimeout(() => {
   }
   document.querySelectorAll('section.view').forEach(function (view) {
     if (view.id === 'view-today') {
-      /* Standalone card below the founding grid, never card-on-card. */
-      var grids = view.querySelectorAll('.founding-cells');
-      var lastGrid = grids[grids.length - 1];
-      if (lastGrid && lastGrid.parentNode) { lastGrid.parentNode.insertBefore(card(), lastGrid.nextSibling); return; }
-      var merch = view.querySelector('#merch-card-today');
-      if (merch && merch.parentNode) { merch.parentNode.insertBefore(card(), merch.nextSibling); return; }
+      const partner = view.querySelector('#partner-panel');
+      if (partner) { partner.after(card()); return; }
     }
     view.appendChild(card());
   });

@@ -5166,20 +5166,37 @@ body.tcl-rd :is(.evs-img,.cev-photo)[src$="/file-baseball.jpg"]{object-position:
 #view-today>*,
 #view-more>*{margin-top:0;margin-bottom:0}
 
-/* tcl-v176 (Travis, 2026-12-29): sponsor / weekend split, mirroring
-   live CCL v305. The County Partner sponsor card and the house
-   "This weekend / See what's on" card no longer share a grouping:
-   each sits in its own section container, 16px apart, stacked on
-   phones, side by side on desktop. The pair keeps the 16px
-   neighbour rhythm with the Local News scroller above and Events
-   below (view flex gap; direct children carry no margins). */
-.featured-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start;margin:0}
-@media (max-width:640px){.featured-pair{grid-template-columns:1fr}}
-.featured-pair>.featured-local{margin:0;min-width:0}
-.weekend-local .featured-card,html[data-theme="dark"] .weekend-local .featured-card{
-  background:linear-gradient(rgba(255,255,255,.45),rgba(255,255,255,.45)),url('img/founding-paint.jpg') center/cover,#fff8f0;
-  color:#2b211b}
-.weekend-local .featured-card h3{color:#241708}
-.weekend-local .featured-card p{color:#574433}
-.weekend-local .featured-card .cell-eyebrow{color:#7a3c00}
-.weekend-local .featured-card .founding-cta.alt{color:#7a3c00;border-color:#7a3c00}
+/* Section sponsors span the desktop columns. Phones use the view's 16px gap. */
+.section-partners{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;
+  column-span:all;min-width:0;isolation:isolate;
+}
+body.tcl-rd .view .founding-cell.section-sponsor{
+  --partner-art:url("img/founding-paint.jpg");
+  background:linear-gradient(rgba(84,90,98,.32),rgba(84,90,98,.32)),var(--partner-art) center/cover no-repeat;
+  border:1px solid rgba(255,255,255,.55);border-radius:16px;
+  box-shadow:0 4px 14px rgba(60,45,20,.16);
+}
+html[data-theme="dark"] body.tcl-rd .view .founding-cell.section-sponsor{
+  --partner-art:url("img/founding-paint-green.jpg");
+  background:linear-gradient(rgba(84,90,98,.32),rgba(84,90,98,.32)),var(--partner-art) center/cover no-repeat;
+}
+.section-partners .section-sponsor{padding:16px}
+.section-partners .ghost-logo{height:58px}
+.section-partners #featured-local{
+  grid-column:1/-1;display:grid;grid-template-columns:minmax(168px,1fr) 2fr auto;
+  align-items:center;gap:20px;padding:20px;
+}
+.section-partners #featured-local .founding-cta{align-self:center;margin:0}
+#featured-local .partner-copy{display:grid;gap:6px;min-width:0}
+#weekend-local{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+#weekend-local>*{margin:0}
+body.tcl-rd .view .section-sponsor .cell-eyebrow,#weekend-local .cell-eyebrow{color:#773b09}
+@media (max-width:899px){
+  #view-travel>*,#view-outdoors>*{margin-block:0}
+}
+@media (min-width:900px){
+  /* Let roads follow the short commute card instead of forcing a gap
+     as tall as the bay and boat launch listings. The map stays full width. */
+  #view-travel #roads-card{column-span:none;margin-top:0}
+}
