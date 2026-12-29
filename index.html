@@ -35,7 +35,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 <link rel="alternate" type="application/rss+xml" title="Tillamook County Live, Stories" href="/feed.xml">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=2">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="style.css?v=175">
+<link rel="stylesheet" href="style.css?v=176">
 <link rel="stylesheet" href="merch.css?v=1">
 <link rel="icon" type="image/png" sizes="48x48" href="img/favicon-48.png?v=2">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png?v=2">
@@ -1009,14 +1009,33 @@ document.documentElement.setAttribute("data-theme",t);})();
      needed on click, by then app.js has run. -->
 <script src="tab-news.js?v=21"></script>
 
-<!-- tcl-v175 (Travis, 2026-12-29): Events & News sponsor card sits directly under the Local News scroller and directly above Events, evenly spaced, mirroring CCL v303. -->
-<article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="more" data-spot="1" aria-label="Section sponsor spot, Events &amp; News, spot 1, open">
+<!-- tcl-v176 (Travis, 2026-12-29): sponsor and weekend split into
+     separate section containers, 16px apart (stacked on phones,
+     side by side on desktop), mirroring live CCL v305. The sponsor
+     card sits in its own container directly under the Local News
+     scroller and above Events; the weekend / See what's on card
+     is in its own container right underneath on phones, beside it
+     on desktop. Same single County Partner spot, no new inventory. -->
+<div class="featured-pair">
+<section class="featured-local" id="featured-local" aria-label="Featured local businesses">
+  <h2 class="featured-title">Local businesses that keep Tillamook County Live free</h2>
+  <article class="founding-cell invite in-flow section-sponsor" data-section-sponsor="more" data-spot="1" aria-label="Section sponsor spot, Events &amp; News, spot 1, open">
       <div class="ghost-logo" aria-hidden="true"><img src="img/icons/icon-sponsor.png" alt=""><span>Your logo here</span></div>
       <p class="cell-eyebrow">County Partner &middot; Events &amp; News: Open</p>
       <h3>Your business here</h3>
       <p>County Partner, your name and logo woven between the events and the weekend everyone checks before they make plans. $119/mo or $1,199/yr, cancel anytime on monthly. Directory listing and newsletter blocks included.</p>
       <a class="founding-cta" href="mailto:travis@columbiacountylive.com?subject=Tillamook%20County%20Live%20sponsor%20spot">Claim this spot &rarr;</a>
     </article>
+</section>
+<section class="featured-local weekend-local" id="weekend-local" aria-label="This weekend in Tillamook County">
+  <article class="featured-card house">
+      <p class="cell-eyebrow">From the site</p>
+      <h3>This weekend in Tillamook County</h3>
+      <p>Markets, games, bazaars and boats, everything on the county&rsquo;s calendars for the next few days, in one list.</p>
+      <a class="founding-cta alt" href="#events-card">See what&rsquo;s on &rarr;</a>
+    </article>
+</section>
+</div>
 
 <div class="card photo-card" id="events-card">
       <div class="card-photo photo-courthouse"><img src="img/hero-bridge.jpg" alt="Cape Kiwanda and Haystack Rock at Pacific City, Tillamook County, Oregon" loading="lazy" decoding="async"><img class="photo-night" src="img/dusk/hero-night.jpg" alt="" aria-hidden="true" loading="lazy" decoding="async"></div>
@@ -1610,7 +1629,7 @@ document.documentElement.setAttribute("data-theme",t);})();
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/satellite.js/5.0.0/satellite.min.js"></script>
-<script src="app.js?v=175"></script>
+<script src="app.js?v=176"></script>
 <script src="merch.js?v=1" defer></script>
 <script data-goatcounter="https://tillamookcountylive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <link rel="stylesheet" href="offline-map/offline-map.css">

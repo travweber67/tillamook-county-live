@@ -5165,3 +5165,21 @@ body.tcl-rd :is(.evs-img,.cev-photo)[src$="/file-baseball.jpg"]{object-position:
    do not stack on the gap. Left/right margins untouched. */
 #view-today>*,
 #view-more>*{margin-top:0;margin-bottom:0}
+
+/* tcl-v176 (Travis, 2026-12-29): sponsor / weekend split, mirroring
+   live CCL v305. The County Partner sponsor card and the house
+   "This weekend / See what's on" card no longer share a grouping:
+   each sits in its own section container, 16px apart, stacked on
+   phones, side by side on desktop. The pair keeps the 16px
+   neighbour rhythm with the Local News scroller above and Events
+   below (view flex gap; direct children carry no margins). */
+.featured-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start;margin:0}
+@media (max-width:640px){.featured-pair{grid-template-columns:1fr}}
+.featured-pair>.featured-local{margin:0;min-width:0}
+.weekend-local .featured-card,html[data-theme="dark"] .weekend-local .featured-card{
+  background:linear-gradient(rgba(255,255,255,.45),rgba(255,255,255,.45)),url('img/founding-paint.jpg') center/cover,#fff8f0;
+  color:#2b211b}
+.weekend-local .featured-card h3{color:#241708}
+.weekend-local .featured-card p{color:#574433}
+.weekend-local .featured-card .cell-eyebrow{color:#7a3c00}
+.weekend-local .featured-card .founding-cta.alt{color:#7a3c00;border-color:#7a3c00}
