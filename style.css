@@ -5200,3 +5200,16 @@ body.tcl-rd .view .section-sponsor .cell-eyebrow,#weekend-local .cell-eyebrow{co
      as tall as the bay and boat launch listings. The map stays full width. */
   #view-travel #roads-card{column-span:none;margin-top:0}
 }
+
+/* These headings and notes sit directly on the charcoal page, outside light cards. */
+html[data-theme="dark"] body.tcl-rd :is(
+  #tab-news-card > .nwsx-sub,
+  #tab-news-card > .card-head h2,
+  #events-card > .card-head h2,
+  #incidents-card > .incidents-head h3,
+  #ev-scroll > .ev-scroll-head h2,
+  #news-scroll > .news-scroll-head h2
+){color:#f2f0e9}
+html[data-theme="dark"] body.tcl-rd :is(#tab-news-card,#events-card) > .card-head .updated,
+html[data-theme="dark"] body.tcl-rd :is(#tab-news-card,#events-card) > .card-note{color:#cfccc2}
+html[data-theme="dark"] body.tcl-rd #events-card > .card-note a{color:#ffbe80}
