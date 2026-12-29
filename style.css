@@ -5157,3 +5157,11 @@ body.tcl-rd :is(.evs-img,.cev-photo)[src$="/file-baseball.jpg"]{object-position:
 .fairview-story section b{font-size:clamp(19px,4vw,27px);display:block}
 .fairview-story section small{display:block;margin-top:14px}
 @media(max-width:500px){.fairview-story section{padding:16px}.fairview-story section div{font-size:.85rem}}
+
+
+/* tcl-v175 (Travis, 2026-12-29): ONE 16px rhythm on Today and
+   Events & News, mirroring CCL v303. Views are flex columns with
+   gap:16px; direct children carry no top/bottom margin so margins
+   do not stack on the gap. Left/right margins untouched. */
+#view-today>*,
+#view-more>*{margin-top:0;margin-bottom:0}
