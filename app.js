@@ -10051,34 +10051,7 @@ const PHOTO_FORM_URL = ''; // TCL v1: photo submissions ride the email route onl
   };
 })();
 
-// On phones the HTML puts each sponsor between local content cards.
-// Keep a marker at each position so resizing never duplicates or rebuilds a card.
-(function arrangeSectionSponsors() {
-  const phone = window.matchMedia('(max-width: 760px)');
-  for (const view of document.querySelectorAll('#view-more, #view-travel, #view-outdoors')) {
-    const slots = Array.from(view.querySelectorAll(':scope > .section-sponsor'), card => {
-      const marker = document.createComment('mobile sponsor position');
-      card.before(marker);
-      return {card, marker};
-    });
-    if (!slots.length) continue;
-    const grid = document.createElement('div');
-    grid.className = 'section-partners';
-    function layout() {
-      if (phone.matches) {
-        if (!grid.isConnected) return;
-        for (const {card, marker} of slots) marker.after(card);
-        grid.remove();
-      } else if (!grid.isConnected) {
-        view.querySelector(':scope > :not(.rail-zone)').before(grid);
-        for (const {card} of slots) grid.appendChild(card);
-      }
-    }
-    layout();
-    if (phone.addEventListener) phone.addEventListener('change', layout);
-    else phone.addListener(layout);
-  }
-})();
+// Section and banner inventory is handled by partners.js.
 
 /* ---------- your commute: typical drive times (v9, 2026-11-05) ----------
    Travis's last pre-ship addition: one card at the top of Travel —
