@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T09:38:55Z",
+ "fetched_at": "2026-12-29T10:08:55Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions",
  "places": [
   {
@@ -8,19 +8,13 @@
    "sub": "Garibaldi and the open water \u2014 all three bays work off this coast",
    "status": "ok",
    "wind_now": {
-    "mph": 22,
-    "gust_mph": 27,
-    "dir_deg": 170,
+    "mph": 25,
+    "gust_mph": 29,
+    "dir_deg": 180,
     "src": "buoy",
-    "t": 1798535400000
+    "t": 1798537200000
    },
    "wind_series": [
-    {
-     "t": 1798534800000,
-     "mph": 8,
-     "gust_mph": 17,
-     "dir_deg": 150
-    },
     {
      "t": 1798538400000,
      "mph": 10,
@@ -167,9 +161,9 @@
     },
     {
      "t": 1798624800000,
-     "mph": 15,
-     "gust_mph": 25,
-     "dir_deg": 139
+     "mph": 8,
+     "gust_mph": 15,
+     "dir_deg": 140
     },
     {
      "t": 1798628400000,
@@ -1460,21 +1454,27 @@
      "mph": 12,
      "gust_mph": 20,
      "dir_deg": 152
+    },
+    {
+     "t": 1799402400000,
+     "mph": 11,
+     "gust_mph": 22,
+     "dir_deg": 171
     }
    ],
    "wave_now": {
-    "ft": 12.1,
-    "dir_deg": 237,
+    "ft": 13.1,
+    "dir_deg": 253,
     "period_s": 13.0,
     "src": "buoy",
-    "t": 1798534200000
+    "t": 1798536000000
    },
    "wave_series": [],
    "tides": [
     {
      "label": "Garibaldi",
      "state": "rising",
-     "cur_ft": 4.5,
+     "cur_ft": 5.3,
      "next": {
       "type": "H",
       "v": 8.389,
@@ -1484,7 +1484,7 @@
     {
      "label": "Netarts",
      "state": "rising",
-     "cur_ft": 2.8,
+     "cur_ft": 3.6,
      "next": {
       "type": "H",
       "v": 6.776,
@@ -1494,7 +1494,7 @@
     {
      "label": "Nehalem",
      "state": "rising",
-     "cur_ft": 2.7,
+     "cur_ft": 3.6,
      "next": {
       "type": "H",
       "v": 7.122,
@@ -1505,12 +1505,12 @@
    "river": null,
    "zones": [
     {
-     "name": "Cape Shoalwater to Cape Falcon \u2014 Tonight",
-     "text": "SW wind 10 to 15 kt with gusts up to 20 kt, becoming S 15 to 20 kt after midnight, then becoming SE 20 to 25 kt with gusts up to 30 kt late. Seas 10 to 12 ft. Wave Detail: S 5 ft at 7 seconds, SW 12 ft at 13 seconds and W 4 ft at 20 seconds. Showers likely early this evening, then a chance of showers late this evening and overnight."
+     "name": "Cape Shoalwater to Cape Falcon \u2014 Rest Of Tonight",
+     "text": "SE wind 15 to 20 kt, rising to 20 to 25 kt late. Seas 9 to 13 ft. Wave Detail: SE 9 ft at 7 seconds and W 10 ft at 14 seconds. Rain likely, then a chance of rain late."
     },
     {
-     "name": "Cape Falcon to Cape Foulweather \u2014 Tonight",
-     "text": "S wind 10 to 15 kt with gusts up to 20 kt, rising to 20 to 25 kt with gusts up to 30 kt. Seas 10 to 13 ft. Wave Detail: S 6 ft at 7 seconds, SW 13 ft at 13 seconds and SW 4 ft at 21 seconds. Showers this evening, then a chance of showers after midnight. Showers likely late."
+     "name": "Cape Falcon to Cape Foulweather \u2014 Rest Of Tonight",
+     "text": "S wind 15 to 20 kt, rising to 20 to 25 kt late. Seas 11 to 15 ft. Wave Detail: S 9 ft at 8 seconds and W 11 ft at 14 seconds. A chance of rain."
     }
    ]
   }
