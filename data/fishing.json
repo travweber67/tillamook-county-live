@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T15:39:20Z",
+ "fetched_at": "2026-12-30T16:09:20Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions",
  "places": [
   {
@@ -15,12 +15,6 @@
     "t": 1798642800000
    },
    "wind_series": [
-    {
-     "t": 1798642800000,
-     "mph": 16,
-     "gust_mph": 26,
-     "dir_deg": 120
-    },
     {
      "t": 1798646400000,
      "mph": 16,
@@ -168,8 +162,8 @@
     {
      "t": 1798732800000,
      "mph": 12,
-     "gust_mph": 24,
-     "dir_deg": 142
+     "gust_mph": 21,
+     "dir_deg": 140
     },
     {
      "t": 1798736400000,
@@ -1460,6 +1454,12 @@
      "mph": 4,
      "gust_mph": 3,
      "dir_deg": 125
+    },
+    {
+     "t": 1799510400000,
+     "mph": 4,
+     "gust_mph": 3,
+     "dir_deg": 125
     }
    ],
    "wave_now": {
@@ -1474,7 +1474,7 @@
     {
      "label": "Garibaldi",
      "state": "falling",
-     "cur_ft": 7.1,
+     "cur_ft": 6.5,
      "next": {
       "type": "L",
       "v": 2.429,
@@ -1484,7 +1484,7 @@
     {
      "label": "Netarts",
      "state": "falling",
-     "cur_ft": 6.1,
+     "cur_ft": 5.7,
      "next": {
       "type": "L",
       "v": 1.714,
@@ -1494,7 +1494,7 @@
     {
      "label": "Nehalem",
      "state": "falling",
-     "cur_ft": 6.4,
+     "cur_ft": 6.0,
      "next": {
       "type": "L",
       "v": 1.512,
@@ -1505,12 +1505,12 @@
    "river": null,
    "zones": [
     {
-     "name": "Cape Shoalwater to Cape Falcon \u2014 Rest Of Tonight",
-     "text": "S wind 10 to 15 kt, becoming SE 15 to 20 kt late. Seas 12 to 15 ft. Wave Detail: SE 3 ft at 6 seconds, W 11 ft at 13 seconds and W 9 ft at 14 seconds. A chance of rain, then rain likely late."
+     "name": "Cape Shoalwater to Cape Falcon \u2014 Rest Of Today",
+     "text": "SE wind 20 to 25 kt with gusts up to 30 kt, becoming S 25 to 30 kt with gusts up to 40 kt late this morning and early afternoon, then becoming S 25 to 30 kt late. Seas 14 to 18 ft, building to 17 to 21 ft this afternoon. Wave Detail: S 12 ft at 11 seconds, SW 17 ft at 12 seconds and W 11 ft at 14 seconds. A chance of rain early this morning, then rain late this morning and afternoon."
     },
     {
-     "name": "Cape Falcon to Cape Foulweather \u2014 Rest Of Tonight",
-     "text": "SE wind 15 to 20 kt with gusts up to 25 kt. Seas 13 to 14 ft. Wave Detail: SE 4 ft at 6 seconds, W 11 ft at 13 seconds and W 9 ft at 15 seconds. Rain likely, then a chance of rain late."
+     "name": "Cape Falcon to Cape Foulweather \u2014 Rest Of Today",
+     "text": "SE wind 20 to 25 kt, becoming S 25 to 30 kt late this morning and afternoon. Seas 14 to 19 ft, building to 17 to 21 ft this afternoon. Wave Detail: SW 12 ft at 11 seconds, SW 17 ft at 12 seconds and W 11 ft at 14 seconds. Rain until late afternoon. A slight chance of tstms this afternoon. Showers late."
     }
    ]
   }
