@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-30T17:39:21Z",
+ "fetched_at": "2026-12-30T18:09:22Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
  "aircraft": [
@@ -7,61 +7,71 @@
    "hex": "a0a1f1",
    "callsign": "N14SK",
    "type": "C152",
-   "alt_ft": 4300,
-   "gs_kn": 60.9,
-   "track": 137.66,
-   "lat": 45.570498,
-   "lon": -123.158043
+   "alt_ft": 1700,
+   "gs_kn": 78.1,
+   "track": 177.06,
+   "lat": 45.546799,
+   "lon": -123.11554
+  },
+  {
+   "hex": "a88491",
+   "callsign": "N648SP",
+   "type": "C172",
+   "alt_ft": 3800,
+   "gs_kn": 78.5,
+   "track": 186.58,
+   "lat": 45.406354,
+   "lon": -122.968095
   },
   {
    "hex": "a91fcf",
    "callsign": "N68713",
    "type": "C152",
-   "alt_ft": 2700,
-   "gs_kn": 114.6,
-   "track": 286.22,
-   "lat": 45.573896,
-   "lon": -123.090683
-  },
-  {
-   "hex": "a12b76",
-   "callsign": "UAL2818",
-   "type": "B39M",
-   "alt_ft": 19375,
-   "gs_kn": 325.5,
-   "track": 199.94,
-   "lat": 45.15581,
-   "lon": -123.001992
-  },
-  {
-   "hex": "a5fa72",
-   "callsign": "N48440",
-   "type": "C152",
-   "alt_ft": 1925,
-   "gs_kn": 75.9,
-   "track": 139.81,
-   "lat": 45.54778,
-   "lon": -122.990364
-  },
-  {
-   "hex": "a472ac",
-   "callsign": "N386ME",
-   "type": "C172",
    "alt_ft": null,
    "gs_kn": 0.0,
    "track": null,
-   "lat": 45.53437,
-   "lon": -122.94651
+   "lat": 45.539308,
+   "lon": -122.950041
+  },
+  {
+   "hex": "a6b7a0",
+   "callsign": "N5318M",
+   "type": "C152",
+   "alt_ft": null,
+   "gs_kn": 0.0,
+   "track": null,
+   "lat": 45.534501,
+   "lon": -122.948601
   },
   {
    "hex": "a23e8d",
    "callsign": "N24373",
    "type": "C152",
+   "alt_ft": 1875,
+   "gs_kn": 56.2,
+   "track": 141.5,
+   "lat": 45.527483,
+   "lon": -122.946993
+  },
+  {
+   "hex": "ab6828",
+   "callsign": "N834KX",
+   "type": "C172",
    "alt_ft": null,
    "gs_kn": 0.0,
    "track": null,
-   "lat": 45.534652,
-   "lon": -122.946357
+   "lat": 45.53381,
+   "lon": -122.946232
+  },
+  {
+   "hex": "a472ac",
+   "callsign": "N386ME",
+   "type": "C172",
+   "alt_ft": 3700,
+   "gs_kn": 63.4,
+   "track": 232.05,
+   "lat": 45.306061,
+   "lon": -122.897513
   }
  ]
 }
