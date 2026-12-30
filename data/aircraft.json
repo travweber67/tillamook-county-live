@@ -1,6 +1,37 @@
 {
- "fetched_at": "2026-12-30T16:09:20Z",
+ "fetched_at": "2026-12-30T16:39:20Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
- "aircraft": []
+ "aircraft": [
+  {
+   "hex": "ac5fd7",
+   "callsign": "CFS8686",
+   "type": "C208",
+   "alt_ft": 11750,
+   "gs_kn": 99.8,
+   "track": 204.25,
+   "lat": 45.11998,
+   "lon": -123.126199
+  },
+  {
+   "hex": "a5fa72",
+   "callsign": "N48440",
+   "type": "C152",
+   "alt_ft": 950,
+   "gs_kn": 60.2,
+   "track": 324.46,
+   "lat": 45.54277,
+   "lon": -122.948979
+  },
+  {
+   "hex": "a00000",
+   "callsign": "N120AP",
+   "type": "",
+   "alt_ft": 3600,
+   "gs_kn": 130.1,
+   "track": 295.97,
+   "lat": 45.286482,
+   "lon": -122.850461
+  }
+ ]
 }
