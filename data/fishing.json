@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-31T09:09:39Z",
+ "fetched_at": "2026-12-31T09:39:40Z",
  "source": "National Weather Service gridpoint forecasts \u00b7 Open-Meteo 10-day wind outlook \u00b7 NOAA National Data Buoy Center buoy observations \u00b7 NOAA Tides & Currents predictions",
  "places": [
   {
@@ -8,11 +8,11 @@
    "sub": "Garibaldi and the open water \u2014 all three bays work off this coast",
    "status": "ok",
    "wind_now": {
-    "mph": 13,
-    "gust_mph": 16,
-    "dir_deg": 180,
+    "mph": 11,
+    "gust_mph": 18,
+    "dir_deg": 190,
     "src": "buoy",
-    "t": 1798706400000
+    "t": 1798707600000
    },
    "wind_series": [
     {
@@ -1463,18 +1463,18 @@
     }
    ],
    "wave_now": {
-    "ft": 14.1,
-    "dir_deg": 253,
+    "ft": 13.1,
+    "dir_deg": 252,
     "period_s": null,
     "src": "buoy",
-    "t": 1798705200000
+    "t": 1798707000000
    },
    "wave_series": [],
    "tides": [
     {
      "label": "Garibaldi",
      "state": "rising",
-     "cur_ft": 2.8,
+     "cur_ft": 3.4,
      "next": {
       "type": "H",
       "v": 8.503,
@@ -1484,7 +1484,7 @@
     {
      "label": "Netarts",
      "state": "rising",
-     "cur_ft": 1.7,
+     "cur_ft": 2.1,
      "next": {
       "type": "H",
       "v": 7.006,
@@ -1494,7 +1494,7 @@
     {
      "label": "Nehalem",
      "state": "rising",
-     "cur_ft": 1.4,
+     "cur_ft": 1.8,
      "next": {
       "type": "H",
       "v": 7.364,
@@ -1506,7 +1506,7 @@
    "zones": [
     {
      "name": "Cape Shoalwater to Cape Falcon \u2014 Rest Of Tonight",
-     "text": "S wind 20 to 25 kt, easing to 15 to 20 kt. Seas 13 to 16 ft. Wave Detail: S 6 ft at 7 seconds, W 14 ft at 14 seconds and W 9 ft at 14 seconds. Rain with a slight chance of tstms early this evening, then rain late this evening and overnight."
+     "text": "SE wind 15 to 20 kt with gusts up to 25 kt. Seas 14 to 15 ft. Wave Detail: SE 3 ft at 6 seconds, SW 2 ft at 11 seconds and W 14 ft at 16 seconds. Showers."
     },
     {
      "name": "Cape Falcon to Cape Foulweather \u2014 Rest Of Tonight",
