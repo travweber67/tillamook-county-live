@@ -1,6 +1,17 @@
 {
- "fetched_at": "2026-12-31T12:39:45Z",
+ "fetched_at": "2026-12-31T13:09:45Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
- "aircraft": []
+ "aircraft": [
+  {
+   "hex": "a4771b",
+   "callsign": "UPS974",
+   "type": "B763",
+   "alt_ft": 3275,
+   "gs_kn": 157.9,
+   "track": 137.82,
+   "lat": 45.68227,
+   "lon": -122.813759
+  }
+ ]
 }
