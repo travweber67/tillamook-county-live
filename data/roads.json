@@ -1,10 +1,10 @@
 {
- "fetched_at": "2026-12-31T13:39:45Z",
+ "fetched_at": "2026-12-31T14:09:46Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
    "status": "ok",
-   "note": "1 incidents in the county scope; 62 active statewide."
+   "note": "2 incidents in the county scope; 58 active statewide."
   }
  ],
  "incidents": [
@@ -20,7 +20,20 @@
    "start": "2026-12-20T15:38:40.263-08:00",
    "updated": "2026-12-27T22:23:19-08:00",
    "source": "ODOT TripCheck"
+  },
+  {
+   "title": "Vehicle Incident \u2014 Crash",
+   "desc": "A crash has occurred. Prepare to slow or move over for worker safety. Estimated delay under 20 minutes.",
+   "impact": "Estimated delay under 20 minutes",
+   "place": "US101, 5 miles South of Tillamook",
+   "route": "US101",
+   "milepost": 69.59,
+   "lat": 45.40688,
+   "lon": -123.82139,
+   "start": "2026-12-31T05:39:37.35-08:00",
+   "updated": "2026-12-31T05:42:36-08:00",
+   "source": "ODOT TripCheck"
   }
  ],
- "odot_active_statewide": 62
+ "odot_active_statewide": 58
 }
