@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-01T21:10:23Z",
+ "fetched_at": "2027-01-01T21:40:23Z",
  "sources": [
   {
    "name": "ODOT TripCheck incidents (keyless feed)",
@@ -23,15 +23,15 @@
   },
   {
    "title": "Vehicle Incident \u2014 Crash",
-   "desc": "A crash has closed the road. Use an alternate route. Closure.",
-   "impact": "Closure",
+   "desc": "A crash has occurred. Prepare to slow or move over for worker safety. Estimated delay under 20 minutes.",
+   "impact": "Estimated delay under 20 minutes",
    "place": "US101, 3 miles South of Cannon Beach",
    "route": "US101",
    "milepost": 33.0,
    "lat": 45.83914,
    "lon": -123.95798,
    "start": "2027-01-01T12:06:10.907-08:00",
-   "updated": "2027-01-01T12:11:22-08:00",
+   "updated": "2027-01-01T13:38:58-08:00",
    "source": "ODOT TripCheck"
   }
  ],
