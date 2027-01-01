@@ -1,77 +1,57 @@
 {
- "fetched_at": "2027-01-01T17:10:17Z",
+ "fetched_at": "2027-01-01T17:40:18Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
  "aircraft": [
   {
-   "hex": "a254d8",
-   "callsign": "UAL142",
-   "type": "B789",
-   "alt_ft": 38975,
-   "gs_kn": 513.4,
-   "track": 106.99,
-   "lat": 44.934265,
-   "lon": -123.907536
+   "hex": "ab7b38",
+   "callsign": "N839QS",
+   "type": "C700",
+   "alt_ft": 40000,
+   "gs_kn": 453.6,
+   "track": 216.21,
+   "lat": 45.769834,
+   "lon": -124.237862
   },
   {
-   "hex": "c05f0c",
-   "callsign": "JZA840",
-   "type": "CRJ9",
-   "alt_ft": 37000,
-   "gs_kn": 433.1,
-   "track": 178.81,
-   "lat": 45.37793,
-   "lon": -123.355081
+   "hex": "a96f36",
+   "callsign": "N707GS",
+   "type": "C152",
+   "alt_ft": 4625,
+   "gs_kn": 84.3,
+   "track": 202.31,
+   "lat": 45.409378,
+   "lon": -123.064532
+  },
+  {
+   "hex": "abe621",
+   "callsign": "N866LF",
+   "type": "PC12",
+   "alt_ft": null,
+   "gs_kn": 0.0,
+   "track": null,
+   "lat": 45.538857,
+   "lon": -122.951889
+  },
+  {
+   "hex": "a2a951",
+   "callsign": "N2703V",
+   "type": "C77R",
+   "alt_ft": 1800,
+   "gs_kn": 125.8,
+   "track": 203.92,
+   "lat": 45.582916,
+   "lon": -122.915709
   },
   {
    "hex": "a6be24",
    "callsign": "N5331Y",
    "type": "PA44",
-   "alt_ft": 3500,
-   "gs_kn": 50.0,
-   "track": 199.89,
-   "lat": 44.933212,
-   "lon": -123.217032
-  },
-  {
-   "hex": "a682ef",
-   "callsign": "ASA1306",
-   "type": "B738",
-   "alt_ft": 37000,
-   "gs_kn": 427.5,
-   "track": 177.18,
-   "lat": 45.560675,
-   "lon": -123.112175
-  },
-  {
-   "hex": "ab6828",
-   "callsign": "N834KX",
-   "type": "C172",
-   "alt_ft": 3575,
-   "gs_kn": 120.6,
-   "track": 322.75,
-   "lat": 45.028885,
-   "lon": -123.098995
-  },
-  {
-   "hex": "a35b0b",
-   "callsign": "SKW955E",
-   "type": "E75L",
-   "alt_ft": 35000,
-   "gs_kn": 382.0,
-   "track": 175.8,
-   "lat": 45.275757,
-   "lon": -123.024183
-  },
-  {
-   "hex": "a707f0",
-   "callsign": "N552MD",
-   "type": "PA44",
-   "alt_ft": null,
-   "gs_kn": 10.2,
-   "track": 163.12,
-   "lat": 45.538621,
-   "lon": -122.949673
+   "alt_ft": 2400,
+   "gs_kn": 132.1,
+   "track": 57.99,
+   "lat": 45.356827,
+   "lon": -122.876783
   }
  ]
 }
