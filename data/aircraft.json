@@ -1,6 +1,17 @@
 {
- "fetched_at": "2027-01-01T15:10:15Z",
+ "fetched_at": "2027-01-01T15:40:16Z",
  "status": "ok",
  "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
- "aircraft": []
+ "aircraft": [
+  {
+   "hex": "ab78b7",
+   "callsign": "N8382G",
+   "type": "C150",
+   "alt_ft": 1500,
+   "gs_kn": 66.3,
+   "track": 185.19,
+   "lat": 45.415375,
+   "lon": -122.917524
+  }
+ ]
 }
