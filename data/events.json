@@ -1,10 +1,10 @@
 {
- "fetched_at": "2027-01-02T07:40:36Z",
+ "fetched_at": "2027-01-02T08:10:36Z",
  "sources": [
   {
    "name": "Tillamook County calendar (CivicPlus)",
    "status": "ok",
-   "note": "5 events in the next 14 days. 5 day page(s) failed to load and were skipped."
+   "note": "6 events in the next 14 days. 1 day page(s) failed to load and were skipped."
   },
   {
    "name": "City of Tillamook calendar (CivicPlus)",
@@ -13,6 +13,13 @@
   }
  ],
  "events": [
+  {
+   "date": "2027-01-05",
+   "time": "8:00 AM",
+   "title": "Community Update",
+   "source": "Tillamook County",
+   "url": "https://tillamookcounty.gov/Calendar.aspx?EID=1087"
+  },
   {
    "date": "2027-01-06",
    "time": "9:00 AM",
