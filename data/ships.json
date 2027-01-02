@@ -1,5 +1,5 @@
 {
- "fetched_at": "2027-01-02T19:10:49Z",
+ "fetched_at": "2027-01-02T19:40:49Z",
  "status": "error",
  "note": "AISStream collection failed: [Errno -5] No address associated with hostname",
  "ships": []
