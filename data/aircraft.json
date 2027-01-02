@@ -1,6 +1,37 @@
 {
- "fetched_at": "2027-01-02T14:10:43Z",
- "status": "error",
- "note": "adsb.fi returned HTTP 429.",
- "aircraft": []
+ "fetched_at": "2027-01-02T14:40:43Z",
+ "status": "ok",
+ "note": "ADS-B snapshot from adsb.fi (community ADS-B receivers).",
+ "aircraft": [
+  {
+   "hex": "78216a",
+   "callsign": "CSG2539",
+   "type": "B77L",
+   "alt_ft": 33000,
+   "gs_kn": 536.3,
+   "track": 166.74,
+   "lat": 45.836884,
+   "lon": -123.97944
+  },
+  {
+   "hex": "ab79d3",
+   "callsign": "ASA386",
+   "type": "B38M",
+   "alt_ft": 33000,
+   "gs_kn": 486.8,
+   "track": 167.91,
+   "lat": 45.598708,
+   "lon": -123.501846
+  },
+  {
+   "hex": "c01dac",
+   "callsign": "FLE1846",
+   "type": "GLEX",
+   "alt_ft": 31000,
+   "gs_kn": 469.8,
+   "track": 172.66,
+   "lat": 45.450714,
+   "lon": -122.995671
+  }
+ ]
 }
